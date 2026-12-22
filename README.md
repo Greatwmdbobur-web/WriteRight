@@ -18,7 +18,9 @@ next-intl (Uzbek default, English), zod. Database schema and RLS live in `supaba
 1. `20261222000001_schema.sql` — 35 tables, enums, functions, triggers
 2. `20261222000002_rls.sql` — row-level security on every table
 3. `20261222000003_official_specs.sql` — exam specifications, official Multilevel conversion table
-4. `20261222000004_curriculum.sql` — 37 lessons, 107 exercises, 29 questions (status `in_review`)
+4. `20261222000004_curriculum.sql` — 37 lessons, 107 exercises, 29 questions (status `in_review`).
+   Optional: the same content can be loaded from the admin page (**Load lessons**), which uses
+   `src/data/curriculum-rows.json` and never overwrites rows that already exist.
 5. `20261222000005_invites.sql` — invite-only sign-up
 
 ## Environment variables

@@ -103,7 +103,13 @@
   "student": "Student",
   "teacherRole": "Teacher",
   "adminRole": "Admin",
-  "shareHint": "Send the code to the learner, who enters it when signing up. If an email is set, the code only works for that address."
+  "shareHint": "Send the code to the learner, who enters it when signing up. If an email is set, the code only works for that address.",
+  "curriculum": "Curriculum",
+  "lessonsInDb": "Lessons in the database: {count}.",
+  "importHint": "Loads the 37 lessons, exercises and questions from the repository. Lessons already in the database are left as they are. New lessons stay hidden from students until you approve them.",
+  "importButton": "Load lessons",
+  "importDone": "Loaded:",
+  "importFailed": "Loading failed"
  },
  "teacher": {
   "title": "Teacher panel",

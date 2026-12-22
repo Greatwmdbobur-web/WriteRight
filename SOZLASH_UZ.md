@@ -10,7 +10,8 @@ Hech qanday maxfiy kalitni (service role key, parol) chatga yozmang.
 
 ## 2. Bazani yaratish
 SQL Editorʼda `supabase/migrations` papkasidagi 5 ta faylni tartib bilan ishga tushiring:
-001 → 002 → 003 → 004 → 005. Har biri "Success" bilan tugashi kerak.
+001 → 002 → 003 → 005. Har biri "Success" bilan tugashi kerak.
+004-fayl (darslar) juda katta: uning o‘rniga admin sahifasidagi **Darslarni yuklash** tugmasini bir marta bosing.
 
 ## 3. Birinchi admin (siz)
 SQL Editorʼda o‘z elektron pochtangiz bilan:

@@ -1,11 +1,13 @@
 import { getTranslations } from "next-intl/server";
 import { requireRole } from "@/lib/auth";
 import InviteForm from "./InviteForm";
+import ImportCurriculum from "./ImportCurriculum";
 import InviteTable, { type InviteRow } from "@/components/InviteTable";
 
 export default async function AdminPage() {
   const { supabase } = await requireRole(["admin"], "/admin");
   const t = await getTranslations("admin");
+  const { count: lessonCount } = await supabase.from("lessons").select("id", { count: "exact", head: true });
   const { data } = await supabase
     .from("invites")
     .select("id,email,code,role,note,expires_at,used_at")
@@ -18,6 +20,11 @@ export default async function AdminPage() {
         <h2 className="text-lg font-semibold">{t("newInvite")}</h2>
         <p className="text-sm text-slate-600">{t("shareHint")}</p>
         <InviteForm roles={["student", "teacher", "admin"]} />
+      </div>
+      <div className="card space-y-4">
+        <h2 className="text-lg font-semibold">{t("curriculum")}</h2>
+        <p className="text-sm">{t("lessonsInDb", { count: lessonCount ?? 0 })}</p>
+        <ImportCurriculum />
       </div>
       <div className="card space-y-4">
         <h2 className="text-lg font-semibold">{t("invites")}</h2>

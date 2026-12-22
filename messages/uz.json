@@ -103,7 +103,13 @@
   "student": "Talaba",
   "teacherRole": "O‘qituvchi",
   "adminRole": "Admin",
-  "shareHint": "Kodni talabaga yuboring: u ro‘yxatdan o‘tishda kiritadi. Elektron pochta ko‘rsatilgan bo‘lsa, faqat shu manzil bilan ishlaydi."
+  "shareHint": "Kodni talabaga yuboring: u ro‘yxatdan o‘tishda kiritadi. Elektron pochta ko‘rsatilgan bo‘lsa, faqat shu manzil bilan ishlaydi.",
+  "curriculum": "O‘quv dasturi",
+  "lessonsInDb": "Bazadagi darslar: {count} ta.",
+  "importHint": "Repozitoriydagi 37 ta dars, mashqlar va savollarni bazaga yuklaydi. Bazada bor darslarga tegmaydi. Yangi darslar talabalarga ko‘rinmaydi, siz tasdiqlamaguningizcha.",
+  "importButton": "Darslarni yuklash",
+  "importDone": "Yuklandi:",
+  "importFailed": "Yuklashda xatolik"
  },
  "teacher": {
   "title": "O‘qituvchi paneli",
