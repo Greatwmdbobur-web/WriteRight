@@ -30,12 +30,12 @@ export default async function LearnPage() {
               <h2 className="text-lg font-semibold">{t(`tasks.${task}`)}</h2>
               <span className="text-sm text-slate-500">{t("learn.doneOf", { done: n, total: list.length })}</span>
             </div>
-            <div className="h-1.5 overflow-hidden rounded-full bg-slate-100"><div className="h-full bg-indigo-500" style={{ width: `${(100 * n) / list.length}%` }} /></div>
+            <div className="h-1.5 overflow-hidden rounded-full bg-slate-100"><div className="h-full bg-brand-500" style={{ width: `${(100 * n) / list.length}%` }} /></div>
             <ol className="divide-y divide-slate-100">
               {list.map((l) => (
                 <li key={l.id} className="flex items-center gap-3 py-2">
                   <span className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-full text-xs ${done.has(l.id) ? "bg-emerald-500 text-white" : "bg-slate-100 text-slate-500"}`}>{done.has(l.id) ? "✓" : l.sort_order}</span>
-                  <Link href={`/learn/${l.slug}`} className="flex-1 hover:text-indigo-700">{pick(l, "title", locale)}</Link>
+                  <Link href={`/learn/${l.slug}`} className="flex-1 hover:text-brand-700">{pick(l, "title", locale)}</Link>
                   {l.status !== "published" && <span className="rounded-full bg-amber-100 px-2 py-0.5 text-xs text-amber-800">{t("learn.notPublished")}</span>}
                   <span className="text-xs text-slate-500">{t("learn.minutes", { n: l.estimated_minutes })}</span>
                 </li>

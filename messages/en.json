@@ -23,9 +23,19 @@
   "submissions": "My work"
  },
  "home": {
-  "title": "A writing platform for IELTS and Multilevel",
-  "subtitle": "Lessons, practice and AI feedback for IELTS Academic (Task 1, Task 2) and Uzbekistan CEFR Multilevel (1.1, 1.2, 2).",
-  "cta": "Get started"
+  "title": "Improve your writing every day",
+  "subtitle": "Lessons, practice and writing for IELTS Academic (Task 1, Task 2) and Uzbekistan CEFR Multilevel (1.1, 1.2, 2).",
+  "cta": "Get started",
+  "bullets": [
+   "37 lessons across 5 tasks, explained in Uzbek and English",
+   "Exercises that check your answer straight away",
+   "A writing editor with a word count and a timer",
+   "Your work and progress kept in one place"
+  ],
+  "learnersTitle": "For learners",
+  "learnersText": "Sign up, read the lessons, practise and keep everything you write.",
+  "teachersTitle": "For teachers",
+  "teachersText": "Create a class, add students with a code and follow their work."
  },
  "auth": {
   "loginTitle": "Sign in to your account",

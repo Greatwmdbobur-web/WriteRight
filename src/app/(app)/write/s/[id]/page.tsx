@@ -24,7 +24,7 @@ export default async function EditorPage({ params }: { params: Promise<{ id: str
   return (
     <section className="space-y-4">
       <nav className="flex justify-between text-sm">
-        <Link href={s.question_id ? `/write/q/${s.question_id}` : "/write"} className="text-indigo-700">← {t("write.title")}</Link>
+        <Link href={s.question_id ? `/write/q/${s.question_id}` : "/write"} className="text-brand-700">← {t("write.title")}</Link>
         <span className="text-slate-500">{t(`tasks.${s.task}`)} · {t(`write.${s.mode}`)} · {t("write.attempt", { n: s.attempt_no })}</span>
       </nav>
       <div className="grid gap-4 lg:grid-cols-2">

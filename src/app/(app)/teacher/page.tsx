@@ -56,7 +56,7 @@ export default async function TeacherPage() {
                           <td>{shared ? list.length : "—"}</td>
                           <td>
                             {list[0] ? (
-                              <Link className="text-indigo-700" href={`/submissions/${list[0].id}`}>
+                              <Link className="text-brand-700" href={`/submissions/${list[0].id}`}>
                                 {t(`tasks.${list[0].task}`)} · {list[0].submitted_at ? f.dateTime(new Date(list[0].submitted_at), { dateStyle: "medium" }) : ""}
                               </Link>
                             ) : "—"}

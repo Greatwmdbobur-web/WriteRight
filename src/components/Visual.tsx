@@ -171,7 +171,7 @@ function ProcessVisual({ v }: { v: Visual }) {
     <ol className="space-y-2 text-sm">
       {(v.stages ?? []).map((s) => (
         <li key={s.n} className="flex items-start gap-3">
-          <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-indigo-600 text-xs font-bold text-white">{s.n}</span>
+          <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-brand-600 text-xs font-bold text-white">{s.n}</span>
           <div className="pt-1">
             {s.label}
             {(v.side_branches ?? []).filter((b) => b.from === s.n).map((b, i) => (

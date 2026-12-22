@@ -18,7 +18,7 @@ async function BilingualInner({ en, uz }: { en: string; uz: string }) {
       <RichText text={main} />
       {second && second !== main && (
         <details className="mt-2 text-sm text-slate-600">
-          <summary className="cursor-pointer text-indigo-700">{locale === "en" ? t("showUzbek") : t("showEnglish")}</summary>
+          <summary className="cursor-pointer text-brand-700">{locale === "en" ? t("showUzbek") : t("showEnglish")}</summary>
           <RichText text={second} className="mt-2" />
         </details>
       )}
@@ -44,7 +44,7 @@ export default async function LessonBlocks({ blocks }: { blocks: Block[] }) {
           case "tip":
             return <aside key={i} className="rounded-xl border-l-4 border-emerald-500 bg-emerald-50 p-4"><p className="mb-1 text-xs font-semibold uppercase text-emerald-700">{t("tip")}</p><Bilingual b={b} /></aside>;
           case "examiner_note":
-            return <aside key={i} className="rounded-xl border-l-4 border-indigo-500 bg-indigo-50 p-4"><p className="mb-1 text-xs font-semibold uppercase text-indigo-700">{t("examinerNote")}</p><Bilingual b={b} /></aside>;
+            return <aside key={i} className="rounded-xl border-l-4 border-brand-500 bg-brand-50 p-4"><p className="mb-1 text-xs font-semibold uppercase text-brand-700">{t("examinerNote")}</p><Bilingual b={b} /></aside>;
           case "common_mistake":
             return (
               <aside key={i} className="rounded-xl border border-slate-200 p-4 text-sm">

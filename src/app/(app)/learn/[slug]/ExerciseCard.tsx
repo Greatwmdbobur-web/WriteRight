@@ -134,7 +134,7 @@ function Item({ type, item, idx }: { type: string; item: ItemRow; idx: number })
               {(locale === "en" ? result.explanation_en : result.explanation_uz) && (
                 <p className="mt-2 text-slate-700">{locale === "en" ? result.explanation_en : result.explanation_uz}</p>
               )}
-              <button type="button" className="mt-2 text-xs text-indigo-700" onClick={() => { setResult(null); started.current = Date.now(); }}>{t("tryAgain")}</button>
+              <button type="button" className="mt-2 text-xs text-brand-700" onClick={() => { setResult(null); started.current = Date.now(); }}>{t("tryAgain")}</button>
             </div>
           )}
         </div>

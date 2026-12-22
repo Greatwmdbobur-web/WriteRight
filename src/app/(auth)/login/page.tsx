@@ -19,7 +19,7 @@ export default async function LoginPage({ searchParams }: { searchParams: Promis
       <p className="text-center text-xs text-slate-400">{t("common.or")}</p>
       <GoogleButton next={next} />
       <p className="text-center text-sm">
-        {t("auth.noAccount")} <Link className="text-indigo-700" href="/signup">{t("common.signUp")}</Link>
+        {t("auth.noAccount")} <Link className="text-brand-700" href="/signup">{t("common.signUp")}</Link>
       </p>
     </AuthCard>
   );

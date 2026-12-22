@@ -12,7 +12,7 @@ export default async function SignupPage() {
       <p className="text-center text-xs text-slate-400">{t("common.or")}</p>
       <GoogleButton />
       <p className="text-center text-sm">
-        {t("auth.haveAccount")} <Link className="text-indigo-700" href="/login">{t("common.signIn")}</Link>
+        {t("auth.haveAccount")} <Link className="text-brand-700" href="/login">{t("common.signIn")}</Link>
       </p>
     </AuthCard>
   );

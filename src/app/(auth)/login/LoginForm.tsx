@@ -22,7 +22,7 @@ export default function LoginForm({ next }: { next?: string }) {
       </div>
       <FormMessage state={state} />
       <SubmitButton>{t("common.signIn")}</SubmitButton>
-      <p className="text-right text-sm"><Link className="text-indigo-700" href="/forgot-password">{t("auth.forgot")}</Link></p>
+      <p className="text-right text-sm"><Link className="text-brand-700" href="/forgot-password">{t("auth.forgot")}</Link></p>
     </form>
   );
 }

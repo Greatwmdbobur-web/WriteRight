@@ -23,9 +23,9 @@ export default async function QuestionPage({ params, searchParams }: { params: P
   ]);
   return (
     <section className="space-y-6">
-      <nav className="text-sm"><Link href="/write" className="text-indigo-700">← {t("write.title")}</Link></nav>
+      <nav className="text-sm"><Link href="/write" className="text-brand-700">← {t("write.title")}</Link></nav>
       <div className="card space-y-4">
-        <p className="text-xs font-semibold uppercase tracking-wide text-indigo-700">{t(`tasks.${q.task}`)} · {q.set_code}</p>
+        <p className="text-xs font-semibold uppercase tracking-wide text-brand-700">{t(`tasks.${q.task}`)} · {q.set_code}</p>
         <QuestionView q={q as QuestionRow} />
         <p className="text-sm text-slate-600">{t(`write.length.${q.task}`)}</p>
       </div>
@@ -45,7 +45,7 @@ export default async function QuestionPage({ params, searchParams }: { params: P
           <ul className="divide-y divide-slate-100 text-sm">
             {(mine ?? []).map((m) => (
               <li key={m.id} className="flex justify-between py-2">
-                <Link className="text-indigo-700" href={m.status === "draft" ? `/write/s/${m.id}` : `/submissions/${m.id}`}>{t("write.attempt", { n: m.attempt_no })}</Link>
+                <Link className="text-brand-700" href={m.status === "draft" ? `/write/s/${m.id}` : `/submissions/${m.id}`}>{t("write.attempt", { n: m.attempt_no })}</Link>
                 <span className="text-slate-500">{t(`subs.status.${m.status}`)} · {t("write.words", { n: m.word_count })}{m.submitted_at ? ` · ${f.dateTime(new Date(m.submitted_at), { dateStyle: "medium" })}` : ""}</span>
               </li>
             ))}

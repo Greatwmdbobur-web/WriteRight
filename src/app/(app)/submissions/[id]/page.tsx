@@ -21,9 +21,9 @@ export default async function SubmissionPage({ params }: { params: Promise<{ id:
   const mins = Math.round(s.time_spent_seconds / 60);
   return (
     <section className="space-y-4">
-      <nav className="text-sm"><Link href="/submissions" className="text-indigo-700">← {t("subs.title")}</Link></nav>
+      <nav className="text-sm"><Link href="/submissions" className="text-brand-700">← {t("subs.title")}</Link></nav>
       <div className="card space-y-2">
-        <p className="text-xs font-semibold uppercase tracking-wide text-indigo-700">{t(`tasks.${s.task}`)} · {t("write.attempt", { n: s.attempt_no })}</p>
+        <p className="text-xs font-semibold uppercase tracking-wide text-brand-700">{t(`tasks.${s.task}`)} · {t("write.attempt", { n: s.attempt_no })}</p>
         <p className="text-sm text-slate-600">
           {t("write.words", { n: s.word_count })} · {t("subs.minutes", { n: mins })}
           {s.submitted_at && ` · ${f.dateTime(new Date(s.submitted_at), { dateStyle: "medium", timeStyle: "short" })}`}

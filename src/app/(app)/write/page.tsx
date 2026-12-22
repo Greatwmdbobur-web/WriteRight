@@ -36,7 +36,7 @@ export default async function WritePage() {
               {list.map((q) => (
                 <li key={q.id} className="flex items-center gap-3 py-2">
                   <span className="w-16 shrink-0 text-xs font-semibold text-slate-500">{q.set_code}</span>
-                  <Link href={`/write/q/${q.id}`} className="line-clamp-2 flex-1 text-sm hover:text-indigo-700">{q.instruction_en}</Link>
+                  <Link href={`/write/q/${q.id}`} className="line-clamp-2 flex-1 text-sm hover:text-brand-700">{q.instruction_en}</Link>
                   {q.status !== "published" && <span className="rounded-full bg-amber-100 px-2 py-0.5 text-xs text-amber-800">{t("learn.notPublished")}</span>}
                 </li>
               ))}

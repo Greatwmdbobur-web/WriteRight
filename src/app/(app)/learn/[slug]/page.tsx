@@ -39,9 +39,9 @@ export default async function LessonPage({ params }: { params: Promise<{ slug: s
 
   return (
     <article className="space-y-6">
-      <nav className="text-sm"><Link href="/learn" className="text-indigo-700">← {t("learn.title")}</Link></nav>
+      <nav className="text-sm"><Link href="/learn" className="text-brand-700">← {t("learn.title")}</Link></nav>
       <header className="card space-y-3">
-        <p className="text-xs font-semibold uppercase tracking-wide text-indigo-700">{t(`tasks.${lesson.task}`)} · {lesson.unit_code}</p>
+        <p className="text-xs font-semibold uppercase tracking-wide text-brand-700">{t(`tasks.${lesson.task}`)} · {lesson.unit_code}</p>
         <h1 className="text-2xl font-bold">{pick(lesson, "title", locale)}</h1>
         {lesson.status !== "published" && <p className="rounded-lg bg-amber-50 px-3 py-2 text-sm text-amber-800">{t("learn.previewOnly")}</p>}
         {objectives.length > 0 && (

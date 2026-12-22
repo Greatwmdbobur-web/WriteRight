@@ -23,9 +23,19 @@
   "submissions": "Ishlarim"
  },
  "home": {
-  "title": "IELTS va Multilevel yozish ko‘nikmalari uchun platforma",
-  "subtitle": "IELTS Academic (Task 1, Task 2) va O‘zbekiston CEFR Multilevel (1.1, 1.2, 2) topshiriqlari bo‘yicha darslar, mashqlar va AI baholash.",
-  "cta": "Boshlash"
+  "title": "Yozish ko‘nikmangizni har kuni oshiring",
+  "subtitle": "IELTS Academic (Task 1, Task 2) va O‘zbekiston CEFR Multilevel (1.1, 1.2, 2) uchun darslar, mashqlar va yozish amaliyoti.",
+  "cta": "Boshlash",
+  "bullets": [
+   "5 ta topshiriq bo‘yicha 37 ta dars, o‘zbek va ingliz tilida tushuntirish",
+   "Javobingiz darhol tekshiriladigan mashqlar",
+   "So‘z hisoblagichi va taymerli yozish oynasi",
+   "Ishlaringiz va o‘sishingiz bir joyda saqlanadi"
+  ],
+  "learnersTitle": "Talabalar uchun",
+  "learnersText": "Ro‘yxatdan o‘ting, darslarni o‘qing, mashq qiling va yozgan ishlaringizni saqlang.",
+  "teachersTitle": "O‘qituvchilar uchun",
+  "teachersText": "Guruh yarating, talabalarni kod orqali qo‘shing va ularning ishlarini kuzating."
  },
  "auth": {
   "loginTitle": "Hisobingizga kiring",

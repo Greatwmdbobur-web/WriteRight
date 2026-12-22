@@ -44,7 +44,7 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
       <div className="flex flex-wrap items-end justify-between gap-3">
         <div>
           <h1 className="text-2xl font-bold">{t("dashboard.welcome", { name: profile.full_name })}</h1>
-          {!profile.target_exam && <Link className="text-sm text-indigo-700" href="/settings">{t("dashboard.completeProfile")}</Link>}
+          {!profile.target_exam && <Link className="text-sm text-brand-700" href="/settings">{t("dashboard.completeProfile")}</Link>}
         </div>
         <div className="flex gap-2">
           {nextLesson && <Link href={`/learn/${nextLesson.slug}`} className="btn-primary">{t("dash.continue")}</Link>}
@@ -62,7 +62,7 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
       {nextLesson && (
         <div className="card">
           <p className="text-xs text-slate-500">{t("dash.nextLesson")}</p>
-          <Link href={`/learn/${nextLesson.slug}`} className="text-lg font-semibold text-indigo-700">{pick(nextLesson, "title", locale)}</Link>
+          <Link href={`/learn/${nextLesson.slug}`} className="text-lg font-semibold text-brand-700">{pick(nextLesson, "title", locale)}</Link>
           <p className="text-sm text-slate-500">{t(`tasks.${nextLesson.task}`)}</p>
         </div>
       )}
@@ -78,7 +78,7 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
             return (
               <div key={task}>
                 <div className="flex justify-between text-sm"><span>{t(`tasks.${task}`)}</span><span className="text-slate-500">{t("dash.taskLine", { done: n, total: list.length, written: w })}</span></div>
-                <div className="mt-1 h-1.5 overflow-hidden rounded-full bg-slate-100"><div className="h-full bg-indigo-500" style={{ width: `${(100 * n) / list.length}%` }} /></div>
+                <div className="mt-1 h-1.5 overflow-hidden rounded-full bg-slate-100"><div className="h-full bg-brand-500" style={{ width: `${(100 * n) / list.length}%` }} /></div>
               </div>
             );
           })}
@@ -92,7 +92,7 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
             <ul className="divide-y divide-slate-100 text-sm">
               {(subs ?? []).slice(0, 5).map((s) => (
                 <li key={s.id} className="flex justify-between py-2">
-                  <Link href={s.status === "draft" ? `/write/s/${s.id}` : `/submissions/${s.id}`} className="text-indigo-700">{t(`tasks.${s.task}`)}</Link>
+                  <Link href={s.status === "draft" ? `/write/s/${s.id}` : `/submissions/${s.id}`} className="text-brand-700">{t(`tasks.${s.task}`)}</Link>
                   <span className="text-slate-500">{t(`subs.status.${s.status}`)} · {t("write.words", { n: s.word_count })} · {f.dateTime(new Date(s.submitted_at ?? s.started_at), { dateStyle: "short" })}</span>
                 </li>
               ))}

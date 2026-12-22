@@ -15,7 +15,7 @@ export default async function SubmissionsPage() {
     <section className="space-y-4">
       <h1 className="text-2xl font-bold">{t("subs.title")}</h1>
       {rows.length === 0 ? (
-        <p className="card text-sm text-slate-600">{t("subs.empty")} <Link href="/write" className="text-indigo-700">{t("subs.startWriting")}</Link></p>
+        <p className="card text-sm text-slate-600">{t("subs.empty")} <Link href="/write" className="text-brand-700">{t("subs.startWriting")}</Link></p>
       ) : (
         <ul className="card divide-y divide-slate-100">
           {rows.map((s) => {
@@ -23,7 +23,7 @@ export default async function SubmissionsPage() {
             return (
               <li key={s.id} className="flex flex-wrap items-center gap-3 py-3 text-sm">
                 <span className="w-28 shrink-0 font-semibold">{t(`tasks.${s.task}`)}</span>
-                <Link href={s.status === "draft" ? `/write/s/${s.id}` : `/submissions/${s.id}`} className="min-w-0 flex-1 truncate text-indigo-700">
+                <Link href={s.status === "draft" ? `/write/s/${s.id}` : `/submissions/${s.id}`} className="min-w-0 flex-1 truncate text-brand-700">
                   {q.set_code} · {q.instruction_en}
                 </Link>
                 <span className="text-slate-500">{t("write.words", { n: s.word_count })}</span>
