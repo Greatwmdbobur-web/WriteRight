@@ -1,0 +1,134 @@
+slug: it1-11-timed-practice-editing
+exam: ielts_academic
+task: ielts_t1
+unit_code: IT1-11
+sort_order: 11
+title_en: "Timed practice and self-editing"
+title_uz: "Vaqtli mashq va o'zini tahrirlash"
+question_type: exam_practice
+tier: advanced
+cefr_target: b2
+estimated_minutes: 50
+spec_version: ielts-wbd-2023-05
+last_verified_at: 2026-12-21
+sources:
+  - {title: "IELTS Academic Writing format (ielts.org)", url: "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-writing"}
+  - {title: "IELTS Writing Band Descriptors, public version, updated May 2023", url: "https://ielts.org/cdn/ielts-downloadable-assets/ielts-guidance-and-support/ielts-guides/ielts-writing-band-descriptors.pdf"}
+objectives:
+  - {en: "Manage 20 minutes for Task 1.", uz: "1-topshiriq uchun 20 daqiqani boshqarish."}
+  - {en: "Find and fix your own most frequent errors.", uz: "O'zingizning eng ko'p uchraydigan xatolaringizni topib tuzatish."}
+  - {en: "Improve a weak response step by step.", uz: "Zaif javobni bosqichma-bosqich yaxshilash."}
+body:
+  - type: table
+    heading_en: "A 20-minute plan"
+    heading_uz: "20 daqiqalik reja"
+    columns_en: ["Minutes", "What to do"]
+    columns_uz: ["Daqiqa", "Nima qilish kerak"]
+    rows:
+      - {en: ["0–3", "Read the question, underline the time phrase and units, find two or three key features."], uz: ["0–3", "Savolni o'qing, vaqt iborasi va birliklarning tagiga chizing, ikki-uchta asosiy xususiyatni toping."]}
+      - {en: ["3–5", "Decide the grouping for two body paragraphs."], uz: ["3–5", "Ikki asosiy xatboshi uchun guruhlashni hal qiling."]}
+      - {en: ["5–17", "Write: introduction, overview, body 1, body 2."], uz: ["5–17", "Yozing: kirish, overview, 1-xatboshi, 2-xatboshi."]}
+      - {en: ["17–20", "Check figures against the visual, then check your personal error list."], uz: ["17–20", "Raqamlarni vizual bilan solishtiring, so'ng shaxsiy xatolar ro'yxatingizni tekshiring."]}
+  - type: explanation
+    heading_en: "Your personal error list"
+    heading_uz: "Shaxsiy xatolar ro'yxatingiz"
+    en: |
+      Most learners repeat the same five or six errors. Checking for **your** errors is much faster than re-reading everything. Typical items for Uzbek-speaking learners in Task 1 are: missing articles (*the number of*, *the bus*), the passive with intransitive verbs (*was increased*), *raise* instead of *rise*, singular/plural after *percentage of* and *number of*, and trend verbs for static data. The platform's assessment results will build this list for you from your own corrections.
+    uz: |
+      Ko'p o'quvchilar bir xil besh-olti xatoni takrorlaydi. Hamma narsani qayta o'qishdan ko'ra **o'zingizning** xatolaringizni tekshirish ancha tez. 1-topshiriqda o'zbek tilida so'zlashuvchi o'quvchilarda ko'p uchraydiganlari: artiklning tushib qolishi (*the number of*, *the bus*), o'timsiz fe'llar bilan majhul nisbat (*was increased*), *rise* o'rniga *raise*, *percentage of* va *number of* dan keyin birlik/ko'plik, statik ma'lumotga tendensiya fe'llari. Platformadagi baholash natijalari shu ro'yxatni sizning tuzatishlaringiz asosida tuzib beradi.
+  - type: example
+    level: "estimated 5 or below"
+    label_en: "A weak response — IT1-Q2 (public transport)"
+    label_uz: "Zaif javob — IT1-Q2 (jamoat transporti)"
+    text: |
+      The graph shows the number of passengers who used three types of public transport in a city between 2004 and 2024.
+
+      In 2004 bus was 60 million and metro was 20 million and tram was 15 million. In 2009 bus was decreased to 55 million and metro increased to 28 million. In 2014 bus was 50 million, metro was 37 million and tram was 14. In 2019 bus was 46 million and metro was 45 million. In 2024 bus fell to 40 million and metro raised to 52 million and tram was 15 million.
+
+      In conclusion, metro is the best transport because more people use it and the government should build more metro lines.
+    note_en: "Under 150 words. No overview; data recounted year by year (mechanical); opinion added in the conclusion; errors: missing articles and nouns (bus → bus use), 'was decreased', 'raised', 'tram was 14' without a unit. The figures themselves are accurate. Compare with the model in IT1-04."
+    note_uz: "150 so'zdan kam. Overview yo'q; ma'lumot yilma-yil sanalgan (mexanik); xulosaga fikr qo'shilgan; xatolar: artikl va otlar tushib qolgan (bus → bus use), «was decreased», «raised», «tram was 14» birliksiz. Raqamlarning o'zi to'g'ri. IT1-04 darsidagi namuna bilan solishtiring."
+  - type: checklist
+    items:
+      - {en: "Introduction paraphrased, not copied", uz: "Kirish qayta ifodalangan, ko'chirilmagan"}
+      - {en: "Overview with main trends and no figures", uz: "Overview asosiy tendensiyalar bilan, raqamsiz"}
+      - {en: "Two grouped body paragraphs", uz: "Ikki guruhlangan asosiy xatboshi"}
+      - {en: "Every figure checked, with units", uz: "Har bir raqam birligi bilan tekshirilgan"}
+      - {en: "No opinions or reasons", uz: "Fikr yoki sabab yo'q"}
+      - {en: "My personal error list checked", uz: "Shaxsiy xatolar ro'yxatim tekshirilgan"}
+      - {en: "At least 150 words", uz: "Kamida 150 so'z"}
+  - type: examiner_note
+    en: "Under-length responses are penalised in Task Achievement. Writing 160–190 words is usually enough; writing far more uses time you need for Task 2, which carries more weight."
+    uz: "Belgilangan hajmdan qisqa javoblar Task Achievement'da jazolanadi. Odatda 160–190 so'z yetarli; ancha ko'p yozish esa ko'proq vaznga ega 2-topshiriq uchun kerak bo'lgan vaqtni oladi."
+exercises:
+  - type: error_identification
+    tier: upper_intermediate
+    cefr_target: b2
+    skill_tags: [self_editing, ielts_t1]
+    error_categories: [grammar, article, word_choice]
+    title_en: "Diagnose the weak response"
+    title_uz: "Zaif javobga tashxis qo'ying"
+    instructions_en: "Choose every problem that the weak response for IT1-Q2 has."
+    instructions_uz: "IT1-Q2 bo'yicha zaif javobda bor bo'lgan barcha muammolarni tanlang."
+    learning_objective_en: "Diagnose problems by criterion."
+    learning_objective_uz: "Muammolarni mezon bo'yicha aniqlash."
+    items:
+      - prompt:
+          question_set: IT1-Q2
+          options:
+            - "There is no overview."
+            - "The introduction copies the question word for word."
+            - "The data is listed year by year instead of grouped."
+            - "It includes an opinion that is not in the data."
+            - "Some figures are wrong."
+            - "It is under 150 words."
+          multi: true
+        answer: {accept: [0, 2, 3, 5]}
+        grading: exact
+        explanation_en: "The introduction is close to the question but not identical, and every figure is correct. The real problems are the missing overview, mechanical listing, the opinion and the length."
+        explanation_uz: "Kirish savolga yaqin, lekin aynan bir xil emas, va barcha raqamlar to'g'ri. Asosiy muammolar: overview yo'q, mexanik sanash, fikr va hajm."
+  - type: sentence_correction
+    tier: upper_intermediate
+    cefr_target: b2
+    skill_tags: [self_editing, uzbek_l1_errors]
+    error_categories: [article, grammar, word_choice]
+    title_en: "Fix the sentences"
+    title_uz: "Gaplarni tuzating"
+    instructions_en: "Correct each sentence from the weak response."
+    instructions_uz: "Zaif javobdagi har bir gapni tuzating."
+    learning_objective_en: "Fix frequent Task 1 grammar errors."
+    learning_objective_uz: "1-topshiriqdagi ko'p uchraydigan grammatik xatolarni tuzatish."
+    items:
+      - prompt: {stem: "In 2009 bus was decreased to 55 million."}
+        answer: {accept: ["In 2009 bus use decreased to 55 million passengers.", "In 2009 the number of bus passengers decreased to 55 million.", "By 2009 the number of bus passengers had fallen to 55 million."]}
+        grading: ai_rubric
+        explanation_en: "Name what decreased (the number of passengers) and use the active verb."
+        explanation_uz: "Nima kamayganini ayting (yo'lovchilar soni) va aniq nisbatdagi fe'l ishlating."
+      - prompt: {stem: "Metro raised to 52 million."}
+        answer: {accept: ["The number of metro passengers rose to 52 million.", "Metro use rose to 52 million passengers."]}
+        grading: ai_rubric
+        explanation_en: "'Rise – rose', not 'raise'; add the noun and the unit."
+        explanation_uz: "«raise» emas, «rise – rose»; ot va birlikni qo'shing."
+      - prompt: {stem: "In conclusion, metro is the best transport."}
+        answer: {accept: ["Overall, the metro replaced the bus as the most used form of public transport."]}
+        grading: ai_rubric
+        explanation_en: "Replace the opinion with an overview of the data."
+        explanation_uz: "Fikrni ma'lumot overview'i bilan almashtiring."
+  - type: timed_writing
+    tier: advanced
+    cefr_target: b2
+    skill_tags: [ielts_t1, exam_practice, maps]
+    title_en: "Exam task: IT1-Q8 (maps)"
+    title_uz: "Imtihon topshirig'i: IT1-Q8 (xaritalar)"
+    instructions_en: "The maps show the village of Sariqbuloq in 2000 and in 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words. You have 20 minutes. Use the 20-minute plan and your checklist."
+    instructions_uz: "Xaritalarda Sariqbuloq qishlog'i 2000 va 2025-yillarda ko'rsatilgan. Asosiy xususiyatlarni tanlab, ma'lumotni umumlashtiring va kerakli joyda solishtiring. Kamida 150 so'z yozing. Vaqt: 20 daqiqa. 20 daqiqalik reja va tekshiruv ro'yxatidan foydalaning."
+    learning_objective_en: "Complete a full Task 1 response in 20 minutes and edit it."
+    learning_objective_uz: "To'liq 1-topshiriq javobini 20 daqiqada yozib, tahrirlash."
+    time_limit_seconds: 1200
+    items:
+      - prompt: {question_set: IT1-Q8, task: ielts_t1}
+        answer:
+          rubric: ["overview of general direction of change", "grouped by area or type", "varied passive verbs", "accurate locations", "at least 150 words"]
+        grading: ai_rubric
+        explanation_en: "After writing, compare your response with the model in lesson IT1-09 and list any errors you made more than once."
+        explanation_uz: "Yozib bo'lgach, javobingizni IT1-09 darsidagi namuna bilan solishtiring va bir martadan ko'p qilgan xatolaringizni ro'yxatga yozing."

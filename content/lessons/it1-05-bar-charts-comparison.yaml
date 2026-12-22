@@ -1,0 +1,151 @@
+slug: it1-05-bar-charts-comparison
+exam: ielts_academic
+task: ielts_t1
+unit_code: IT1-05
+sort_order: 5
+title_en: "Bar charts and the language of comparison"
+title_uz: "Ustunli diagramma va solishtirish tili"
+question_type: bar_chart
+tier: upper_intermediate
+cefr_target: b2
+estimated_minutes: 40
+spec_version: ielts-wbd-2023-05
+last_verified_at: 2026-12-21
+sources:
+  - {title: "IELTS Writing Band Descriptors, public version, updated May 2023", url: "https://ielts.org/cdn/ielts-downloadable-assets/ielts-guidance-and-support/ielts-guides/ielts-writing-band-descriptors.pdf"}
+objectives:
+  - {en: "Compare categories accurately with comparatives, superlatives and multiples.", uz: "Kategoriyalarni qiyosiy va orttirma darajalar hamda karrali ifodalar bilan aniq solishtirish."}
+  - {en: "Group categories into logical body paragraphs.", uz: "Kategoriyalarni mantiqiy asosiy xatboshilarga guruhlash."}
+  - {en: "Write a full response to a single-year bar chart.", uz: "Bir yillik ustunli diagrammaga to'liq javob yozish."}
+body:
+  - type: explanation
+    heading_en: "Bar charts compare"
+    heading_uz: "Ustunli diagramma solishtiradi"
+    en: |
+      A bar chart with **one time point** (like IT1-Q3) shows no change, so it needs **comparison** language, not trend language. The key features are usually the **largest** and **smallest** categories and any big **gaps** or **similarities**.
+
+      Group the bars instead of describing them one by one from left to right. For IT1-Q3, one sensible grouping is: **Body 1** — the three most common ways (bus, walking, car); **Body 2** — the two least common (bicycle, metro).
+    uz: |
+      **Bitta vaqt nuqtasi**dagi ustunli diagramma (masalan, IT1-Q3) o'zgarishni ko'rsatmaydi, shuning uchun unga tendensiya emas, **solishtirish** tili kerak. Asosiy xususiyatlar odatda **eng katta** va **eng kichik** kategoriyalar hamda katta **farqlar** yoki **o'xshashliklar**.
+
+      Ustunlarni chapdan o'ngga birma-bir tasvirlamang, guruhlang. IT1-Q3 uchun mantiqiy guruhlash: **1-xatboshi** — eng ko'p ishlatilgan uch yo'l (avtobus, piyoda, mashina); **2-xatboshi** — eng kam ishlatilgan ikkitasi (velosiped, metro).
+  - type: table
+    heading_en: "Comparison language"
+    heading_uz: "Solishtirish tili"
+    columns_en: ["Function", "Example (IT1-Q3)"]
+    columns_uz: ["Vazifa", "Misol (IT1-Q3)"]
+    rows:
+      - {en: ["Superlative", "The bus was by far the most popular option."], uz: ["Orttirma daraja", "«The bus was by far the most popular option.»"]}
+      - {en: ["Comparative + gap", "Walking was slightly more common than driving."], uz: ["Qiyosiy daraja + farq", "«Walking was slightly more common than driving.»"]}
+      - {en: ["Ranking", "Walking was the second most common way, followed by the car."], uz: ["Tartib", "«Walking was the second most common way, followed by the car.»"]}
+      - {en: ["Fractions", "Just over a third of students came by bus."], uz: ["Kasrlar", "«Just over a third of students came by bus.»"]}
+      - {en: ["Contrast", "While 38% took the bus, only 10% used the metro."], uz: ["Zidlash", "«While 38% took the bus, only 10% used the metro.»"]}
+      - {en: ["Combining", "Together, walking and cycling accounted for about a third."], uz: ["Qo'shish", "«Together, walking and cycling accounted for about a third.»"]}
+  - type: example
+    level: "model"
+    label_en: "Full model answer — IT1-Q3 (college travel)"
+    label_uz: "To'liq namunaviy javob — IT1-Q3 (kollejga borish)"
+    text: |
+      The bar chart shows the main ways in which students at one college travelled there in 2024.
+
+      Overall, the bus was by far the most popular way of getting to the college, with walking and driving some way behind, while the metro was the least common choice.
+
+      The bus was used by 38% of students, considerably more than any other form of transport. Walking was the second most common option at 22%, slightly ahead of the car, which was the main way of travelling for 18% of students. Taken together, walking and cycling accounted for about a third of all journeys.
+
+      The two remaining forms of transport were much less popular. Only 12% of students cycled to college, and the metro had the smallest share, at 10%, which means that almost four times as many students travelled by bus as by metro. In other words, just over one in five students used either a bicycle or the metro to get there.
+    note_en: "No trend verbs (rose, fell) because there is only one year. Every figure is checked: 22 + 12 = 34 (about a third); 12 + 10 = 22 (just over one in five)."
+    note_uz: "Faqat bitta yil bo'lgani uchun tendensiya fe'llari (rose, fell) yo'q. Har bir raqam tekshirilgan: 22 + 12 = 34 (taxminan uchdan bir); 12 + 10 = 22 (beshtadan birdan biroz ko'p)."
+  - type: common_mistake
+    wrong: "The bus increased to 38%."
+    right: "The bus was used by 38% of students."
+    why_en: "There is only one year, so nothing increased. Trend verbs need at least two points in time."
+    why_uz: "Faqat bitta yil bor, demak hech narsa oshmagan. Tendensiya fe'llari kamida ikki vaqt nuqtasini talab qiladi."
+  - type: common_mistake
+    wrong: "The bus was the more popular transport."
+    right: "The bus was the most popular form of transport."
+    why_en: "With more than two items, use the superlative. 'Transport' is uncountable: 'form/mode of transport'."
+    why_uz: "Ikkitadan ko'p element bo'lsa, orttirma daraja ishlatiladi. «Transport» sanalmaydi: «form/mode of transport»."
+  - type: common_mistake
+    wrong: "Bus is two times more than metro."
+    right: "Almost four times as many students took the bus as the metro."
+    why_en: "Check the maths (38 ÷ 10 ≈ 4) and use 'as many … as'."
+    why_uz: "Hisobni tekshiring (38 ÷ 10 ≈ 4) va «as many … as» ishlating."
+  - type: examiner_note
+    en: "Task Achievement at Band 7 expects key features that are 'clearly highlighted'. Comparisons between bars are the clearest way to highlight them in a bar chart."
+    uz: "Band 7'da Task Achievement asosiy xususiyatlarning «aniq ajratib ko'rsatilishini» kutadi. Ustunli diagrammada ustunlarni solishtirish ularni ajratib ko'rsatishning eng aniq yo'li."
+exercises:
+  - type: gap_fill
+    tier: upper_intermediate
+    cefr_target: b2
+    skill_tags: [comparison, fractions]
+    error_categories: [grammar, word_choice]
+    title_en: "Fractions and multiples"
+    title_uz: "Kasrlar va karrali ifodalar"
+    instructions_en: "Complete each sentence with a fraction or multiple that matches the figures."
+    instructions_uz: "Har bir gapni raqamlarga mos kasr yoki karrali ifoda bilan to'ldiring."
+    learning_objective_en: "Express percentages as fractions and multiples accurately."
+    learning_objective_uz: "Foizlarni kasr va karrali ifoda sifatida aniq berish."
+    items:
+      - prompt: {stem: "50% = exactly ___ of the students"}
+        answer: {accept: ["half"]}
+        grading: exact
+        explanation_en: "50% is half."
+        explanation_uz: "50% — yarmi."
+      - prompt: {stem: "26% = just over a ___"}
+        answer: {accept: ["quarter"]}
+        grading: exact
+        explanation_en: "25% is a quarter, so 26% is just over a quarter."
+        explanation_uz: "25% — chorak, demak 26% — chorakdan biroz ko'p."
+      - prompt: {stem: "32% = almost a ___"}
+        answer: {accept: ["third"]}
+        grading: exact
+        explanation_en: "33% is about a third, so 32% is almost a third."
+        explanation_uz: "33% taxminan uchdan bir, demak 32% — deyarli uchdan bir."
+      - prompt: {stem: "40% compared with 20% = ___ as many"}
+        answer: {accept: ["twice"]}
+        grading: exact
+        explanation_en: "40 is two times 20: 'twice as many'."
+        explanation_uz: "40 — 20 ning ikki barobari: «twice as many»."
+  - type: error_identification
+    tier: upper_intermediate
+    cefr_target: b2
+    skill_tags: [comparison, accuracy]
+    error_categories: [grammar]
+    title_en: "Which sentences are inaccurate?"
+    title_uz: "Qaysi gaplar noto'g'ri?"
+    instructions_en: "IT1-Q3. Choose every sentence that is wrong, either in the data or in the grammar."
+    instructions_uz: "IT1-Q3. Ma'lumoti yoki grammatikasi noto'g'ri bo'lgan barcha gaplarni tanlang."
+    learning_objective_en: "Check comparisons against the data."
+    learning_objective_uz: "Solishtirishlarni ma'lumot bilan tekshirish."
+    items:
+      - prompt:
+          question_set: IT1-Q3
+          options:
+            - "More students walked than drove."
+            - "Bus users outnumbered walkers and drivers combined."
+            - "The metro was the less popular option."
+            - "Cycling was slightly more common than travelling by metro."
+            - "The car was used by fewer students than walking."
+          multi: true
+        answer: {accept: [1, 2, 4]}
+        grading: exact
+        explanation_en: "2 is false (38 < 22 + 18 = 40); 3 needs 'least' (five options); 5 compares students with an activity: 'fewer students drove than walked'."
+        explanation_uz: "2 noto'g'ri (38 < 22 + 18 = 40); 3 da «least» kerak (beshta variant); 5 talabalarni faoliyat bilan solishtiradi: «fewer students drove than walked»."
+  - type: short_writing
+    tier: upper_intermediate
+    cefr_target: b2
+    skill_tags: [ielts_t1, comparison]
+    title_en: "Write body paragraph 2"
+    title_uz: "2-asosiy xatboshini yozing"
+    instructions_en: "Without looking at the model, write the second body paragraph for IT1-Q3 (bicycle and metro), 40–60 words, with at least two comparisons."
+    instructions_uz: "Namunaga qaramay, IT1-Q3 uchun ikkinchi asosiy xatboshini yozing (velosiped va metro), 40–60 so'z, kamida ikki solishtirish bilan."
+    learning_objective_en: "Use comparison language in a grouped paragraph."
+    learning_objective_uz: "Guruhlangan xatboshida solishtirish tilini ishlatish."
+    items:
+      - prompt: {question_set: IT1-Q3}
+        answer:
+          model: "Cycling and the metro were far less popular. Only 12% of students cycled to college, which was less than a third of the figure for the bus, and the metro was the least used option at 10%. Together, these two forms of transport accounted for just over a fifth of all journeys."
+          rubric: ["both categories with correct figures", "at least two comparisons", "no trend verbs", "40–60 words"]
+        grading: ai_rubric
+        explanation_en: "Check: 12 is less than a third of 38 (12.7); 12 + 10 = 22, just over a fifth."
+        explanation_uz: "Tekshiring: 12 — 38 ning uchdan biridan kam (12,7); 12 + 10 = 22, beshdan birdan biroz ko'p."

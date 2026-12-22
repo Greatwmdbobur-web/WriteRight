@@ -1,0 +1,151 @@
+slug: it1-03-overview
+exam: ielts_academic
+task: ielts_t1
+unit_code: IT1-03
+sort_order: 3
+title_en: "The overview: selecting key features"
+title_uz: "Umumiy xulosa (overview): asosiy xususiyatlarni tanlash"
+question_type: overview_paragraph
+tier: intermediate
+cefr_target: b2
+estimated_minutes: 30
+spec_version: ielts-wbd-2023-05
+last_verified_at: 2026-12-21
+sources:
+  - {title: "IELTS Writing Band Descriptors, public version, updated May 2023", url: "https://ielts.org/cdn/ielts-downloadable-assets/ielts-guidance-and-support/ielts-guides/ielts-writing-band-descriptors.pdf"}
+objectives:
+  - {en: "Explain why the overview matters for Task Achievement.", uz: "Overview Task Achievement uchun nega muhimligini tushuntirish."}
+  - {en: "Find the two or three most important features of a visual.", uz: "Vizualdagi eng muhim ikki-uch xususiyatni topish."}
+  - {en: "Write an overview with no detailed figures.", uz: "Aniq raqamlarsiz overview yozish."}
+body:
+  - type: explanation
+    heading_en: "What an overview is"
+    heading_uz: "Overview nima"
+    en: |
+      An overview is one to three sentences that tell the reader the **big picture**: the main trends, the biggest and smallest items, or the most striking change. It contains **no detailed figures** — those go in the body paragraphs.
+
+      The public band descriptors (May 2023) link the overview directly to Task Achievement. At Band 7 "It presents a clear overview, the data are appropriately categorised, and main trends or differences are identified". At Band 6 "A relevant overview is attempted". At Band 5 "The recounting of detail is mainly mechanical" and "There may be a tendency to focus on details (without referring to the bigger picture)". A script with accurate data but no overview is therefore limited in Task Achievement, however good the language is.
+    uz: |
+      Overview — o'quvchiga **umumiy manzarani** beradigan bir-uch gap: asosiy tendensiyalar, eng katta va eng kichik elementlar yoki eng ko'zga tashlanadigan o'zgarish. Unda **aniq raqamlar bo'lmaydi** — ular asosiy xatboshilarga yoziladi.
+
+      Ommaviy band descriptors (2023-yil may) overview'ni to'g'ridan-to'g'ri Task Achievement bilan bog'laydi. Band 7'da aniq overview beriladi, ma'lumotlar to'g'ri guruhlanadi va asosiy tendensiya yoki farqlar ko'rsatiladi. Band 6'da overview berishga «urinish» bor. Band 5'da tafsilotlar asosan mexanik sanab chiqiladi va umumiy manzarasiz tafsilotlarga berilib ketish kuzatilishi mumkin. Shu sababli ma'lumotlari to'g'ri, lekin overview'siz ish Task Achievement bo'yicha cheklanadi, tili qanchalik yaxshi bo'lmasin.
+  - type: table
+    heading_en: "Questions that find key features"
+    heading_uz: "Asosiy xususiyatlarni topadigan savollar"
+    columns_en: ["Visual", "Ask yourself"]
+    columns_uz: ["Vizual", "O'zingizdan so'rang"]
+    rows:
+      - {en: ["Line graph", "What is the general direction of each line? Which ended highest or lowest? Did any lines cross?"], uz: ["Chiziqli grafik", "Har bir chiziqning umumiy yo'nalishi qanday? Qaysi biri eng yuqori yoki eng past tugadi? Chiziqlar kesishdimi?"]}
+      - {en: ["Bar or pie chart", "What is the largest and smallest category? Is one far bigger than the rest?"], uz: ["Ustunli yoki doiraviy diagramma", "Eng katta va eng kichik kategoriya qaysi? Bittasi qolganlardan ancha kattami?"]}
+      - {en: ["Table", "Which row or column stands out? What is the general pattern?"], uz: ["Jadval", "Qaysi qator yoki ustun ajralib turadi? Umumiy qonuniyat qanday?"]}
+      - {en: ["Process", "How many stages are there? Where does it start and end? Is it natural or man-made, linear or a cycle?"], uz: ["Jarayon", "Nechta bosqich bor? Qayerdan boshlanib, qayerda tugaydi? Tabiiy yoki sun'iy, chiziqli yoki tsiklmi?"]}
+      - {en: ["Maps", "What are the biggest changes? Did the area become more developed, residential or commercial?"], uz: ["Xaritalar", "Eng katta o'zgarishlar qaysi? Hudud rivojlanganroq, turar-joy yoki savdo hududiga aylandimi?"]}
+  - type: example
+    level: "estimated 7+"
+    label_en: "Clear overview — IT1-Q1 (museums)"
+    label_uz: "Aniq overview — IT1-Q1 (muzeylar)"
+    text: "Overall, the history and science museums became considerably more popular over the period, whereas visitor numbers at the art museum fell steadily. The art museum was the most visited in 2000, but by 2020 it had become the least popular of the three."
+    note_en: "Two main trends plus the most striking change (a reversal in ranking). No numbers."
+    note_uz: "Ikki asosiy tendensiya va eng ko'zga tashlanadigan o'zgarish (reyting almashishi). Raqam yo'q."
+  - type: example
+    level: "estimated 5"
+    label_en: "Weak overview — figures, no big picture"
+    label_uz: "Zaif overview — raqamlar bor, umumiy manzara yo'q"
+    text: "Overall, the science museum had 20,000 visitors in 2000 and 30,000 in 2020, and the art museum had 35,000 and then 25,000."
+    note_en: "This is detail, not an overview. It also misses the history museum and the change in ranking."
+    note_uz: "Bu tafsilot, overview emas. Tarix muzeyi va reyting o'zgarishi ham tushib qolgan."
+  - type: example
+    level: "estimated 7+"
+    label_en: "Clear overview — IT1-Q3 (college travel)"
+    label_uz: "Aniq overview — IT1-Q3 (kollejga borish)"
+    text: "Overall, the bus was by far the most common way for students to get to the college, while the metro was the least used option."
+    note_en: "For a single bar chart, the overview names the extremes. 'By far' signals that the gap is large without giving the figure."
+    note_uz: "Bitta ustunli diagrammada overview eng katta va eng kichikni ko'rsatadi. «By far» farq katta ekanini raqamsiz bildiradi."
+  - type: phrase_bank
+    groups:
+      - name_en: "Opening an overview"
+        name_uz: "Overview'ni boshlash"
+        rows:
+          - {en: "Overall, ...", uz: "Umuman olganda, ...", note_uz: "Eng xavfsiz va aniq boshlanma."}
+          - {en: "It is clear that ...", uz: "Ko'rinib turibdiki, ...", note_uz: "«It is clear» dan keyin «that» qo'ying."}
+          - {en: "In general, ...", uz: "Umuman, ...", note_uz: "«Overall» bilan bir xil vazifa."}
+      - name_en: "Describing the big picture"
+        name_uz: "Umumiy manzarani tasvirlash"
+        rows:
+          - {en: "X became considerably more popular", uz: "X ancha ommalashdi", note_uz: "Raqamsiz o'sishni bildiradi."}
+          - {en: "X was by far the most common ...", uz: "X eng ko'p uchraydigan ... edi (boshqalardan ancha oldinda)", note_uz: "Katta farqni ko'rsatadi."}
+          - {en: "X remained relatively stable", uz: "X nisbatan barqaror qoldi", note_uz: "O'zgarmagan chiziq uchun."}
+          - {en: "X overtook Y", uz: "X Y'dan o'zib ketdi", note_uz: "Chiziqlar kesishganda."}
+  - type: common_mistake
+    wrong: "In conclusion, the history museum is the best museum."
+    right: "Overall, the history museum attracted the most visitors by the end of the period."
+    why_en: "Task 1 has no conclusion with opinions. Report what the data shows, not which is 'best'."
+    why_uz: "1-topshiriqda fikr bildiruvchi xulosa yo'q. Ma'lumot nimani ko'rsatishini yozing, qaysi biri «eng yaxshi» ekanini emas."
+  - type: examiner_note
+    en: "Place the overview straight after the introduction or at the end — both are acceptable. Putting it second makes sure it is not lost if time runs out."
+    uz: "Overview'ni kirishdan keyin yoki oxirida joylashtirish mumkin — ikkalasi ham to'g'ri. Uni ikkinchi qo'yish vaqt yetmay qolsa ham u yo'qolmasligini ta'minlaydi."
+exercises:
+  - type: multiple_choice
+    tier: intermediate
+    cefr_target: b2
+    skill_tags: [overview, ielts_t1]
+    title_en: "Choose the overview"
+    title_uz: "Overview'ni tanlang"
+    instructions_en: "Look at IT1-Q2 (passengers on buses, the metro and trams, 2004–2024). Choose the best overview."
+    instructions_uz: "IT1-Q2'ga qarang (avtobus, metro va tramvay yo'lovchilari, 2004–2024). Eng yaxshi overview'ni tanlang."
+    learning_objective_en: "Recognise an overview that gives the main trends."
+    learning_objective_uz: "Asosiy tendensiyalarni beradigan overview'ni tanish."
+    items:
+      - prompt:
+          question_set: IT1-Q2
+          options:
+            - "Overall, bus passengers fell from 60 million to 40 million, metro passengers rose from 20 million to 52 million and tram passengers were 15 million."
+            - "Overall, metro use grew steadily and it replaced the bus as the most used form of transport, while bus use declined and tram use hardly changed."
+            - "Overall, the metro is better than the bus because it is faster."
+            - "Overall, the graph shows three types of transport in a city."
+        answer: {accept: [1]}
+        grading: exact
+        explanation_en: "Option 2 gives all three trends and the change in ranking without figures. 1 is detail, 3 is an opinion not in the data, 4 only repeats the introduction."
+        explanation_uz: "2-variant uchala tendensiyani va reyting o'zgarishini raqamsiz beradi. 1 — tafsilot, 3 — ma'lumotda yo'q fikr, 4 — kirishni takrorlaydi xolos."
+  - type: drag_drop
+    tier: intermediate
+    cefr_target: b2
+    skill_tags: [overview, selecting]
+    title_en: "Overview or body?"
+    title_uz: "Overview'gami yoki asosiy qismgami?"
+    instructions_en: "IT1-Q3 (college travel). Put each piece of information in the overview or in a body paragraph."
+    instructions_uz: "IT1-Q3 (kollejga borish). Har bir ma'lumotni overview'ga yoki asosiy xatboshiga joylang."
+    learning_objective_en: "Separate the big picture from details."
+    learning_objective_uz: "Umumiy manzarani tafsilotdan ajratish."
+    items:
+      - prompt:
+          question_set: IT1-Q3
+          buckets: ["Overview", "Body paragraph"]
+          cards:
+            - "The bus was by far the most popular way to travel."
+            - "38% of students came by bus."
+            - "The metro was the least used option."
+            - "Walking (22%) was slightly more common than driving (18%)."
+            - "12% cycled and 10% took the metro."
+        answer: {buckets: [[0, 2], [1, 3, 4]]}
+        grading: exact
+        explanation_en: "Statements with figures belong in the body; the extremes stated in general words belong in the overview."
+        explanation_uz: "Raqamli gaplar asosiy qismga, umumiy so'zlarda aytilgan eng katta va eng kichik esa overview'ga tegishli."
+  - type: short_writing
+    tier: upper_intermediate
+    cefr_target: b2
+    skill_tags: [overview, ielts_t1]
+    title_en: "Write the overview"
+    title_uz: "Overview yozing"
+    instructions_en: "Write a one- or two-sentence overview for IT1-Q2. Use no figures."
+    instructions_uz: "IT1-Q2 uchun bir-ikki gaplik overview yozing. Raqam ishlatmang."
+    learning_objective_en: "Produce a clear overview independently."
+    learning_objective_uz: "Mustaqil ravishda aniq overview yozish."
+    items:
+      - prompt: {question_set: IT1-Q2}
+        answer:
+          model: "Overall, the metro grew steadily in popularity and replaced the bus as the most used form of public transport, while bus use declined. Tram passenger numbers stayed almost unchanged throughout."
+          rubric: ["mentions the rise of the metro", "mentions the decline of buses", "mentions the stable trams or the change in ranking", "no figures"]
+        grading: ai_rubric
+        explanation_en: "A full overview covers all three lines; the metro overtaking the bus is the most striking feature."
+        explanation_uz: "To'liq overview uchala chiziqni qamraydi; metroning avtobusdan o'zib ketishi eng ko'zga tashlanadigan xususiyat."

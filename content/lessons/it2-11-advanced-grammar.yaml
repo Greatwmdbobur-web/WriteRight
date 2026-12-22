@@ -1,0 +1,152 @@
+slug: it2-11-advanced-grammar
+exam: ielts_academic
+task: ielts_t2
+unit_code: IT2-11
+sort_order: 11
+title_en: "Advanced grammar for Task 2"
+title_uz: "2-topshiriq uchun murakkab grammatika"
+question_type: grammar
+tier: advanced
+cefr_target: c1
+estimated_minutes: 50
+spec_version: ielts-wbd-2023-05
+last_verified_at: 2026-12-21
+sources:
+  - {title: "IELTS Writing Band Descriptors, public version, updated May 2023", url: "https://ielts.org/cdn/ielts-downloadable-assets/ielts-guidance-and-support/ielts-guides/ielts-writing-band-descriptors.pdf"}
+objectives:
+  - {en: "Use a range of complex structures that suit argument writing.", uz: "Dalilli yozuvga mos murakkab tuzilmalarning keng doirasidan foydalanish."}
+  - {en: "Keep complex sentences accurate and punctuated correctly.", uz: "Murakkab gaplarni to'g'ri va to'g'ri tinish belgilari bilan yozish."}
+  - {en: "Fix the most common errors in complex sentences.", uz: "Murakkab gaplardagi eng ko'p uchraydigan xatolarni tuzatish."}
+body:
+  - type: explanation
+    heading_en: "Range and accuracy together"
+    heading_uz: "Xilma-xillik va aniqlik birga"
+    en: |
+      Grammatical Range and Accuracy has two halves. **Range** means using a variety of complex structures; **accuracy** means using them with few errors, including punctuation. A long sentence is not automatically complex, and a complex sentence full of errors does not help. The aim is a mix: clear simple sentences for key points, and accurate complex sentences to connect and qualify ideas.
+    uz: |
+      Grammatical Range and Accuracy ikki qismdan iborat. **Xilma-xillik** — turli murakkab tuzilmalardan foydalanish; **aniqlik** — ularni kam xato bilan, jumladan tinish belgilarini to'g'ri qo'yib ishlatish. Uzun gap avtomatik ravishda murakkab bo'lmaydi, xatolarga to'la murakkab gap esa yordam bermaydi. Maqsad — aralash: asosiy fikrlar uchun aniq sodda gaplar, fikrlarni bog'lash va aniqlashtirish uchun to'g'ri murakkab gaplar.
+  - type: table
+    heading_en: "Eight structures for Task 2"
+    heading_uz: "2-topshiriq uchun sakkiz tuzilma"
+    columns_en: ["Structure", "Example"]
+    columns_uz: ["Tuzilma", "Misol"]
+    rows:
+      - {en: ["Second conditional (hypothetical policy)", "If university were free, more students from poor families would apply."], uz: ["Ikkinchi tur shart gap (faraziy siyosat)", "«If university were free, more students from poor families would apply.»"]}
+      - {en: ["Non-defining relative clause", "Online shopping, which has grown rapidly, has changed town centres."], uz: ["Aniqlamaydigan nisbiy ergash gap", "«Online shopping, which has grown rapidly, has changed town centres.»"]}
+      - {en: ["Participle clause", "Having considered both views, I believe that …"], uz: ["Sifatdoshli qurilma", "«Having considered both views, I believe that …»"]}
+      - {en: ["Concession", "Although messages are convenient, they cannot replace conversation. / Despite being convenient, …"], uz: ["To'siqsizlik", "«Although messages are convenient, they cannot replace conversation. / Despite being convenient, …»"]}
+      - {en: ["Passive for objectivity", "It is often argued that homework improves discipline."], uz: ["Xolislik uchun majhul nisbat", "«It is often argued that homework improves discipline.»"]}
+      - {en: ["Cleft sentence for emphasis", "What concerns me most is the effect on children's sleep."], uz: ["Urg'u beruvchi gap", "«What concerns me most is the effect on children's sleep.»"]}
+      - {en: ["Noun phrase (nominalisation)", "The rapid growth of private car ownership has led to congestion."], uz: ["Ot birikmasi", "«The rapid growth of private car ownership has led to congestion.»"]}
+      - {en: ["Modal hedging", "This may lead to … / This could encourage …"], uz: ["Modal ehtiyotkorlik", "«This may lead to … / This could encourage …»"]}
+  - type: common_mistake
+    wrong: "If university will be free, more students will apply."
+    right: "If university were free, more students would apply."
+    why_en: "For a hypothetical policy, use the second conditional: if + past, would + verb."
+    why_uz: "Faraziy siyosat uchun ikkinchi tur shart gap: if + o'tgan zamon, would + fe'l."
+  - type: common_mistake
+    wrong: "Despite messages are convenient, they cannot replace conversation."
+    right: "Despite being convenient, messages cannot replace conversation. / Although messages are convenient, …"
+    why_en: "'Despite' is followed by a noun or -ing form, not a clause."
+    why_uz: "«Despite»dan keyin ergash gap emas, ot yoki -ing shakli keladi."
+  - type: common_mistake
+    wrong: "Online shopping which has grown rapidly has changed town centres."
+    right: "Online shopping, which has grown rapidly, has changed town centres."
+    why_en: "A non-defining relative clause adds extra information and needs commas."
+    why_uz: "Aniqlamaydigan nisbiy ergash gap qo'shimcha ma'lumot beradi va vergul talab qiladi."
+  - type: common_mistake
+    wrong: "Although it is convenient, but it has disadvantages."
+    right: "Although it is convenient, it has disadvantages."
+    why_en: "Use either 'although' or 'but', never both (a common transfer from Uzbek 'garchi … lekin')."
+    why_uz: "«although» yoki «but»dan faqat bittasini ishlating, ikkalasini birga emas (o'zbekchadagi «garchi … lekin» ta'siri)."
+  - type: examiner_note
+    en: "Do not force every structure into one essay. Three or four well-chosen complex structures, used accurately, show range more convincingly than eight with errors."
+    uz: "Barcha tuzilmalarni bitta inshoga zo'rlab tiqmang. To'g'ri ishlatilgan uch-to'rtta yaxshi tanlangan murakkab tuzilma xatolari bor sakkiztasidan ko'ra xilma-xillikni ishonarliroq ko'rsatadi."
+exercises:
+  - type: sentence_transformation
+    tier: advanced
+    cefr_target: c1
+    skill_tags: [complex_structures]
+    error_categories: [grammar]
+    title_en: "Transform the sentence"
+    title_uz: "Gapni o'zgartiring"
+    instructions_en: "Rewrite each sentence using the structure in brackets. Keep the meaning."
+    instructions_uz: "Har bir gapni qavs ichidagi tuzilma bilan qayta yozing. Ma'noni saqlang."
+    learning_objective_en: "Produce complex structures accurately."
+    learning_objective_uz: "Murakkab tuzilmalarni to'g'ri yasash."
+    items:
+      - prompt: {stem: "Public transport is not cheap, so many people drive. (second conditional)"}
+        answer: {accept: ["If public transport were cheaper, fewer people would drive.", "If public transport were cheap, many people would not drive."]}
+        grading: ai_rubric
+        explanation_en: "if + past simple, would + verb."
+        explanation_uz: "if + o'tgan oddiy zamon, would + fe'l."
+      - prompt: {stem: "Many people argue that tourism damages local culture. (passive: It is …)"}
+        answer: {accept: ["It is often argued that tourism damages local culture.", "It is argued that tourism damages local culture."]}
+        grading: any_of
+        explanation_en: "It is + past participle + that …"
+        explanation_uz: "It is + o'tgan zamon sifatdoshi + that …"
+      - prompt: {stem: "The effect on children's sleep worries me most. (What …)"}
+        answer: {accept: ["What worries me most is the effect on children's sleep."]}
+        grading: any_of
+        explanation_en: "What + clause + is + noun phrase."
+        explanation_uz: "What + ergash gap + is + ot birikmasi."
+      - prompt: {stem: "Car ownership has grown rapidly. This has led to congestion. (noun phrase)"}
+        answer: {accept: ["The rapid growth of car ownership has led to congestion.", "The rapid growth in car ownership has led to congestion."]}
+        grading: any_of
+        explanation_en: "Turn the first clause into a noun phrase: grown rapidly → the rapid growth of/in."
+        explanation_uz: "Birinchi ergash gapni ot birikmasiga aylantiring: grown rapidly → the rapid growth of/in."
+  - type: sentence_correction
+    tier: advanced
+    cefr_target: c1
+    skill_tags: [complex_structures, uzbek_l1_errors]
+    error_categories: [grammar, punctuation]
+    title_en: "Correct the complex sentences"
+    title_uz: "Murakkab gaplarni tuzating"
+    instructions_en: "Each sentence has one error. Correct it."
+    instructions_uz: "Har bir gapda bitta xato bor. Tuzating."
+    learning_objective_en: "Fix accuracy errors in complex sentences."
+    learning_objective_uz: "Murakkab gaplardagi aniqlik xatolarini tuzatish."
+    items:
+      - prompt: {stem: "Although the city has a metro, but many people still drive."}
+        answer: {accept: ["Although the city has a metro, many people still drive.", "The city has a metro, but many people still drive."]}
+        grading: any_of
+        explanation_en: "Remove 'but' (or 'although')."
+        explanation_uz: "«but»ni (yoki «although»ni) olib tashlang."
+      - prompt: {stem: "Despite of the high cost, many students study abroad."}
+        answer: {accept: ["Despite the high cost, many students study abroad.", "In spite of the high cost, many students study abroad."]}
+        grading: any_of
+        explanation_en: "'Despite' or 'in spite of', not 'despite of'."
+        explanation_uz: "«despite of» emas: «despite» yoki «in spite of»."
+      - prompt: {stem: "Students who studies abroad often become more independent."}
+        answer: {accept: ["Students who study abroad often become more independent."]}
+        grading: exact
+        explanation_en: "The verb agrees with 'students' (plural)."
+        explanation_uz: "Fe'l ko'plikdagi «students» bilan moslashadi."
+      - prompt: {stem: "Having finished the course, the job was easy to find."}
+        answer: {accept: ["Having finished the course, he found a job easily.", "Having finished the course, they found it easy to get a job."]}
+        grading: ai_rubric
+        explanation_en: "The subject after a participle clause must be the person who finished the course."
+        explanation_uz: "Sifatdoshli qurilmadan keyingi ega kursni tugatgan shaxs bo'lishi kerak."
+  - type: error_identification
+    tier: advanced
+    cefr_target: c1
+    skill_tags: [punctuation, complex_structures]
+    error_categories: [punctuation]
+    title_en: "Which sentences need commas?"
+    title_uz: "Qaysi gaplarga vergul kerak?"
+    instructions_en: "Choose every sentence that is missing necessary commas."
+    instructions_uz: "Zarur vergullari tushib qolgan barcha gaplarni tanlang."
+    learning_objective_en: "Punctuate relative and introductory clauses."
+    learning_objective_uz: "Nisbiy va kirish ergash gaplarida tinish belgilarini to'g'ri qo'yish."
+    items:
+      - prompt:
+          options:
+            - "Tashkent which is the capital has a metro system."
+            - "People who exercise regularly tend to be healthier."
+            - "Although it is expensive the course is worth it."
+            - "The students who passed the exam received certificates."
+          multi: true
+        answer: {accept: [0, 2]}
+        grading: exact
+        explanation_en: "1 needs commas round the non-defining clause (Tashkent, which is the capital, …); 3 needs a comma after the introductory clause. 2 and 4 are defining clauses: no commas."
+        explanation_uz: "1-gapda aniqlamaydigan ergash gap vergullar ichida bo'lishi kerak (Tashkent, which is the capital, …); 3-gapda kirish ergash gapidan keyin vergul kerak. 2 va 4 — aniqlovchi ergash gaplar: vergul qo'yilmaydi."

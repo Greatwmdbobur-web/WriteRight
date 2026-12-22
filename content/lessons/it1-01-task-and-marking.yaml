@@ -1,0 +1,109 @@
+slug: it1-01-task-and-marking
+exam: ielts_academic
+task: ielts_t1
+unit_code: IT1-01
+sort_order: 1
+title_en: "What Task 1 asks and how it is marked"
+title_uz: "1-topshiriq nimani talab qiladi va qanday baholanadi"
+question_type: overview
+tier: foundation
+cefr_target: b1
+estimated_minutes: 20
+spec_version: ielts-wbd-2023-05
+last_verified_at: 2026-12-21
+sources:
+  - {title: "IELTS Academic Writing format (ielts.org)", url: "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-writing"}
+  - {title: "IELTS Writing Band Descriptors, public version, updated May 2023", url: "https://ielts.org/cdn/ielts-downloadable-assets/ielts-guidance-and-support/ielts-guides/ielts-writing-band-descriptors.pdf"}
+  - {title: "How is IELTS assessed (British Council)", url: "https://takeielts.britishcouncil.org/results/how-is-ielts-assessed"}
+objectives:
+  - {en: "Describe the format of Academic Writing Task 1.", uz: "Academic Writing 1-topshiriq formatini tushuntirish."}
+  - {en: "Name the four criteria and what Task Achievement looks for.", uz: "To'rt mezonni va Task Achievement nimaga qarashini aytish."}
+  - {en: "Know the main Task 1 question types.", uz: "1-topshiriqning asosiy savol turlarini bilish."}
+body:
+  - type: explanation
+    heading_en: "The format"
+    heading_uz: "Format"
+    en: |
+      IELTS Academic Writing lasts **60 minutes** and has two tasks; both must be completed. In Task 1 you describe visual information — a graph, table, chart or diagram (including processes and maps) — in **at least 150 words**, in about **20 minutes**. Task 2 counts **twice as much** as Task 1 towards your Writing score, so do not spend more than about 20 minutes here.
+
+      You are not asked for your opinion or for reasons. Your job is to **select** the most important information, **report** it accurately and **compare** where relevant.
+    uz: |
+      IELTS Academic Writing **60 daqiqa** davom etadi va ikkita topshiriqdan iborat; ikkalasini ham bajarish shart. 1-topshiriqda vizual ma'lumotni — grafik, jadval, diagramma (jarayon va xaritalar ham) — **kamida 150 so'z**da, taxminan **20 daqiqa**da tasvirlaysiz. Writing ballida 2-topshiriq 1-topshiriqdan **ikki barobar ko'p** hisoblanadi, shuning uchun bu yerga 20 daqiqadan ortiq sarflamang.
+
+      Sizdan fikr yoki sabab so'ralmaydi. Vazifangiz — eng muhim ma'lumotni **tanlash**, uni aniq **bayon qilish** va kerakli joyda **solishtirish**.
+  - type: table
+    heading_en: "Four equally weighted criteria"
+    heading_uz: "Teng vaznli to'rt mezon"
+    columns_en: ["Criterion", "In plain words"]
+    columns_uz: ["Mezon", "Oddiy qilib aytganda"]
+    rows:
+      - {en: ["Task Achievement (TA)", "Do you cover the requirements, give a clear overview of the main trends or differences, and support it with accurate data?"], uz: ["Task Achievement (TA) — topshiriq talablarini bajarish", "Talablarni bajardingizmi, asosiy tendensiya yoki farqlarning aniq umumiy ko'rinishini (overview) berdingizmi va uni aniq raqamlar bilan asosladingizmi?"]}
+      - {en: ["Coherence and Cohesion (CC)", "Is the information organised logically in paragraphs, with clear linking and referencing?"], uz: ["Coherence and Cohesion (CC) — mantiqiy izchillik va bog'liqlik", "Ma'lumot paragraflarga mantiqiy ajratilganmi, bog'lovchi va ishoralar aniqmi?"]}
+      - {en: ["Lexical Resource (LR)", "Do you use a range of precise words for change, comparison and quantity, with few errors?"], uz: ["Lexical Resource (LR) — lug'at boyligi", "O'zgarish, solishtirish va miqdor uchun aniq va xilma-xil so'zlarni kam xato bilan ishlatyapsizmi?"]}
+      - {en: ["Grammatical Range and Accuracy (GRA)", "Do you use a mix of simple and complex sentences accurately?"], uz: ["Grammatical Range and Accuracy (GRA) — grammatik xilma-xillik va aniqlik", "Sodda va murakkab gaplarni aralash va to'g'ri ishlatyapsizmi?"]}
+  - type: explanation
+    heading_en: "Question types"
+    heading_uz: "Savol turlari"
+    en: |
+      Line graph · bar chart · pie chart · table · mixed charts · process diagram · map comparison. Some show **change over time** (years on one axis); others show a **static comparison** at one moment. Identifying which kind you have is the first step, because it decides your tenses and your vocabulary.
+    uz: |
+      Chiziqli grafik · ustunli diagramma · doiraviy diagramma · jadval · aralash diagrammalar · jarayon diagrammasi · xaritalar solishtirmasi. Ba'zilari **vaqt bo'yicha o'zgarishni** (bir o'qda yillar) ko'rsatadi; boshqalari bir paytdagi **statik solishtirmani** ko'rsatadi. Qaysi turi ekanini aniqlash birinchi qadam, chunki zamonlar va so'zlar shunga bog'liq.
+  - type: examiner_note
+    en: "The public band descriptors (updated May 2023) say that responses of 20 words or fewer are rated at Band 1, and a band can only be awarded if the response fully fits the positive features at that level. Under-length answers are penalised through the descriptors."
+    uz: "Ommaviy band descriptors (2023-yil may) ga ko'ra 20 so'z yoki undan kam javoblar Band 1 oladi va band faqat javob shu darajaning ijobiy belgilariga to'liq mos kelsa beriladi. 150 so'zdan qisqa javoblar tavsiflar orqali jazolanadi."
+  - type: common_mistake
+    wrong: "The museums became less popular because people prefer the internet nowadays."
+    right: "Visitor numbers at the art museum fell steadily over the period."
+    why_en: "Task 1 reports the data; do not add reasons that are not shown."
+    why_uz: "1-topshiriq faqat ma'lumotni bayon qiladi; grafikda ko'rsatilmagan sabablarni qo'shmang."
+exercises:
+  - type: multiple_choice
+    tier: foundation
+    cefr_target: b1
+    skill_tags: [task_awareness, ielts_t1]
+    title_en: "Task 1 facts"
+    title_uz: "1-topshiriq haqida faktlar"
+    instructions_en: "Choose the correct answer."
+    instructions_uz: "To'g'ri javobni tanlang."
+    learning_objective_en: "Know the official format."
+    learning_objective_uz: "Rasmiy formatni bilish."
+    items:
+      - prompt: {stem: "What is the minimum length for Task 1?", options: ["100 words", "150 words", "200 words", "250 words"]}
+        answer: {accept: [1]}
+        grading: exact
+        explanation_en: "At least 150 words."
+        explanation_uz: "Kamida 150 so'z."
+      - prompt: {stem: "How much does Task 2 count compared with Task 1?", options: ["The same", "Half as much", "Twice as much", "Three times as much"]}
+        answer: {accept: [2]}
+        grading: exact
+        explanation_en: "Task 2 contributes twice as much to the Writing score."
+        explanation_uz: "2-topshiriq Writing balliga ikki barobar ko'p ta'sir qiladi."
+      - prompt: {stem: "Which of these does Task 1 ask for?", options: ["Your opinion about the data", "Reasons for the changes", "The main features and comparisons", "A prediction for the future"]}
+        answer: {accept: [2]}
+        grading: exact
+        explanation_en: "Select, report and compare the main features."
+        explanation_uz: "Asosiy xususiyatlarni tanlash, bayon qilish va solishtirish."
+  - type: drag_drop
+    tier: foundation
+    cefr_target: b1
+    skill_tags: [task_awareness, ielts_t1]
+    title_en: "Include or leave out?"
+    title_uz: "Kiritish kerakmi yoki yo'q?"
+    instructions_en: "Sort the items for a Task 1 report on the museum graph (IT1-Q1)."
+    instructions_uz: "Muzey grafigi (IT1-Q1) bo'yicha 1-topshiriq hisoboti uchun elementlarni saralang."
+    learning_objective_en: "Decide what belongs in a Task 1 answer."
+    learning_objective_uz: "1-topshiriq javobiga nima kirishini aniqlash."
+    items:
+      - prompt:
+          buckets: ["Include", "Leave out"]
+          cards:
+            - "An overview of the main trends"
+            - "The highest and lowest figures"
+            - "Why people stopped visiting the art museum"
+            - "Comparisons between the museums"
+            - "Your favourite museum"
+            - "Every single number on the graph"
+        answer: {buckets: [[0, 1, 3], [2, 4, 5]]}
+        grading: exact
+        explanation_en: "Select the key information; no opinions, no reasons, no list of every figure."
+        explanation_uz: "Asosiy ma'lumotni tanlang; fikr, sabab va har bir raqam ro'yxati kerak emas."

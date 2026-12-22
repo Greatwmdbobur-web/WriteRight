@@ -1,0 +1,179 @@
+slug: ml11-02-informal-toolkit
+exam: multilevel
+task: ml_1_1
+unit_code: ML11-02
+sort_order: 2
+title_en: "Informal language toolkit: openings, feelings, plans, suggestions, endings"
+title_uz: "Norasmiy til vositalari: boshlanish, his-tuyg'u, reja, taklif, yakun"
+question_type: informal_email
+tier: intermediate
+cefr_target: b1
+estimated_minutes: 25
+spec_version: uzbmb-2025-10
+last_verified_at: 2026-12-21
+sources:
+  - {title: "UZBMB: Yozish bo'limi baholash mezonlari, yangi format (2025-10-13)", url: "https://api-portal.gov.uz/uploads/165/2025/10/13/b260e792-2fc6-630d-5bfe-399a2a0e55b6_media_.pdf"}
+objectives:
+  - {en: "Use natural informal openings and endings.", uz: "Tabiiy norasmiy boshlanish va yakunlardan foydalanish."}
+  - {en: "Express feelings, plans and suggestions in simple, accurate English.", uz: "His-tuyg'u, reja va taklifni sodda va to'g'ri inglizchada ifodalash."}
+  - {en: "Use contractions naturally and avoid formal phrases.", uz: "Qisqartmalarni tabiiy ishlatish va rasmiy iboralardan qochish."}
+body:
+  - type: explanation
+    heading_en: "Why register matters in Task 1.1"
+    heading_uz: "1.1-topshiriqda uslub nega muhim"
+    en: |
+      The official descriptors for Task 1.1 look at six things together: task requirements, **register (style)**, grammar, punctuation and spelling, vocabulary, and linking. With only about 50 words, every sentence must sound like a message to a friend. You do not need rare words. You need short, correct, natural sentences.
+    uz: |
+      1.1-topshiriqning rasmiy baholash tavsifi oltita narsaga birga qaraydi: topshiriq talablari, **uslub**, grammatika, punktuatsiya va imlo, so'z boyligi va bog'lovchilar. Atigi 50 so'z bo'lgani uchun har bir gap do'stga yozilgan xabardek eshitilishi kerak. Noyob so'zlar shart emas. Qisqa, to'g'ri va tabiiy gaplar kerak.
+  - type: phrase_bank
+    heading_en: "Phrase bank"
+    heading_uz: "Iboralar banki"
+    groups:
+      - name_en: "Opening (1 line only)"
+        name_uz: "Boshlanish (faqat 1 qator)"
+        rows:
+          - {en: "Hi Aziz,", uz: "Salom, Aziz,", note_uz: "Eng xavfsiz variant."}
+          - {en: "Hey Malika! Did you see the club's email?", uz: "Hey Malika! Klubning xatini ko'rdingmi?", note_uz: "Darhol mavzuga o'tadi — so'zni tejaydi."}
+      - name_en: "Feelings"
+        name_uz: "His-tuyg'ular"
+        rows:
+          - {en: "I'm really disappointed that…", uz: "…ekanidan juda xafa bo'ldim", note_uz: "«disappointed that + gap»"}
+          - {en: "I can't believe they've put the price up!", uz: "Narxni oshirganiga ishonmayapman!", note_uz: "Hayrat/norozilik"}
+          - {en: "To be honest, I'm quite happy about…", uz: "Rostini aytsam, …dan ancha xursandman", note_uz: ""}
+          - {en: "It's a bit annoying, but…", uz: "Biroz asabga tegadi, lekin…", note_uz: "Muvozanatli fikr"}
+      - name_en: "Plans and decisions"
+        name_uz: "Reja va qarorlar"
+        rows:
+          - {en: "I'm going to…", uz: "…moqchiman (oldindan qaror)", note_uz: "Oldindan o'ylangan reja"}
+          - {en: "I've decided to…", uz: "…ga qaror qildim", note_uz: "Qaror"}
+          - {en: "I think I'll…", uz: "O'ylaymanki, …aman", note_uz: "Hozir qilingan qaror"}
+          - {en: "I'm meeting… on Sunday.", uz: "Yakshanba kuni … bilan uchrashaman.", note_uz: "Kelishilgan reja — Present Continuous"}
+      - name_en: "Suggestions and invitations"
+        name_uz: "Taklif va chaqiriq"
+        rows:
+          - {en: "Why don't we…?", uz: "Nega …maylik?", note_uz: "Fe'lning birinchi shakli: «Why don't we go…»"}
+          - {en: "Shall we…?", uz: "…aylikmi?", note_uz: ""}
+          - {en: "How about + -ing?", uz: "…sak-chi?", note_uz: "«How about going…» — -ing bilan!"}
+          - {en: "Let's…", uz: "Keling, …aylik", note_uz: ""}
+      - name_en: "Ending (1 line)"
+        name_uz: "Yakun (1 qator)"
+        rows:
+          - {en: "Let me know what you think!", uz: "Fikringni ayt!", note_uz: ""}
+          - {en: "See you on Sunday,", uz: "Yakshanba kuni ko'rishguncha,", note_uz: ""}
+          - {en: "Write back soon, / Speak soon, / Take care,", uz: "Tez javob yoz, / Gaplashamiz, / O'zingni ehtiyot qil,", note_uz: "So'ng ismingiz"}
+  - type: explanation
+    heading_en: "Contractions and short sentences"
+    heading_uz: "Qisqartmalar va qisqa gaplar"
+    en: |
+      Contractions («I'm, can't, it's, they've, I'll») are normal in informal writing and make your email sound natural. Do not overuse exclamation marks: one or two are enough.
+
+      Avoid these formal phrases in Task 1.1: *I am writing to…*, *I would like to inform you…*, *Yours faithfully*, *Dear Sir/Madam*.
+    uz: |
+      Qisqartmalar («I'm, can't, it's, they've, I'll») norasmiy xatda odatiy va xatingizni tabiiy qiladi. Undov belgisini ko'p ishlatmang: bir-ikkitasi yetarli.
+
+      1.1-topshiriqda quyidagi rasmiy iboralardan qoching: «I am writing to…», «I would like to inform you…», «Yours faithfully», «Dear Sir/Madam».
+  - type: common_mistake
+    wrong: "How about go to the park together?"
+    right: "How about going to the park together?"
+    why_en: "'How about' is followed by the -ing form."
+    why_uz: "«How about» dan keyin fe'l -ing shaklida keladi."
+  - type: common_mistake
+    wrong: "I am very disappointing about the changes."
+    right: "I'm really disappointed about the changes."
+    why_en: "'Disappointed' describes how you feel; 'disappointing' describes the thing that causes the feeling."
+    why_uz: "«Disappointed» — sizning holatingiz; «disappointing» — shu holatni keltirib chiqaradigan narsa (masalan, «The news is disappointing»)."
+  - type: common_mistake
+    wrong: "Why don't we to take the bus?"
+    right: "Why don't we take the bus?"
+    why_en: "After 'Why don't we' use the base verb without 'to'."
+    why_uz: "«Why don't we» dan keyin fe'l «to» siz, birinchi shaklda keladi."
+  - type: examiner_note
+    en: "At band 4 (upper B1) the official descriptor expects simple structures without errors and enough vocabulary for the task. Correct simple sentences are better than ambitious sentences with errors."
+    uz: "Rasmiy tavsifga ko'ra 4 ball (yuqori B1) uchun oddiy grammatik strukturalar xatosiz bo'lishi va so'z boyligi topshiriqqa yetarli bo'lishi kerak. Xatosiz sodda gaplar xatoli murakkab gaplardan yaxshiroq."
+exercises:
+  - type: gap_fill
+    tier: intermediate
+    cefr_target: b1
+    skill_tags: [informal_phrases, suggestions, word_form]
+    error_categories: [grammar, word_form]
+    title_en: "Complete the friendly phrases"
+    title_uz: "Do'stona iboralarni to'ldiring"
+    instructions_en: "Write ONE word in each gap."
+    instructions_uz: "Har bir bo'sh joyga BITTA so'z yozing."
+    learning_objective_en: "Use suggestion and feeling phrases accurately."
+    learning_objective_uz: "Taklif va his-tuyg'u iboralarini to'g'ri ishlatish."
+    items:
+      - prompt: {stem: "How about ___ (go) to the park together on Sunday?"}
+        answer: {accept: ["going"]}
+        grading: exact
+        explanation_en: "How about + -ing."
+        explanation_uz: "How about + -ing."
+      - prompt: {stem: "Why don't we ___ the bus? It's cheaper."}
+        answer: {accept: ["take", "catch", "get"]}
+        grading: any_of
+        explanation_en: "Base verb after 'Why don't we'."
+        explanation_uz: "«Why don't we» dan keyin fe'lning birinchi shakli."
+      - prompt: {stem: "I'm really ___ (disappoint) that the workshop has moved."}
+        answer: {accept: ["disappointed"]}
+        grading: exact
+        explanation_en: "-ed adjective for your feeling."
+        explanation_uz: "O'z holatingiz uchun -ed sifat."
+      - prompt: {stem: "I've ___ to ask for a refund. (decide)"}
+        answer: {accept: ["decided"]}
+        grading: exact
+        explanation_en: "Present perfect: I've decided."
+        explanation_uz: "Present Perfect: «I've decided»."
+      - prompt: {stem: "___ me know what you think!"}
+        answer: {accept: ["Let", "let"]}
+        grading: any_of
+        explanation_en: "A common informal ending."
+        explanation_uz: "Keng tarqalgan norasmiy yakun."
+  - type: sentence_transformation
+    tier: intermediate
+    cefr_target: b1
+    skill_tags: [register, informal_phrases]
+    error_categories: [register]
+    title_en: "Make it friendly"
+    title_uz: "Do'stona qiling"
+    instructions_en: "Rewrite each formal sentence so that it sounds natural in an email to a friend."
+    instructions_uz: "Har bir rasmiy gapni do'stga yozilgan xatda tabiiy eshitiladigan qilib qayta yozing."
+    learning_objective_en: "Transform formal sentences into informal register."
+    learning_objective_uz: "Rasmiy gaplarni norasmiy uslubga o'tkazish."
+    items:
+      - prompt: {stem: "I am writing to inform you that I will not be able to attend."}
+        answer: {model: "Just to let you know, I can't come.", key_features: ["no 'I am writing to inform'", "contraction", "short"]}
+        grading: ai_rubric
+        explanation_en: "Drop the formal opener and use a contraction."
+        explanation_uz: "Rasmiy kirish gapini olib tashlang va qisqartma ishlating."
+      - prompt: {stem: "I would be grateful if you could accompany me to the park."}
+        answer: {model: "Do you want to come to the park with me?", key_features: ["question form", "simple verbs"]}
+        grading: ai_rubric
+        explanation_en: "Use a simple question instead of 'I would be grateful'."
+        explanation_uz: "«I would be grateful» o'rniga oddiy savol ishlating."
+      - prompt: {stem: "I am extremely dissatisfied with the increase in the price."}
+        answer: {model: "I can't believe they've put the price up!", key_features: ["natural phrasal verb", "contraction", "feeling"]}
+        grading: ai_rubric
+        explanation_en: "'Put the price up' is the everyday phrase."
+        explanation_uz: "«Put the price up» — kundalik ibora."
+  - type: paragraph_ordering
+    tier: intermediate
+    cefr_target: b1
+    skill_tags: [organisation, ml_1_1]
+    title_en: "Put the email in order"
+    title_uz: "Xatni tartibga soling"
+    instructions_en: "Put the parts of this Task 1.1 email in the best order."
+    instructions_uz: "1.1-xatning qismlarini eng yaxshi tartibda joylashtiring."
+    learning_objective_en: "Organise a short informal email logically."
+    learning_objective_uz: "Qisqa norasmiy xatni mantiqiy tuzish."
+    items:
+      - prompt:
+          parts:
+            - "See you soon, Kamola"
+            - "Hi Javlon! Have you read the club's email?"
+            - "I'm going to ask for a refund and join the online club with you."
+            - "I'm really upset that the evening club is cancelled."
+            - "Why don't we sign up together tonight?"
+        answer: {order: [1, 3, 2, 4, 0]}
+        grading: ordered
+        explanation_en: "Opening → feeling → plan → suggestion → ending."
+        explanation_uz: "Boshlanish → his-tuyg'u → reja → taklif → yakun."

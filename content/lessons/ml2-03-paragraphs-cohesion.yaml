@@ -1,0 +1,172 @@
+slug: ml2-03-paragraphs-cohesion
+exam: multilevel
+task: ml_2
+unit_code: ML2-03
+sort_order: 3
+title_en: "Developing paragraphs and cohesion at C1"
+title_uz: "C1 darajada paragraf rivoji va bog'lanish"
+question_type: online_publication
+tier: advanced
+cefr_target: c1
+estimated_minutes: 35
+spec_version: uzbmb-2025-10
+last_verified_at: 2026-12-21
+sources:
+  - {title: "UZBMB: Yozish bo'limi baholash mezonlari, yangi format (2025-10-13)", url: "https://api-portal.gov.uz/uploads/165/2025/10/13/b260e792-2fc6-630d-5bfe-399a2a0e55b6_media_.pdf"}
+objectives:
+  - {en: "Develop an argument paragraph: point, explanation, example, link.", uz: "Argument paragrafini rivojlantirish: fikr, tushuntirish, misol, bog'lash."}
+  - {en: "Use reference, substitution and varied linking instead of repetition.", uz: "Takror o'rniga ishora, almashtirish va xilma-xil bog'lovchilardan foydalanish."}
+  - {en: "Use a few C1 structures accurately: participle clauses, cleft sentences, inversion, hedging.", uz: "Bir nechta C1 strukturani to'g'ri ishlatish: sifatdoshli qurilma, ajratib ko'rsatuvchi gap, inversiya, ehtiyotkor ifoda."}
+body:
+  - type: explanation
+    heading_en: "Developing an idea, not listing ideas"
+    heading_uz: "Fikrni sanash emas, rivojlantirish"
+    en: |
+      With 180–200 words you have room for **two well-developed arguments**, not five thin ones. Each body paragraph follows the same movement:
+
+      1. **Point** — a topic sentence that states the argument.
+      2. **Explanation** — why or how it is true.
+      3. **Example** — something concrete: a person, a situation, your own experience.
+      4. **Link** — show what this means for your central position.
+
+      The official band 5 description asks for arguments that are developed *fully and coherently*, and paragraphs that follow the rules of text organisation.
+    uz: |
+      180–200 so'zda beshta yuzaki argument emas, **ikkita yaxshi rivojlangan argument** uchun joy bor. Har bir asosiy paragraf bir xil harakatda bo'ladi:
+
+      1. **Fikr (Point)** — argumentni bayon qiluvchi mavzu gapi.
+      2. **Tushuntirish** — nega yoki qanday qilib bu to'g'ri.
+      3. **Misol** — aniq narsa: inson, vaziyat, o'z tajribangiz.
+      4. **Bog'lash** — bu asosiy pozitsiyangiz uchun nimani anglatishini ko'rsating.
+
+      Rasmiy 5 ball tavsifi argumentlar *to'liq va izchil* rivojlanishini va paragraflar matn tuzish qoidalariga rioya qilishini talab qiladi.
+  - type: example
+    level: "C1 paragraph"
+    label_en: "A developed paragraph (ML2-P1)"
+    label_uz: "Rivojlangan paragraf (ML2-P1)"
+    text: |
+      What working from home gives us, above all, is uninterrupted time. Freed from the daily commute and the constant tap on the shoulder, many people find they can finally concentrate on tasks that demand deep thought. My cousin, a graphic designer, now completes in a morning what used to take her a whole day at the office. For anyone whose work depends on focus, then, the home office is not a luxury but a genuine advantage.
+    note_en: "Point: cleft sentence 'What… is…'. Explanation: participle clause 'Freed from…'. Example: the cousin, with a precise comparison. Link: 'then' returns to the central argument. No sentence starts with 'Firstly' or 'Moreover', yet the logic is clear."
+    note_uz: "Fikr: «What… is…» ajratib ko'rsatuvchi gap. Tushuntirish: «Freed from…» sifatdoshli qurilma. Misol: aniq taqqoslash bilan amakivachcha. Bog'lash: «then» asosiy fikrga qaytaradi. Hech bir gap «Firstly» yoki «Moreover» bilan boshlanmaydi, lekin mantiq aniq."
+  - type: table
+    heading_en: "Cohesion toolkit"
+    heading_uz: "Bog'lanish vositalari"
+    columns_en: ["Device", "Examples", "Instead of"]
+    columns_uz: ["Vosita", "Misollar", "Nimaning o'rniga"]
+    rows:
+      - {en: ["Reference", "this approach, such meetings, the latter, these concerns", "repeating the same noun"], uz: ["Ishora", "«this approach», «such meetings», «the latter», «these concerns»", "bir xil otni takrorlash"]}
+      - {en: ["Synonyms / lexical chain", "remote work → working from home → the home office", "'working from home' five times"], uz: ["Sinonim / leksik zanjir", "«remote work» → «working from home» → «the home office»", "«working from home» ni besh marta"]}
+      - {en: ["Contrast", "That said, Admittedly, Even so, whereas", "But, But, But"], uz: ["Qarama-qarshilik", "«That said», «Admittedly», «Even so», «whereas»", "But, But, But"]}
+      - {en: ["Addition / consequence", "What is more, In turn, As a result, which means that", "Also, Also, So"], uz: ["Qo'shish / oqibat", "«What is more», «In turn», «As a result», «which means that»", "Also, Also, So"]}
+      - {en: ["Clarifying", "In other words, Put simply, That is to say", "repeating the sentence"], uz: ["Aniqlashtirish", "«In other words», «Put simply», «That is to say»", "gapni takrorlash"]}
+  - type: table
+    heading_en: "Four C1 structures (use 2–3 per text, accurately)"
+    heading_uz: "To'rtta C1 struktura (har matnda 2–3 tasini to'g'ri ishlating)"
+    columns_en: ["Structure", "Example"]
+    columns_uz: ["Struktura", "Misol"]
+    rows:
+      - {en: ["Cleft sentence", "What worries me most is the loss of informal conversation."], uz: ["Ajratib ko'rsatuvchi gap", "«What worries me most is the loss of informal conversation.»"]}
+      - {en: ["Participle clause", "Having worked remotely for two years, I can see both sides."], uz: ["Sifatdoshli qurilma", "«Having worked remotely for two years, I can see both sides.»"]}
+      - {en: ["Negative inversion", "Not only does it save time, but it also reduces stress."], uz: ["Inkor inversiyasi", "«Not only does it save time, but it also reduces stress.»"]}
+      - {en: ["Hedging", "This may well be true for some jobs, although it is unlikely to apply to all."], uz: ["Ehtiyotkor ifoda (hedging)", "«This may well be true for some jobs, although it is unlikely to apply to all.»"]}
+  - type: common_mistake
+    wrong: "Not only it saves time, but also it reduces stress."
+    right: "Not only does it save time, but it also reduces stress."
+    why_en: "After 'Not only' at the start, invert the subject and auxiliary."
+    why_uz: "Gap boshidagi «Not only» dan keyin ega va yordamchi fe'l o'rin almashadi."
+  - type: common_mistake
+    wrong: "Firstly, … Secondly, … Thirdly, … Moreover, … Furthermore, … In conclusion, …"
+    right: "Use one or two signposts, then let reference and topic sentences carry the logic."
+    why_en: "A string of mechanical linkers is a B1–B2 pattern; band 5 asks for varied linking used skilfully."
+    why_uz: "Mexanik bog'lovchilar zanjiri B1–B2 uchun xos; 5 ball xilma-xil bog'lovchilarni ustalik bilan ishlatishni talab qiladi."
+  - type: examiner_note
+    en: "Do not force all four structures into one text. The official band 5 description rewards complex grammar that is varied and accurate; a single error in an inversion costs more than it gains."
+    uz: "To'rtala strukturani bitta matnga zo'rlab kiritmang. Rasmiy 5 ball tavsifi xilma-xil va aniq murakkab grammatikani rag'batlantiradi; inversiyadagi bitta xato foydadan ko'ra ko'proq zarar keltiradi."
+exercises:
+  - type: gap_fill
+    tier: advanced
+    cefr_target: c1
+    skill_tags: [cohesion, linking]
+    error_categories: [cohesion]
+    title_en: "Choose the linker"
+    title_uz: "Bog'lovchini tanlang"
+    instructions_en: "Complete the paragraph with the best word or phrase from the box: That said / which means that / Admittedly / such / In other words."
+    instructions_uz: "Paragrafni ro'yxatdagi eng mos so'z yoki ibora bilan to'ldiring: That said / which means that / Admittedly / such / In other words."
+    learning_objective_en: "Use varied linking devices accurately."
+    learning_objective_uz: "Xilma-xil bog'lovchilarni to'g'ri ishlatish."
+    items:
+      - prompt: {stem: "(1) ___, recorded lectures let students pause and replay difficult explanations."}
+        answer: {accept: ["Admittedly"]}
+        grading: exact
+        explanation_en: "'Admittedly' concedes a point to the other side."
+        explanation_uz: "«Admittedly» qarshi tomonning fikrini tan oladi."
+      - prompt: {stem: "(2) ___, a video cannot answer the question you ask at 11 p.m. the night before the exam."}
+        answer: {accept: ["That said"]}
+        grading: exact
+        explanation_en: "'That said' turns back to the writer's own view."
+        explanation_uz: "«That said» muallifning o'z fikriga qaytaradi."
+      - prompt: {stem: "Live seminars create debate, (3) ___ students learn to defend their ideas."}
+        answer: {accept: ["which means that"]}
+        grading: exact
+        explanation_en: "Adds a consequence after a comma."
+        explanation_uz: "Verguldan keyin oqibatni qo'shadi."
+      - prompt: {stem: "(4) ___ skills are difficult to develop in front of a screen."}
+        answer: {accept: ["Such"]}
+        grading: exact
+        explanation_en: "'Such' refers back to the skills just mentioned."
+        explanation_uz: "«Such» hozirgina aytilgan ko'nikmalarga ishora qiladi."
+      - prompt: {stem: "(5) ___, videos should support lectures, not replace them."}
+        answer: {accept: ["In other words"]}
+        grading: exact
+        explanation_en: "Restates the position clearly."
+        explanation_uz: "Pozitsiyani aniqroq qayta aytadi."
+  - type: sentence_transformation
+    tier: advanced
+    cefr_target: c1
+    skill_tags: [c1_grammar, inversion, cleft_sentences, participle_clauses]
+    error_categories: [grammar, word_order]
+    title_en: "Rewrite with a C1 structure"
+    title_uz: "C1 struktura bilan qayta yozing"
+    instructions_en: "Rewrite each sentence using the structure in brackets. Keep the meaning."
+    instructions_uz: "Har bir gapni qavsdagi struktura bilan qayta yozing. Ma'no saqlansin."
+    learning_objective_en: "Produce C1 structures accurately."
+    learning_objective_uz: "C1 strukturalarni to'g'ri tuzish."
+    items:
+      - prompt: {stem: "Social media saves time and it also keeps friendships alive. (Not only…)"}
+        answer: {accept: ["Not only does social media save time, but it also keeps friendships alive."]}
+        grading: any_of
+        explanation_en: "Not only + auxiliary + subject + verb, but … also …"
+        explanation_uz: "Not only + yordamchi fe'l + ega + fe'l, but … also …"
+      - prompt: {stem: "The loss of face-to-face contact worries me most. (What…)"}
+        answer: {accept: ["What worries me most is the loss of face-to-face contact."]}
+        grading: any_of
+        explanation_en: "Cleft: What + clause + is + focus."
+        explanation_uz: "Ajratib ko'rsatuvchi gap: What + gap + is + urg'u."
+      - prompt: {stem: "I have studied online for a year, so I understand its limits. (Having…)"}
+        answer: {accept: ["Having studied online for a year, I understand its limits."]}
+        grading: any_of
+        explanation_en: "Perfect participle for an earlier action; same subject in both parts."
+        explanation_uz: "Oldingi harakat uchun «Having + V3»; ikkala qismda ega bir xil bo'lishi shart."
+  - type: error_identification
+    tier: advanced
+    cefr_target: c1
+    skill_tags: [cohesion, repetition]
+    error_categories: [cohesion]
+    title_en: "Too much repetition"
+    title_uz: "Ortiqcha takror"
+    instructions_en: "Which sentence repeats information or a phrase unnecessarily? Choose TWO."
+    instructions_uz: "Qaysi gap ma'lumot yoki iborani keraksiz takrorlaydi? IKKITASINI tanlang."
+    learning_objective_en: "Notice repetition that weakens cohesion."
+    learning_objective_uz: "Bog'lanishni zaiflashtiradigan takrorni payqash."
+    items:
+      - prompt:
+          multi: true
+          options:
+            - "Working from home lets people focus."
+            - "Working from home is good because working from home lets people focus at home."
+            - "Freed from the commute, many people gain an hour a day."
+            - "As I said before, as I mentioned, working from home is productive."
+            - "That said, teams need regular contact."
+        answer: {accept: [1, 3]}
+        grading: exact
+        explanation_en: "Options 2 and 4 repeat the same words and ideas without adding anything."
+        explanation_uz: "2 va 4-variantlar hech narsa qo'shmasdan bir xil so'z va fikrni takrorlaydi."

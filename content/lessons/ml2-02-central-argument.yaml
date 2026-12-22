@@ -1,0 +1,153 @@
+slug: ml2-02-central-argument
+exam: multilevel
+task: ml_2
+unit_code: ML2-02
+sort_order: 2
+title_en: "From prompt to a clear central argument"
+title_uz: "Topshiriqdan aniq asosiy fikrgacha"
+question_type: online_publication
+tier: upper_intermediate
+cefr_target: c1
+estimated_minutes: 30
+spec_version: uzbmb-2025-10
+last_verified_at: 2026-12-21
+sources:
+  - {title: "UZBMB: Yozish bo'limi baholash mezonlari, yangi format (2025-10-13)", url: "https://api-portal.gov.uz/uploads/165/2025/10/13/b260e792-2fc6-630d-5bfe-399a2a0e55b6_media_.pdf"}
+objectives:
+  - {en: "Analyse a Part 2 prompt: topic, issue, genre, what must be done.", uz: "2-qism topshirig'ini tahlil qilish: mavzu, muammo, janr, nima qilish kerak."}
+  - {en: "Form a clear, nuanced position in one sentence.", uz: "Aniq va nozik pozitsiyani bitta gapda ifodalash."}
+  - {en: "Plan two arguments, one example each, and a response to the other side.", uz: "Ikki argument, har biriga bitta misol va qarshi fikrga javobni rejalashtirish."}
+body:
+  - type: explanation
+    heading_en: "Four questions to ask the prompt"
+    heading_uz: "Topshiriqqa beriladigan to'rt savol"
+    en: |
+      1. **What is the topic?** (e.g. working from home)
+      2. **What is the issue — the disagreement?** (productivity vs teamwork)
+      3. **What must I do?** (give my opinion + support it with examples)
+      4. **For whom, in which genre?** (young readers of a blog)
+
+      Underline the instruction verbs: *giving your opinion*, *supporting your ideas with examples*. The official top band requires that your view is stated clearly and that your arguments are relevant and developed fully and coherently.
+    uz: |
+      1. **Mavzu nima?** (masalan, uydan ishlash)
+      2. **Muammo — ixtilof nimada?** (samaradorlik va jamoaviy ish)
+      3. **Men nima qilishim kerak?** (fikrimni bildirish + misollar bilan asoslash)
+      4. **Kim uchun, qaysi janrda?** (blogning yosh o'quvchilari uchun)
+
+      Ko'rsatmadagi fe'llarning tagiga chizing: «giving your opinion», «supporting your ideas with examples». Rasmiy eng yuqori daraja fikringiz aniq bayon qilinishini va argumentlar mavzuga mos, to'liq va izchil rivojlanishini talab qiladi.
+  - type: explanation
+    heading_en: "A C1 position is clear and nuanced"
+    heading_uz: "C1 pozitsiya aniq va nozik bo'ladi"
+    en: |
+      A B1 position is often only *I agree* or *It has good and bad sides.* A C1 position takes a side **and** shows the conditions under which it is true:
+
+      - B1: *Working from home is good.*
+      - B2: *I believe working from home makes most people more productive.*
+      - C1: *Working from home can make us more productive, but only if teams deliberately create time to talk; without that, the gains quietly disappear.*
+
+      You do not have to choose one extreme. A balanced view is fine as long as it is a **clear** view.
+    uz: |
+      B1 pozitsiya ko'pincha shunchaki «I agree» yoki «It has good and bad sides» bo'ladi. C1 pozitsiya tomonni tanlaydi **va** u qaysi sharoitda to'g'ri ekanini ko'rsatadi:
+
+      - B1: «Working from home is good.»
+      - B2: «I believe working from home makes most people more productive.»
+      - C1: «Working from home can make us more productive, but only if teams deliberately create time to talk; without that, the gains quietly disappear.»
+
+      Bir chekkani tanlash shart emas. Muvozanatli fikr ham bo'ladi, faqat u **aniq** fikr bo'lishi kerak.
+  - type: table
+    heading_en: "A 190-word plan"
+    heading_uz: "190 so'zlik reja"
+    columns_en: ["Paragraph", "Content", "Words"]
+    columns_uz: ["Paragraf", "Mazmun", "So'z"]
+    rows:
+      - {en: ["1. Hook + position", "Engaging opening; your central argument in one sentence", "35–45"], uz: ["1. Ilmoq + pozitsiya", "Qiziqarli boshlanish; asosiy fikringiz bitta gapda", "35–45"]}
+      - {en: ["2. Argument 1", "Topic sentence → explanation → example", "50–60"], uz: ["2. 1-argument", "Mavzu gapi → tushuntirish → misol", "50–60"]}
+      - {en: ["3. Argument 2 / the other side", "Acknowledge the opposite view, then respond to it", "50–60"], uz: ["3. 2-argument / qarshi tomon", "Qarama-qarshi fikrni tan oling, so'ng unga javob bering", "50–60"]}
+      - {en: ["4. Ending", "Return to your position; question or final thought for readers", "25–35"], uz: ["4. Yakun", "Pozitsiyangizga qayting; o'quvchilarga savol yoki yakuniy fikr", "25–35"]}
+  - type: example
+    level: "plan"
+    label_en: "Worked plan for ML2-P1 (blog: working from home)"
+    label_uz: "ML2-P1 uchun tayyor reja (blog: uydan ishlash)"
+    text: |
+      Position: Home working boosts focus, but it damages teamwork unless teams plan contact on purpose.
+      Argument 1 (productivity): no commute, fewer interruptions → my cousin finishes design tasks faster at home.
+      Argument 2 (teamwork, other side): new staff learn less; quick questions become long email chains → my first job: I waited a day for answers.
+      Response: hybrid weeks / fixed "team days".
+      Ending: Is your team talking enough? Tell me in the comments.
+    note_en: "Every line answers the prompt: an opinion, both views, and two concrete examples."
+    note_uz: "Har bir qator topshiriqqa javob beradi: fikr, ikkala qarash va ikkita aniq misol."
+  - type: common_mistake
+    wrong: "There are many advantages and disadvantages of working from home. Everyone has different opinions."
+    right: "Working from home sharpens my focus, but I have seen it quietly weaken teams."
+    why_en: "The first version says nothing; the second commits to a view."
+    why_uz: "Birinchi variant hech narsa demaydi; ikkinchisi aniq fikrni bildiradi."
+  - type: examiner_note
+    en: "Band 2 (B1) and band 3 (lower B2) both mention problems with opening up the writer's view, and band 3 adds that the response may drift off topic. A clear position stated early and kept to the end protects you from both."
+    uz: "2 ball (B1) va 3 ball (quyi B2) tavsiflarida muallif fikrini ochib berishdagi kamchiliklar tilga olingan, 3 ballda esa mavzudan chetga chiqish ham qayd etilgan. Boshida aniq aytilgan va oxirigacha saqlangan pozitsiya ikkalasidan ham himoya qiladi."
+exercises:
+  - type: multiple_choice
+    tier: upper_intermediate
+    cefr_target: c1
+    skill_tags: [thesis, position, ml_2]
+    title_en: "Choose the best position"
+    title_uz: "Eng yaxshi pozitsiyani tanlang"
+    instructions_en: "ML2-P2 (forum: replace lectures with videos?). Which sentence is the clearest, most developed position?"
+    instructions_uz: "ML2-P2 (forum: ma'ruzalarni videolar bilan almashtirish?). Qaysi gap eng aniq va rivojlangan pozitsiya?"
+    learning_objective_en: "Recognise a C1-level position statement."
+    learning_objective_uz: "C1 darajadagi pozitsiya gapini tanish."
+    items:
+      - prompt:
+          options:
+            - "Online videos have advantages and disadvantages."
+            - "I think videos are good."
+            - "Recorded videos are excellent for revising facts, but replacing most lectures would remove the questions and debate that make university worth attending."
+            - "Universities are very important in our life."
+        answer: {accept: [2]}
+        grading: exact
+        explanation_en: "Option 3 takes a side and gives the condition and the reason."
+        explanation_uz: "3-variant tomonni tanlaydi, shart va sababni beradi."
+  - type: sentence_transformation
+    tier: advanced
+    cefr_target: c1
+    skill_tags: [thesis, hedging]
+    title_en: "Upgrade the position"
+    title_uz: "Pozitsiyani kuchaytiring"
+    instructions_en: "Rewrite each B1 position as a clear, nuanced C1 position (one sentence)."
+    instructions_uz: "Har bir B1 pozitsiyani aniq va nozik C1 pozitsiyaga aylantiring (bitta gap)."
+    learning_objective_en: "Add conditions, contrast and precision to a position."
+    learning_objective_uz: "Pozitsiyaga shart, qarama-qarshilik va aniqlik qo'shish."
+    items:
+      - prompt: {stem: "Social media is bad for young people."}
+        answer: {model: "Social media is not making us less social in itself; the problem begins when scrolling replaces conversations rather than starting them.", key_features: ["clear side", "condition", "precise verbs"]}
+        grading: ai_rubric
+        explanation_en: "Name exactly what is harmful and when."
+        explanation_uz: "Aynan nima va qachon zararli ekanini ayting."
+      - prompt: {stem: "Online lectures are useful."}
+        answer: {model: "Recorded lectures are useful as a revision tool, but they cannot replace the live discussion that develops critical thinking.", key_features: ["concession", "reason"]}
+        grading: ai_rubric
+        explanation_en: "Use 'but' or 'although' to show where the benefit stops."
+        explanation_uz: "Foyda qayerda tugashini «but» yoki «although» bilan ko'rsating."
+  - type: short_writing
+    tier: advanced
+    cefr_target: c1
+    skill_tags: [planning, ml_2]
+    title_en: "Plan ML2-P3"
+    title_uz: "ML2-P3 ni rejalashtiring"
+    instructions_en: "Write a plan for ML2-P3 (article: 'Is social media making us less social?') using the four-paragraph table: a position, two arguments with one example each, and an ending."
+    instructions_uz: "ML2-P3 (maqola: «Ijtimoiy tarmoqlar bizni kamroq muloqotga kirishuvchan qilyaptimi?») uchun to'rt paragrafli jadval asosida reja yozing: pozitsiya, har biriga bitta misol bilan ikki argument va yakun."
+    learning_objective_en: "Produce a complete, relevant plan in under five minutes."
+    learning_objective_uz: "Besh daqiqadan kam vaqtda to'liq va mavzuga mos reja tuzish."
+    time_limit_seconds: 300
+    items:
+      - prompt: {min_words: 40, max_words: 100}
+        answer:
+          model: |
+            Title: Connected, But Are We Together?
+            Position: Social media isn't the enemy; it makes us less social only when it replaces real meetings.
+            Arg 1: keeps distant friendships alive → my group chat with school friends in three cities.
+            Arg 2 (other side): endless scrolling at family dinners → my younger brother, who answers messages instead of talking to us.
+            Ending: one 'phone-free' evening a week — will you try it?
+          rubric: ["clear position", "two arguments", "examples", "genre features"]
+        grading: ai_rubric
+        explanation_en: "A plan in notes is enough; it should already show the position and examples."
+        explanation_uz: "Qayd shaklidagi reja yetarli; unda pozitsiya va misollar allaqachon ko'rinishi kerak."

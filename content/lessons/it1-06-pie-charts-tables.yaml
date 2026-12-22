@@ -1,0 +1,147 @@
+slug: it1-06-pie-charts-tables
+exam: ielts_academic
+task: ielts_t1
+unit_code: IT1-06
+sort_order: 6
+title_en: "Pie charts and tables: describing proportions"
+title_uz: "Doiraviy diagramma va jadval: ulushlarni tasvirlash"
+question_type: pie_chart
+tier: upper_intermediate
+cefr_target: b2
+estimated_minutes: 45
+spec_version: ielts-wbd-2023-05
+last_verified_at: 2026-12-21
+sources:
+  - {title: "IELTS Writing Band Descriptors, public version, updated May 2023", url: "https://ielts.org/cdn/ielts-downloadable-assets/ielts-guidance-and-support/ielts-guides/ielts-writing-band-descriptors.pdf"}
+objectives:
+  - {en: "Describe shares and proportions with varied language.", uz: "Ulush va nisbatlarni xilma-xil til bilan tasvirlash."}
+  - {en: "Select key figures from a table instead of copying every number.", uz: "Jadvaldagi har bir raqamni ko'chirmasdan, asosiylarini tanlash."}
+  - {en: "Write full responses to a pair of pie charts and a table.", uz: "Juft doiraviy diagramma va jadvalga to'liq javob yozish."}
+body:
+  - type: explanation
+    heading_en: "Proportions, not amounts"
+    heading_uz: "Miqdor emas, ulush"
+    en: |
+      A pie chart shows **parts of a whole**, so your language should talk about **shares**: *accounted for, made up, the proportion of, the largest share*. When there are two pies (two years), you combine proportion language with change language: *the share spent on food fell from 32% to 20%*.
+
+      A table looks easy because the numbers are given, but copying every number is the most common weakness. The descriptors for Band 5 mention recounting detail mechanically. Instead, find the **biggest changes** and the **exceptions** (for example, the one figure that did not change) and build your overview from them.
+    uz: |
+      Doiraviy diagramma **butunning qismlarini** ko'rsatadi, shuning uchun tilingiz **ulushlar** haqida bo'lishi kerak: *accounted for, made up, the proportion of, the largest share*. Ikkita doira (ikki yil) bo'lsa, ulush tilini o'zgarish tili bilan birlashtirasiz: *the share spent on food fell from 32% to 20%*.
+
+      Jadval oson ko'rinadi, chunki raqamlar berilgan, lekin har bir raqamni ko'chirish eng ko'p uchraydigan kamchilik. Band 5 tavsifida tafsilotlarni mexanik sanab chiqish qayd etilgan. Buning o'rniga **eng katta o'zgarishlarni** va **istisnolarni** (masalan, o'zgarmagan yagona raqamni) toping va overview'ni ular asosida tuzing.
+  - type: phrase_bank
+    groups:
+      - name_en: "Describing shares"
+        name_uz: "Ulushni tasvirlash"
+        rows:
+          - {en: "Food accounted for 32% of spending.", uz: "Oziq-ovqat xarajatlarning 32% ini tashkil etdi.", note_uz: "«account for» — eng ko'p ishlatiladigan fe'l."}
+          - {en: "Housing made up a quarter of the budget.", uz: "Uy-joy byudjetning chorak qismini tashkil etdi.", note_uz: "«make up» — sinonim."}
+          - {en: "the largest / smallest share", uz: "eng katta / eng kichik ulush", note_uz: "Overview uchun qulay."}
+          - {en: "the proportion of income spent on leisure", uz: "daromadning dam olishga sarflangan ulushi", note_uz: "«proportion of» + ot."}
+      - name_en: "Comparing two pies"
+        name_uz: "Ikki doirani solishtirish"
+        rows:
+          - {en: "The positions of food and housing were reversed.", uz: "Oziq-ovqat va uy-joyning o'rni almashdi.", note_uz: "Reyting o'zgarishini ko'rsatadi."}
+          - {en: "Leisure almost doubled, from 8% to 14%.", uz: "Dam olish deyarli ikki baravar oshdi: 8% dan 14% gacha.", note_uz: "«almost doubled» — taxminiy, aniq raqam bilan."}
+          - {en: "The share remained unchanged at 10%.", uz: "Ulush 10% da o'zgarmay qoldi.", note_uz: "O'zgarmagan raqam uchun."}
+  - type: example
+    level: "model"
+    label_en: "Full model answer — IT1-Q4 (household spending)"
+    label_uz: "To'liq namunaviy javob — IT1-Q4 (oila xarajatlari)"
+    text: |
+      The pie charts compare how the average household in one country divided its spending between six categories in 1995 and 2025.
+
+      Overall, housing replaced food as the largest area of spending, and the share spent on leisure rose noticeably, whereas clothing took up a much smaller proportion of income by 2025.
+
+      In 1995, food accounted for almost a third of household spending (32%), followed by housing at a quarter. Thirty years later, the positions of these two categories were reversed: housing rose to just over a third (34%), while the share spent on food fell to a fifth (20%).
+
+      Among the smaller categories, leisure almost doubled from 8% to 14%, and transport increased slightly, from 12% to 15%. By contrast, the proportion spent on clothing roughly halved, dropping from 13% to 7%. Leisure therefore rose from the smallest category in 1995 to the fourth largest in 2025. Other expenses made up 10% of the budget in both years.
+    note_en: "The overview names the reversal and the two clearest changes. Body 1 covers the two biggest categories; body 2 groups the smaller ones. Every category and both years are included without listing them mechanically."
+    note_uz: "Overview o'rin almashishni va ikki eng aniq o'zgarishni ko'rsatadi. 1-xatboshi ikki eng katta kategoriyani, 2-xatboshi kichiklarini guruhlab yoritadi. Har bir kategoriya va ikkala yil mexanik sanab chiqilmasdan kiritilgan."
+  - type: common_mistake
+    wrong: "Food decreased from 32% to 20%."
+    right: "The proportion spent on food decreased from 32% to 20%."
+    why_en: "Food itself did not decrease; its share of spending did. Be precise about what the figure measures."
+    why_uz: "Oziq-ovqatning o'zi kamaymadi, uning xarajatdagi ulushi kamaydi. Raqam nimani o'lchashini aniq ayting."
+  - type: common_mistake
+    wrong: "In 2010 social media was 4, TV was 10, homework was 8, sport was 7 and reading was 6. In 2024 social media was 14, TV was 4…"
+    right: "The most dramatic change was in social media use, which more than tripled from 4 to 14 hours a week."
+    why_en: "Listing every cell is mechanical. Select, compare and give the figures as support."
+    why_uz: "Har bir katakni sanash mexanik. Tanlang, solishtiring va raqamlarni dalil sifatida bering."
+  - type: examiner_note
+    en: "Percentages in a pie chart add up to 100. If your figures for one year do not, you have probably misread a slice."
+    uz: "Doiraviy diagrammadagi foizlar yig'indisi 100 ga teng. Bir yil uchun raqamlaringiz yig'indisi 100 bo'lmasa, ehtimol biror bo'lakni noto'g'ri o'qigansiz."
+exercises:
+  - type: multiple_choice
+    tier: upper_intermediate
+    cefr_target: b2
+    skill_tags: [proportion, ielts_t1]
+    error_categories: [word_choice]
+    title_en: "Choose the accurate sentence"
+    title_uz: "Aniq gapni tanlang"
+    instructions_en: "IT1-Q4. Choose the sentence that is accurate and well expressed."
+    instructions_uz: "IT1-Q4. Aniq va to'g'ri ifodalangan gapni tanlang."
+    learning_objective_en: "Use proportion language accurately."
+    learning_objective_uz: "Ulush tilini aniq ishlatish."
+    items:
+      - prompt:
+          question_set: IT1-Q4
+          options:
+            - "Clothing accounted for 13% of spending in 1995, but this share roughly halved by 2025."
+            - "Clothing was decreased from 13 to 7."
+            - "People bought half as many clothes in 2025."
+            - "Clothing accounted 7% in 2025."
+        answer: {accept: [0]}
+        grading: exact
+        explanation_en: "2 misuses the passive and drops the unit; 3 claims something the chart does not show (number of clothes); 4 is missing 'for'."
+        explanation_uz: "2 majhul nisbatni noto'g'ri ishlatadi va birlikni tushirib qoldiradi; 3 diagrammada yo'q narsani da'vo qiladi (kiyimlar soni); 4 da «for» tushib qolgan."
+  - type: drag_drop
+    tier: upper_intermediate
+    cefr_target: b2
+    skill_tags: [selecting, table]
+    title_en: "Key feature or detail?"
+    title_uz: "Asosiy xususiyatmi yoki tafsilotmi?"
+    instructions_en: "IT1-Q5 (teenagers' activities). Put each point in the overview or in a body paragraph."
+    instructions_uz: "IT1-Q5 (o'smirlar mashg'ulotlari). Har bir fikrni overview'ga yoki asosiy xatboshiga joylang."
+    learning_objective_en: "Select key features from a table."
+    learning_objective_uz: "Jadvaldan asosiy xususiyatlarni tanlash."
+    items:
+      - prompt:
+          question_set: IT1-Q5
+          buckets: ["Overview", "Body paragraph"]
+          cards:
+            - "Social media replaced TV as the main activity."
+            - "Reading fell from 6 to 3 hours."
+            - "Time spent on most other activities fell or stayed the same."
+            - "Sport fell from 7 to 5 hours."
+            - "Homework stayed at 8 hours."
+        answer: {buckets: [[0, 2], [1, 3, 4]]}
+        grading: exact
+        explanation_en: "The overview gives the main change and the general pattern; the individual figures support it in the body."
+        explanation_uz: "Overview asosiy o'zgarish va umumiy qonuniyatni beradi; alohida raqamlar asosiy qismda uni asoslaydi."
+  - type: timed_writing
+    tier: upper_intermediate
+    cefr_target: b2
+    skill_tags: [ielts_t1, exam_practice, table]
+    title_en: "Exam task: IT1-Q5 (table)"
+    title_uz: "Imtihon topshirig'i: IT1-Q5 (jadval)"
+    instructions_en: "The table shows the average number of hours per week that teenagers in one town spent on five activities in 2010 and 2024. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words. You have 20 minutes."
+    instructions_uz: "Jadvalda bir shahardagi o'smirlar 2010 va 2024-yillarda beshta mashg'ulotga haftasiga o'rtacha necha soat sarflagani ko'rsatilgan. Asosiy xususiyatlarni tanlab, ma'lumotni umumlashtiring va kerakli joyda solishtiring. Kamida 150 so'z yozing. Vaqt: 20 daqiqa."
+    learning_objective_en: "Write a selective, well-grouped response to a table."
+    learning_objective_uz: "Jadvalga tanlab yozilgan, yaxshi guruhlangan javob yozish."
+    time_limit_seconds: 1200
+    items:
+      - prompt: {question_set: IT1-Q5, task: ielts_t1}
+        answer:
+          model: |
+            The table shows how many hours a week, on average, teenagers in one town spent on five activities in 2010 and 2024.
+
+            Overall, social media replaced television as the teenagers' main activity, while the time spent on most other activities fell or stayed the same.
+
+            The most dramatic change was in social media use, which more than tripled from 4 to 14 hours a week. Over the same period, television viewing dropped sharply from 10 hours, the highest figure in 2010, to just 4 hours.
+
+            The changes in the other three activities were much smaller. Teenagers spent slightly less time on sport (5 hours compared with 7), and the time they spent reading for pleasure halved, from 6 to 3 hours. Homework was the only activity that remained unchanged, at 8 hours a week in both years. As a result, by 2024 teenagers were spending more time on social media than on homework and sport combined.
+          rubric: ["overview of main change and general pattern", "selected figures, not every cell listed", "accurate data", "grouped paragraphs", "at least 150 words"]
+        grading: ai_rubric
+        explanation_en: "The model selects: biggest rise, biggest fall, then the smaller changes and the exception. Check: 8 + 5 = 13, less than 14."
+        explanation_uz: "Namuna tanlaydi: eng katta o'sish, eng katta pasayish, so'ng kichik o'zgarishlar va istisno. Tekshiring: 8 + 5 = 13, bu 14 dan kam."

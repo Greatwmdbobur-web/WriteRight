@@ -1,0 +1,137 @@
+slug: ml2-01-genres
+exam: multilevel
+task: ml_2
+unit_code: ML2-01
+sort_order: 1
+title_en: "Blog post, forum post, magazine article: audience, tone, purpose"
+title_uz: "Blog posti, forum posti, jurnal maqolasi: o'quvchi, ohang, maqsad"
+question_type: online_publication
+tier: upper_intermediate
+cefr_target: c1
+estimated_minutes: 30
+spec_version: uzbmb-2025-10
+last_verified_at: 2026-12-21
+sources:
+  - {title: "UZBMB: Yozish bo'limi topshiriq tafsilotlari, yangi format (2025-10-13)", url: "https://api-portal.gov.uz/uploads/165/2025/10/13/99dfbb36-0f1d-2c70-8a4e-e1382a5f255b_media_.pdf"}
+  - {title: "UZBMB: Yozish bo'limi baholash mezonlari, yangi format (2025-10-13)", url: "https://api-portal.gov.uz/uploads/165/2025/10/13/b260e792-2fc6-630d-5bfe-399a2a0e55b6_media_.pdf"}
+objectives:
+  - {en: "Describe the official format of Part 2.", uz: "2-qismning rasmiy formatini tushuntirish."}
+  - {en: "Distinguish a blog post, a forum post and a magazine article.", uz: "Blog posti, forum posti va jurnal maqolasini farqlash."}
+  - {en: "Choose a register that is lively but still publishable.", uz: "Jonli, lekin nashrga yaroqli uslubni tanlash."}
+  - {en: "Keep Multilevel Task 2 separate from IELTS Task 2.", uz: "Multilevel 2-topshiriqni IELTS 2-topshiriqdan ajratish."}
+body:
+  - type: explanation
+    heading_en: "What Part 2 asks"
+    heading_uz: "2-qism nimani so'raydi"
+    en: |
+      In Part 2 you write an informative, creative text for an **online publication**: a blog post, a post on a discussion forum, or a magazine article, on a topic of general interest. The prompt (30–50 words) sets the context and the genre and contains a statement or question to discuss. You write **180–200 words**. About 35 minutes are recommended. The task is scored from **0 to 6**: score 5 needs C1-level writing and 6 is given for writing above C1.
+
+      The official top bands look for: a clear, fluent personal view; relevant arguments developed fully and coherently; a style that fits the task (the descriptor names a **publicistic / popular-science** style); a range of complex grammar; accurate punctuation and spelling; wide vocabulary; and well-organised paragraphs with varied linking.
+    uz: |
+      2-qismda **onlayn nashr** uchun umumiy qiziqishdagi mavzuda axborot beruvchi, ijodiy matn yozasiz: blog posti, muhokama forumidagi post yoki jurnal maqolasi. Topshiriq (30–50 so'z) kontekst va janrni belgilaydi hamda muhokama qilinadigan fikr yoki savolni o'z ichiga oladi. **180–200 so'z** yozasiz. Taxminan 35 daqiqa tavsiya etiladi. Topshiriq **0 dan 6 gacha** baholanadi: 5 ball uchun C1 darajadagi matn kerak, 6 ball esa C1 dan yuqori ishga beriladi.
+
+      Rasmiy yuqori darajalarda quyidagilar kutiladi: aniq va ravon shaxsiy fikr; mavzuga mos argumentlar to'liq va izchil rivojlangan; topshiriqqa mos uslub (tavsifda **publitsistik / ilmiy-ommabop** uslub deyilgan); murakkab grammatikaning xilma-xilligi; punktuatsiya va imloning aniqligi; keng lug'at; yaxshi tuzilgan paragraflar va xilma-xil bog'lovchilar.
+  - type: table
+    heading_en: "Three genres compared"
+    heading_uz: "Uch janr solishtirmasi"
+    columns_en: ["", "Blog post", "Forum post", "Magazine article"]
+    columns_uz: ["", "Blog posti", "Forum posti", "Jurnal maqolasi"]
+    rows:
+      - {en: ["Reader", "Regular followers of your blog", "Members of an ongoing discussion", "General readers of the magazine"], uz: ["O'quvchi", "Blogingizning doimiy kuzatuvchilari", "Davom etayotgan muhokama ishtirokchilari", "Jurnalning keng o'quvchilari"]}
+      - {en: ["Voice", "Personal, first person, direct ('you')", "Responds to the question or others' views", "Engaging but more neutral; may use a title"], uz: ["Ovoz", "Shaxsiy, birinchi shaxs, to'g'ridan-to'g'ri («you»)", "Savolga yoki boshqalarning fikriga javob beradi", "Qiziqarli, lekin neytralroq; sarlavha bo'lishi mumkin"]}
+      - {en: ["Opening", "A hook: a question, a short story, a surprising fact from your experience", "States your position on the thread's question", "Title + hook that makes people read on"], uz: ["Boshlanish", "Ilmoq: savol, qisqa voqea, tajribangizdan kutilmagan fakt", "Muhokama savoliga pozitsiyangizni aytadi", "Sarlavha + o'qishga undovchi ilmoq"]}
+      - {en: ["Ending", "Invites comments or reflection", "Sums up the view; may address other posters", "Rounds off with a memorable final thought"], uz: ["Yakun", "Izoh yozishga yoki o'ylashga undaydi", "Fikrni yakunlaydi; boshqa ishtirokchilarga murojaat qilishi mumkin", "Esda qoladigan yakuniy fikr bilan tugaydi"]}
+      - {en: ["Typical phrases", "I've always…, Here's the thing:, Let me know in the comments", "I'd have to disagree with…, In my experience…, To answer the original question…", "It is often said that…, Take, for example,…, Ultimately,…"], uz: ["Tipik iboralar", "«I've always…», «Here's the thing:», «Let me know in the comments»", "«I'd have to disagree with…», «In my experience…», «To answer the original question…»", "«It is often said that…», «Take, for example,…», «Ultimately,…»"]}
+  - type: explanation
+    heading_en: "Not an IELTS essay"
+    heading_uz: "Bu IELTS inshosi emas"
+    en: |
+      Multilevel Task 2 is **not** IELTS Task 2. Do not write 250+ words, do not use an essay template that starts with *This essay will discuss…*, and do not expect an IELTS band. A publication text speaks to its readers: it can ask them questions, use the first person, include a brief personal example, and use some lively vocabulary, while staying accurate and well organised.
+    uz: |
+      Multilevel 2-topshiriq IELTS 2-topshiriq **emas**. 250 so'zdan ortiq yozmang, «This essay will discuss…» bilan boshlanadigan insho shablonini ishlatmang va IELTS band kutmang. Nashr matni o'z o'quvchisi bilan gaplashadi: ularga savol berishi, birinchi shaxsda yozishi, qisqa shaxsiy misol keltirishi va biroz jonli so'zlar ishlatishi mumkin — lekin aniq va yaxshi tuzilgan holda.
+  - type: common_mistake
+    wrong: "This essay will discuss both views and then give my own opinion."
+    right: "Working from home sounds like a dream — no traffic, no office noise. But after two years of it, I'm not so sure."
+    why_en: "An essay formula does not suit a blog post; a hook draws the reader in."
+    why_uz: "Insho formulasi blog postiga mos kelmaydi; ilmoq o'quvchini jalb qiladi."
+  - type: common_mistake
+    wrong: "OMG guys, social media is sooo bad lol!!!"
+    right: "Social media promised to bring us closer. So why do so many of us feel lonelier than ever?"
+    why_en: "Lively does not mean chat language. The official descriptor expects a publicistic / popular-science style."
+    why_uz: "Jonli degani chat tili degani emas. Rasmiy tavsif publitsistik / ilmiy-ommabop uslubni kutadi."
+  - type: examiner_note
+    en: "Band 3 (lower B2) says the response may not fully fit the required style. Writing a dry IELTS essay or an over-casual chat message are both style problems."
+    uz: "3 ball (quyi B2) tavsifida javob talab qilingan uslubga to'liq mos kelmasligi mumkinligi aytilgan. Quruq IELTS inshosi ham, haddan tashqari erkin chat xabari ham — uslub muammosi."
+exercises:
+  - type: multiple_choice
+    tier: upper_intermediate
+    cefr_target: c1
+    skill_tags: [genre_awareness, ml_2]
+    title_en: "Which genre?"
+    title_uz: "Qaysi janr?"
+    instructions_en: "Decide which genre each opening belongs to."
+    instructions_uz: "Har bir boshlanish qaysi janrga tegishli ekanini aniqlang."
+    learning_objective_en: "Recognise genre features in openings."
+    learning_objective_uz: "Boshlanishlardagi janr belgilarini tanish."
+    items:
+      - prompt: {stem: "To answer the original question: no, I don't think lectures should disappear, and here's why.", options: ["Blog post", "Forum post", "Magazine article"]}
+        answer: {accept: [1]}
+        grading: exact
+        explanation_en: "It refers back to the thread's 'original question'."
+        explanation_uz: "U muhokamadagi «original question» ga qaytadi."
+      - prompt: {stem: "Is Social Media Making Us Less Social? It is often said that we have never been more connected — or more alone.", options: ["Blog post", "Forum post", "Magazine article"]}
+        answer: {accept: [2]}
+        grading: exact
+        explanation_en: "A title and a general 'It is often said' opening suit an article."
+        explanation_uz: "Sarlavha va umumiy «It is often said» boshlanishi maqolaga mos."
+      - prompt: {stem: "Last Monday I worked from my kitchen table in pyjamas — and got more done than in a whole week at the office.", options: ["Blog post", "Forum post", "Magazine article"]}
+        answer: {accept: [0]}
+        grading: exact
+        explanation_en: "A personal anecdote in the first person is typical of a blog."
+        explanation_uz: "Birinchi shaxsdagi shaxsiy voqea blog uchun xos."
+  - type: drag_drop
+    tier: upper_intermediate
+    cefr_target: c1
+    skill_tags: [register, ml_2]
+    error_categories: [register]
+    title_en: "Publishable or not?"
+    title_uz: "Nashrga yaroqlimi?"
+    instructions_en: "Sort the sentences: suitable for a Multilevel Task 2 publication, or not suitable."
+    instructions_uz: "Gaplarni saralang: Multilevel 2-topshiriq nashriga mos yoki mos emas."
+    learning_objective_en: "Judge register for a publication text."
+    learning_objective_uz: "Nashr matni uchun uslubni baholash."
+    items:
+      - prompt:
+          buckets: ["Suitable", "Not suitable"]
+          cards:
+            - "Here's the thing: flexibility only works if people still talk to each other."
+            - "In conclusion, this essay has examined both sides of the argument."
+            - "Take my cousin, a designer who now meets her team once a month."
+            - "lol working from home is the best!!!"
+            - "So, what do you think? Let me know in the comments."
+            - "The aforementioned phenomenon hereby necessitates further deliberation."
+        answer: {buckets: [[0, 2, 4], [1, 3, 5]]}
+        grading: exact
+        explanation_en: "Avoid essay formulas, chat language and over-formal phrases."
+        explanation_uz: "Insho formulalari, chat tili va haddan tashqari rasmiy iboralardan qoching."
+  - type: short_writing
+    tier: upper_intermediate
+    cefr_target: c1
+    skill_tags: [openings, ml_2]
+    title_en: "Write three openings"
+    title_uz: "Uchta boshlanish yozing"
+    instructions_en: "Write an opening (1–2 sentences) for each prompt: ML2-P1 (blog), ML2-P2 (forum), ML2-P3 (article, with a title)."
+    instructions_uz: "Har bir topshiriq uchun boshlanish yozing (1–2 gap): ML2-P1 (blog), ML2-P2 (forum), ML2-P3 (maqola, sarlavha bilan)."
+    learning_objective_en: "Open each genre appropriately."
+    learning_objective_uz: "Har bir janrni o'ziga mos boshlash."
+    items:
+      - prompt: {min_words: 30, max_words: 80}
+        answer:
+          model: |
+            Blog: Three years ago I swapped my office desk for my sofa, and at first I thought I had discovered the secret to productivity.
+            Forum: I've read everyone's posts with interest, but I have to disagree with the idea that videos can replace lectures.
+            Article — Is Social Media Making Us Less Social? We have never had more ways to stay in touch, yet many young people say they feel lonely.
+          rubric: ["blog: personal hook", "forum: responds to the discussion", "article: title + engaging opening"]
+        grading: ai_rubric
+        explanation_en: "Each opening shows the genre from the first line."
+        explanation_uz: "Har bir boshlanish janrni birinchi qatordan ko'rsatadi."

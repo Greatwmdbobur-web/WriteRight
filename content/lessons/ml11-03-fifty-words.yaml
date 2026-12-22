@@ -1,0 +1,164 @@
+slug: ml11-03-fifty-words
+exam: multilevel
+task: ml_1_1
+unit_code: ML11-03
+sort_order: 3
+title_en: "Writing 50 words that cover everything"
+title_uz: "50 so'zda hamma narsani aytish"
+question_type: informal_email
+tier: intermediate
+cefr_target: b1
+estimated_minutes: 30
+spec_version: uzbmb-2025-10
+last_verified_at: 2026-12-21
+sources:
+  - {title: "UZBMB: Yozish bo'limi baholash mezonlari, yangi format (2025-10-13)", url: "https://api-portal.gov.uz/uploads/165/2025/10/13/b260e792-2fc6-630d-5bfe-399a2a0e55b6_media_.pdf"}
+objectives:
+  - {en: "Plan a Task 1.1 email in five short moves.", uz: "1.1-xatni beshta qisqa qadamda rejalashtirish."}
+  - {en: "Keep to about 50 words without leaving out a requirement.", uz: "Talabni tushirib qoldirmasdan taxminan 50 so'zda yozish."}
+  - {en: "Understand why sample emails receive different scores.", uz: "Namunaviy xatlar nega turli ball olishini tushunish."}
+body:
+  - type: explanation
+    heading_en: "The five-move plan"
+    heading_uz: "Besh qadamli reja"
+    en: |
+      | Move | What you write | Words |
+      |---|---|---|
+      | 1. Opening | Greeting + link to the news | 6–8 |
+      | 2. Feeling | One feeling + a short reason | 10–14 |
+      | 3. Plan | What you will do, linked to an action point | 12–16 |
+      | 4. Suggestion or question | Involve your friend | 8–10 |
+      | 5. Ending | Sign-off + name | 2–4 |
+
+      This adds up to roughly 45–55 words. You do not need a separate paragraph for each move; two or three short paragraphs are fine.
+    uz: |
+      | Qadam | Nima yozasiz | So'z |
+      |---|---|---|
+      | 1. Boshlanish | Salom + yangilikka ishora | 6–8 |
+      | 2. His-tuyg'u | Bitta his-tuyg'u + qisqa sabab | 10–14 |
+      | 3. Reja | Nima qilasiz, harakat bandiga bog'lab | 12–16 |
+      | 4. Taklif yoki savol | Do'stingizni jalb qiling | 8–10 |
+      | 5. Yakun | Xayrlashuv + ism | 2–4 |
+
+      Jami taxminan 45–55 so'z bo'ladi. Har qadam uchun alohida paragraf shart emas; ikki-uchta qisqa paragraf yetarli.
+  - type: explanation
+    heading_en: "What about length?"
+    heading_uz: "Hajm haqida"
+    en: |
+      The official instruction says *about* 50 words. The official descriptor for band 2 (A2) notes that a response may be **50% or less** of the required length, so a 20-word email is very risky. There is no published penalty for going a little over, but a 90-word email usually means you have repeated yourself or written things the task did not ask for, and it takes time away from Task 1.2 and Part 2. Aim for 45–60 words.
+    uz: |
+      Rasmiy ko'rsatmada *taxminan* 50 so'z deyilgan. 2 ball (A2) uchun rasmiy tavsifda javob talab etilgan hajmning **50 foizi yoki undan kam** bo'lishi mumkinligi aytilgan, shuning uchun 20 so'zli xat juda xavfli. Biroz oshib ketgani uchun e'lon qilingan jarima yo'q, lekin 90 so'zli xat odatda takrorlash yoki topshiriqda so'ralmagan narsalar borligini bildiradi va 1.2 hamda 2-qism uchun vaqtni oladi. 45–60 so'zni mo'ljallang.
+  - type: example
+    level: "estimated 5"
+    label_en: "Sample A (set ML-A) — estimated score 5"
+    label_uz: "A namuna (ML-A) — taxminiy ball 5"
+    text: |
+      Hi Aziz,
+
+      Have you seen the club's email? I'm gutted the workshop's moved to Sunday – that's my cousin's wedding! The new price annoys me too, but I'll still try to come in the afternoon.
+
+      Could you ask Malika if I can borrow her camera? Mine's broken.
+
+      Speak soon,
+      Sardor
+    note_en: "Both requirements are covered (feelings: gutted, annoys; plan: try to come in the afternoon) and an action point is used naturally (camera). Register is consistently informal (contractions, 'gutted'). Grammar is varied for B1 (present perfect, will, indirect question 'if I can borrow') and accurate. About 50 words. This is why it can reach the top band, which the official scale describes as above B1."
+    note_uz: "Ikkala talab bajarilgan (his-tuyg'u: «gutted», «annoys»; reja: «try to come in the afternoon») va harakat bandi tabiiy ishlatilgan (kamera). Uslub izchil norasmiy (qisqartmalar, «gutted»). B1 uchun grammatika xilma-xil (Present Perfect, will, «if I can borrow» bilvosita savol) va xatosiz. Taxminan 50 so'z. Shuning uchun rasmiy shkalada «B1 dan yuqori» deb tasvirlangan eng yuqori ballga yetishi mumkin."
+  - type: example
+    level: "estimated 3"
+    label_en: "Sample B (set ML-A) — estimated score 3"
+    label_uz: "B namuna (ML-A) — taxminiy ball 3"
+    text: |
+      Dear Aziz, I am very angry because workshop is on Sunday and in park. Price is very expensive. I will not go to workshop. I want stay home. Please you write me what you will do. Thank you. Sardor
+    note_en: "Feelings and a plan are present, so part of the task is done. But the register often slips ('Dear', 'Thank you', 'Please you write me'), articles are missing ('the workshop', 'the park'), 'want stay' needs 'to', and 'price is expensive' is a collocation error (the price is high). Simple sentences only. This matches the official 'lower B1' description: requirements partly covered and frequent register problems."
+    note_uz: "His-tuyg'u va reja bor, ya'ni topshiriqning bir qismi bajarilgan. Lekin uslub ko'p joyda buziladi («Dear», «Thank you», «Please you write me»), artikllar yo'q («the workshop», «the park»), «want stay» da «to» kerak, «price is expensive» esa kollokatsiya xatosi (to'g'risi: «the price is high»). Faqat sodda gaplar. Bu rasmiy «quyi B1» tavsifiga mos: talablar qisman bajarilgan, uslubdan tez-tez chetga chiqilgan."
+  - type: example
+    level: "estimated 2"
+    label_en: "Sample C (set ML-A) — estimated score 2"
+    label_uz: "C namuna (ML-A) — taxminiy ball 2"
+    text: |
+      Hello. Workshop is change. I am not happy. I go park maybe. Bye.
+    note_en: "Only 13 words, under half of the required length. Errors in basic structures ('is change', 'I go park') make it hard to follow, and the plan is unclear. This matches the official A2 description."
+    note_uz: "Atigi 13 so'z — talab etilgan hajmning yarmidan kam. Asosiy strukturalardagi xatolar («is change», «I go park») tushunishni qiyinlashtiradi, reja ham noaniq. Bu rasmiy A2 tavsifiga mos."
+  - type: examiner_note
+    en: "These scores are estimates made by applying the official descriptors to the sample. They show the reasoning; they are not official results."
+    uz: "Bu ballar rasmiy tavsifni namunaga qo'llab qilingan taxmin. Ular mantiqni ko'rsatadi; rasmiy natija emas."
+  - type: tip
+    en: "Count your words in Task 1.1 only once, at the end. A quick way: count the words in one typical line and multiply by the number of lines."
+    uz: "1.1-xatdagi so'zlarni faqat oxirida bir marta sanang. Tez usul: bitta odatiy qatordagi so'zlarni sanab, qatorlar soniga ko'paytiring."
+exercises:
+  - type: multiple_choice
+    tier: intermediate
+    cefr_target: b1
+    skill_tags: [planning, ml_1_1]
+    title_en: "Which plan works?"
+    title_uz: "Qaysi reja to'g'ri?"
+    instructions_en: "Set ML-C, Task 1.1: 'Tell your friend how you feel and what you have decided to do.' Which plan covers the task best?"
+    instructions_uz: "ML-C, 1.1: «Do'stingizga qanday his qilayotganingizni va nima qilishga qaror qilganingizni yozing.» Qaysi reja topshiriqni eng yaxshi qamraydi?"
+    learning_objective_en: "Check that a plan covers every requirement."
+    learning_objective_uz: "Reja har bir talabni qamrab olganini tekshirish."
+    items:
+      - prompt:
+          options:
+            - "Greeting → describe the online club in detail → ending"
+            - "Greeting → feeling (sad, wanted evening club) → decision (move to online club) → suggestion (join together) → ending"
+            - "Greeting → ask for a refund from your friend → ending"
+            - "Dear Sir → I am writing to complain → Yours faithfully"
+        answer: {accept: [1]}
+        grading: exact
+        explanation_en: "Only plan 2 contains both a feeling and a decision, in an informal frame."
+        explanation_uz: "Faqat 2-rejada ham his-tuyg'u, ham qaror bor va u norasmiy tuzilgan."
+  - type: short_writing
+    tier: intermediate
+    cefr_target: b1
+    skill_tags: [planning, informal_phrases, ml_1_1]
+    title_en: "From notes to email"
+    title_uz: "Qaydlardan xatga"
+    instructions_en: "Use these notes to write a Task 1.1 email of 45–60 words for set ML-C: disappointed — evening better for me / decided: online club on Saturday / suggest: join together, practise speaking after."
+    instructions_uz: "ML-C uchun ushbu qaydlardan foydalanib 45–60 so'zli 1.1-xat yozing: xafaman — kechqurun menga qulayroq / qaror: shanba kuni onlayn klub / taklif: birga yozilaylik, keyin gaplashib mashq qilaylik."
+    learning_objective_en: "Turn a plan into a complete informal email of the right length."
+    learning_objective_uz: "Rejani to'g'ri hajmdagi to'liq norasmiy xatga aylantirish."
+    time_limit_seconds: 600
+    items:
+      - prompt: {min_words: 45, max_words: 60}
+        answer:
+          model: |
+            Hi Javlon,
+
+            Did you get the email about the Speaking Club? I'm really disappointed – evenings were perfect for me. Anyway, I've decided to move to the online club on Saturday mornings.
+
+            Why don't we sign up together? We could practise speaking over tea afterwards.
+
+            See you soon,
+            Kamola
+          rubric: ["feeling with reason", "decision stated", "suggestion", "informal register", "45–60 words"]
+        grading: ai_rubric
+        explanation_en: "The model covers feeling + reason, the decision and a suggestion in about 50 words."
+        explanation_uz: "Namuna taxminan 50 so'zda his-tuyg'u va sabab, qaror va taklifni qamrab oladi."
+  - type: paraphrasing
+    tier: upper_intermediate
+    cefr_target: b1
+    skill_tags: [conciseness, ml_1_1]
+    title_en: "Cut it down"
+    title_uz: "Qisqartiring"
+    instructions_en: "This Task 1.1 email is about 90 words. Rewrite it in 45–60 words. Keep the feeling, the plan and the suggestion."
+    instructions_uz: "Bu 1.1-xat taxminan 90 so'z. Uni 45–60 so'zga qisqartirib qayta yozing. His-tuyg'u, reja va taklifni saqlab qoling."
+    learning_objective_en: "Remove repetition and unnecessary detail."
+    learning_objective_uz: "Takror va ortiqcha tafsilotni olib tashlash."
+    items:
+      - prompt:
+          text: |
+            Hi Nodira, how are you? How is your family? I hope everyone is fine and healthy. I am writing because I want to tell you something. The library sent an email and it says that it will close at 6 p.m. and not at 9 p.m. I am very, very upset about this because I study in the library every evening after my part-time job and I really, really need the library in the evenings. So I am going to study at the café near the college. Maybe you can come with me to the café and we can study together. Bye, Lola
+        answer:
+          model: |
+            Hi Nodira,
+
+            Have you heard? The library's closing at 6 during the exams! I'm really upset because I can only study there after my part-time job. I'm going to use the café near college instead.
+
+            Why don't you come with me? We could revise together.
+
+            Bye,
+            Lola
+          rubric: ["45–60 words", "feeling kept", "plan kept", "suggestion kept", "no repetition"]
+        grading: ai_rubric
+        explanation_en: "Greetings about family, 'I am writing because…' and repeated 'very, very' add words but no task content."
+        explanation_uz: "Oila haqidagi so'rashlar, «I am writing because…» va takrorlangan «very, very» so'z qo'shadi, lekin topshiriqqa mazmun qo'shmaydi."

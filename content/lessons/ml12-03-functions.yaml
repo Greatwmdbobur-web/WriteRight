@@ -1,0 +1,161 @@
+slug: ml12-03-functions
+exam: multilevel
+task: ml_1_2
+unit_code: ML12-03
+sort_order: 3
+title_en: "Functions: complaining, requesting, suggesting, explaining"
+title_uz: "Vazifalar: shikoyat, iltimos, taklif, tushuntirish"
+question_type: formal_email
+tier: upper_intermediate
+cefr_target: b2
+estimated_minutes: 30
+spec_version: uzbmb-2025-10
+last_verified_at: 2026-12-21
+sources:
+  - {title: "UZBMB: Yozish bo'limi topshiriq tafsilotlari, yangi format (2025-10-13) — ko'zda tutilgan til funksiyalari ro'yxati", url: "https://api-portal.gov.uz/uploads/165/2025/10/13/99dfbb36-0f1d-2c70-8a4e-e1382a5f255b_media_.pdf"}
+objectives:
+  - {en: "Use B2 language for complaints, requests, suggestions and explanations.", uz: "Shikoyat, iltimos, taklif va tushuntirish uchun B2 darajadagi tildan foydalanish."}
+  - {en: "Give reasons and consequences with accurate complex sentences.", uz: "Sabab va oqibatni to'g'ri murakkab gaplar bilan berish."}
+  - {en: "Use modal verbs to sound polite and firm.", uz: "Xushmuomala va qat'iy bo'lish uchun modal fe'llardan foydalanish."}
+body:
+  - type: explanation
+    heading_en: "Functions in the official specification"
+    heading_uz: "Rasmiy spetsifikatsiyadagi til funksiyalari"
+    en: |
+      The official task details list the language functions candidates are expected to perform, including giving opinions, giving reasons, describing hopes and plans, expressing certainty and doubt, agreeing and disagreeing, and **complaining and making suggestions**. Task 1.2 usually combines three or four of them. This lesson gives you a compact toolkit for the most frequent ones.
+    uz: |
+      Rasmiy topshiriq tafsilotlarida nomzoddan kutiladigan til funksiyalari sanab o'tilgan: fikr bildirish, sabab keltirish, umid va rejalarni tasvirlash, ishonch va shubhani ifodalash, rozilik va norozilik, shuningdek **shikoyat qilish va taklif berish**. 1.2-topshiriq odatda ulardan uch-to'rttasini birlashtiradi. Bu darsda eng ko'p uchraydiganlari uchun ixcham vositalar to'plami berilgan.
+  - type: phrase_bank
+    heading_en: "Toolkit"
+    heading_uz: "Vositalar to'plami"
+    groups:
+      - name_en: "Complaining / expressing concern"
+        name_uz: "Shikoyat / xavotir bildirish"
+        rows:
+          - {en: "I was disappointed to learn that…", uz: "…ekanini bilib, hafsalam pir bo'ldi", note_uz: "to learn + that-gap"}
+          - {en: "I am concerned that this may…", uz: "Bu …ishi mumkinligidan xavotirdaman", note_uz: "may — ehtimol"}
+          - {en: "This is particularly inconvenient because…", uz: "Bu ayniqsa noqulay, chunki…", note_uz: ""}
+      - name_en: "Requesting"
+        name_uz: "Iltimos qilish"
+        rows:
+          - {en: "I would be grateful if you could…", uz: "Agar …sangiz, minnatdor bo'lardim", note_uz: "if you could + fe'l (to'siz)"}
+          - {en: "Could you let me know whether…?", uz: "…mi-yo'qmi, menga xabar bera olasizmi?", note_uz: "whether — «-mi/yo'qmi»"}
+          - {en: "I would appreciate it if…", uz: "Agar … bo'lsa, juda xursand bo'lardim", note_uz: "appreciate IT if — «it» ni unutmang"}
+      - name_en: "Suggesting"
+        name_uz: "Taklif berish"
+        rows:
+          - {en: "Would it be possible to…?", uz: "…ning iloji bormi?", note_uz: ""}
+          - {en: "I would like to suggest + -ing / that…", uz: "…ni taklif qilmoqchiman", note_uz: "suggest + -ing yoki suggest that + gap"}
+          - {en: "One solution might be to…", uz: "Bir yechim …ish bo'lishi mumkin", note_uz: ""}
+      - name_en: "Explaining reasons and consequences"
+        name_uz: "Sabab va oqibatni tushuntirish"
+        rows:
+          - {en: "As I work until 5 p.m., …", uz: "Soat 5 gacha ishlaganim uchun, …", note_uz: "As/Since — gap boshida sabab"}
+          - {en: "…, which means that…", uz: "…, bu esa … degani", note_uz: "Oqibat"}
+          - {en: "Due to + noun / Owing to + noun", uz: "…tufayli", note_uz: "Ot bilan: «due to the new rules»"}
+  - type: common_mistake
+    wrong: "I suggest you to open the library at weekends."
+    right: "I suggest opening the library at weekends. / I suggest that the library (should) open at weekends."
+    why_en: "'Suggest' is not followed by 'somebody to do'."
+    why_uz: "«Suggest» dan keyin «kimnidir + to + fe'l» kelmaydi."
+  - type: common_mistake
+    wrong: "Due to I work until 5 p.m., I cannot study in the evening."
+    right: "As I work until 5 p.m., … / Due to my work schedule, …"
+    why_en: "'Due to' needs a noun phrase; use 'as' or 'because' before a clause."
+    why_uz: "«Due to» dan keyin ot birikmasi keladi; gapdan oldin «as» yoki «because» ishlating."
+  - type: common_mistake
+    wrong: "I would appreciate if you could reply."
+    right: "I would appreciate it if you could reply."
+    why_en: "The fixed pattern is 'appreciate it if'."
+    why_uz: "Qat'iy qolip: «appreciate it if»."
+  - type: example
+    level: "B2 paragraph"
+    label_en: "Combining functions in one paragraph (set ML-B)"
+    label_uz: "Bir paragrafda bir nechta funksiya (ML-B)"
+    text: |
+      As I work part-time until 5 p.m., the new closing time leaves me with only one hour in the library each evening, which means that I cannot prepare properly for my exams. I am also concerned that limiting group rooms to two hours may make project work difficult. Would it be possible to open the library on Saturdays during the exam period? I would certainly use it, and I am sure many of my classmates would too.
+    note_en: "Reason (As…), consequence (which means that…), concern (I am concerned that… may…), suggestion (Would it be possible…?), answer to an action point (I would certainly use it)."
+    note_uz: "Sabab (As…), oqibat (which means that…), xavotir (I am concerned that… may…), taklif (Would it be possible…?), harakat bandiga javob (I would certainly use it)."
+exercises:
+  - type: gap_fill
+    tier: upper_intermediate
+    cefr_target: b2
+    skill_tags: [formal_phrases, verb_patterns]
+    error_categories: [grammar, collocation]
+    title_en: "Complete the formal phrases"
+    title_uz: "Rasmiy iboralarni to'ldiring"
+    instructions_en: "Write ONE word in each gap."
+    instructions_uz: "Har bir bo'sh joyga BITTA so'z yozing."
+    learning_objective_en: "Use fixed patterns accurately."
+    learning_objective_uz: "Qat'iy qoliplarni to'g'ri ishlatish."
+    items:
+      - prompt: {stem: "I would appreciate ___ if you could reply by Friday."}
+        answer: {accept: ["it"]}
+        grading: exact
+        explanation_en: "appreciate it if…"
+        explanation_uz: "appreciate it if…"
+      - prompt: {stem: "Could you let me know ___ the online club will be recorded?"}
+        answer: {accept: ["whether", "if"]}
+        grading: any_of
+        explanation_en: "Indirect yes/no question."
+        explanation_uz: "Bilvosita «ha/yo'q» savoli."
+      - prompt: {stem: "I would like to suggest ___ (offer) a discount for students."}
+        answer: {accept: ["offering"]}
+        grading: exact
+        explanation_en: "suggest + -ing."
+        explanation_uz: "suggest + -ing."
+      - prompt: {stem: "___ to the new rules, rooms can only be booked for two hours."}
+        answer: {accept: ["Due", "Owing"]}
+        grading: any_of
+        explanation_en: "Due to / Owing to + noun phrase."
+        explanation_uz: "Due to / Owing to + ot birikmasi."
+      - prompt: {stem: "I was disappointed ___ learn that the club has been cancelled."}
+        answer: {accept: ["to"]}
+        grading: exact
+        explanation_en: "disappointed to learn that…"
+        explanation_uz: "disappointed to learn that…"
+  - type: sentence_transformation
+    tier: upper_intermediate
+    cefr_target: b2
+    skill_tags: [complex_sentences, cohesion]
+    error_categories: [grammar]
+    title_en: "Join the ideas"
+    title_uz: "Fikrlarni birlashtiring"
+    instructions_en: "Join the two sentences into one, using the word in brackets."
+    instructions_uz: "Qavsdagi so'zdan foydalanib, ikki gapni bitta gapga birlashtiring."
+    learning_objective_en: "Build accurate complex sentences for reasons and consequences."
+    learning_objective_uz: "Sabab va oqibat uchun to'g'ri murakkab gaplar tuzish."
+    items:
+      - prompt: {stem: "I live far from the city. I cannot reach the park by 9 a.m. (As)"}
+        answer: {accept: ["As I live far from the city, I cannot reach the park by 9 a.m."]}
+        grading: any_of
+        explanation_en: "As + reason clause, main clause."
+        explanation_uz: "As + sabab gapi, bosh gap."
+      - prompt: {stem: "The library closes at 6 p.m. I have only one hour to study. (which means that)"}
+        answer: {accept: ["The library closes at 6 p.m., which means that I have only one hour to study."]}
+        grading: any_of
+        explanation_en: "', which means that' adds a consequence; note the comma."
+        explanation_uz: "«, which means that» oqibat qo'shadi; vergulga e'tibor bering."
+      - prompt: {stem: "I understand the reason for the change. I am disappointed. (While)"}
+        answer: {accept: ["While I understand the reason for the change, I am disappointed."]}
+        grading: any_of
+        explanation_en: "'While' introduces a contrast (concession)."
+        explanation_uz: "«While» qarama-qarshilikni (to'siqsizlikni) bildiradi."
+  - type: short_writing
+    tier: upper_intermediate
+    cefr_target: b2
+    skill_tags: [ml_1_2, suggestions, complaints]
+    title_en: "Write the middle of the email"
+    title_uz: "Xatning o'rta qismini yozing"
+    instructions_en: "Set ML-C: write a paragraph (50–70 words) that expresses your concern about the cancellation, states your preferred option with a reason, and makes one suggestion."
+    instructions_uz: "ML-C: bekor qilinishidan xavotiringizni bildiradigan, tanlagan variantingizni sabab bilan aytadigan va bitta taklif beradigan paragraf yozing (50–70 so'z)."
+    learning_objective_en: "Combine three functions accurately."
+    learning_objective_uz: "Uchta funksiyani to'g'ri birlashtirish."
+    items:
+      - prompt: {min_words: 50, max_words: 70}
+        answer:
+          model: "I was disappointed to learn that the evening club has been cancelled, as I had arranged my work schedule around it. However, I would prefer to move to the online club rather than receive a refund, since speaking practice is essential for my exam preparation. Would it be possible to record the online sessions so that members who miss a week can still follow the course?"
+          rubric: ["concern", "preference + reason", "suggestion", "formal register", "accurate complex sentences"]
+        grading: ai_rubric
+        explanation_en: "Each function is signalled clearly: disappointed to learn…, would prefer to… rather than…, Would it be possible…?"
+        explanation_uz: "Har bir funksiya aniq belgilangan: «disappointed to learn…», «would prefer to… rather than…», «Would it be possible…?»"

@@ -1,0 +1,168 @@
+slug: ml12-04-three-levels
+exam: multilevel
+task: ml_1_2
+unit_code: ML12-04
+sort_order: 4
+title_en: "Strong, average and weak emails — why they score what they score"
+title_uz: "Kuchli, o'rtacha va zaif xatlar — nega shu ballni oladi"
+question_type: formal_email
+tier: upper_intermediate
+cefr_target: b2
+estimated_minutes: 35
+spec_version: uzbmb-2025-10
+last_verified_at: 2026-12-21
+sources:
+  - {title: "UZBMB: Yozish bo'limi baholash mezonlari, yangi format (2025-10-13)", url: "https://api-portal.gov.uz/uploads/165/2025/10/13/b260e792-2fc6-630d-5bfe-399a2a0e55b6_media_.pdf"}
+objectives:
+  - {en: "Apply the official Task 1.2 descriptors to real-looking emails.", uz: "Rasmiy 1.2 tavsiflarini haqiqiyga o'xshash xatlarga qo'llash."}
+  - {en: "Explain exactly why a response loses marks.", uz: "Javob nima uchun ball yo'qotishini aniq tushuntirish."}
+  - {en: "Write a complete Task 1.2 under time pressure.", uz: "To'liq 1.2-topshiriqni vaqt cheklovi bilan yozish."}
+body:
+  - type: explanation
+    heading_en: "How to read the official scale"
+    heading_uz: "Rasmiy shkalani qanday o'qish kerak"
+    en: |
+      Task 1.2 is scored holistically from 0 to 5. Each score level describes six aspects together: task requirements, register, grammar, punctuation and spelling, vocabulary, and linking. The examiner chooses the level that fits the response **as a whole**. In short:
+
+      - **5 (C1 or above):** all requirements, register fully appropriate, many varied complex structures, error-free punctuation and spelling, wide vocabulary, varied linking used skilfully.
+      - **4 (upper B2):** all requirements, register fully appropriate, several complex structures used correctly, few minor errors.
+      - **3 (lower B2):** most requirements, register may not fully fit, several complex structures, few errors.
+      - **2 (B1):** only part of the requirements, frequent register problems, simple grammar correct but errors in complex structures; may be short (25–60 words).
+      - **1 (A2)** and **0** describe very limited, off-topic, memorised or empty responses.
+    uz: |
+      1.2-topshiriq 0 dan 5 gacha yaxlit baholanadi. Har bir ball darajasi oltita jihatni birga tasvirlaydi: topshiriq talablari, uslub, grammatika, punktuatsiya va imlo, so'z boyligi, bog'lovchilar. Baholovchi javobga **umuman olganda** eng mos keladigan darajani tanlaydi. Qisqacha:
+
+      - **5 (C1 yoki yuqori):** barcha talablar, uslub to'liq mos, xilma-xil murakkab strukturalar ko'p, punktuatsiya va imlo xatosiz, keng lug'at, xilma-xil bog'lovchilar ustalik bilan.
+      - **4 (yuqori B2):** barcha talablar, uslub to'liq mos, bir qancha murakkab strukturalar to'g'ri, kam sonli kichik xatolar.
+      - **3 (quyi B2):** talablarning ko'p qismi, uslub to'liq mos kelmasligi mumkin, bir qancha murakkab strukturalar, kam xatolar.
+      - **2 (B1):** talablarning faqat bir qismi, uslubdan tez-tez chetga chiqish, oddiy grammatika to'g'ri, murakkabida xatolar; javob qisqa bo'lishi mumkin (25–60 so'z).
+      - **1 (A2)** va **0** — juda cheklangan, mavzudan tashqari, yodlangan yoki bo'sh javoblar.
+  - type: example
+    level: "estimated 5"
+    label_en: "Email 1 (set ML-C) — strong, estimated 5"
+    label_uz: "1-xat (ML-C) — kuchli, taxminiy 5"
+    text: |
+      Dear Sir or Madam,
+
+      I am writing in response to your email regarding the cancellation of the evening Speaking Club.
+
+      I must say I was disappointed by the news, since I had reorganised my work schedule specifically to attend the evening sessions. Nevertheless, I appreciate that the centre is offering an alternative rather than simply cancelling the course.
+
+      Having considered both options, I would prefer to transfer to the online club instead of receiving a refund, as regular speaking practice is essential for my exam preparation. In answer to your second question, I first heard about the club from a colleague who attended last term. As for timing, Saturday mornings are convenient for me, although Sunday afternoons would suit me even better.
+
+      I would be grateful if you could confirm my place in the online group.
+
+      Yours faithfully,
+      Kamola Ergasheva
+    note_en: "All four requirements are answered (feelings, option, how she heard, days). Register is consistently formal and natural. Complex structures are varied and accurate: participle clause (Having considered…), relative clause (who attended…), concession (although…, Nevertheless). Linking is varied (since, Nevertheless, In answer to, As for). Word count is within 120–150."
+    note_uz: "To'rtala talabga javob berilgan (munosabat, variant, qayerdan eshitgani, kunlar). Uslub izchil rasmiy va tabiiy. Murakkab strukturalar xilma-xil va to'g'ri: sifatdoshli qurilma (Having considered…), nisbiy ergash gap (who attended…), to'siqsizlik (although…, Nevertheless). Bog'lovchilar xilma-xil (since, Nevertheless, In answer to, As for). Hajm 120–150 so'z ichida."
+  - type: example
+    level: "estimated 3"
+    label_en: "Email 2 (set ML-C) — average, estimated 3"
+    label_uz: "2-xat (ML-C) — o'rtacha, taxminiy 3"
+    text: |
+      Dear Student Services,
+
+      I am writing about your email on the Speaking Club. I was quite upset when I read that the evening club is cancelled, because I had already paid and I was really looking forward to it.
+
+      I have decided to move to the online club, because I need to practise speaking for my IELTS exam. Although I think online lessons are not as effective as face-to-face ones, it is better than nothing. Saturday mornings are fine for me, but Sundays would be better.
+
+      Can you send me the link and the timetable? Also, it would be great if you open the evening club again next term!
+
+      Thanks,
+      Kamola
+    note_en: "Most requirements are covered, but one action point (how she heard about the club) is missing. The register slips at the end ('it is better than nothing', 'it would be great', the exclamation mark, 'Thanks'). There are several correct complex sentences (Although…, past perfect 'had already paid'), but also errors ('it would be great if you open' → 'if you could open'; 'is cancelled' → 'had been cancelled'). Slightly under 120 words. This fits the official lower-B2 description."
+    note_uz: "Talablarning ko'p qismi bajarilgan, lekin bitta harakat bandi (klub haqida qayerdan eshitgani) tushib qolgan. Oxirida uslub buziladi («it is better than nothing», «it would be great», undov belgisi, «Thanks»). Bir qancha to'g'ri murakkab gaplar bor (Although…, «had already paid» — Past Perfect), lekin xatolar ham bor («it would be great if you open» → «if you could open»; «is cancelled» → «had been cancelled»). Hajm 120 so'zdan sal kam. Bu rasmiy «quyi B2» tavsifiga mos."
+  - type: example
+    level: "estimated 1–2"
+    label_en: "Email 3 (set ML-C) — weak, estimated 1–2 (borderline)"
+    label_uz: "3-xat (ML-C) — zaif, taxminiy 1–2 (chegarada)"
+    text: |
+      Hello,
+      I read your email. Speaking club is cancel. This is very bad news for me. I want my money back please. I am not like online lesson because internet is bad in my home. Please you give me money fast.
+      Thank you, Kamola
+    note_en: "Only one point is answered (refund, with a reason). The register is inappropriate ('Please you give me money fast'). Basic structures contain errors that make reading harder ('is cancel', 'I am not like'). About 45 words. The length matches the band 2 note (25–60 words), but the number of basic errors is closer to the band 1 (A2) description, so an examiner could reasonably choose either; a learner should treat it as 'below B1'."
+    note_uz: "Faqat bitta bandga javob berilgan (pulni qaytarish, sabab bilan). Uslub noo'rin («Please you give me money fast»). Asosiy strukturalarda o'qishni qiyinlashtiradigan xatolar bor («is cancel», «I am not like»). Taxminan 45 so'z. Hajm 2 ball izohiga (25–60 so'z) mos, lekin oddiy xatolar soni 1 ball (A2) tavsifiga yaqinroq, shuning uchun baholovchi ikkalasidan birini tanlashi mumkin; o'quvchi buni «B1 dan past» deb qabul qilgani ma'qul."
+  - type: examiner_note
+    en: "All three scores are estimates made by applying the official descriptors. They explain the reasoning behind a score; they do not predict an official result."
+    uz: "Uchala ball ham rasmiy tavsiflarni qo'llab qilingan taxmin. Ular ball ortidagi mantiqni tushuntiradi; rasmiy natijani bashorat qilmaydi."
+exercises:
+  - type: multiple_choice
+    tier: upper_intermediate
+    cefr_target: b2
+    skill_tags: [self_assessment, ml_1_2]
+    title_en: "Be the examiner"
+    title_uz: "Baholovchi bo'ling"
+    instructions_en: "Answer the questions about Email 2."
+    instructions_uz: "2-xat haqidagi savollarga javob bering."
+    learning_objective_en: "Use the descriptors to diagnose problems."
+    learning_objective_uz: "Tavsiflar yordamida muammolarni aniqlash."
+    items:
+      - prompt: {stem: "Which requirement is missing from Email 2?", options: ["Feelings about the cancellation", "Preferred option", "How she heard about the club", "Suitable days"]}
+        answer: {accept: [2]}
+        grading: exact
+        explanation_en: "There is no sentence about how she heard about the club."
+        explanation_uz: "Klub haqida qayerdan eshitgani haqida gap yo'q."
+      - prompt: {stem: "Which change would help Email 2 most to move from 3 towards 4?", options: ["Add more difficult words", "Answer the missing point and keep the register formal to the end", "Write a longer greeting", "Use more exclamation marks"]}
+        answer: {accept: [1]}
+        grading: exact
+        explanation_en: "Band 4 needs all requirements and a fully appropriate register."
+        explanation_uz: "4 ball uchun barcha talablar va to'liq mos uslub kerak."
+  - type: sentence_correction
+    tier: upper_intermediate
+    cefr_target: b2
+    skill_tags: [ml_1_2, grammar_accuracy]
+    error_categories: [grammar, register, tense]
+    title_en: "Repair Email 2"
+    title_uz: "2-xatni tuzating"
+    instructions_en: "Rewrite each sentence from Email 2 so that it is accurate and fully formal."
+    instructions_uz: "2-xatdagi har bir gapni xatosiz va to'liq rasmiy qilib qayta yozing."
+    learning_objective_en: "Fix tense, conditional and register errors."
+    learning_objective_uz: "Zamon, shart gap va uslub xatolarini tuzatish."
+    items:
+      - prompt: {stem: "I was quite upset when I read that the evening club is cancelled."}
+        answer: {accept: ["I was quite upset when I read that the evening club had been cancelled.", "I was disappointed to read that the evening club had been cancelled."]}
+        grading: any_of
+        explanation_en: "Backshift after a past reporting verb: had been cancelled."
+        explanation_uz: "O'tgan zamondagi fe'ldan keyin zamon moslashadi: had been cancelled."
+      - prompt: {stem: "Also, it would be great if you open the evening club again next term!"}
+        answer: {accept: ["I would also be grateful if you could reopen the evening club next term.", "I would also appreciate it if you could run the evening club again next term."]}
+        grading: any_of
+        explanation_en: "Use a polite conditional with 'could' and remove the exclamation mark."
+        explanation_uz: "«could» bilan xushmuomala shart gap ishlating va undov belgisini olib tashlang."
+      - prompt: {stem: "Although I think online lessons are not as effective as face-to-face ones, it is better than nothing."}
+        answer: {accept: ["Although online lessons may be less effective than face-to-face ones, I believe they are a reasonable alternative."]}
+        grading: ai_rubric
+        explanation_en: "'Better than nothing' is too informal; give a measured formal opinion."
+        explanation_uz: "«Better than nothing» juda norasmiy; o'lchangan rasmiy fikr bildiring."
+  - type: timed_writing
+    tier: upper_intermediate
+    cefr_target: b2
+    skill_tags: [ml_1_2, exam_practice]
+    title_en: "Exam task: set ML-B, Task 1.2"
+    title_uz: "Imtihon topshirig'i: ML-B, 1.2"
+    instructions_en: "Write an email to the head of Library Services. Explain how the changes affect you and suggest what the library could do. Write 120–150 words. You have 17 minutes."
+    instructions_uz: "Kutubxona rahbariga xat yozing. O'zgarishlar sizga qanday ta'sir qilishini tushuntiring va kutubxona nima qilishi mumkinligini taklif qiling. 120–150 so'z. Vaqt: 17 daqiqa."
+    learning_objective_en: "Complete Task 1.2 under time pressure."
+    learning_objective_uz: "1.2-topshiriqni vaqt cheklovi ostida bajarish."
+    time_limit_seconds: 1020
+    items:
+      - prompt: {question_set: ML-B, task: ml_1_2}
+        answer:
+          model: |
+            Dear Head of Library Services,
+
+            I am writing in response to your email about the temporary changes to the library's opening hours.
+
+            I understand that staff shortages are difficult to avoid; however, the new closing time affects me considerably. As I work part-time until 5 p.m., I now have only one hour a day to use the library, which means that I cannot prepare properly for my exams. The two-hour limit on group rooms is also a problem, since our project meetings usually last longer.
+
+            I would certainly use a weekend opening, particularly on Saturday mornings, and I believe many students in my situation would do the same. I would also suggest allowing group rooms to be booked for three hours at a time.
+
+            Thank you for asking for our views. I look forward to hearing from you.
+
+            Yours sincerely,
+            Aziza Karimova
+          rubric: ["effects explained", "weekend question answered", "concrete suggestion", "formal register", "120–150 words"]
+        grading: ai_rubric
+        explanation_en: "This answer goes to the AI assessor (engine ml_1_2) for a full report."
+        explanation_uz: "Bu javob to'liq hisobot uchun AI baholovchiga (ml_1_2) yuboriladi."

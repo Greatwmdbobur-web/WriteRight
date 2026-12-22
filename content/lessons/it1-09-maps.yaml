@@ -1,0 +1,142 @@
+slug: it1-09-maps
+exam: ielts_academic
+task: ielts_t1
+unit_code: IT1-09
+sort_order: 9
+title_en: "Maps: describing changes in a place"
+title_uz: "Xaritalar: joydagi o'zgarishlarni tasvirlash"
+question_type: maps
+tier: upper_intermediate
+cefr_target: b2
+estimated_minutes: 45
+spec_version: ielts-wbd-2023-05
+last_verified_at: 2026-12-21
+sources:
+  - {title: "IELTS Writing Band Descriptors, public version, updated May 2023", url: "https://ielts.org/cdn/ielts-downloadable-assets/ielts-guidance-and-support/ielts-guides/ielts-writing-band-descriptors.pdf"}
+objectives:
+  - {en: "Describe location with accurate prepositions and compass directions.", uz: "Joylashuvni aniq predloglar va yo'nalishlar bilan tasvirlash."}
+  - {en: "Describe changes with passive verbs of development.", uz: "O'zgarishlarni rivojlanishni bildiruvchi majhul fe'llar bilan tasvirlash."}
+  - {en: "Write an overview of the general direction of change.", uz: "O'zgarishning umumiy yo'nalishi haqida overview yozish."}
+body:
+  - type: explanation
+    heading_en: "What maps test"
+    heading_uz: "Xaritalar nimani tekshiradi"
+    en: |
+      Map questions usually show one place at two (sometimes three) points in time. The key features are the **general direction of change** (for example, from farmland to housing, or from industrial to residential), the **biggest changes**, and what **stayed the same**.
+
+      You need two kinds of language: **location** (*to the north of, next to, opposite, along the river*) and **change**, usually in the **passive**: *was replaced by, was converted into, was extended, was demolished, was built*. When both maps are in the past, the past simple passive and the past perfect (*by 2025, the farmland had been replaced*) are both useful.
+    uz: |
+      Xarita savollari odatda bitta joyni ikki (ba'zan uch) vaqt nuqtasida ko'rsatadi. Asosiy xususiyatlar — **o'zgarishning umumiy yo'nalishi** (masalan, ekin maydonidan uy-joyga yoki sanoat hududidan turar-joy hududiga), **eng katta o'zgarishlar** va **o'zgarmay qolgan narsalar**.
+
+      Ikki xil til kerak: **joylashuv** (*to the north of, next to, opposite, along the river*) va **o'zgarish**, odatda **majhul nisbatda**: *was replaced by, was converted into, was extended, was demolished, was built*. Ikkala xarita ham o'tmishda bo'lsa, o'tgan oddiy zamon majhul nisbati va o'tgan tugallangan zamon (*by 2025, the farmland had been replaced*) foydali.
+  - type: table
+    heading_en: "Verbs of change"
+    heading_uz: "O'zgarish fe'llari"
+    columns_en: ["Change", "Passive verb", "Example"]
+    columns_uz: ["O'zgarish", "Majhul fe'l", "Misol"]
+    rows:
+      - {en: ["new thing", "was built / constructed / added", "A bus station was built next to the shopping centre."], uz: ["yangi narsa", "«was built / constructed / added»", "«A bus station was built next to the shopping centre.»"]}
+      - {en: ["one thing becomes another", "was replaced by / converted into / turned into", "The market square was converted into a shopping centre."], uz: ["bir narsa boshqasiga aylanadi", "«was replaced by / converted into / turned into»", "«The market square was converted into a shopping centre.»"]}
+      - {en: ["bigger", "was extended / expanded / widened", "The main road was widened."], uz: ["kattaroq", "«was extended / expanded / widened»", "«The main road was widened.»"]}
+      - {en: ["removed", "was demolished / knocked down / removed", "The old factory was demolished."], uz: ["olib tashlangan", "«was demolished / knocked down / removed»", "«The old factory was demolished.»"]}
+      - {en: ["no change", "remained / stayed the same", "The river remained unchanged."], uz: ["o'zgarishsiz", "«remained / stayed the same»", "«The river remained unchanged.»"]}
+  - type: example
+    level: "model"
+    label_en: "Full model answer — IT1-Q8 (Sariqbuloq village)"
+    label_uz: "To'liq namunaviy javob — IT1-Q8 (Sariqbuloq qishlog'i)"
+    text: |
+      The maps show how the village of Sariqbuloq changed between 2000 and 2025.
+
+      Overall, the village developed from a mainly agricultural area into a busier residential and commercial centre, with better transport links and more facilities.
+
+      In 2000, the area to the north of the main road was entirely farmland, and a narrow road ran from west to east through the village. By 2025, most of this farmland had been replaced by a housing estate, leaving only a small area of fields in the north-west, and the road had been widened.
+
+      The centre and south of the village also changed considerably. The market square was converted into a shopping centre with a car park, and a bus station was built next to it. The school in the south-west was extended, and a sports field was added. Finally, a bridge was constructed across the river to the east, and a park was created along its bank.
+    note_en: "The overview gives the general direction of change. Body 1 covers the north and the road; body 2 covers the centre, south and east. Passive verbs are varied (replaced, converted, built, extended, added, constructed, created). The village is fictional."
+    note_uz: "Overview o'zgarishning umumiy yo'nalishini beradi. 1-xatboshi shimol va yo'lni, 2-xatboshi markaz, janub va sharqni yoritadi. Majhul fe'llar xilma-xil (replaced, converted, built, extended, added, constructed, created). Qishloq o'ylab topilgan."
+  - type: common_mistake
+    wrong: "The farmland was replaced to houses."
+    right: "The farmland was replaced by houses."
+    why_en: "'Replaced by' (the new thing comes after 'by'); 'converted into' / 'turned into'."
+    why_uz: "«Replaced by» («by»dan keyin yangi narsa keladi); «converted into» / «turned into»."
+  - type: common_mistake
+    wrong: "In the north of the road there was farmland."
+    right: "To the north of the road there was farmland."
+    why_en: "'In the north of X' means inside X; 'to the north of X' means outside X, in that direction."
+    why_uz: "«In the north of X» — X ning ichida; «to the north of X» — X ning tashqarisida, shu yo'nalishda."
+  - type: examiner_note
+    en: "Do not describe the maps object by object in the order you see them. Group changes by area (north, centre, south) or by type (housing, transport, facilities)."
+    uz: "Xaritalarni ko'rgan tartibingizda narsama-narsa tasvirlamang. O'zgarishlarni hudud (shimol, markaz, janub) yoki turi (uy-joy, transport, xizmatlar) bo'yicha guruhlang."
+exercises:
+  - type: gap_fill
+    tier: upper_intermediate
+    cefr_target: b2
+    skill_tags: [maps, prepositions]
+    error_categories: [preposition]
+    title_en: "Location and change prepositions"
+    title_uz: "Joylashuv va o'zgarish predloglari"
+    instructions_en: "IT1-Q8. Write one word in each gap."
+    instructions_uz: "IT1-Q8. Har bir bo'shliqqa bitta so'z yozing."
+    learning_objective_en: "Use prepositions of place and change accurately."
+    learning_objective_uz: "Joy va o'zgarish predloglarini aniq ishlatish."
+    items:
+      - prompt: {stem: "The market square was converted ___ a shopping centre."}
+        answer: {accept: ["into"]}
+        grading: exact
+        explanation_en: "'Convert into'."
+        explanation_uz: "«Convert into»."
+      - prompt: {stem: "Most of the farmland was replaced ___ a housing estate."}
+        answer: {accept: ["by", "with"]}
+        grading: any_of
+        explanation_en: "'Replaced by' is most common in Task 1; 'replaced with' is also correct."
+        explanation_uz: "1-topshiriqda «replaced by» eng ko'p ishlatiladi; «replaced with» ham to'g'ri."
+      - prompt: {stem: "A park was created ___ the river bank."}
+        answer: {accept: ["along", "on", "beside", "by"]}
+        grading: any_of
+        explanation_en: "'Along' suggests it follows the bank; 'on' / 'beside' / 'by' are also possible."
+        explanation_uz: "«Along» qirg'oq bo'ylab ekanini bildiradi; «on» / «beside» / «by» ham mumkin."
+      - prompt: {stem: "A bridge was built ___ the river."}
+        answer: {accept: ["across", "over"]}
+        grading: any_of
+        explanation_en: "A bridge goes across or over a river."
+        explanation_uz: "Ko'prik daryo ustidan («across» yoki «over») o'tadi."
+  - type: sentence_transformation
+    tier: upper_intermediate
+    cefr_target: b2
+    skill_tags: [maps, passive]
+    error_categories: [grammar, tense]
+    title_en: "Active to passive"
+    title_uz: "Aniqdan majhulga"
+    instructions_en: "Rewrite each sentence in the passive, without 'they'."
+    instructions_uz: "Har bir gapni «they»siz, majhul nisbatda qayta yozing."
+    learning_objective_en: "Focus on the change, not on who made it."
+    learning_objective_uz: "Kim qilganiga emas, o'zgarishning o'ziga e'tibor berish."
+    items:
+      - prompt: {stem: "They extended the school and added a sports field."}
+        answer: {accept: ["The school was extended and a sports field was added.", "The school was extended, and a sports field was added."]}
+        grading: any_of
+        explanation_en: "Past simple passive: was + past participle."
+        explanation_uz: "O'tgan oddiy zamon majhul nisbati: was + o'tgan zamon sifatdoshi."
+      - prompt: {stem: "By 2025 they had widened the main road."}
+        answer: {accept: ["By 2025 the main road had been widened.", "By 2025, the main road had been widened."]}
+        grading: any_of
+        explanation_en: "Past perfect passive: had been + past participle."
+        explanation_uz: "O'tgan tugallangan zamon majhul nisbati: had been + o'tgan zamon sifatdoshi."
+  - type: short_writing
+    tier: upper_intermediate
+    cefr_target: b2
+    skill_tags: [maps, overview]
+    title_en: "Write the overview"
+    title_uz: "Overview'ni yozing"
+    instructions_en: "Two maps show a seaside town in 1990 and 2025. Changes: fishing harbour → marina for leisure boats; fish market → restaurants; new hotels along the beach; a car park replaced some houses; the lighthouse and the beach did not change. Write a one- or two-sentence overview."
+    instructions_uz: "Ikki xarita dengiz bo'yidagi shaharchani 1990 va 2025-yillarda ko'rsatadi. O'zgarishlar: baliqchilar porti → sayr qayiqlari porti; baliq bozori → restoranlar; plyaj bo'ylab yangi mehmonxonalar; ba'zi uylar o'rniga avtoturargoh; mayoq va plyaj o'zgarmagan. Bir-ikki gaplik overview yozing."
+    learning_objective_en: "Identify the general direction of change."
+    learning_objective_uz: "O'zgarishning umumiy yo'nalishini aniqlash."
+    items:
+      - prompt: {stem: "Seaside town 1990–2025."}
+        answer:
+          model: "Overall, the town changed from a fishing community into a tourist resort, with leisure and hotel facilities replacing those connected with fishing. Only the lighthouse and the beach remained the same."
+          rubric: ["general direction of change", "mentions what stayed the same", "no list of individual changes"]
+        grading: ai_rubric
+        explanation_en: "Find the one idea that connects most of the changes: fishing → tourism."
+        explanation_uz: "O'zgarishlarning ko'pini bog'laydigan bitta g'oyani toping: baliqchilik → turizm."

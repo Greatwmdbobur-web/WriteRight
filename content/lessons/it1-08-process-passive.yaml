@@ -1,0 +1,149 @@
+slug: it1-08-process-passive
+exam: ielts_academic
+task: ielts_t1
+unit_code: IT1-08
+sort_order: 8
+title_en: "Process diagrams and the passive"
+title_uz: "Jarayon diagrammasi va majhul nisbat"
+question_type: process
+tier: upper_intermediate
+cefr_target: b2
+estimated_minutes: 45
+spec_version: ielts-wbd-2023-05
+last_verified_at: 2026-12-21
+sources:
+  - {title: "IELTS Writing Band Descriptors, public version, updated May 2023", url: "https://ielts.org/cdn/ielts-downloadable-assets/ielts-guidance-and-support/ielts-guides/ielts-writing-band-descriptors.pdf"}
+objectives:
+  - {en: "Write an overview of a process (number of stages, start and end).", uz: "Jarayon overview'ini yozish (bosqichlar soni, boshlanish va tugash)."}
+  - {en: "Use the present simple passive accurately.", uz: "Hozirgi oddiy zamon majhul nisbatini aniq ishlatish."}
+  - {en: "Sequence stages with varied linking.", uz: "Bosqichlarni xilma-xil bog'lovchilar bilan ketma-ket berish."}
+body:
+  - type: explanation
+    heading_en: "What a process needs"
+    heading_uz: "Jarayon nimani talab qiladi"
+    en: |
+      A process diagram has **no numbers to compare**, so the key features are different: **how many stages** there are, **where the process starts and ends**, whether it is **natural or man-made**, **linear or a cycle**, and any **alternatives or by-products**. These go in the overview.
+
+      In the body, describe every stage in order. Because the focus is on what happens, not who does it, the **present simple passive** is the main structure: *the apricots **are picked** by hand*. Use active verbs where something happens by itself: *the fruit **dries** in the sun*.
+    uz: |
+      Jarayon diagrammasida **solishtiriladigan raqamlar yo'q**, shuning uchun asosiy xususiyatlar boshqacha: **nechta bosqich** bor, jarayon **qayerdan boshlanib, qayerda tugaydi**, **tabiiy yoki sun'iy**, **chiziqli yoki tsikl**, hamda **muqobil yo'llar yoki qo'shimcha mahsulotlar**. Bular overview'ga yoziladi.
+
+      Asosiy qismda har bir bosqichni tartib bilan tasvirlang. Diqqat kim qilayotganiga emas, nima bo'layotganiga qaratilgani uchun asosiy tuzilma — **hozirgi oddiy zamon majhul nisbati**: *the apricots **are picked** by hand*. Biror narsa o'z-o'zidan sodir bo'lsa, aniq nisbatdagi fe'l ishlating: *the fruit **dries** in the sun*.
+  - type: table
+    heading_en: "Sequencing language"
+    heading_uz: "Ketma-ketlik tili"
+    columns_en: ["Stage", "Useful language"]
+    columns_uz: ["Bosqich", "Foydali iboralar"]
+    rows:
+      - {en: ["Beginning", "First, / The process begins with / At the first stage,"], uz: ["Boshlanish", "«First, / The process begins with / At the first stage,»"]}
+      - {en: ["Middle", "Next, / Then, / After that, / Once …, / At this point,"], uz: ["O'rta", "«Next, / Then, / After that, / Once …, / At this point,»"]}
+      - {en: ["Same time", "While …, / At the same time,"], uz: ["Bir vaqtda", "«While …, / At the same time,»"]}
+      - {en: ["Alternative", "either … or … / alternatively,"], uz: ["Muqobil", "«either … or … / alternatively,»"]}
+      - {en: ["End", "Finally, / In the final stage, / The process ends with"], uz: ["Tugash", "«Finally, / In the final stage, / The process ends with»"]}
+  - type: example
+    level: "model"
+    label_en: "Full model answer — IT1-Q7 (dried apricots)"
+    label_uz: "To'liq namunaviy javob — IT1-Q7 (quritilgan o'rik)"
+    text: |
+      The diagram illustrates the stages involved in producing dried apricots, from picking the fruit to delivering it to markets.
+
+      Overall, the process consists of eight main stages and is largely done by hand. Two by-products are also created along the way, and the drying stage can be carried out in one of two ways.
+
+      First, ripe apricots are picked by hand and washed in clean water. They are then sorted by size, and any damaged fruit is removed and sent to be made into juice. Next, each apricot is cut in half and its stone is taken out; these stones are sold separately for their kernels.
+
+      After that, the halves are laid out on wooden trays and dried, either in the sun for six to eight days or in a solar dryer, which takes only two to three days. Once the fruit has dried, it is checked for moisture. Finally, the dried apricots are packed into bags and taken to markets for sale.
+    note_en: "Overview: number of stages, manual process, by-products, alternative. Body: every stage in order, mostly in the passive, with varied linking. The diagram is illustrative and written for this course."
+    note_uz: "Overview: bosqichlar soni, qo'l mehnati, qo'shimcha mahsulotlar, muqobil yo'l. Asosiy qism: har bir bosqich tartib bilan, asosan majhul nisbatda, xilma-xil bog'lovchilar bilan. Diagramma shu kurs uchun yaratilgan tasviriy misol."
+  - type: common_mistake
+    wrong: "Then the apricots are wash in water."
+    right: "Then the apricots are washed in water."
+    why_en: "The passive is be + past participle: are washed."
+    why_uz: "Majhul nisbat: be + o'tgan zamon sifatdoshi: «are washed»."
+  - type: common_mistake
+    wrong: "Farmers pick the apricots, then they wash them, then they sort them."
+    right: "The apricots are picked, washed and then sorted by size."
+    why_en: "Repeating 'they' and 'then' is mechanical. The passive lets you join stages naturally."
+    why_uz: "«they» va «then»ni takrorlash mexanik eshitiladi. Majhul nisbat bosqichlarni tabiiy bog'lash imkonini beradi."
+  - type: common_mistake
+    wrong: "The fruit is dried in the sun 6-8 days."
+    right: "The fruit is dried in the sun for six to eight days."
+    why_en: "Use 'for' with a period of time; write 'to' between numbers in running text."
+    why_uz: "Vaqt davomiyligi bilan «for» ishlating; matnda raqamlar orasiga «to» yozing."
+  - type: examiner_note
+    en: "Do not skip stages to save time: in a process, every stage is a key feature. Keep your own words for the labels where you can (for example, 'the stone is taken out' becomes 'the stones are removed')."
+    uz: "Vaqtni tejash uchun bosqichlarni tashlab ketmang: jarayonda har bir bosqich asosiy xususiyat hisoblanadi. Imkon qadar yorliqlarni o'z so'zlaringiz bilan bering (masalan, «the stone is taken out» → «the stones are removed»)."
+exercises:
+  - type: word_formation
+    tier: intermediate
+    cefr_target: b2
+    skill_tags: [passive, process]
+    error_categories: [grammar, word_form]
+    title_en: "Passive forms"
+    title_uz: "Majhul nisbat shakllari"
+    instructions_en: "Write the verb in brackets in the present simple passive."
+    instructions_uz: "Qavs ichidagi fe'lni hozirgi oddiy zamon majhul nisbatida yozing."
+    learning_objective_en: "Form the present simple passive correctly."
+    learning_objective_uz: "Hozirgi oddiy zamon majhul nisbatini to'g'ri yasash."
+    items:
+      - prompt: {stem: "The fruit ___ (sort) by size."}
+        answer: {accept: ["is sorted"]}
+        grading: exact
+        explanation_en: "Singular 'fruit' → is + sorted."
+        explanation_uz: "Birlikdagi «fruit» → «is + sorted»."
+      - prompt: {stem: "The stones ___ (sell) for their kernels."}
+        answer: {accept: ["are sold"]}
+        grading: exact
+        explanation_en: "Irregular: sell – sold – sold."
+        explanation_uz: "Noto'g'ri fe'l: sell – sold – sold."
+      - prompt: {stem: "The halves ___ (lay) on wooden trays."}
+        answer: {accept: ["are laid"]}
+        grading: exact
+        explanation_en: "Lay – laid – laid (to put something down)."
+        explanation_uz: "Lay – laid – laid (biror narsani qo'ymoq)."
+      - prompt: {stem: "The dried apricots ___ (take) to markets."}
+        answer: {accept: ["are taken"]}
+        grading: exact
+        explanation_en: "Take – took – taken."
+        explanation_uz: "Take – took – taken."
+  - type: paragraph_ordering
+    tier: upper_intermediate
+    cefr_target: b2
+    skill_tags: [sequencing, process]
+    error_categories: [cohesion]
+    title_en: "Order the stages"
+    title_uz: "Bosqichlarni tartiblang"
+    instructions_en: "IT1-Q7. Put the sentences in the correct order."
+    instructions_uz: "IT1-Q7. Gaplarni to'g'ri tartibga soling."
+    learning_objective_en: "Follow the sequence of a process diagram."
+    learning_objective_uz: "Jarayon diagrammasi ketma-ketligiga amal qilish."
+    items:
+      - prompt:
+          question_set: IT1-Q7
+          parts:
+            - "Once the fruit has dried, it is checked for moisture."
+            - "First, ripe apricots are picked by hand."
+            - "Each apricot is then cut in half and its stone is removed."
+            - "The halves are laid on wooden trays and dried."
+            - "Finally, the fruit is packed into bags."
+        answer: {order: [1, 2, 3, 0, 4]}
+        grading: ordered
+        explanation_en: "Picking → cutting → drying → checking → packing."
+        explanation_uz: "Terish → kesish → quritish → tekshirish → qadoqlash."
+  - type: short_writing
+    tier: upper_intermediate
+    cefr_target: b2
+    skill_tags: [overview, process]
+    title_en: "Write a process overview"
+    title_uz: "Jarayon overview'ini yozing"
+    instructions_en: "A diagram shows how rainwater is collected from a roof, stored in a tank, filtered and used in a house (six stages, man-made, linear). Write a two-sentence overview."
+    instructions_uz: "Diagramma yomg'ir suvi tomdan yig'ilib, idishda saqlanib, filtrlanib, uyda ishlatilishini ko'rsatadi (olti bosqich, sun'iy, chiziqli). Ikki gaplik overview yozing."
+    learning_objective_en: "Write an overview with no stage-by-stage detail."
+    learning_objective_uz: "Bosqichma-bosqich tafsilotsiz overview yozish."
+    items:
+      - prompt: {stem: "Rainwater collection: 6 stages, man-made, linear, from roof to household use."}
+        answer:
+          model: "Overall, there are six stages in this man-made process, which begins with the collection of rainwater from the roof and ends with the water being used in the house. In between, the water is stored and then filtered."
+          rubric: ["number of stages", "start and end", "type of process", "no detailed stage description"]
+        grading: ai_rubric
+        explanation_en: "A process overview names the number of stages and the start and end points."
+        explanation_uz: "Jarayon overview'i bosqichlar sonini, boshlanish va tugash nuqtalarini aytadi."

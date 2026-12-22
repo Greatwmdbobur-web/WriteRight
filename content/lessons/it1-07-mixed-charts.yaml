@@ -1,0 +1,121 @@
+slug: it1-07-mixed-charts
+exam: ielts_academic
+task: ielts_t1
+unit_code: IT1-07
+sort_order: 7
+title_en: "Mixed charts: linking two visuals"
+title_uz: "Aralash diagrammalar: ikki vizualni bog'lash"
+question_type: mixed_charts
+tier: advanced
+cefr_target: b2
+estimated_minutes: 40
+spec_version: ielts-wbd-2023-05
+last_verified_at: 2026-12-21
+sources:
+  - {title: "IELTS Writing Band Descriptors, public version, updated May 2023", url: "https://ielts.org/cdn/ielts-downloadable-assets/ielts-guidance-and-support/ielts-guides/ielts-writing-band-descriptors.pdf"}
+objectives:
+  - {en: "Introduce two different visuals in one introduction.", uz: "Ikki xil vizualni bitta kirishda tanishtirish."}
+  - {en: "Write an overview that covers both visuals.", uz: "Ikkala vizualni qamrab oladigan overview yozish."}
+  - {en: "Use one body paragraph per visual and keep within 20 minutes.", uz: "Har bir vizual uchun bitta asosiy xatboshi yozib, 20 daqiqada ulgurish."}
+body:
+  - type: explanation
+    heading_en: "Two visuals, one report"
+    heading_uz: "Ikki vizual, bitta hisobot"
+    en: |
+      Some Task 1 questions combine two visuals, for example a bar chart with a pie chart, or a line graph with a table. The visuals usually describe the **same topic from two angles**: here, *how many* international students there were (bar chart) and *where they came from* (pie chart).
+
+      The structure stays simple: **introduction** naming both visuals, **overview** with one key feature from each, **body 1** for the first visual, **body 2** for the second. Because there is more information, selection matters even more: you will not have time to describe everything, and you do not need to.
+    uz: |
+      Ba'zi 1-topshiriq savollari ikki vizualni birlashtiradi, masalan, ustunli diagramma bilan doiraviy diagramma yoki chiziqli grafik bilan jadval. Vizuallar odatda **bitta mavzuni ikki tomondan** tasvirlaydi: bu yerda xorijiy talabalar *qancha* bo'lgani (ustunli diagramma) va *qayerdan* kelgani (doiraviy diagramma).
+
+      Tuzilish oddiyligicha qoladi: ikkala vizualni nomlaydigan **kirish**, har biridan bitta asosiy xususiyat olingan **overview**, birinchi vizual uchun **1-xatboshi**, ikkinchisi uchun **2-xatboshi**. Ma'lumot ko'proq bo'lgani uchun tanlash yanada muhim: hammasini tasvirlashga vaqtingiz yetmaydi va bunga ehtiyoj ham yo'q.
+  - type: example
+    level: "model"
+    label_en: "Full model answer — IT1-Q6 (international students)"
+    label_uz: "To'liq namunaviy javob — IT1-Q6 (xorijiy talabalar)"
+    text: |
+      The bar chart shows the number of international students at one university between 2016 and 2024, while the pie chart shows which regions these students came from in 2024.
+
+      Overall, the number of international students doubled over the period despite a sharp fall in 2020, and in 2024 Asia was by far the largest source of these students.
+
+      In 2016 the university had 4,000 international students, and this figure rose to 5,500 two years later. In 2020, however, numbers dropped sharply to 3,000, the lowest point in the period. They then recovered quickly, reaching 6,000 in 2022 and a peak of 8,000 in 2024.
+
+      Of the students who studied at the university in 2024, almost half (46%) came from Asia. Europe was the second largest source, at 22%, followed by Africa with 18%. Students from the Americas made up only a tenth of the total, and the remaining 4% came from other regions.
+    note_en: "The introduction uses 'while' to join the two visuals. The overview has one feature from each. The writer does not explain why numbers fell in 2020: Task 1 reports the data and does not speculate about causes."
+    note_uz: "Kirishda ikki vizual «while» bilan bog'langan. Overview'da har biridan bitta xususiyat bor. Yozuvchi 2020-yilda raqam nega tushganini tushuntirmaydi: 1-topshiriq ma'lumotni bayon qiladi, sabablar haqida taxmin qilmaydi."
+  - type: common_mistake
+    wrong: "In 2020 the number fell to 3,000 because of the pandemic."
+    right: "In 2020 the number fell sharply to 3,000."
+    why_en: "The chart gives no reason. Adding causes that are not in the data is irrelevant or inaccurate information."
+    why_uz: "Diagramma sabab bermaydi. Ma'lumotda yo'q sabablarni qo'shish keraksiz yoki noaniq ma'lumot hisoblanadi."
+  - type: common_mistake
+    wrong: "Overall, the number of students went up and down."
+    right: "Overall, the number of international students doubled over the period despite a sharp fall in 2020."
+    why_en: "'Went up and down' is too vague to be a key feature, and the overview must also mention the second visual."
+    why_uz: "«Went up and down» asosiy xususiyat bo'lish uchun juda noaniq; overview ikkinchi vizualni ham eslatishi kerak."
+  - type: examiner_note
+    en: "If the overview mentions only one of the two visuals, part of the task is not summarised. Check that both visuals appear in your introduction and overview."
+    uz: "Agar overview ikki vizualdan faqat birini eslatsa, topshiriqning bir qismi umumlashtirilmagan bo'ladi. Ikkala vizual kirish va overview'da borligini tekshiring."
+exercises:
+  - type: multiple_choice
+    tier: advanced
+    cefr_target: b2
+    skill_tags: [overview, mixed_charts]
+    title_en: "Choose the overview"
+    title_uz: "Overview'ni tanlang"
+    instructions_en: "IT1-Q6. Choose the best overview."
+    instructions_uz: "IT1-Q6. Eng yaxshi overview'ni tanlang."
+    learning_objective_en: "Cover both visuals in the overview."
+    learning_objective_uz: "Overview'da ikkala vizualni qamrab olish."
+    items:
+      - prompt:
+          question_set: IT1-Q6
+          options:
+            - "Overall, the number of students rose from 4,000 in 2016 to 8,000 in 2024."
+            - "Overall, student numbers doubled despite a fall in 2020, and Asia was the main source of students in 2024."
+            - "Overall, Asia had 46% and Europe had 22%."
+            - "Overall, the university is becoming more international and attractive."
+        answer: {accept: [1]}
+        grading: exact
+        explanation_en: "Only 2 covers both visuals in general terms. 1 and 3 give one visual with figures; 4 is an opinion."
+        explanation_uz: "Faqat 2 ikkala vizualni umumiy so'zlar bilan qamraydi. 1 va 3 bitta vizualni raqamlar bilan beradi; 4 — fikr."
+  - type: paragraph_ordering
+    tier: advanced
+    cefr_target: b2
+    skill_tags: [coherence, mixed_charts]
+    error_categories: [cohesion]
+    title_en: "Order the body paragraph"
+    title_uz: "Asosiy xatboshini tartiblang"
+    instructions_en: "Put the sentences of the pie-chart paragraph in a logical order."
+    instructions_uz: "Doiraviy diagramma xatboshisidagi gaplarni mantiqiy tartibga soling."
+    learning_objective_en: "Order information from largest to smallest share."
+    learning_objective_uz: "Ma'lumotni eng katta ulushdan eng kichigiga qarab tartiblash."
+    items:
+      - prompt:
+          question_set: IT1-Q6
+          parts:
+            - "Students from the Americas made up only a tenth of the total, and the remaining 4% came from other regions."
+            - "Of the students at the university in 2024, almost half (46%) came from Asia."
+            - "Europe was the second largest source, at 22%, followed by Africa with 18%."
+        answer: {order: [1, 2, 0]}
+        grading: ordered
+        explanation_en: "Largest share first, then the next two, then the smallest: the reader follows the ranking."
+        explanation_uz: "Avval eng katta ulush, keyin keyingi ikkitasi, so'ng eng kichigi: o'quvchi tartibni kuzatib boradi."
+  - type: short_writing
+    tier: advanced
+    cefr_target: b2
+    skill_tags: [introduction, mixed_charts]
+    title_en: "Introduce two visuals"
+    title_uz: "Ikki vizualni tanishtiring"
+    instructions_en: "Write a one-sentence introduction for this question: 'The line graph shows the number of tourists visiting one city between 2015 and 2025, and the table shows how much they spent on four types of goods and services in 2025.'"
+    instructions_uz: "Shu savol uchun bir gaplik kirish yozing: «The line graph shows the number of tourists visiting one city between 2015 and 2025, and the table shows how much they spent on four types of goods and services in 2025.»"
+    learning_objective_en: "Paraphrase a two-visual question in one sentence."
+    learning_objective_uz: "Ikki vizualli savolni bitta gapda qayta ifodalash."
+    items:
+      - prompt: {stem: "Two visuals: tourists 2015–2025 (line graph); tourist spending on four categories in 2025 (table)."}
+        answer:
+          model: "The line graph illustrates changes in the number of tourists who visited one city from 2015 to 2025, while the table gives a breakdown of their spending on four types of goods and services in 2025."
+          rubric: ["both visuals named", "paraphrased", "time periods kept", "one sentence"]
+        grading: ai_rubric
+        explanation_en: "Join the two visuals with 'while' or 'and'; keep both time references."
+        explanation_uz: "Ikki vizualni «while» yoki «and» bilan bog'lang; ikkala vaqt ko'rsatkichini saqlang."

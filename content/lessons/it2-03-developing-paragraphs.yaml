@@ -1,0 +1,141 @@
+slug: it2-03-developing-paragraphs
+exam: ielts_academic
+task: ielts_t2
+unit_code: IT2-03
+sort_order: 3
+title_en: "Developing a paragraph: PEEL and beyond"
+title_uz: "Paragrafni rivojlantirish: PEEL va boshqa usullar"
+question_type: body_paragraph
+tier: upper_intermediate
+cefr_target: b2
+estimated_minutes: 40
+spec_version: ielts-wbd-2023-05
+last_verified_at: 2026-12-21
+sources:
+  - {title: "IELTS Writing Band Descriptors, public version, updated May 2023", url: "https://ielts.org/cdn/ielts-downloadable-assets/ielts-guidance-and-support/ielts-guides/ielts-writing-band-descriptors.pdf"}
+objectives:
+  - {en: "Build a body paragraph with a point, explanation, example and link.", uz: "Fikr, izoh, misol va bog'lovchi gapdan iborat asosiy xatboshi tuzish."}
+  - {en: "Extend ideas instead of listing them.", uz: "Fikrlarni sanab chiqish o'rniga ularni rivojlantirish."}
+  - {en: "Avoid over-generalisation and unsupported claims.", uz: "Haddan tashqari umumlashtirish va asossiz da'volardan qochish."}
+body:
+  - type: explanation
+    heading_en: "Why development matters"
+    heading_uz: "Nega rivojlantirish muhim"
+    en: |
+      The public descriptors separate bands largely by how well ideas are **developed**. At Band 7 "Main ideas are extended and supported", although there may be "a tendency to over-generalise". At Band 5 "Some main ideas are put forward, but they are limited and are not sufficiently developed". So two well-developed ideas are worth more than five ideas listed in one line each.
+
+      **PEEL** is a simple way to develop one idea:
+      - **P**oint — the topic sentence: one clear main idea.
+      - **E**xplain — why or how it is true.
+      - **E**xample — a specific, realistic case.
+      - **L**ink — a sentence that connects back to the question or your position.
+    uz: |
+      Ommaviy descriptors bandlarni asosan fikrlar qanchalik **rivojlantirilgani** bo'yicha ajratadi. Band 7'da asosiy fikrlar kengaytirilgan va asoslangan, garchi ba'zan haddan tashqari umumlashtirishga moyillik bo'lishi mumkin. Band 5'da esa ba'zi asosiy fikrlar aytiladi, lekin ular cheklangan va yetarlicha rivojlantirilmagan. Demak, yaxshi rivojlantirilgan ikki fikr har biri bir qatorda sanalgan besh fikrdan qimmatroq.
+
+      **PEEL** — bitta fikrni rivojlantirishning oddiy usuli:
+      - **P**oint — mavzu gapi: bitta aniq asosiy fikr.
+      - **E**xplain — bu nega yoki qanday qilib to'g'ri ekani.
+      - **E**xample — aniq, hayotiy misol.
+      - **L**ink — savolga yoki pozitsiyangizga qaytaruvchi gap.
+  - type: example
+    level: "model"
+    label_en: "PEEL paragraph — IT2-Q2 (smartphones under twelve)"
+    label_uz: "PEEL xatboshi — IT2-Q2 (12 yoshgacha smartfon)"
+    text: "The main reason I support this restriction is that smartphones can seriously affect young children's sleep and concentration. Many popular apps, especially games and short-video platforms, are designed to keep users watching for as long as possible, and children under twelve are much less able than adults to stop themselves. A child who takes a phone to bed may watch videos until late at night and then struggle to pay attention in lessons the next morning. For this reason, delaying smartphone ownership until secondary school seems a sensible way to protect children at an important stage of their development."
+    note_en: "P = first sentence; E = the apps are designed to hold attention and children find it harder to stop; E = the child watching videos at night; L = the final sentence returns to the writer's position."
+    note_uz: "P = birinchi gap; E = ilovalar diqqatni ushlab turishga mo'ljallangan va bolalar to'xtay olishi qiyinroq; E = kechasi video ko'radigan bola; L = oxirgi gap yozuvchining pozitsiyasiga qaytadi."
+  - type: example
+    level: "estimated 5"
+    label_en: "Undeveloped paragraph"
+    label_uz: "Rivojlantirilmagan xatboshi"
+    text: "Smartphones are bad for children. They damage eyes, they waste time, they make children lazy and they can see bad things on the internet. Also children do not do sport. So smartphones are very dangerous."
+    note_en: "Five ideas, none explained or illustrated; 'very dangerous' over-generalises. Compare with the model, which takes one idea and develops it."
+    note_uz: "Beshta fikr, birortasi tushuntirilmagan yoki misol bilan ko'rsatilmagan; «very dangerous» haddan tashqari umumlashtirish. Bitta fikrni olib rivojlantirgan namuna bilan solishtiring."
+  - type: table
+    heading_en: "Other ways to extend an idea"
+    heading_uz: "Fikrni kengaytirishning boshqa yo'llari"
+    columns_en: ["Technique", "Useful language"]
+    columns_uz: ["Usul", "Foydali iboralar"]
+    rows:
+      - {en: ["Consequence", "As a result, ... / This means that ..."], uz: ["Oqibat", "«As a result, ... / This means that ...»"]}
+      - {en: ["Contrast or concession", "Admittedly, ... However, ..."], uz: ["Zidlik yoki yon berish", "«Admittedly, ... However, ...»"]}
+      - {en: ["Condition", "If ..., ... / Unless ..., ..."], uz: ["Shart", "«If ..., ... / Unless ..., ...»"]}
+      - {en: ["Comparison", "Compared with ..., ... / Unlike ..., ..."], uz: ["Solishtirish", "«Compared with ..., ... / Unlike ..., ...»"]}
+  - type: common_mistake
+    wrong: "For example, scientists proved that 90% of children who use phones get bad marks."
+    right: "For example, a child who watches videos until late at night may find it hard to concentrate in class."
+    why_en: "Do not invent statistics or research. A realistic, specific situation is more convincing and cannot be wrong."
+    why_uz: "Statistika yoki tadqiqotni o'ylab topmang. Hayotiy va aniq vaziyat ishonarliroq va xato bo'lmaydi."
+  - type: common_mistake
+    wrong: "Everyone knows that all teenagers are addicted to their phones."
+    right: "Many teenagers find it difficult to spend long periods without checking their phones."
+    why_en: "'Everyone', 'all', 'always' over-generalise. Hedging (many, often, tend to) makes claims more precise."
+    why_uz: "«Everyone», «all», «always» haddan tashqari umumlashtiradi. Ehtiyot so'zlar (many, often, tend to) da'voni aniqroq qiladi."
+  - type: examiner_note
+    en: "Each body paragraph should have one central topic. If your paragraph has two unrelated ideas, split them or drop one."
+    uz: "Har bir asosiy xatboshida bitta markaziy mavzu bo'lishi kerak. Agar xatboshingizda ikkita aloqasiz fikr bo'lsa, ularni ajrating yoki bittasini olib tashlang."
+exercises:
+  - type: paragraph_ordering
+    tier: upper_intermediate
+    cefr_target: b2
+    skill_tags: [peel, coherence]
+    error_categories: [cohesion]
+    title_en: "Put the PEEL paragraph in order"
+    title_uz: "PEEL xatboshini tartibga soling"
+    instructions_en: "IT2-Q1 (free university). Order the sentences: Point, Explain, Example, Link."
+    instructions_uz: "IT2-Q1 (bepul universitet). Gaplarni tartiblang: Point, Explain, Example, Link."
+    learning_objective_en: "Recognise the function of each sentence in a paragraph."
+    learning_objective_uz: "Xatboshidagi har bir gapning vazifasini tanish."
+    items:
+      - prompt:
+          question_set: IT2-Q1
+          parts:
+            - "For instance, a talented student from a rural area may not even apply if the fees equal several months of the family's income."
+            - "Supporters of free tuition argue, above all, that fees keep capable students from poorer families out of university."
+            - "Free education would therefore allow ability, rather than money, to decide who studies."
+            - "When higher education is expensive, the decision to study depends partly on whether a family can pay, not only on the student's ability."
+        answer: {order: [1, 3, 0, 2]}
+        grading: ordered
+        explanation_en: "Point (sentence 2), Explain (4), Example (1), Link (3)."
+        explanation_uz: "Point (2-gap), Explain (4), Example (1), Link (3)."
+  - type: error_identification
+    tier: upper_intermediate
+    cefr_target: b2
+    skill_tags: [support, task_response]
+    title_en: "Find the weak support"
+    title_uz: "Zaif dalilni toping"
+    instructions_en: "Choose the TWO sentences that weaken the paragraph."
+    instructions_uz: "Xatboshini zaiflashtiradigan IKKI gapni tanlang."
+    learning_objective_en: "Spot invented evidence and over-generalisation."
+    learning_objective_uz: "O'ylab topilgan dalil va haddan tashqari umumlashtirishni aniqlash."
+    items:
+      - prompt:
+          options:
+            - "Working from home saves employees the time and cost of commuting."
+            - "A worker who used to spend an hour on the bus each way can use that time to rest or exercise."
+            - "Research shows that every person who works from home is 50% happier."
+            - "Nobody enjoys working in an office."
+            - "This is why many employees now ask to work remotely at least part of the week."
+          multi: true
+        answer: {accept: [2, 3]}
+        grading: exact
+        explanation_en: "Sentence 3 invents a statistic; sentence 4 over-generalises ('nobody')."
+        explanation_uz: "3-gap statistikani o'ylab topadi; 4-gap haddan tashqari umumlashtiradi («nobody»)."
+  - type: short_writing
+    tier: upper_intermediate
+    cefr_target: b2
+    skill_tags: [peel, ielts_t2]
+    title_en: "Write a PEEL paragraph"
+    title_uz: "PEEL xatboshi yozing"
+    instructions_en: "IT2-Q2. Write one body paragraph (80–110 words) giving the strongest argument AGAINST banning smartphones for children under twelve. Use PEEL."
+    instructions_uz: "IT2-Q2. 12 yoshgacha bolalarga smartfonni taqiqlashga QARSHI eng kuchli dalilni beradigan bitta asosiy xatboshi yozing (80–110 so'z). PEEL'dan foydalaning."
+    learning_objective_en: "Develop one idea fully."
+    learning_objective_uz: "Bitta fikrni to'liq rivojlantirish."
+    items:
+      - prompt: {question_set: IT2-Q2}
+        answer:
+          model: "On the other hand, a smartphone can make it easier for parents to keep their children safe. Children of ten or eleven often travel to school or to after-school clubs on their own, and a phone with maps and location sharing allows parents to see where they are and contact them quickly. For example, if a bus is cancelled, a child can call a parent and the family can arrange another way home. In this sense, a total ban might leave some children less safe rather than more."
+          rubric: ["clear point", "explanation", "specific realistic example", "link to the question", "80–110 words"]
+        grading: ai_rubric
+        explanation_en: "Even if you agree with the ban, you can present the opposite view fairly and then answer it in your next paragraph."
+        explanation_uz: "Taqiqqa rozi bo'lsangiz ham, qarama-qarshi fikrni xolis bayon qilib, keyingi xatboshida unga javob berishingiz mumkin."

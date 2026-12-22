@@ -1,0 +1,165 @@
+slug: ml12-05-applying-and-concern
+exam: multilevel
+task: ml_1_2
+unit_code: ML12-05
+sort_order: 5
+title_en: "Applying for opportunities and expressing concern"
+title_uz: "Imkoniyatga ariza va xavotirni bildirish"
+question_type: formal_email
+tier: upper_intermediate
+cefr_target: b2
+estimated_minutes: 35
+spec_version: uzbmb-2025-10
+last_verified_at: 2026-12-21
+sources:
+  - {title: "UZBMB: Yozish bo'limi tavsifi, yangi format (2025-10-13)", url: "https://api-portal.gov.uz/uploads/165/2025/10/13/99dfbb36-0f1d-2c70-8a4e-e1382a5f255b_media_.pdf"}
+  - {title: "UZBMB: Yozish bo'limi baholash mezonlari, yangi format (2025-10-13)", url: "https://api-portal.gov.uz/uploads/165/2025/10/13/b260e792-2fc6-630d-5bfe-399a2a0e55b6_media_.pdf"}
+objectives:
+  - {en: "Express interest and describe relevant experience in a formal email.", uz: "Rasmiy xatda qiziqish bildirish va tegishli tajribani tasvirlash."}
+  - {en: "Raise a concern politely and ask for a specific solution.", uz: "Xavotirni xushmuomalalik bilan bildirib, aniq yechim so'rash."}
+  - {en: "Answer every action point in the input email.", uz: "Kirish xatidagi har bir savolga javob berish."}
+body:
+  - type: explanation
+    heading_en: "Two common purposes in Task 1.2"
+    heading_uz: "1.2-topshiriqdagi ikki keng tarqalgan maqsad"
+    en: |
+      Many Task 1.2 situations ask you to **apply for** or **accept** something (a course, a volunteer place, a club role) while also reacting to a **change you are not happy about**. The reader is an organisation, so the register is formal, but the tone should stay positive: you still want the opportunity.
+
+      A useful order is: **reason for writing** → **reaction to the change, including any concern** → **answers to each question** → **request or polite close**. The official descriptors for score 4 and 5 expect *all* task requirements to be covered and the register to be fully appropriate, so check each action point before you finish.
+    uz: |
+      Ko'p 1.2-vaziyatlarda biror narsaga (kurs, ko'ngillilik o'rni, klubdagi vazifa) **ariza berish** yoki uni **qabul qilish** bilan birga, **sizga yoqmagan o'zgarishga munosabat** bildirish so'raladi. O'quvchi — tashkilot, shuning uchun uslub rasmiy, lekin ohang ijobiy bo'lishi kerak: siz baribir bu imkoniyatni xohlaysiz.
+
+      Qulay tartib: **yozish sababi** → **o'zgarishga munosabat va xavotir** → **har bir savolga javob** → **iltimos yoki xushmuomala yakun**. Rasmiy mezonlarda 4 va 5 ball uchun *barcha* talablar bajarilishi va uslub to'liq mos bo'lishi kutiladi, shuning uchun tugatishdan oldin har bir savolni tekshiring.
+  - type: phrase_bank
+    groups:
+      - name_en: "Showing interest and experience"
+        name_uz: "Qiziqish va tajribani ko'rsatish"
+        rows:
+          - {en: "I am still very keen to take part.", uz: "Men hali ham ishtirok etishni juda xohlayman.", note_uz: "«keen to + fe'l» — rasmiy, lekin iliq."}
+          - {en: "I would be particularly interested in ...", uz: "Meni ayniqsa ... qiziqtiradi", note_uz: "Afzal ko'rgan variantni aytish uchun."}
+          - {en: "I have two years' experience of ...ing", uz: "Menda ...da ikki yillik tajriba bor", note_uz: "«two years' experience» — egalik apostrofiga e'tibor bering."}
+          - {en: "This has given me the confidence to ...", uz: "Bu menga ... uchun ishonch berdi", note_uz: "Tajribani vazifa bilan bog'laydi."}
+      - name_en: "Raising a concern politely"
+        name_uz: "Xavotirni xushmuomalalik bilan bildirish"
+        rows:
+          - {en: "My only concern is ...", uz: "Meni xavotirga solayotgan yagona narsa ...", note_uz: "Muammoni kichik va aniq qilib ko'rsatadi."}
+          - {en: "I was slightly disappointed to learn that ...", uz: "... ekanini bilib biroz xafa bo'ldim", note_uz: "«slightly» ohangni yumshatadi."}
+          - {en: "I understand that ... cannot be avoided; however, ...", uz: "... muqarrar ekanini tushunaman, ammo ...", note_uz: "Avval tushunishingizni ko'rsating, keyin muammoni ayting."}
+          - {en: "I would be grateful if I could ...", uz: "Agar ... qila olsam, minnatdor bo'lardim", note_uz: "Aniq yechim so'rash."}
+  - type: example
+    level: "estimated 4–5"
+    label_en: "Model email — set ML-D, Task 1.2"
+    label_uz: "Namuna xat — ML-D, 1.2-topshiriq"
+    text: |
+      Dear Volunteer Coordinator,
+
+      Thank you for your email about the changes to this summer's volunteer programme.
+
+      I was slightly disappointed to learn that the start has been moved to July, as I had planned my holiday around June. However, I understand that the building work cannot be avoided, and I am still very keen to take part. My only concern is the Saturday shifts: I teach a children's class on Saturday mornings, so I would be grateful if I could work in the afternoons on those days.
+
+      As for dates, I am free during the first two weeks of August. I would rather help with the children's workshops than guide visitors, since I have two years' experience of running English clubs for young learners at a summer camp.
+
+      I look forward to hearing from you.
+
+      Yours faithfully,
+      Dilshod Rahimov
+    note_en: "Feelings, the three questions (weeks, role, experience) and a concern with a specific request are all covered. Register is formal but warm. Complex structures (as I had planned…, I would rather… than…, since I have…) are accurate. This is a teaching model; the score is an estimate, not an official mark."
+    note_uz: "His-tuyg'u, uchala savol (haftalar, vazifa, tajriba) va aniq iltimosli xavotir — hammasi yoritilgan. Uslub rasmiy, lekin iliq. Murakkab strukturalar (as I had planned…, I would rather… than…, since I have…) to'g'ri. Bu o'quv namunasi; ball taxminiy, rasmiy baho emas."
+  - type: common_mistake
+    wrong: "I want to work only in the afternoons on Saturdays. Change my shifts."
+    right: "I would be grateful if I could work in the afternoons on Saturdays."
+    why_en: "Direct commands sound rude to an organisation. Use a polite request structure."
+    why_uz: "To'g'ridan-to'g'ri buyruq tashkilotga qo'pol eshitiladi. Xushmuomala iltimos tuzilmasidan foydalaning."
+  - type: common_mistake
+    wrong: "I have experience. I worked with children."
+    right: "I have two years' experience of running English clubs for young learners."
+    why_en: "Vague answers do not fully answer the question. Give one specific detail: what, where or how long."
+    why_uz: "Noaniq javob savolga to'liq javob bermaydi. Bitta aniq tafsilot bering: nima, qayerda yoki qancha vaqt."
+  - type: examiner_note
+    en: "Concern is not the same as complaint. If the input offers an opportunity, an angry tone does not fit the reader and purpose, and register is one of the six aspects in every score level."
+    uz: "Xavotir shikoyat bilan bir xil emas. Agar kirish xati imkoniyat taklif qilsa, jahldor ohang o'quvchi va maqsadga mos kelmaydi; uslub esa har bir ball darajasidagi oltita jihatdan biri."
+  - type: checklist
+    items:
+      - {en: "Reason for writing in the first line", uz: "Birinchi qatorda yozish sababi"}
+      - {en: "Reaction to the change, positive overall", uz: "O'zgarishga munosabat, umuman ijobiy"}
+      - {en: "Every action point answered with a detail", uz: "Har bir savolga tafsilot bilan javob"}
+      - {en: "Concern + specific polite request", uz: "Xavotir + aniq xushmuomala iltimos"}
+      - {en: "120–150 words", uz: "120–150 so'z"}
+exercises:
+  - type: gap_fill
+    tier: intermediate
+    cefr_target: b2
+    skill_tags: [ml_1_2, functions, formal_register]
+    error_categories: [collocation, register]
+    title_en: "Complete the phrases"
+    title_uz: "Iboralarni to'ldiring"
+    instructions_en: "Write one word in each gap."
+    instructions_uz: "Har bir bo'shliqqa bitta so'z yozing."
+    learning_objective_en: "Use fixed phrases for applying and raising concerns."
+    learning_objective_uz: "Ariza va xavotir uchun turg'un iboralarni ishlatish."
+    items:
+      - prompt: {stem: "I am still very ___ to take part in the programme."}
+        answer: {accept: ["keen", "eager"]}
+        grading: any_of
+        explanation_en: "'Keen to' / 'eager to' + verb."
+        explanation_uz: "«keen to» / «eager to» + fe'l."
+      - prompt: {stem: "My only ___ is that the sessions now start at 8 a.m."}
+        answer: {accept: ["concern", "worry"]}
+        grading: any_of
+        explanation_en: "'My only concern is…' keeps the problem small and polite."
+        explanation_uz: "«My only concern is…» muammoni kichik va xushmuomala qilib ko'rsatadi."
+      - prompt: {stem: "I would be ___ if you could let me know by Friday."}
+        answer: {accept: ["grateful"]}
+        grading: exact
+        explanation_en: "'I would be grateful if you could…' is a standard formal request."
+        explanation_uz: "«I would be grateful if you could…» — standart rasmiy iltimos."
+      - prompt: {stem: "I would ___ help with the workshops than guide visitors."}
+        answer: {accept: ["rather"]}
+        grading: exact
+        explanation_en: "'Would rather + verb + than + verb' expresses preference."
+        explanation_uz: "«Would rather + fe'l + than + fe'l» afzallikni bildiradi."
+  - type: sentence_transformation
+    tier: upper_intermediate
+    cefr_target: b2
+    skill_tags: [ml_1_2, register]
+    error_categories: [register]
+    title_en: "Make it polite"
+    title_uz: "Xushmuomala qiling"
+    instructions_en: "Rewrite each sentence for a formal email to an organisation."
+    instructions_uz: "Har bir gapni tashkilotga yoziladigan rasmiy xat uchun qayta yozing."
+    learning_objective_en: "Turn demands and blunt statements into polite formal language."
+    learning_objective_uz: "Talab va keskin gaplarni xushmuomala rasmiy tilga aylantirish."
+    items:
+      - prompt: {stem: "Why did you move it to July? That's bad for me."}
+        answer: {accept: ["I was disappointed to learn that the programme has been moved to July, as this is less convenient for me.", "I was slightly disappointed that the start has been moved to July, as it is less convenient for me."]}
+        grading: ai_rubric
+        explanation_en: "Replace the accusing question with a statement of feeling and a reason."
+        explanation_uz: "Ayblovchi savolni his-tuyg'u va sabab bildiruvchi gap bilan almashtiring."
+      - prompt: {stem: "Put me in the workshops, not with visitors."}
+        answer: {accept: ["I would prefer to help with the workshops rather than guide visitors.", "I would rather help with the workshops than guide visitors."]}
+        grading: ai_rubric
+        explanation_en: "Express preference instead of giving an order."
+        explanation_uz: "Buyruq o'rniga afzallikni bildiring."
+  - type: timed_writing
+    tier: upper_intermediate
+    cefr_target: b1
+    skill_tags: [ml_1_1, exam_practice]
+    title_en: "Exam task: ML-D, Task 1.1"
+    title_uz: "Imtihon topshirig'i: ML-D, 1.1-topshiriq"
+    instructions_en: "Read the museum's email (set ML-D). Write an email to your friend, who has also applied. Tell them how you feel about the changes and what you are going to do. Write about 50 words. You have 10 minutes."
+    instructions_uz: "Muzey xatini o'qing (ML-D). Siz kabi ariza bergan do'stingizga xat yozing. O'zgarishlar haqida qanday his qilayotganingizni va nima qilmoqchi ekaningizni yozing. Taxminan 50 so'z. Vaqt: 10 daqiqa."
+    learning_objective_en: "Write the informal partner email for the same situation."
+    learning_objective_uz: "Shu vaziyat uchun norasmiy juft xatni yozish."
+    time_limit_seconds: 600
+    items:
+      - prompt: {question_set: ML-D, task: ml_1_1}
+        answer:
+          model: |
+            Hi Aziza,
+            Did you see the museum's email? I'm a bit annoyed that it starts in July now, but I'm still going! I've asked for the children's workshops because I love working with kids. Shall we choose the same two weeks? Then we can travel there together.
+            Write soon!
+            Javlon
+          rubric: ["feelings about the changes", "what you are going to do", "informal register", "about 50 words"]
+        grading: ai_rubric
+        explanation_en: "Informal register (contractions, exclamations, a question to the friend), both points covered, about 50 words."
+        explanation_uz: "Norasmiy uslub (qisqartmalar, undovlar, do'stga savol), ikkala talab bajarilgan, taxminan 50 so'z."

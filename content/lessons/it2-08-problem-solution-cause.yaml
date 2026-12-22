@@ -1,0 +1,130 @@
+slug: it2-08-problem-solution-cause
+exam: ielts_academic
+task: ielts_t2
+unit_code: IT2-08
+sort_order: 8
+title_en: "Problem–solution and cause–effect essays"
+title_uz: "Muammo–yechim va sabab–oqibat insholari"
+question_type: causes_solutions
+tier: upper_intermediate
+cefr_target: b2
+estimated_minutes: 50
+spec_version: ielts-wbd-2023-05
+last_verified_at: 2026-12-21
+sources:
+  - {title: "IELTS Writing Band Descriptors, public version, updated May 2023", url: "https://ielts.org/cdn/ielts-downloadable-assets/ielts-guidance-and-support/ielts-guides/ielts-writing-band-descriptors.pdf"}
+objectives:
+  - {en: "Answer both questions in a two-question prompt.", uz: "Ikki savolli topshiriqda ikkala savolga javob berish."}
+  - {en: "Link causes to solutions so the essay is coherent.", uz: "Insho izchil bo'lishi uchun sabablarni yechimlar bilan bog'lash."}
+  - {en: "Propose specific, realistic solutions.", uz: "Aniq va amalga oshirsa bo'ladigan yechimlar taklif qilish."}
+body:
+  - type: explanation
+    heading_en: "One paragraph per question"
+    heading_uz: "Har bir savolga bitta xatboshi"
+    en: |
+      These essays contain **two direct questions**: causes and solutions, problems and solutions, or causes and effects. The simplest structure gives each question its own body paragraph, and the introduction answers both briefly.
+
+      The strongest essays **link** the paragraphs: each solution responds to a cause or problem named earlier. Solutions should be **specific** (*dedicated bus lanes*, *a fee for driving into the centre at busy times*) rather than vague (*the government should do something*). Say who should act and how it would help.
+    uz: |
+      Bu insholarda **ikkita to'g'ridan-to'g'ri savol** bor: sabablar va yechimlar, muammolar va yechimlar yoki sabablar va oqibatlar. Eng oddiy tuzilmada har bir savolga alohida asosiy xatboshi ajratiladi, kirish esa ikkalasiga qisqa javob beradi.
+
+      Eng kuchli insholar xatboshilarni **bog'laydi**: har bir yechim oldin aytilgan sabab yoki muammoga javob beradi. Yechimlar noaniq (*hukumat biror narsa qilishi kerak*) emas, **aniq** bo'lishi kerak (*avtobuslar uchun alohida yo'laklar*, *gavjum vaqtda markazga kirish uchun to'lov*). Kim harakat qilishi va bu qanday yordam berishini ayting.
+  - type: phrase_bank
+    groups:
+      - name_en: "Causes and effects"
+        name_uz: "Sabab va oqibat"
+        rows:
+          - {en: "The most obvious cause is …", uz: "Eng aniq sabab — …", note_uz: "Birinchi sababni kiritish."}
+          - {en: "This is largely due to …", uz: "Bu asosan … tufayli", note_uz: "«due to» + ot."}
+          - {en: "As a result, … / This leads to …", uz: "Natijada, … / Bu … ga olib keladi", note_uz: "Oqibatni ko'rsatish."}
+      - name_en: "Solutions"
+        name_uz: "Yechimlar"
+        rows:
+          - {en: "One effective measure would be to …", uz: "Samarali choralardan biri … bo'lardi", note_uz: "Shart mayli — ehtiyotkor taklif."}
+          - {en: "Governments could … by …", uz: "Hukumatlar … orqali … qilishi mumkin", note_uz: "Kim va qanday."}
+          - {en: "This would encourage people to …", uz: "Bu odamlarni … ga undaydi", note_uz: "Yechim qanday ishlashini tushuntiradi."}
+  - type: example
+    level: "model"
+    label_en: "Model essay — IT2-Q5 (traffic congestion: causes and measures)"
+    label_uz: "Namunaviy insho — IT2-Q5 (tirbandlik: sabablar va choralar)"
+    text: |
+      In many large cities, traffic jams have become a daily part of life, wasting time and polluting the air. There are several reasons for this problem, but there are also practical steps that could reduce it.
+
+      The most obvious cause is the rapid rise in the number of private cars. As incomes increase, more families can afford a car, and many see it as more comfortable and reliable than public transport. A second cause is poor urban planning. When homes, offices and shops are built far apart, people have to travel longer distances every day, and if bus and metro services are slow or overcrowded, they have little choice but to drive. As a result, roads that were designed for far fewer vehicles become blocked at peak times.
+
+      Several measures could ease this situation. First, governments should invest in fast, frequent and affordable public transport, such as dedicated bus lanes and new metro lines, so that leaving the car at home becomes the easier option. Second, cities could discourage unnecessary car journeys by introducing higher parking charges or a fee for driving into the city centre at busy times. Finally, employers could help by allowing flexible working hours or working from home on some days, which would spread journeys more evenly through the day.
+
+      In conclusion, traffic congestion is mainly caused by the growing number of private cars and by cities that are not planned around public transport. A combination of better public transport, measures that make driving less attractive and more flexible working patterns could significantly reduce the problem.
+    note_en: "Each solution answers a cause: more cars → make public transport easier and driving less attractive; poor planning and peak times → flexible hours. Solutions say who acts and how. Teaching model; no band is guaranteed."
+    note_uz: "Har bir yechim bir sababga javob beradi: mashinalar ko'payishi → jamoat transportini qulayroq, mashina haydashni esa kamroq jozibali qilish; yomon rejalashtirish va gavjum soatlar → moslashuvchan ish vaqti. Yechimlar kim harakat qilishi va qanday ekanini aytadi. O'quv namunasi; hech qanday band kafolatlanmaydi."
+  - type: common_mistake
+    wrong: "The government should solve this problem."
+    right: "Governments should invest in dedicated bus lanes so that buses are faster than cars at peak times."
+    why_en: "A vague solution cannot be developed. Name the action, who takes it and the effect."
+    why_uz: "Noaniq yechimni rivojlantirib bo'lmaydi. Harakatni, kim qilishini va natijasini ayting."
+  - type: examiner_note
+    en: "If a prompt asks two questions, an essay that answers only one has addressed only part of the prompt, however well it is written."
+    uz: "Agar topshiriq ikkita savol bersa, faqat bittasiga javob bergan insho, qanchalik yaxshi yozilmasin, topshiriqning faqat bir qismini bajargan bo'ladi."
+exercises:
+  - type: drag_drop
+    tier: upper_intermediate
+    cefr_target: b2
+    skill_tags: [causes_solutions, coherence]
+    title_en: "Match solutions to causes"
+    title_uz: "Yechimlarni sabablarga moslang"
+    instructions_en: "IT2-Q5. Put each solution under the cause it answers best."
+    instructions_uz: "IT2-Q5. Har bir yechimni u eng yaxshi javob beradigan sabab ostiga joylang."
+    learning_objective_en: "Link solutions to causes."
+    learning_objective_uz: "Yechimlarni sabablar bilan bog'lash."
+    items:
+      - prompt:
+          question_set: IT2-Q5
+          buckets: ["Too many private cars", "Everyone travels at the same time"]
+          cards:
+            - "A fee for driving into the centre at busy times"
+            - "Flexible working hours"
+            - "Cheaper, more frequent buses"
+            - "Some days of working from home"
+        answer: {buckets: [[0, 2], [1, 3]]}
+        grading: exact
+        explanation_en: "Fees and better buses reduce car use; flexible hours and home working spread journeys through the day."
+        explanation_uz: "To'lov va yaxshiroq avtobuslar mashinadan foydalanishni kamaytiradi; moslashuvchan soatlar va uydan ishlash qatnovlarni kun bo'yi taqsimlaydi."
+  - type: sentence_transformation
+    tier: upper_intermediate
+    cefr_target: b2
+    skill_tags: [solutions, development]
+    title_en: "Make the solution specific"
+    title_uz: "Yechimni aniq qiling"
+    instructions_en: "IT2-Q6 (fewer young people in farming). Rewrite each vague solution so that it says who should act, what they should do and why it would help."
+    instructions_uz: "IT2-Q6 (qishloq xo'jaligida yoshlar kamayishi). Har bir noaniq yechimni kim, nima qilishi va bu nega yordam berishini ko'rsatadigan qilib qayta yozing."
+    learning_objective_en: "Develop solutions fully."
+    learning_objective_uz: "Yechimlarni to'liq rivojlantirish."
+    items:
+      - prompt: {question_set: IT2-Q6, stem: "Farming should be more attractive."}
+        answer: {model: "Governments could make farming more attractive to young people by offering low-interest loans for modern equipment, which would make farm work less physically demanding and more profitable.", rubric: ["who", "what", "why it helps"]}
+        grading: ai_rubric
+        explanation_en: "Who (governments), what (loans for equipment), why (less demanding, more profitable)."
+        explanation_uz: "Kim (hukumatlar), nima (uskuna uchun kredit), nega (kamroq og'ir, ko'proq daromad)."
+      - prompt: {question_set: IT2-Q6, stem: "Education can help."}
+        answer: {model: "Agricultural colleges could offer practical courses in modern farming methods and business skills, so that young people see farming as a skilled career rather than unskilled manual work.", rubric: ["who", "what", "why it helps"]}
+        grading: ai_rubric
+        explanation_en: "The development explains how education changes young people's view of farming."
+        explanation_uz: "Rivojlantirish ta'lim yoshlarning qishloq xo'jaligiga qarashini qanday o'zgartirishini tushuntiradi."
+  - type: timed_writing
+    tier: upper_intermediate
+    cefr_target: b2
+    skill_tags: [ielts_t2, exam_practice, problem_solution]
+    title_en: "Exam task: IT2-Q6 (young people and farming)"
+    title_uz: "Imtihon topshirig'i: IT2-Q6 (yoshlar va qishloq xo'jaligi)"
+    instructions_en: "In many countries, fewer young people are choosing to work in farming. What problems does this cause, and what can be done to solve them? Write at least 250 words. You have 40 minutes."
+    instructions_uz: "Ko'p mamlakatlarda qishloq xo'jaligida ishlashni tanlayotgan yoshlar kamaymoqda. Bu qanday muammolarni keltirib chiqaradi va ularni hal qilish uchun nima qilish mumkin? Kamida 250 so'z. Vaqt: 40 daqiqa."
+    learning_objective_en: "Write a problem–solution essay with linked, specific solutions."
+    learning_objective_uz: "Bog'langan, aniq yechimli muammo–yechim inshosini yozish."
+    time_limit_seconds: 2400
+    items:
+      - prompt: {question_set: IT2-Q6, task: ielts_t2}
+        answer:
+          rubric: ["problems explained", "solutions explained", "solutions linked to problems", "specific measures", "at least 250 words"]
+        grading: ai_rubric
+        explanation_en: "Check that every solution in your essay answers a problem you named."
+        explanation_uz: "Inshongizdagi har bir yechim siz aytgan muammoga javob berishini tekshiring."

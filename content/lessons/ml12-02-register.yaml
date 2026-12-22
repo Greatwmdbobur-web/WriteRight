@@ -1,0 +1,133 @@
+slug: ml12-02-register
+exam: multilevel
+task: ml_1_2
+unit_code: ML12-02
+sort_order: 2
+title_en: "Formal vs informal: register in practice"
+title_uz: "Rasmiy va norasmiy uslub: amaliyotda"
+question_type: formal_email
+tier: intermediate
+cefr_target: b2
+estimated_minutes: 25
+spec_version: uzbmb-2025-10
+last_verified_at: 2026-12-21
+sources:
+  - {title: "UZBMB: Yozish bo'limi baholash mezonlari, yangi format (2025-10-13)", url: "https://api-portal.gov.uz/uploads/165/2025/10/13/b260e792-2fc6-630d-5bfe-399a2a0e55b6_media_.pdf"}
+objectives:
+  - {en: "List the features that make writing formal or informal.", uz: "Yozuvni rasmiy yoki norasmiy qiladigan belgilarni sanab berish."}
+  - {en: "Transform informal sentences into a polite formal style.", uz: "Norasmiy gaplarni xushmuomala rasmiy uslubga o'tkazish."}
+  - {en: "Avoid both extremes: too casual and too stiff.", uz: "Ikki chekkadan qochish: haddan tashqari erkin va haddan tashqari og'ir uslub."}
+body:
+  - type: table
+    heading_en: "Seven differences"
+    heading_uz: "Yettita farq"
+    columns_en: ["Feature", "Informal (Task 1.1)", "Formal (Task 1.2)"]
+    columns_uz: ["Belgi", "Norasmiy (1.1)", "Rasmiy (1.2)"]
+    rows:
+      - {en: ["Contractions", "I'm, can't, it's", "I am, cannot, it is"], uz: ["Qisqartmalar", "«I'm, can't, it's»", "«I am, cannot, it is»"]}
+      - {en: ["Verbs", "put up, find out, sort out", "increase, discover, resolve"], uz: ["Fe'llar", "put up, find out, sort out", "increase, discover, resolve"]}
+      - {en: ["Requests", "Can you…?", "Could you…? / I would be grateful if you could…"], uz: ["Iltimos", "Can you…?", "Could you…? / I would be grateful if you could…"]}
+      - {en: ["Feelings", "I'm gutted / fed up", "I am disappointed / concerned"], uz: ["His-tuyg'u", "«I'm gutted / fed up»", "«I am disappointed / concerned»"]}
+      - {en: ["Linking", "and, but, so, anyway", "however, therefore, in addition, regarding"], uz: ["Bog'lovchilar", "and, but, so, anyway", "however, therefore, in addition, regarding"]}
+      - {en: ["Punctuation", "Dashes, exclamation marks", "Full stops, commas; few or no exclamation marks"], uz: ["Tinish belgilari", "Tire, undov belgisi", "Nuqta, vergul; undov belgisi kam yoki umuman yo'q"]}
+      - {en: ["Sentences", "Short, sometimes incomplete", "Complete, often complex"], uz: ["Gaplar", "Qisqa, ba'zan to'liqsiz", "To'liq, ko'pincha murakkab"]}
+  - type: explanation
+    heading_en: "Polite, not stiff"
+    heading_uz: "Xushmuomala, lekin og'ir emas"
+    en: |
+      Formal does not mean old-fashioned. Phrases such as *I hereby inform you*, *the aforementioned workshop* or *I beg to request* sound unnatural in a modern email. Clear, polite modern English is the target. A complaint can be firm and still polite: *I am concerned that…*, *I would appreciate it if…*.
+    uz: |
+      Rasmiy degani eskicha degani emas. «I hereby inform you», «the aforementioned workshop» yoki «I beg to request» kabi iboralar zamonaviy xatda g'ayritabiiy eshitiladi. Maqsad — aniq va xushmuomala zamonaviy ingliz tili. Shikoyat qat'iy bo'lishi va baribir xushmuomala qolishi mumkin: «I am concerned that…», «I would appreciate it if…».
+  - type: common_mistake
+    wrong: "Hi! I can't come on Sunday, sorry!!!"
+    right: "Unfortunately, I will not be able to attend on Sunday."
+    why_en: "Greeting, contraction and exclamation marks are all informal."
+    why_uz: "Salomlashish, qisqartma va undov belgilari — hammasi norasmiy."
+  - type: common_mistake
+    wrong: "Please you give me my money back."
+    right: "I would be grateful if you could refund my payment."
+    why_en: "'Please you + verb' is a direct translation and sounds rude; use a polite structure."
+    why_uz: "«Please you + fe'l» — to'g'ridan-to'g'ri tarjima va qo'pol eshitiladi; xushmuomala strukturadan foydalaning."
+  - type: examiner_note
+    en: "In the official scale, band 3 (lower B2) allows that register 'may not fully fit the task', while band 4 requires it to fit fully. One informal sentence in a formal email can be the difference between 3 and 4."
+    uz: "Rasmiy shkalada 3 ball (quyi B2) uchun uslub «to'liq mos kelmasligi mumkin», 4 ball uchun esa to'liq mos bo'lishi kerak. Rasmiy xatdagi bitta norasmiy gap 3 va 4 o'rtasidagi farqni hal qilishi mumkin."
+exercises:
+  - type: sentence_transformation
+    tier: intermediate
+    cefr_target: b2
+    skill_tags: [register, formal_phrases]
+    error_categories: [register]
+    title_en: "Make it formal"
+    title_uz: "Rasmiy qiling"
+    instructions_en: "Rewrite each sentence in a formal style suitable for Task 1.2."
+    instructions_uz: "Har bir gapni 1.2 ga mos rasmiy uslubda qayta yozing."
+    learning_objective_en: "Transform informal language into formal register."
+    learning_objective_uz: "Norasmiy tilni rasmiy uslubga o'tkazish."
+    items:
+      - prompt: {stem: "They've put the price up a lot."}
+        answer: {model: "The price has increased considerably.", key_features: ["formal verb 'increase'", "no contraction"]}
+        grading: ai_rubric
+        explanation_en: "'Put up' → 'increase'; add a precise adverb."
+        explanation_uz: "«Put up» → «increase»; aniq ravish qo'shing."
+      - prompt: {stem: "Can you tell me if there's a camera I can use?"}
+        answer: {model: "Could you let me know whether a camera will be available for me to borrow?", key_features: ["Could you", "whether", "no contraction"]}
+        grading: ai_rubric
+        explanation_en: "Use 'Could you let me know whether…'."
+        explanation_uz: "«Could you let me know whether…» dan foydalaning."
+      - prompt: {stem: "I'm fed up with the library closing so early."}
+        answer: {model: "I am concerned that the library now closes so early.", key_features: ["formal feeling word", "no contraction"]}
+        grading: ai_rubric
+        explanation_en: "'Fed up' is too informal; 'concerned' or 'disappointed' fits."
+        explanation_uz: "«Fed up» juda norasmiy; «concerned» yoki «disappointed» mos keladi."
+      - prompt: {stem: "Anyway, I want the online club, not the money back."}
+        answer: {model: "I would prefer to transfer to the online club rather than receive a refund.", key_features: ["would prefer to … rather than", "refund"]}
+        grading: ai_rubric
+        explanation_en: "'Would prefer to… rather than…' is a polite way to state a choice."
+        explanation_uz: "«Would prefer to… rather than…» — tanlovni xushmuomala bildirish usuli."
+  - type: error_identification
+    tier: upper_intermediate
+    cefr_target: b2
+    skill_tags: [register]
+    error_categories: [register]
+    title_en: "Spot the informal sentences"
+    title_uz: "Norasmiy gaplarni toping"
+    instructions_en: "This Task 1.2 email has THREE sentences in the wrong register. Choose them."
+    instructions_uz: "Bu 1.2-xatda noto'g'ri uslubdagi UCHTA gap bor. Ularni tanlang."
+    learning_objective_en: "Detect register slips in a formal email."
+    learning_objective_uz: "Rasmiy xatdagi uslub xatolarini topish."
+    items:
+      - prompt:
+          multi: true
+          options:
+            - "Dear Head of Library Services,"
+            - "I am writing about the new opening hours."
+            - "Honestly, it's a total disaster for me!"
+            - "As I work until 5 p.m., I have very little time to study."
+            - "Can you open at weekends? That'd be awesome."
+            - "I would also suggest extending the booking limit to three hours."
+            - "Cheers, Aziza"
+        answer: {accept: [2, 4, 6]}
+        grading: exact
+        explanation_en: "'A total disaster', 'awesome', 'That'd' and 'Cheers' are informal."
+        explanation_uz: "«A total disaster», «awesome», «That'd» va «Cheers» — norasmiy."
+  - type: multiple_choice
+    tier: upper_intermediate
+    cefr_target: b2
+    skill_tags: [register, naturalness]
+    title_en: "Polite but natural"
+    title_uz: "Xushmuomala, lekin tabiiy"
+    instructions_en: "Choose the most natural formal sentence."
+    instructions_uz: "Eng tabiiy rasmiy gapni tanlang."
+    learning_objective_en: "Avoid old-fashioned or over-formal phrases."
+    learning_objective_uz: "Eskicha yoki haddan tashqari rasmiy iboralardan qochish."
+    items:
+      - prompt:
+          options:
+            - "I hereby inform you that I shall be unable to partake in the aforementioned workshop."
+            - "I am afraid I will not be able to attend the workshop on Sunday."
+            - "I can't come to the workshop, sorry."
+            - "Me not come Sunday workshop."
+        answer: {accept: [1]}
+        grading: exact
+        explanation_en: "Option 2 is polite and modern; option 1 is over-formal, option 3 informal, option 4 ungrammatical."
+        explanation_uz: "2-variant xushmuomala va zamonaviy; 1-variant haddan tashqari rasmiy, 3-variant norasmiy, 4-variant grammatik jihatdan noto'g'ri."

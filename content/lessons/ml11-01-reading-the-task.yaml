@@ -1,0 +1,172 @@
+slug: ml11-01-reading-the-task
+exam: multilevel
+task: ml_1_1
+unit_code: ML11-01
+sort_order: 1
+title_en: "Reading the task: the input email and the instruction line"
+title_uz: "Topshiriqni o'qish: kirish xati va ko'rsatma"
+question_type: informal_email
+tier: foundation
+cefr_target: b1
+estimated_minutes: 20
+spec_version: uzbmb-2025-10
+last_verified_at: 2026-12-21
+sources:
+  - {title: "UZBMB: Yozish bo'limi topshiriq tafsilotlari, yangi format (2025-10-13)", url: "https://api-portal.gov.uz/uploads/165/2025/10/13/99dfbb36-0f1d-2c70-8a4e-e1382a5f255b_media_.pdf"}
+  - {title: "UZBMB: Yozish bo'limi baholash mezonlari, yangi format (2025-10-13)", url: "https://api-portal.gov.uz/uploads/165/2025/10/13/b260e792-2fc6-630d-5bfe-399a2a0e55b6_media_.pdf"}
+objectives:
+  - {en: "Describe the official format of Part 1 (Task 1.1 and Task 1.2).", uz: "1-qism (1.1 va 1.2) ning rasmiy formatini aytib bera olish."}
+  - {en: "Find the reader and the purpose in the instruction line.", uz: "Ko'rsatmadan xat kimga va nima uchun yozilishini topish."}
+  - {en: "Find the three action points in the input email.", uz: "Kirish xatidagi uchta harakat bandini topish."}
+  - {en: "Decide which content belongs in Task 1.1 and which in Task 1.2.", uz: "Qaysi mazmun 1.1 ga, qaysisi 1.2 ga tegishli ekanini ajratish."}
+body:
+  - type: explanation
+    heading_en: "How Part 1 works"
+    heading_uz: "1-qism qanday tuzilgan"
+    en: |
+      Part 1 of the Multilevel writing paper gives you one short email (50–80 words) from a club, a college, a company or a service. You then write **two** emails about the same situation:
+
+      - **Task 1.1** — an informal email to a friend, about **50 words**, assessed at around **B1**.
+      - **Task 1.2** — a formal email to someone you may not know (a manager, customer services), **120–150 words**, assessed at around **B2**.
+
+      The whole writing paper lasts 60 minutes. The official guidance recommends about 25 minutes for Part 1, which leaves about 35 minutes for Part 2. Each task has its own score: Task 1.1 is marked from 0 to 5.
+    uz: |
+      Multilevel yozish qismining 1-qismida sizga bitta qisqa elektron xat (50–80 so'z) beriladi. U klub, kollej, kompaniya yoki biror xizmatdan keladi. Shu bitta vaziyat haqida **ikkita** xat yozasiz:
+
+      - **1.1-topshiriq** — do'stga norasmiy xat, **taxminan 50 so'z**, taxminan **B1** darajada baholanadi.
+      - **1.2-topshiriq** — siz tanimasligingiz mumkin bo'lgan odamga (menejer, mijozlar xizmati) rasmiy xat, **120–150 so'z**, taxminan **B2** darajada baholanadi.
+
+      Butun yozish qismi 60 daqiqa davom etadi. Rasmiy tavsiyaga ko'ra 1-qismga taxminan 25 daqiqa, 2-qismga esa taxminan 35 daqiqa ajratiladi. Har bir topshiriq alohida baholanadi: 1.1-topshiriq 0 dan 5 gacha ball oladi.
+  - type: explanation
+    heading_en: "Two things to read: the instruction line and the input email"
+    heading_uz: "O'qiladigan ikki narsa: ko'rsatma va kirish xati"
+    en: |
+      **The instruction line** (1–2 sentences) tells you **who** you write to and **what** your email must do. For Task 1.1 it usually asks for your **feelings** and your **plans** (or your decision).
+
+      **The input email** contains **three action points** — things the sender wants to know or wants people to do. In Task 1.2 you normally answer them directly. In Task 1.1 you do not have to answer all three, but referring to one or two of them makes your plans concrete.
+
+      Read in this order: instruction line first (reader + purpose), then the input email (underline the three action points), then the instruction line again.
+    uz: |
+      **Ko'rsatma** (1–2 gap) xat **kimga** yozilishini va **nima** qilishi kerakligini aytadi. 1.1-topshiriqda u odatda sizning **his-tuyg'ularingiz** va **rejalaringiz** (yoki qaroringiz) haqida yozishni so'raydi.
+
+      **Kirish xatida** **uchta harakat bandi** bo'ladi — yuboruvchi bilmoqchi bo'lgan yoki odamlardan kutayotgan narsalar. 1.2-topshiriqda ularga odatda bevosita javob berasiz. 1.1-topshiriqda uchalasiga javob berish shart emas, lekin bitta yoki ikkitasini eslatsangiz, rejangiz aniqroq chiqadi.
+
+      Shu tartibda o'qing: avval ko'rsatma (kimga + nima uchun), keyin kirish xati (uchta harakat bandining tagiga chizing), so'ng ko'rsatmani yana bir marta.
+  - type: example
+    level: input
+    label_en: "Practice set ML-A: input email"
+    label_uz: "ML-A mashq to'plami: kirish xati"
+    text: |
+      Dear members,
+      We are sorry to tell you that our weekend photography workshop has been moved from Saturday to Sunday because the trainer is ill. It will now take place in City Park instead of our studio, and the price has gone up from 60,000 to 80,000 so'm to cover transport. Please let us know whether you can still come, which topic you would like to focus on, and if you need to borrow a camera.
+      Club Manager
+    note_en: "Three changes (day, place, price) and three action points: (1) can you still come? (2) which topic? (3) do you need a camera?"
+    note_uz: "Uchta o'zgarish (kun, joy, narx) va uchta harakat bandi: (1) kela olasizmi? (2) qaysi mavzu? (3) kamera kerakmi?"
+  - type: table
+    heading_en: "Same situation, two different emails"
+    heading_uz: "Bir vaziyat — ikki xil xat"
+    columns_en: ["", "Task 1.1", "Task 1.2"]
+    columns_uz: ["", "1.1-topshiriq", "1.2-topshiriq"]
+    rows:
+      - {en: ["Reader", "A friend (also a member)", "The club manager"], uz: ["Kimga", "Do'st (u ham a'zo)", "Klub menejeri"]}
+      - {en: ["Purpose", "Share feelings and plans", "Give your view, answer the questions, ask for action"], uz: ["Maqsad", "His-tuyg'u va rejani bo'lishish", "Fikr bildirish, savollarga javob, harakat so'rash"]}
+      - {en: ["Tone", "Friendly, contractions, short sentences", "Polite, no contractions, full sentences"], uz: ["Ohang", "Do'stona, qisqartmalar, qisqa gaplar", "Xushmuomala, qisqartmasiz, to'liq gaplar"]}
+      - {en: ["Length", "About 50 words", "120–150 words"], uz: ["Hajm", "Taxminan 50 so'z", "120–150 so'z"]}
+  - type: examiner_note
+    en: "The official scale gives the top bands only when the requirements of the task are covered and the register is right. A Task 1.1 email that sounds like a letter to a manager loses marks for register even if the grammar is correct."
+    uz: "Rasmiy shkala yuqori ballni faqat topshiriq talablari bajarilgan va uslub to'g'ri bo'lganda beradi. 1.1-xat menejerga yozilgandek rasmiy chiqsa, grammatikasi to'g'ri bo'lsa ham uslub uchun ball yo'qotadi."
+  - type: common_mistake
+    wrong: "Dear Sir, I am writing to inform you that I am disappointed with the changes."
+    right: "Hi Aziz! Have you seen the email from the club? I'm a bit disappointed about the changes."
+    why_en: "This is Task 1.1: the reader is a friend, so a formal opening is the wrong register."
+    why_uz: "Bu 1.1-topshiriq: o'quvchi do'st, shuning uchun rasmiy boshlanish noto'g'ri uslub hisoblanadi."
+  - type: checklist
+    heading_en: "Before you write"
+    heading_uz: "Yozishdan oldin"
+    items:
+      - {en: "Who is my reader?", uz: "Xatni kim o'qiydi?"}
+      - {en: "What two things must my email do (e.g. feelings + plans)?", uz: "Xatim qaysi ikki narsani bajarishi kerak (masalan, his-tuyg'u + reja)?"}
+      - {en: "Which action points will I mention?", uz: "Qaysi harakat bandlarini eslataman?"}
+      - {en: "Informal or formal?", uz: "Norasmiymi yoki rasmiy?"}
+exercises:
+  - type: multiple_choice
+    tier: foundation
+    cefr_target: b1
+    skill_tags: [task_analysis, ml_1_1]
+    title_en: "Who and why?"
+    title_uz: "Kimga va nima uchun?"
+    instructions_en: "Read each instruction line and choose the correct reader and purpose."
+    instructions_uz: "Har bir ko'rsatmani o'qing va to'g'ri o'quvchi hamda maqsadni tanlang."
+    learning_objective_en: "Identify the reader and purpose from the instruction line."
+    learning_objective_uz: "Ko'rsatmadan o'quvchi va maqsadni aniqlash."
+    items:
+      - prompt:
+          stem: "Write an email to your friend, who is also a club member. Tell them how you feel about the changes and what you are planning to do."
+          options: ["A manager — complain and ask for a refund", "A friend — feelings and plans", "A friend — describe the club's history", "The trainer — ask about the topic"]
+        answer: {accept: [1]}
+        grading: exact
+        explanation_en: "The reader is a friend; the two jobs are feelings and plans."
+        explanation_uz: "O'quvchi — do'st; xat ikki ishni bajaradi: his-tuyg'u va reja."
+      - prompt:
+          stem: "Write an email to the head of Library Services. Explain how the changes affect you and suggest what the library could do."
+          options: ["A classmate — feelings and plans", "The head of Library Services — effects and suggestions", "The head of Library Services — thank them for the changes", "A teacher — ask for extra lessons"]
+        answer: {accept: [1]}
+        grading: exact
+        explanation_en: "Formal reader; the email must explain effects and make suggestions."
+        explanation_uz: "Rasmiy o'quvchi; xat ta'sirni tushuntirishi va taklif berishi kerak."
+      - prompt:
+          stem: "Write an email to your friend who wanted to join the club with you. Tell them how you feel and what you have decided to do."
+          options: ["A friend — feelings and decision", "Student Services — choose refund or online club", "A friend — invite them to a party", "A friend — describe the online club"]
+        answer: {accept: [0]}
+        grading: exact
+        explanation_en: "Friend; feelings and the decision you have made."
+        explanation_uz: "Do'st; his-tuyg'u va qabul qilgan qaroringiz."
+  - type: error_identification
+    tier: foundation
+    cefr_target: b1
+    skill_tags: [task_analysis, action_points]
+    title_en: "Find the three action points"
+    title_uz: "Uchta harakat bandini toping"
+    instructions_en: "Read the input email from set ML-B. Choose the three sentences or phrases that ask you to do something."
+    instructions_uz: "ML-B to'plamidagi kirish xatini o'qing. Sizdan biror narsa qilishni so'ragan uchta gap yoki iborani tanlang."
+    learning_objective_en: "Locate action points in an input email."
+    learning_objective_uz: "Kirish xatidagi harakat bandlarini topish."
+    items:
+      - prompt:
+          stem: "Choose THREE."
+          options:
+            - "the library will close at 6 p.m. instead of 9 p.m."
+            - "tell us how these changes affect you"
+            - "Group study rooms must now be booked online"
+            - "whether you would use a weekend opening"
+            - "because of staff shortages"
+            - "what we could improve"
+          multi: true
+        answer: {accept: [1, 3, 5]}
+        grading: exact
+        explanation_en: "The other options describe the changes; they do not ask you to do anything."
+        explanation_uz: "Qolgan variantlar faqat o'zgarishlarni tasvirlaydi; ular sizdan hech narsa so'ramaydi."
+  - type: drag_drop
+    tier: foundation
+    cefr_target: b1
+    skill_tags: [register, task_analysis]
+    title_en: "1.1 or 1.2?"
+    title_uz: "1.1 mi yoki 1.2 mi?"
+    instructions_en: "Put each sentence into the email where it belongs (set ML-A)."
+    instructions_uz: "Har bir gapni o'zi tegishli xatga joylang (ML-A to'plami)."
+    learning_objective_en: "Match content and register to the reader."
+    learning_objective_uz: "Mazmun va uslubni o'quvchiga moslash."
+    items:
+      - prompt:
+          buckets: ["Task 1.1 (friend)", "Task 1.2 (manager)"]
+          cards:
+            - "I'm gutted it's on Sunday now — that's my cousin's wedding!"
+            - "I would be grateful if you could reconsider the new price."
+            - "Shall we take the bus to the park together?"
+            - "I am afraid I will not be able to attend on Sunday."
+            - "Could you let me know whether a camera will be available to borrow?"
+            - "Let's ask Dilnoza if she can lend us her camera."
+        answer: {buckets: [[0, 2, 5], [1, 3, 4]]}
+        grading: exact
+        explanation_en: "Contractions, 'Shall we…', 'Let's…' and 'gutted' are informal. 'I would be grateful', 'I am afraid' and 'Could you let me know' are formal."
+        explanation_uz: "Qisqartmalar, «Shall we…», «Let's…» va «gutted» — norasmiy. «I would be grateful», «I am afraid» va «Could you let me know» — rasmiy iboralar."

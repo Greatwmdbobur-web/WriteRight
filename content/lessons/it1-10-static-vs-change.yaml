@@ -1,0 +1,133 @@
+slug: it1-10-static-vs-change
+exam: ielts_academic
+task: ielts_t1
+unit_code: IT1-10
+sort_order: 10
+title_en: "Static comparison or change over time?"
+title_uz: "Statik solishtirish yoki vaqt bo'yicha o'zgarish?"
+question_type: data_analysis
+tier: upper_intermediate
+cefr_target: b2
+estimated_minutes: 30
+spec_version: ielts-wbd-2023-05
+last_verified_at: 2026-12-21
+sources:
+  - {title: "IELTS Writing Band Descriptors, public version, updated May 2023", url: "https://ielts.org/cdn/ielts-downloadable-assets/ielts-guidance-and-support/ielts-guides/ielts-writing-band-descriptors.pdf"}
+objectives:
+  - {en: "Decide from the visual whether to describe comparison or change.", uz: "Vizualga qarab solishtirishni yoki o'zgarishni tasvirlash kerakligini aniqlash."}
+  - {en: "Choose the right tense for past, present and future data.", uz: "O'tgan, hozirgi va kelajak ma'lumotlari uchun to'g'ri zamonni tanlash."}
+  - {en: "Avoid trend language for static data.", uz: "Statik ma'lumot uchun tendensiya tilidan qochish."}
+body:
+  - type: explanation
+    heading_en: "Ask two questions before you write"
+    heading_uz: "Yozishdan oldin ikki savol bering"
+    en: |
+      **1. How many points in time?** One point in time (a single year) means **static data**: compare, rank and give proportions. Two points means you compare **then and now**. Three or more points means a **trend**: describe the direction, speed, peaks and lows.
+
+      **2. When is the data?** Past dates take the **past simple** (*rose, was*). Data with no date, or a general fact, takes the **present simple** (*the chart shows; men spend*). Projections take future forms: *is expected to rise, is predicted to reach, will probably fall*. Mixing tenses without a reason is a Grammatical Range and Accuracy problem, and saying something *rose* when the chart shows only one year is a Task Achievement problem.
+    uz: |
+      **1. Nechta vaqt nuqtasi bor?** Bitta vaqt nuqtasi (bitta yil) — **statik ma'lumot**: solishtiring, tartiblang, ulushlarni bering. Ikki nuqta bo'lsa, **avval va hozir**ni solishtirasiz. Uch va undan ko'p nuqta — **tendensiya**: yo'nalish, tezlik, cho'qqi va eng past nuqtalarni tasvirlang.
+
+      **2. Ma'lumot qaysi vaqtga tegishli?** O'tgan sanalar uchun **o'tgan oddiy zamon** (*rose, was*). Sanasiz ma'lumot yoki umumiy fakt uchun **hozirgi oddiy zamon** (*the chart shows; men spend*). Prognozlar uchun kelasi zamon shakllari: *is expected to rise, is predicted to reach, will probably fall*. Sababsiz zamonlarni aralashtirish Grammatical Range and Accuracy muammosi, diagrammada faqat bitta yil bo'lsa *rose* deyish esa Task Achievement muammosi.
+  - type: table
+    heading_en: "Which language?"
+    heading_uz: "Qaysi til?"
+    columns_en: ["Visual", "Type", "Main language"]
+    columns_uz: ["Vizual", "Turi", "Asosiy til"]
+    rows:
+      - {en: ["IT1-Q3: travel to college, 2024", "static", "most / least, twice as many, a third"], uz: ["IT1-Q3: kollejga borish, 2024", "statik", "«most / least, twice as many, a third»"]}
+      - {en: ["IT1-Q4: spending, 1995 and 2025", "two points", "rose from … to, the share fell, was reversed"], uz: ["IT1-Q4: xarajatlar, 1995 va 2025", "ikki nuqta", "«rose from … to, the share fell, was reversed»"]}
+      - {en: ["IT1-Q2: passengers, 2004–2024", "trend", "rose steadily, overtook, remained stable"], uz: ["IT1-Q2: yo'lovchilar, 2004–2024", "tendensiya", "«rose steadily, overtook, remained stable»"]}
+      - {en: ["Projection to 2040", "future trend", "is expected to, is projected to reach"], uz: ["2040-yilgacha prognoz", "kelajak tendensiyasi", "«is expected to, is projected to reach»"]}
+  - type: example
+    level: "model"
+    label_en: "The same fact in three types of data"
+    label_uz: "Bitta fakt uch xil ma'lumot turida"
+    text: |
+      Static (2024 only): The bus was the most common way to travel, used by 38% of students.
+      Two points (2014 and 2024): The proportion of students travelling by bus rose from 30% to 38%.
+      Projection (to 2034): The share of students travelling by bus is expected to reach around 45%.
+    note_en: "Only the first sentence matches IT1-Q3. The other two show how the language would change if the data were different (these figures are invented for the example)."
+    note_uz: "Faqat birinchi gap IT1-Q3'ga mos. Qolgan ikkitasi ma'lumot boshqacha bo'lsa, til qanday o'zgarishini ko'rsatadi (bu raqamlar misol uchun o'ylab topilgan)."
+  - type: common_mistake
+    wrong: "In 2040, the population will be increased to 12 million."
+    right: "By 2040, the population is expected to increase to 12 million."
+    why_en: "'Increase' is intransitive here, so no passive; projections are usually reported with 'is expected / predicted to'."
+    why_uz: "Bu yerda «increase» o'timsiz, majhul nisbat yo'q; prognozlar odatda «is expected / predicted to» bilan beriladi."
+  - type: common_mistake
+    wrong: "The chart showed that 38% of students take the bus."
+    right: "The chart shows that 38% of students took the bus in 2024."
+    why_en: "The chart shows (now); the data happened in 2024 (past)."
+    why_uz: "Diagramma ko'rsatadi (hozir); ma'lumot 2024-yilga tegishli (o'tgan zamon)."
+  - type: examiner_note
+    en: "Underline the time phrase in the question before you plan. It tells you both the type of language and the tense."
+    uz: "Reja tuzishdan oldin savoldagi vaqt iborasining tagiga chizing. U sizga til turini ham, zamonni ham aytadi."
+exercises:
+  - type: drag_drop
+    tier: upper_intermediate
+    cefr_target: b2
+    skill_tags: [data_type, ielts_t1]
+    title_en: "Static or change?"
+    title_uz: "Statikmi yoki o'zgarishmi?"
+    instructions_en: "Put each question into the right group."
+    instructions_uz: "Har bir savolni to'g'ri guruhga joylang."
+    learning_objective_en: "Identify the data type from the question."
+    learning_objective_uz: "Savoldan ma'lumot turini aniqlash."
+    items:
+      - prompt:
+          buckets: ["Static (one time point)", "Change over time", "Future projection"]
+          cards:
+            - "The chart shows the favourite sports of children in one school in 2023."
+            - "The graph shows the price of bread in three countries from 2000 to 2020."
+            - "The table shows predicted car ownership in four cities in 2030 and 2050."
+            - "The pie chart shows how a charity spent its money last year."
+            - "The bar chart shows mobile phone sales in 2015, 2020 and 2025."
+        answer: {buckets: [[0, 3], [1, 4], [2]]}
+        grading: exact
+        explanation_en: "One year = static; several past years = change; future years = projection."
+        explanation_uz: "Bitta yil = statik; bir necha o'tgan yil = o'zgarish; kelajak yillari = prognoz."
+  - type: sentence_correction
+    tier: upper_intermediate
+    cefr_target: b2
+    skill_tags: [tense, ielts_t1]
+    error_categories: [tense, grammar]
+    title_en: "Correct the tense or the language"
+    title_uz: "Zamonni yoki tilni tuzating"
+    instructions_en: "Each sentence uses the wrong tense or the wrong type of language for its data. Correct it."
+    instructions_uz: "Har bir gapda ma'lumotiga mos kelmaydigan zamon yoki til turi ishlatilgan. Tuzating."
+    learning_objective_en: "Match tense and language to the data."
+    learning_objective_uz: "Zamon va tilni ma'lumotga moslashtirish."
+    items:
+      - prompt: {stem: "(Data: 2024 only) Walking rose to 22%."}
+        answer: {accept: ["Walking accounted for 22% of journeys.", "22% of students walked to college.", "Walking was the main way of travelling for 22% of students."]}
+        grading: ai_rubric
+        explanation_en: "One year: no 'rose'. Give the proportion."
+        explanation_uz: "Bitta yil: «rose» bo'lmaydi. Ulushni bering."
+      - prompt: {stem: "(Data: 2030 projection) Car ownership increased to 60%."}
+        answer: {accept: ["Car ownership is expected to increase to 60%.", "Car ownership is predicted to rise to 60% by 2030."]}
+        grading: ai_rubric
+        explanation_en: "Future data: use a projection structure."
+        explanation_uz: "Kelajak ma'lumoti: prognoz tuzilmasini ishlating."
+      - prompt: {stem: "(Data: 2004–2024) Metro use rises steadily."}
+        answer: {accept: ["Metro use rose steadily.", "Metro use rose steadily between 2004 and 2024."]}
+        grading: any_of
+        explanation_en: "Past dates: past simple."
+        explanation_uz: "O'tgan sanalar: o'tgan oddiy zamon."
+  - type: short_writing
+    tier: upper_intermediate
+    cefr_target: b2
+    skill_tags: [ielts_t1, comparison]
+    title_en: "Same data, two ways"
+    title_uz: "Bir ma'lumot, ikki usulda"
+    instructions_en: "Using IT1-Q5, write one sentence that compares activities in 2024 only (static), and one that describes a change between 2010 and 2024."
+    instructions_uz: "IT1-Q5 asosida faqat 2024-yildagi mashg'ulotlarni solishtiradigan bitta gap (statik) va 2010–2024 orasidagi o'zgarishni tasvirlaydigan bitta gap yozing."
+    learning_objective_en: "Switch between comparison and change language."
+    learning_objective_uz: "Solishtirish va o'zgarish tili orasida almashish."
+    items:
+      - prompt: {question_set: IT1-Q5}
+        answer:
+          model: "In 2024, teenagers spent more time on social media (14 hours a week) than on any other activity. Between 2010 and 2024, the time they spent watching television fell from 10 to 4 hours a week."
+          rubric: ["first sentence static comparison", "second sentence change with from/to", "accurate figures", "past tense"]
+        grading: ai_rubric
+        explanation_en: "Static: comparative or superlative. Change: a verb of change with from … to …."
+        explanation_uz: "Statik: qiyosiy yoki orttirma daraja. O'zgarish: «from … to …» bilan o'zgarish fe'li."

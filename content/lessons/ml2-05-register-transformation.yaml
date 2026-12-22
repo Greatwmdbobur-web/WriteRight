@@ -1,0 +1,152 @@
+slug: ml2-05-register-transformation
+exam: multilevel
+task: ml_2
+unit_code: ML2-05
+sort_order: 5
+title_en: "Register transformation: from chat to publication"
+title_uz: "Uslubni o'zgartirish: suhbatdan nashrgacha"
+question_type: online_publication
+tier: advanced
+cefr_target: c1
+estimated_minutes: 40
+spec_version: uzbmb-2025-10
+last_verified_at: 2026-12-21
+sources:
+  - {title: "UZBMB: Yozish bo'limi tavsifi, yangi format (2025-10-13)", url: "https://api-portal.gov.uz/uploads/165/2025/10/13/99dfbb36-0f1d-2c70-8a4e-e1382a5f255b_media_.pdf"}
+  - {title: "UZBMB: Yozish bo'limi baholash mezonlari, yangi format (2025-10-13)", url: "https://api-portal.gov.uz/uploads/165/2025/10/13/b260e792-2fc6-630d-5bfe-399a2a0e55b6_media_.pdf"}
+objectives:
+  - {en: "Recognise the register of a published blog post, forum post or article.", uz: "Nashr etiladigan blog posti, forum posti yoki maqola uslubini tanish."}
+  - {en: "Rewrite chatty or text-message language at C1 publication level.", uz: "Suhbat yoki SMS uslubidagi tilni C1 nashr darajasida qayta yozish."}
+  - {en: "Write a magazine article with an engaging title and opening.", uz: "Qiziqarli sarlavha va boshlanishli jurnal maqolasi yozish."}
+body:
+  - type: explanation
+    heading_en: "Neither a text message nor an essay"
+    heading_uz: "Na SMS, na insho"
+    en: |
+      Task 2 asks for a text for an **online publication**: a blog post, a forum post or a magazine article. Register is one of the six aspects in every score level of the official criteria, so the language must suit a **public reader** who does not know you.
+
+      Learners often make one of two mistakes. Some write as if chatting with a friend: slang, emojis, "sooo", "lol", many exclamation marks. Others write a stiff exam essay: "This essay will discuss…", "In conclusion, it can be seen that…". A good publication text sits between the two: **personal and lively, but controlled and accurate**.
+    uz: |
+      2-topshiriqda **onlayn nashr** uchun matn so'raladi: blog posti, forum posti yoki jurnal maqolasi. Uslub rasmiy mezonlardagi har bir ball darajasining oltita jihatidan biri, shuning uchun til sizni tanimaydigan **keng o'quvchiga** mos bo'lishi kerak.
+
+      O'quvchilar ko'pincha ikki xatodan birini qiladi. Ba'zilari do'st bilan chatlashayotgandek yozadi: jargon, emoji, «sooo», «lol», ko'p undov belgisi. Boshqalari qotib qolgan imtihon inshosini yozadi: «This essay will discuss…», «In conclusion, it can be seen that…». Yaxshi nashr matni ikkalasining o'rtasida turadi: **shaxsiy va jonli, lekin nazorat ostida va aniq**.
+  - type: table
+    heading_en: "Chat → publication"
+    heading_uz: "Suhbat → nashr"
+    columns_en: ["Chat style", "Publication style"]
+    columns_uz: ["Suhbat uslubi", "Nashr uslubi"]
+    rows:
+      - {en: ["social media is sooo bad lol", "Social media may be doing more harm than we realise."], uz: ["«social media is sooo bad lol»", "«Social media may be doing more harm than we realise.»"]}
+      - {en: ["everyone is on their phones 24/7!!!", "Many of us check our phones dozens of times a day."], uz: ["«everyone is on their phones 24/7!!!»", "«Many of us check our phones dozens of times a day.»"]}
+      - {en: ["tbh I kinda agree", "To be honest, I partly agree."], uz: ["«tbh I kinda agree»", "«To be honest, I partly agree.»"]}
+      - {en: ["its gonna get worse", "The situation is likely to get worse."], uz: ["«its gonna get worse»", "«The situation is likely to get worse.»"]}
+      - {en: ["u should try it!!", "Why not try it yourself?"], uz: ["«u should try it!!»", "«Why not try it yourself?»"]}
+  - type: table
+    heading_en: "Tools that keep it lively but controlled"
+    heading_uz: "Matnni jonli, lekin nazoratda saqlaydigan vositalar"
+    columns_en: ["Tool", "Example"]
+    columns_uz: ["Vosita", "Misol"]
+    rows:
+      - {en: ["Short personal story as an opening", "Last month I sat in a café with five friends, and nobody said a word."], uz: ["Boshlanishda qisqa shaxsiy voqea", "«Last month I sat in a café with five friends, and nobody said a word.»"]}
+      - {en: ["Rhetorical question", "Is social media really bringing us together?"], uz: ["Ritorik savol", "«Is social media really bringing us together?»"]}
+      - {en: ["Hedging instead of exaggeration", "may, tend to, many of us, it seems"], uz: ["Mubolag'a o'rniga ehtiyotkor ifoda", "«may, tend to, many of us, it seems»"]}
+      - {en: ["Direct address to the reader", "Next time you meet your friends, why not…?"], uz: ["O'quvchiga to'g'ridan-to'g'ri murojaat", "«Next time you meet your friends, why not…?»"]}
+      - {en: ["Precise vocabulary", "deliberately, genuinely, wide but shallow"], uz: ["Aniq so'z tanlovi", "«deliberately, genuinely, wide but shallow»"]}
+  - type: example
+    level: "model"
+    label_en: "Model article — ML2-P3 (magazine article)"
+    label_uz: "Namuna maqola — ML2-P3 (jurnal maqolasi)"
+    text: |
+      Is social media making us less social?
+
+      Last month I sat in a café with five friends, and for almost ten minutes nobody said a word. We were all scrolling through our phones, reacting to posts by people who were not even in the room. It made me wonder: is social media bringing us together, or slowly pulling us apart?
+
+      There is no doubt that these platforms help us stay in touch. My cousin, who studies in Seoul, feels much closer to our family because she can send photos and short videos every day. For people who live far from home, that connection is genuinely valuable.
+
+      However, I believe online contact is starting to replace, rather than support, real conversation. When we can simply "like" a friend's news, we often feel no need to call them, and a quick emoji takes the place of a proper chat. Over time, our friendships risk becoming wide but shallow.
+
+      The answer, I think, is not to give up social media but to use it more deliberately. Next time you meet your friends, why not leave your phones in your bags? You may be surprised by how much you have to say.
+    note_en: "Title, a short personal opening, a balanced middle with a clear personal view, and a closing that speaks to the reader. Register is personal but never slangy; complex structures (relative clauses, 'rather than', 'not … but …') are used accurately. Length is within 180–200 words. Teaching model; any level is an estimate."
+    note_uz: "Sarlavha, qisqa shaxsiy boshlanish, aniq shaxsiy fikr bilan muvozanatli o'rta qism va o'quvchiga murojaat qiluvchi yakun. Uslub shaxsiy, lekin hech qachon jargonli emas; murakkab strukturalar (nisbiy ergash gaplar, «rather than», «not … but …») to'g'ri ishlatilgan. Hajm 180–200 so'z ichida. O'quv namunasi; har qanday daraja taxminiy."
+  - type: common_mistake
+    wrong: "In this essay I will discuss whether social media makes people less social."
+    right: "Last month I sat in a café with five friends, and nobody said a word."
+    why_en: "An exam-essay opening does not suit a magazine article. Start with something that makes the reader want to continue."
+    why_uz: "Imtihon inshosi boshlanishi jurnal maqolasiga mos emas. O'quvchini davom ettirishga undaydigan narsa bilan boshlang."
+  - type: common_mistake
+    wrong: "Everybody is addicted to social media!!!"
+    right: "Many of us find it hard to put our phones down."
+    why_en: "Exaggeration and repeated exclamation marks look careless; hedged statements are more convincing."
+    why_uz: "Mubolag'a va takroriy undov belgilari beparvolikdek ko'rinadi; ehtiyotkor ifodalar ishonarliroq."
+  - type: examiner_note
+    en: "The C1 descriptors for Task 2 reward varied, skilful linking and wide vocabulary, not slang. A single informal phrase can be fine in a blog post if it is deliberate; a text full of chat features cannot reach the top band."
+    uz: "2-topshiriqning C1 tavsiflari jargonni emas, xilma-xil va mohirona bog'lovchilar hamda keng so'z boyligini rag'batlantiradi. Blog postida ataylab ishlatilgan bitta norasmiy ibora mos kelishi mumkin; lekin chat belgilari bilan to'la matn eng yuqori darajaga chiqa olmaydi."
+exercises:
+  - type: sentence_transformation
+    tier: advanced
+    cefr_target: c1
+    skill_tags: [ml_2, register]
+    error_categories: [register, spelling, punctuation]
+    title_en: "Upgrade the register"
+    title_uz: "Uslubni ko'taring"
+    instructions_en: "Rewrite each sentence for a magazine article. Keep the meaning; remove chat features."
+    instructions_uz: "Har bir gapni jurnal maqolasi uchun qayta yozing. Ma'noni saqlang; chat belgilarini olib tashlang."
+    learning_objective_en: "Turn chat language into controlled publication language."
+    learning_objective_uz: "Suhbat tilini nazorat ostidagi nashr tiliga aylantirish."
+    items:
+      - prompt: {stem: "online classes r so boring, nobody listens lol"}
+        answer: {accept: ["Many students find online classes difficult to concentrate in.", "Online classes can be hard to stay focused in, and many students stop listening."]}
+        grading: ai_rubric
+        explanation_en: "Full spelling, no 'lol', and hedging ('many students') instead of 'nobody'."
+        explanation_uz: "To'liq imlo, «lol» yo'q, «nobody» o'rniga ehtiyotkor «many students»."
+      - prompt: {stem: "tbh working from home is the best thing ever!!!"}
+        answer: {accept: ["To be honest, I think working from home has many advantages.", "Personally, I believe working from home is one of the best changes of recent years."]}
+        grading: ai_rubric
+        explanation_en: "Replace the abbreviation and the exaggeration; one clear opinion is enough."
+        explanation_uz: "Qisqartma va mubolag'ani almashtiring; bitta aniq fikr yetarli."
+      - prompt: {stem: "u should defo try a weekend without ur phone"}
+        answer: {accept: ["Why not try spending a weekend without your phone?", "I would definitely recommend spending a weekend without your phone."]}
+        grading: ai_rubric
+        explanation_en: "A rhetorical question or a recommendation addresses the reader in a controlled way."
+        explanation_uz: "Ritorik savol yoki tavsiya o'quvchiga nazorat ostida murojaat qiladi."
+  - type: multiple_choice
+    tier: advanced
+    cefr_target: c1
+    skill_tags: [ml_2, register, openings]
+    error_categories: [register]
+    title_en: "Choose the best opening"
+    title_uz: "Eng yaxshi boshlanishni tanlang"
+    instructions_en: "ML2-P3 (magazine article). Choose the best first sentence."
+    instructions_uz: "ML2-P3 (jurnal maqolasi). Eng yaxshi birinchi gapni tanlang."
+    learning_objective_en: "Match the opening to the genre and reader."
+    learning_objective_uz: "Boshlanishni janr va o'quvchiga moslashtirish."
+    items:
+      - prompt:
+          question_set: ML2-P3
+          options:
+            - "This essay will discuss the advantages and disadvantages of social media."
+            - "OMG social media is ruining everything!!!"
+            - "When did you last have a long conversation with a friend without either of you checking a phone?"
+            - "Social media is a type of website."
+        answer: {accept: [2]}
+        grading: exact
+        explanation_en: "A direct question to the reader is engaging and suits a magazine. 1 is essay register, 2 is chat register, 4 is flat and obvious."
+        explanation_uz: "O'quvchiga to'g'ridan-to'g'ri savol qiziqarli va jurnalga mos. 1 — insho uslubi, 2 — chat uslubi, 4 — quruq va ma'lum gap."
+  - type: timed_writing
+    tier: advanced
+    cefr_target: c1
+    skill_tags: [ml_2, exam_practice]
+    title_en: "Exam task: ML2-P1 (blog post)"
+    title_uz: "Imtihon topshirig'i: ML2-P1 (blog posti)"
+    instructions_en: "You write a blog for young people about study and work. Some people believe that working from home makes people more productive, while others think it damages teamwork. Write a blog post giving your opinion and supporting your ideas with examples. Write 180–200 words. You have 35 minutes."
+    instructions_uz: "Siz yoshlar uchun o'qish va ish haqida blog yuritasiz. Ba'zilar uydan ishlash odamlarni samaraliroq qiladi, deb hisoblaydi; boshqalar esa bu jamoaviy ishga zarar beradi, deydi. Fikringizni bildirgan va misollar bilan asoslangan blog posti yozing. 180–200 so'z. Vaqt: 35 daqiqa."
+    learning_objective_en: "Write a full Part 2 text in the right register under exam conditions."
+    learning_objective_uz: "To'liq 2-qism matnini to'g'ri uslubda imtihon sharoitida yozish."
+    time_limit_seconds: 2100
+    items:
+      - prompt: {question_set: ML2-P1, task: ml_2}
+        answer:
+          rubric: ["clear personal opinion", "engages with both views", "examples", "blog register: personal, controlled, no slang", "180–200 words"]
+        grading: ai_rubric
+        explanation_en: "Compare your post with the model texts for ML2-P1 in lesson ML2-04, then check every sentence for chat features."
+        explanation_uz: "Postingizni ML2-04 darsidagi ML2-P1 namunalari bilan solishtiring, so'ng har bir gapni chat belgilari bor-yo'qligiga tekshiring."

@@ -1,0 +1,72 @@
+# Writing Academy — full curriculum map (Phase 2), version 0.1, 2026-12-21
+# status: written = full lesson file in content/lessons/; planned = outline only (next batch)
+# Every lesson follows the same block format (see content/README.md).
+
+modules:
+  - exam: multilevel
+    task: ml_1_1
+    title_en: "Multilevel Task 1.1 — Informal email (~50 words, B1)"
+    title_uz: "Multilevel 1.1 — Norasmiy elektron xat (taxminan 50 so'z, B1)"
+    priority: 1
+    lessons:
+      - {code: ML11-01, status: written, title_en: "Reading the task: the input email and the instruction line", title_uz: "Topshiriqni o'qish: kirish xati va ko'rsatma"}
+      - {code: ML11-02, status: written, title_en: "Informal language toolkit: openings, feelings, plans, suggestions, endings", title_uz: "Norasmiy til vositalari: boshlanish, his-tuyg'u, reja, taklif, yakun"}
+      - {code: ML11-03, status: written, title_en: "Writing 50 words that cover everything", title_uz: "50 so'zda hamma narsani aytish"}
+      - {code: ML11-04, status: written, title_en: "Common mistakes, self-check and a full exam task", title_uz: "Ko'p uchraydigan xatolar, o'zini tekshirish va to'liq topshiriq"}
+  - exam: multilevel
+    task: ml_1_2
+    title_en: "Multilevel Task 1.2 — Formal email (120–150 words, B2)"
+    title_uz: "Multilevel 1.2 — Rasmiy elektron xat (120–150 so'z, B2)"
+    priority: 1
+    lessons:
+      - {code: ML12-01, status: written, title_en: "Reader, purpose and the six-part structure", title_uz: "O'quvchi, maqsad va olti qismli tuzilma"}
+      - {code: ML12-02, status: written, title_en: "Formal vs informal: register in practice", title_uz: "Rasmiy va norasmiy uslub: amaliyotda"}
+      - {code: ML12-03, status: written, title_en: "Functions: complaining, requesting, suggesting, explaining", title_uz: "Vazifalar: shikoyat, iltimos, taklif, tushuntirish"}
+      - {code: ML12-04, status: written, title_en: "Strong, average and weak emails — why they score what they score", title_uz: "Kuchli, o'rtacha va zaif xatlar — nega shu ballni oladi"}
+      - {code: ML12-05, status: written, title_en: "Applying for opportunities and expressing concern", title_uz: "Imkoniyatga ariza va xavotirni bildirish"}
+  - exam: multilevel
+    task: ml_2
+    title_en: "Multilevel Task 2 — Online publication text (180–200 words, C1)"
+    title_uz: "Multilevel 2 — Onlayn nashr uchun matn (180–200 so'z, C1)"
+    priority: 1
+    lessons:
+      - {code: ML2-01, status: written, title_en: "Blog post, forum post, magazine article: audience, tone, purpose", title_uz: "Blog posti, forum posti, jurnal maqolasi: o'quvchi, ohang, maqsad"}
+      - {code: ML2-02, status: written, title_en: "From prompt to a clear central argument", title_uz: "Topshiriqdan aniq asosiy fikrgacha"}
+      - {code: ML2-03, status: written, title_en: "Developing paragraphs and cohesion at C1", title_uz: "C1 darajada paragraf rivoji va bog'lanish"}
+      - {code: ML2-04, status: written, title_en: "Model texts at three levels and a timed task", title_uz: "Uch darajadagi namunalar va vaqtli topshiriq"}
+      - {code: ML2-05, status: written, title_en: "Register transformation: from chat to publication", title_uz: "Uslubni o'zgartirish: suhbatdan nashrgacha"}
+  - exam: ielts_academic
+    task: ielts_t1
+    title_en: "IELTS Academic Writing Task 1 (150+ words)"
+    title_uz: "IELTS Academic Writing 1-topshiriq (kamida 150 so'z)"
+    priority: 2
+    lessons:
+      - {code: IT1-01, status: written, title_en: "What Task 1 asks and how it is marked", title_uz: "1-topshiriq nimani talab qiladi va qanday baholanadi"}
+      - {code: IT1-02, status: written, title_en: "Introduction: paraphrasing the question", title_uz: "Kirish: savolni o'z so'zlaringiz bilan berish"}
+      - {code: IT1-03, status: written, title_en: "The overview: selecting key features", title_uz: "Umumiy xulosa (overview): asosiy xususiyatlarni tanlash"}
+      - {code: IT1-04, status: written, title_en: "Line graphs: the language of change and a full model", title_uz: "Chiziqli grafiklar: o'zgarish tili va to'liq namuna"}
+      - {code: IT1-05, status: written, title_en: "Bar charts and the language of comparison", title_uz: "Ustunli diagramma va solishtirish tili"}
+      - {code: IT1-06, status: written, title_en: "Pie charts and tables: describing proportions", title_uz: "Doiraviy diagramma va jadval: ulushlarni tasvirlash"}
+      - {code: IT1-07, status: written, title_en: "Mixed charts: linking two visuals", title_uz: "Aralash diagrammalar: ikki vizualni bog'lash"}
+      - {code: IT1-08, status: written, title_en: "Process diagrams and the passive", title_uz: "Jarayon diagrammasi va majhul nisbat"}
+      - {code: IT1-09, status: written, title_en: "Maps: describing changes in a place", title_uz: "Xaritalar: joydagi o'zgarishlarni tasvirlash"}
+      - {code: IT1-10, status: written, title_en: "Static comparison or change over time?", title_uz: "Statik solishtirish yoki vaqt bo'yicha o'zgarish?"}
+      - {code: IT1-11, status: written, title_en: "Timed practice and self-editing", title_uz: "Vaqtli mashq va o'zini tahrirlash"}
+  - exam: ielts_academic
+    task: ielts_t2
+    title_en: "IELTS Academic Writing Task 2 (250+ words)"
+    title_uz: "IELTS Academic Writing 2-topshiriq (kamida 250 so'z)"
+    priority: 2
+    lessons:
+      - {code: IT2-01, status: written, title_en: "Understanding the question: essay types and their traps", title_uz: "Savolni tushunish: insho turlari va tuzoqlari"}
+      - {code: IT2-02, status: written, title_en: "Planning and the thesis statement", title_uz: "Reja va tezis"}
+      - {code: IT2-03, status: written, title_en: "Developing a paragraph: PEEL and beyond", title_uz: "Paragrafni rivojlantirish: PEEL va boshqa usullar"}
+      - {code: IT2-04, status: written, title_en: "One question, three levels: model essays explained", title_uz: "Bitta savol, uch daraja: namunaviy insholar tahlili"}
+      - {code: IT2-05, status: written, title_en: "Opinion essays: to what extent do you agree?", title_uz: "Fikr inshosi: qay darajada rozisiz?"}
+      - {code: IT2-06, status: written, title_en: "Discuss both views and give your opinion", title_uz: "Ikki qarashni muhokama qilish va fikr bildirish"}
+      - {code: IT2-07, status: written, title_en: "Advantages and disadvantages, and 'outweigh' questions", title_uz: "Afzallik va kamchilik hamda «outweigh» savollari"}
+      - {code: IT2-08, status: written, title_en: "Problem–solution and cause–effect essays", title_uz: "Muammo–yechim va sabab–oqibat insholari"}
+      - {code: IT2-09, status: written, title_en: "Two-part questions and 'positive or negative development'", title_uz: "Ikki qismli savollar va «ijobiy yoki salbiy o'zgarish»"}
+      - {code: IT2-10, status: written, title_en: "Topic vocabulary banks (16 topics)", title_uz: "Mavzular bo'yicha lug'at banklari (16 mavzu)"}
+      - {code: IT2-11, status: written, title_en: "Advanced grammar for Task 2", title_uz: "2-topshiriq uchun murakkab grammatika"}
+      - {code: IT2-12, status: written, title_en: "Introductions, conclusions and timed practice", title_uz: "Kirish, xulosa va vaqtli mashq"}

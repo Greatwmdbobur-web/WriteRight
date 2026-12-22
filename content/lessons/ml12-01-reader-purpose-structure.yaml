@@ -1,0 +1,151 @@
+slug: ml12-01-reader-purpose-structure
+exam: multilevel
+task: ml_1_2
+unit_code: ML12-01
+sort_order: 1
+title_en: "Reader, purpose and the six-part structure"
+title_uz: "O'quvchi, maqsad va olti qismli tuzilma"
+question_type: formal_email
+tier: intermediate
+cefr_target: b2
+estimated_minutes: 30
+spec_version: uzbmb-2025-10
+last_verified_at: 2026-12-21
+sources:
+  - {title: "UZBMB: Yozish bo'limi topshiriq tafsilotlari, yangi format (2025-10-13)", url: "https://api-portal.gov.uz/uploads/165/2025/10/13/99dfbb36-0f1d-2c70-8a4e-e1382a5f255b_media_.pdf"}
+  - {title: "UZBMB: Yozish bo'limi baholash mezonlari, yangi format (2025-10-13)", url: "https://api-portal.gov.uz/uploads/165/2025/10/13/b260e792-2fc6-630d-5bfe-399a2a0e55b6_media_.pdf"}
+objectives:
+  - {en: "Identify the recipient, the purpose and every required point.", uz: "Qabul qiluvchi, maqsad va har bir talab qilingan bandni aniqlash."}
+  - {en: "Organise a 120–150-word formal email in six parts.", uz: "120–150 so'zli rasmiy xatni olti qismga ajratib tuzish."}
+  - {en: "Choose the correct greeting and closing.", uz: "To'g'ri murojaat va xayrlashuvni tanlash."}
+body:
+  - type: explanation
+    heading_en: "What Task 1.2 is"
+    heading_uz: "1.2-topshiriq nima"
+    en: |
+      Task 1.2 uses the **same input email** as Task 1.1, but now you write to the organisation (a manager, customer services, a head of department). The official task details say the reader is named in the instruction and **may or may not** know you. You must write **120–150 words** in a formal style. The task is scored from 0 to 5; a score of 3–4 needs B2-level writing, and 5 is given for writing above B2.
+
+      To reach band 4 the official descriptor requires that **all** the task requirements are covered and the style fully fits the task. In practice this means: answer every action point and every part of the instruction line.
+    uz: |
+      1.2-topshiriqda 1.1 dagi **o'sha kirish xati** ishlatiladi, lekin endi tashkilotga (menejer, mijozlar xizmati, bo'lim rahbari) yozasiz. Rasmiy tafsilotlarga ko'ra o'quvchi ko'rsatmada aniq aytiladi va u sizni tanishi **ham, tanimasligi ham** mumkin. Rasmiy uslubda **120–150 so'z** yozish kerak. Topshiriq 0 dan 5 gacha baholanadi; 3–4 ball uchun B2 darajadagi yozuv kerak, 5 ball esa B2 dan yuqori ishga beriladi.
+
+      Rasmiy tavsifga ko'ra 4 ball uchun **barcha** talablar bajarilishi va uslub topshiriqqa to'liq mos bo'lishi shart. Amalda bu: har bir harakat bandiga va ko'rsatmaning har bir qismiga javob bering.
+  - type: table
+    heading_en: "The six-part structure"
+    heading_uz: "Olti qismli tuzilma"
+    columns_en: ["Part", "Job", "Useful language", "Words"]
+    columns_uz: ["Qism", "Vazifasi", "Foydali iboralar", "So'z"]
+    rows:
+      - {en: ["1. Greeting", "Address the reader correctly", "Dear Mr Karimov, / Dear Club Manager, / Dear Sir or Madam,", "3"], uz: ["1. Murojaat", "O'quvchiga to'g'ri murojaat", "«Dear Mr Karimov,» / «Dear Club Manager,» / «Dear Sir or Madam,»", "3"]}
+      - {en: ["2. Purpose", "Say why you are writing", "I am writing in response to your email about…", "12–18"], uz: ["2. Maqsad", "Nima uchun yozayotganingiz", "«I am writing in response to your email about…»", "12–18"]}
+      - {en: ["3. Situation / feelings", "Your reaction, politely", "While I understand that…, I must admit that…", "25–35"], uz: ["3. Vaziyat / munosabat", "Munosabatingiz, xushmuomala", "«While I understand that…, I must admit that…»", "25–35"]}
+      - {en: ["4. Required points", "Answer every action point", "Regarding…, / As for…, / I would also like to…", "40–55"], uz: ["4. Talab qilingan bandlar", "Har bir harakat bandiga javob", "«Regarding…,» / «As for…,» / «I would also like to…»", "40–55"]}
+      - {en: ["5. Request / suggestion", "What you want them to do", "Would it be possible to…? / Could you consider…?", "15–25"], uz: ["5. Iltimos / taklif", "Ulardan nima kutasiz", "«Would it be possible to…?» / «Could you consider…?»", "15–25"]}
+      - {en: ["6. Closing", "Polite ending + full name", "I look forward to hearing from you. Yours sincerely, …", "8–10"], uz: ["6. Yakun", "Xushmuomala yakun + to'liq ism", "«I look forward to hearing from you. Yours sincerely, …»", "8–10"]}
+  - type: explanation
+    heading_en: "Greetings and closings that match"
+    heading_uz: "Bir-biriga mos murojaat va yakun"
+    en: |
+      - Name known (*Dear Ms Usmonova*) → **Yours sincerely**.
+      - Name not known (*Dear Sir or Madam*) → **Yours faithfully**.
+      - Job title (*Dear Club Manager*, *Dear Head of Library Services*) → **Yours sincerely** or **Kind regards**.
+
+      Sign with your full name. Never end a formal email with *Bye*, *See you* or *Take care*.
+    uz: |
+      - Ism ma'lum («Dear Ms Usmonova») → **Yours sincerely**.
+      - Ism noma'lum («Dear Sir or Madam») → **Yours faithfully**.
+      - Lavozim bilan («Dear Club Manager», «Dear Head of Library Services») → **Yours sincerely** yoki **Kind regards**.
+
+      To'liq ismingizni yozing. Rasmiy xatni hech qachon «Bye», «See you» yoki «Take care» bilan tugatmang.
+  - type: example
+    level: "estimated 5"
+    label_en: "Model (set ML-A, Task 1.2) with the six parts marked"
+    label_uz: "Namuna (ML-A, 1.2), olti qism belgilangan"
+    text: |
+      Dear Club Manager,
+
+      I am writing in response to your email about the changes to this weekend's photography workshop.
+
+      While I understand that the trainer's illness was unavoidable, I must admit that I am disappointed. Unfortunately, I will not be able to attend on Sunday morning because of a family event, although I could join after 2 p.m. I am also concerned that the higher price may discourage students like me, who already find the fee quite high.
+
+      Regarding the topic, I would be particularly interested in portrait photography in natural light, which the park setting would suit perfectly. As for equipment, I will bring my own camera, so there is no need to reserve one for me.
+
+      Would it be possible to offer a reduced fee to members who can only attend part of the day? I look forward to hearing from you.
+
+      Yours sincerely,
+      Sardor Rahimov
+    note_en: "Part 1: greeting. Part 2: first sentence. Part 3: 'While I understand… concerned…' (feelings + answer to 'can you still come?'). Part 4: topic + camera (the other two action points). Part 5: the request. Part 6: closing. Every requirement in the instruction line and all three action points are covered; linking is varied (While, although, Regarding, As for, so); complex sentences (relative clauses, concession) are accurate."
+    note_uz: "1-qism: murojaat. 2-qism: birinchi gap. 3-qism: «While I understand… concerned…» (munosabat + «kela olasizmi?» savoliga javob). 4-qism: mavzu + kamera (qolgan ikki harakat bandi). 5-qism: iltimos. 6-qism: yakun. Ko'rsatmadagi har bir talab va uchala harakat bandi qamrab olingan; bog'lovchilar xilma-xil (While, although, Regarding, As for, so); murakkab gaplar (nisbiy ergash gap, to'siqsiz gap) xatosiz."
+  - type: examiner_note
+    en: "The estimated 5 reflects the official top-band description: all requirements covered, register fully appropriate, a range of complex structures, error-free punctuation and spelling, wide vocabulary and varied linking. It is an estimate, not an official result."
+    uz: "Taxminiy 5 ball rasmiy eng yuqori daraja tavsifiga asoslangan: barcha talablar bajarilgan, uslub to'liq mos, murakkab strukturalar xilma-xil, punktuatsiya va imlo xatosiz, lug'at keng, bog'lovchilar xilma-xil. Bu taxmin, rasmiy natija emas."
+exercises:
+  - type: multiple_choice
+    tier: intermediate
+    cefr_target: b2
+    skill_tags: [greetings_closings, register]
+    error_categories: [register]
+    title_en: "Match the greeting and closing"
+    title_uz: "Murojaat va yakunni moslang"
+    instructions_en: "Choose the correct closing for each greeting."
+    instructions_uz: "Har bir murojaat uchun to'g'ri yakunni tanlang."
+    learning_objective_en: "Pair greetings and closings correctly."
+    learning_objective_uz: "Murojaat va yakunni to'g'ri juftlash."
+    items:
+      - prompt: {stem: "Dear Sir or Madam,", options: ["Yours sincerely,", "Yours faithfully,", "Love,", "See you soon,"]}
+        answer: {accept: [1]}
+        grading: exact
+        explanation_en: "Unknown name → Yours faithfully."
+        explanation_uz: "Ism noma'lum → Yours faithfully."
+      - prompt: {stem: "Dear Mr Tursunov,", options: ["Yours faithfully,", "Bye,", "Yours sincerely,", "Cheers,"]}
+        answer: {accept: [2]}
+        grading: exact
+        explanation_en: "Name known → Yours sincerely."
+        explanation_uz: "Ism ma'lum → Yours sincerely."
+      - prompt: {stem: "Dear Head of Library Services,", options: ["Take care,", "Kind regards,", "Lots of love,", "Speak soon,"]}
+        answer: {accept: [1]}
+        grading: exact
+        explanation_en: "Job title → Kind regards or Yours sincerely."
+        explanation_uz: "Lavozim → Kind regards yoki Yours sincerely."
+  - type: drag_drop
+    tier: intermediate
+    cefr_target: b2
+    skill_tags: [organisation, ml_1_2]
+    title_en: "Which part of the email?"
+    title_uz: "Xatning qaysi qismi?"
+    instructions_en: "Drag each sentence (set ML-C) to the part of the six-part structure where it belongs."
+    instructions_uz: "Har bir gapni (ML-C) olti qismli tuzilmaning tegishli qismiga joylang."
+    learning_objective_en: "Recognise the function of each part."
+    learning_objective_uz: "Har bir qismning vazifasini tanish."
+    items:
+      - prompt:
+          buckets: ["2. Purpose", "3. Situation / feelings", "4. Required points", "5. Request / suggestion", "6. Closing"]
+          cards:
+            - "I am writing regarding your recent email about the Speaking Club."
+            - "I was disappointed to learn that the evening club has been cancelled."
+            - "I would prefer to move to the online club rather than receive a refund."
+            - "I first heard about the club from a poster in the library."
+            - "Would you consider running the online club on Sunday evenings as well?"
+            - "Thank you for your understanding. Yours faithfully, Kamola Ergasheva"
+        answer: {buckets: [[0], [1], [2, 3], [4], [5]]}
+        grading: exact
+        explanation_en: "The option and 'how you heard' answer action points, so they belong in part 4."
+        explanation_uz: "Tanlangan variant va «qayerdan eshitgan» — harakat bandlariga javob, shuning uchun 4-qismga tegishli."
+  - type: short_writing
+    tier: upper_intermediate
+    cefr_target: b2
+    skill_tags: [ml_1_2, organisation]
+    title_en: "Write parts 2–4"
+    title_uz: "2–4-qismlarni yozing"
+    instructions_en: "Set ML-B: write the purpose sentence, one sentence about how the changes affect you, and one sentence answering the weekend question (40–60 words)."
+    instructions_uz: "ML-B: maqsad gapini, o'zgarishlar sizga qanday ta'sir qilishi haqida bitta gap va dam olish kuni haqidagi savolga javob beradigan bitta gap yozing (40–60 so'z)."
+    learning_objective_en: "Write the core of a formal email accurately."
+    learning_objective_uz: "Rasmiy xatning asosiy qismini to'g'ri yozish."
+    items:
+      - prompt: {min_words: 40, max_words: 60}
+        answer:
+          model: "I am writing in response to your email about the new library hours. As I work part-time until 5 p.m., the earlier closing time leaves me only one hour to study in the library each day. I would certainly use a weekend opening, especially on Saturday mornings."
+          rubric: ["purpose sentence", "effect explained with a reason", "weekend question answered", "formal register"]
+        grading: ai_rubric
+        explanation_en: "The model gives a concrete reason ('I work part-time until 5 p.m.'), which makes the effect clear."
+        explanation_uz: "Namunada aniq sabab bor («I work part-time until 5 p.m.»), shu sababli ta'sir aniq ko'rinadi."

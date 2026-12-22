@@ -1,0 +1,197 @@
+slug: it1-04-line-graph-language
+exam: ielts_academic
+task: ielts_t1
+unit_code: IT1-04
+sort_order: 4
+title_en: "Line graphs: the language of change and a full model"
+title_uz: "Chiziqli grafiklar: o'zgarish tili va to'liq namuna"
+question_type: line_graph
+tier: upper_intermediate
+cefr_target: b2
+estimated_minutes: 45
+spec_version: ielts-wbd-2023-05
+last_verified_at: 2026-12-21
+sources:
+  - {title: "IELTS Writing Band Descriptors, public version, updated May 2023", url: "https://ielts.org/cdn/ielts-downloadable-assets/ielts-guidance-and-support/ielts-guides/ielts-writing-band-descriptors.pdf"}
+  - {title: "IELTS Academic Writing format (ielts.org)", url: "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-writing"}
+objectives:
+  - {en: "Describe rises, falls, peaks and stability accurately.", uz: "O'sish, pasayish, cho'qqi va barqarorlikni aniq tasvirlash."}
+  - {en: "Use prepositions with figures correctly (to, by, from, at).", uz: "Raqamlar bilan predloglarni (to, by, from, at) to'g'ri ishlatish."}
+  - {en: "Group data into body paragraphs and write a full Task 1 response.", uz: "Ma'lumotlarni asosiy xatboshilarga guruhlab, to'liq 1-topshiriq javobini yozish."}
+body:
+  - type: explanation
+    heading_en: "Two ways to describe change"
+    heading_uz: "O'zgarishni tasvirlashning ikki yo'li"
+    en: |
+      You can describe change with a **verb + adverb** or with an **adjective + noun**. Using both makes your writing more varied, which helps Lexical Resource and Grammatical Range and Accuracy — but only if each form is correct.
+
+      - Verb + adverb: *Visitor numbers **rose steadily**.*
+      - Adjective + noun: *There was a **steady rise** in visitor numbers.*
+    uz: |
+      O'zgarishni **fe'l + ravish** yoki **sifat + ot** bilan tasvirlash mumkin. Ikkalasini ishlatish yozuvingizni xilma-xil qiladi, bu Lexical Resource va Grammatical Range and Accuracy uchun foydali — lekin har bir shakl to'g'ri bo'lsagina.
+
+      - Fe'l + ravish: «Visitor numbers **rose steadily**.»
+      - Sifat + ot: «There was a **steady rise** in visitor numbers.»
+  - type: table
+    heading_en: "Verbs and nouns of change"
+    heading_uz: "O'zgarish fe'llari va otlari"
+    columns_en: ["Meaning", "Verb (past)", "Noun"]
+    columns_uz: ["Ma'no", "Fe'l (o'tgan zamon)", "Ot"]
+    rows:
+      - {en: ["go up", "rose, increased, grew, climbed", "a rise, an increase, growth"], uz: ["ko'tarilmoq", "«rose, increased, grew, climbed»", "«a rise, an increase, growth»"]}
+      - {en: ["go down", "fell, decreased, declined, dropped", "a fall, a decrease, a decline, a drop"], uz: ["tushmoq", "«fell, decreased, declined, dropped»", "«a fall, a decrease, a decline, a drop»"]}
+      - {en: ["no change", "remained stable, stayed constant, levelled off", "—"], uz: ["o'zgarmaslik", "«remained stable, stayed constant, levelled off»", "—"]}
+      - {en: ["highest point", "peaked at", "reached a peak of"], uz: ["eng yuqori nuqta", "«peaked at»", "«reached a peak of»"]}
+      - {en: ["lowest point", "hit a low of", "reached a low of"], uz: ["eng past nuqta", "«hit a low of»", "«reached a low of»"]}
+      - {en: ["up and down", "fluctuated", "a fluctuation"], uz: ["ko'tarilib-tushib turmoq", "«fluctuated»", "«a fluctuation»"]}
+  - type: table
+    heading_en: "How big and how fast"
+    heading_uz: "Qanchalik katta va qanchalik tez"
+    columns_en: ["Size / speed", "Adverb", "Adjective"]
+    columns_uz: ["Hajm / tezlik", "Ravish", "Sifat"]
+    rows:
+      - {en: ["large", "sharply, dramatically, significantly", "sharp, dramatic, significant"], uz: ["katta", "«sharply, dramatically, significantly»", "«sharp, dramatic, significant»"]}
+      - {en: ["medium, regular", "steadily, gradually", "steady, gradual"], uz: ["o'rtacha, bir tekis", "«steadily, gradually»", "«steady, gradual»"]}
+      - {en: ["small", "slightly, marginally", "slight, marginal"], uz: ["kichik", "«slightly, marginally»", "«slight, marginal»"]}
+  - type: table
+    heading_en: "Prepositions with figures"
+    heading_uz: "Raqamlar bilan predloglar"
+    columns_en: ["Preposition", "Use", "Example"]
+    columns_uz: ["Predlog", "Vazifasi", "Misol"]
+    rows:
+      - {en: ["from ... to", "start and end point", "rose from 20,000 to 42,000"], uz: ["«from ... to»", "boshlanish va tugash nuqtasi", "«rose from 20,000 to 42,000»"]}
+      - {en: ["by", "the size of the change", "fell by 10,000"], uz: ["«by»", "o'zgarish hajmi", "«fell by 10,000»"]}
+      - {en: ["at", "a level or a peak", "peaked at 42,000; stood at 35,000"], uz: ["«at»", "daraja yoki cho'qqi", "«peaked at 42,000; stood at 35,000»"]}
+      - {en: ["of", "after a noun", "a rise of 12,000; a peak of 42,000"], uz: ["«of»", "otdan keyin", "«a rise of 12,000; a peak of 42,000»"]}
+  - type: explanation
+    heading_en: "Grouping the body paragraphs"
+    heading_uz: "Asosiy xatboshilarni guruhlash"
+    en: |
+      Do not describe each line year by year. Group the data so that each body paragraph has a clear focus. For IT1-Q1 a good grouping is: **Body 1** — the starting point and the line that fell (the art museum); **Body 2** — the two lines that grew (science and history), including the peak and the crossing point. Use approximate words (*about, around, roughly, just over*) because figures read from a graph are not exact.
+    uz: |
+      Har bir chiziqni yilma-yil tasvirlamang. Har bir asosiy xatboshining aniq yo'nalishi bo'lishi uchun ma'lumotlarni guruhlang. IT1-Q1 uchun yaxshi guruhlash: **1-xatboshi** — boshlang'ich holat va pasaygan chiziq (san'at muzeyi); **2-xatboshi** — o'sgan ikki chiziq (fan va tarix), cho'qqi va kesishish nuqtasi bilan. Grafikdan o'qilgan raqamlar aniq bo'lmagani uchun taxminiy so'zlarni (*about, around, roughly, just over*) ishlating.
+  - type: example
+    level: "model"
+    label_en: "Full model answer — IT1-Q1 (museums)"
+    label_uz: "To'liq namunaviy javob — IT1-Q1 (muzeylar)"
+    text: |
+      The line graph compares how many people visited three museums in one city each month, on average, between 2000 and 2020.
+
+      Overall, the history and science museums became considerably more popular over the period, while visitor numbers at the art museum fell steadily. The art museum was the most visited in 2000, but by 2020 it had become the least popular of the three.
+
+      In 2000, the art museum attracted about 35,000 visitors a month, compared with 20,000 at the science museum and only 10,000 at the history museum. Over the next two decades, the figure for the art museum declined gradually, reaching around 25,000 in 2020.
+
+      By contrast, the science museum saw steady growth to a peak of 42,000 in 2015, before dropping sharply to 30,000 five years later. The history museum grew slowly at first, to 18,000 in 2010, but then rose rapidly, overtaking the art museum in about 2014 and finishing the period as the most popular, with roughly 32,000 visitors a month.
+    note_en: "Four paragraphs: introduction, overview, two grouped body paragraphs. Every figure matches the fictional data in IT1-Q1. This is a teaching model, not an official sample, and no band is guaranteed."
+    note_uz: "To'rt xatboshi: kirish, overview, ikki guruhlangan asosiy xatboshi. Har bir raqam IT1-Q1'dagi o'ylab topilgan ma'lumotga mos. Bu o'quv namunasi, rasmiy namuna emas, va hech qanday band kafolatlanmaydi."
+  - type: common_mistake
+    wrong: "The number of visitors was increased."
+    right: "The number of visitors increased."
+    why_en: "'Increase', 'rise' and 'fall' here are intransitive: no passive."
+    why_uz: "Bu yerda «increase», «rise», «fall» o'timsiz fe'l: majhul nisbat ishlatilmaydi."
+  - type: common_mistake
+    wrong: "It rose sharp to 42,000."
+    right: "It rose sharply to 42,000. / There was a sharp rise to 42,000."
+    why_en: "A verb takes an adverb; a noun takes an adjective."
+    why_uz: "Fe'l ravish bilan, ot esa sifat bilan keladi."
+  - type: common_mistake
+    wrong: "The figure raised to 30,000."
+    right: "The figure rose to 30,000."
+    why_en: "'Raise' needs an object (someone raises something). For numbers going up on their own, use 'rise – rose – risen'."
+    why_uz: "«Raise» to'ldiruvchi talab qiladi (kimdir nimanidir ko'taradi). Raqam o'zi ko'tarilsa, «rise – rose – risen» ishlating."
+  - type: examiner_note
+    en: "Accuracy of data is part of Task Achievement. A wrong figure or a wrong trend (saying a line rose when it fell) is an inaccuracy, not a language slip. Check every number against the graph before you finish."
+    uz: "Ma'lumot aniqligi Task Achievement'ning bir qismi. Noto'g'ri raqam yoki noto'g'ri tendensiya (chiziq tushgan bo'lsa, ko'tarildi deyish) til xatosi emas, ma'lumot xatosi hisoblanadi. Tugatishdan oldin har bir raqamni grafik bilan solishtiring."
+  - type: checklist
+    items:
+      - "Introduction paraphrases the question / Kirish savolni qayta ifodalaydi"
+      - "Overview gives main trends, no figures / Overview asosiy tendensiyalarni raqamsiz beradi"
+      - "Body paragraphs are grouped, not year by year / Asosiy xatboshilar yilma-yil emas, guruhlangan"
+      - "Every figure is checked / Har bir raqam tekshirilgan"
+      - "At least 150 words / Kamida 150 so'z"
+exercises:
+  - type: gap_fill
+    tier: upper_intermediate
+    cefr_target: b2
+    skill_tags: [prepositions, ielts_t1]
+    error_categories: [grammar]
+    title_en: "to, by, from, at or of?"
+    title_uz: "to, by, from, at yoki of?"
+    instructions_en: "Use IT1-Q1. Write one preposition in each gap."
+    instructions_uz: "IT1-Q1'dan foydalaning. Har bir bo'shliqqa bitta predlog yozing."
+    learning_objective_en: "Use prepositions with figures correctly."
+    learning_objective_uz: "Raqamlar bilan predloglarni to'g'ri ishlatish."
+    items:
+      - prompt: {stem: "Science museum visitors rose ___ 20,000 to 42,000 between 2000 and 2015."}
+        answer: {accept: ["from"]}
+        grading: exact
+        explanation_en: "'From' marks the starting figure."
+        explanation_uz: "«From» boshlang'ich raqamni bildiradi."
+      - prompt: {stem: "The science museum peaked ___ 42,000 in 2015."}
+        answer: {accept: ["at"]}
+        grading: exact
+        explanation_en: "'Peak at' + figure."
+        explanation_uz: "«Peak at» + raqam."
+      - prompt: {stem: "Between 2015 and 2020, the figure fell ___ 12,000."}
+        answer: {accept: ["by"]}
+        grading: exact
+        explanation_en: "42,000 − 30,000 = 12,000: 'by' shows the size of the change."
+        explanation_uz: "42 000 − 30 000 = 12 000: «by» o'zgarish hajmini ko'rsatadi."
+      - prompt: {stem: "The art museum saw a gradual decline ___ 35,000 to 25,000."}
+        answer: {accept: ["from"]}
+        grading: exact
+        explanation_en: "'A decline from ... to ...'."
+        explanation_uz: "«A decline from ... to ...»."
+      - prompt: {stem: "History museum visitors reached a total ___ about 32,000 in 2020."}
+        answer: {accept: ["of"]}
+        grading: exact
+        explanation_en: "After a noun ('a total'), use 'of'."
+        explanation_uz: "Otdan («a total») keyin «of» ishlatiladi."
+  - type: sentence_transformation
+    tier: upper_intermediate
+    cefr_target: b2
+    skill_tags: [language_of_change]
+    error_categories: [grammar, word_choice]
+    title_en: "Verb to noun"
+    title_uz: "Fe'ldan otga"
+    instructions_en: "Rewrite each sentence starting with 'There was a ...'."
+    instructions_uz: "Har bir gapni «There was a ...» bilan boshlab qayta yozing."
+    learning_objective_en: "Switch between verb + adverb and adjective + noun."
+    learning_objective_uz: "Fe'l + ravish va sifat + ot shakllari orasida almashtirish."
+    items:
+      - prompt: {stem: "Metro passengers rose steadily between 2004 and 2024."}
+        answer: {accept: ["There was a steady rise in metro passengers between 2004 and 2024.", "There was a steady increase in metro passengers between 2004 and 2024.", "There was a steady rise in the number of metro passengers between 2004 and 2024."]}
+        grading: any_of
+        explanation_en: "steadily → steady; rose → a rise in."
+        explanation_uz: "«steadily» → «steady»; «rose» → «a rise in»."
+      - prompt: {stem: "The number of science museum visitors dropped sharply after 2015."}
+        answer: {accept: ["There was a sharp drop in the number of science museum visitors after 2015.", "There was a sharp fall in the number of science museum visitors after 2015."]}
+        grading: any_of
+        explanation_en: "sharply → sharp; dropped → a drop in."
+        explanation_uz: "«sharply» → «sharp»; «dropped» → «a drop in»."
+  - type: timed_writing
+    tier: upper_intermediate
+    cefr_target: b2
+    skill_tags: [ielts_t1, exam_practice]
+    title_en: "Exam task: IT1-Q2 (public transport)"
+    title_uz: "Imtihon topshirig'i: IT1-Q2 (jamoat transporti)"
+    instructions_en: "The graph shows the number of passengers who used three types of public transport in a city between 2004 and 2024. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words. You have 20 minutes."
+    instructions_uz: "Grafik 2004–2024-yillarda bir shaharda uch turdagi jamoat transportidan foydalangan yo'lovchilar sonini ko'rsatadi. Asosiy xususiyatlarni tanlab, ma'lumotni umumlashtiring va kerakli joyda solishtiring. Kamida 150 so'z yozing. Vaqt: 20 daqiqa."
+    learning_objective_en: "Complete a full line-graph response under exam conditions."
+    learning_objective_uz: "To'liq chiziqli grafik javobini imtihon sharoitida yozish."
+    time_limit_seconds: 1200
+    items:
+      - prompt: {question_set: IT1-Q2, task: ielts_t1}
+        answer:
+          model: |
+            The line graph illustrates changes in the number of passengers who used buses, the metro and trams in a city between 2004 and 2024.
+
+            Overall, the metro grew steadily in popularity and replaced the bus as the most used form of public transport, while bus use declined. Tram passenger numbers stayed almost unchanged throughout.
+
+            In 2004, buses carried 60 million passengers, three times as many as the metro, which had 20 million. Over the following twenty years, bus use fell steadily, dropping to 46 million in 2019 and 40 million in 2024.
+
+            The metro, in contrast, saw consistent growth, rising by roughly 7 to 9 million every five years. By 2019 its figure of 45 million was almost equal to that of buses, and in 2024 it reached 52 million, overtaking buses for the first time. Trams remained the least used option throughout, with passenger numbers fluctuating only slightly between 14 and 16 million.
+          rubric: ["introduction paraphrased", "overview with metro rise, bus decline, stable trams", "accurate figures", "grouped paragraphs", "at least 150 words"]
+        grading: ai_rubric
+        explanation_en: "The model groups buses with the starting point, then the metro and trams. The crossing point (2019–2024) is the key comparison."
+        explanation_uz: "Namuna avtobuslarni boshlang'ich holat bilan, keyin metro va tramvayni guruhlaydi. Kesishish nuqtasi (2019–2024) asosiy solishtirish."

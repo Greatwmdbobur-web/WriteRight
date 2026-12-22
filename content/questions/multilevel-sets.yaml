@@ -1,0 +1,144 @@
+# Original Multilevel practice sets (written for Writing Academy, 2026-12-21).
+# Format follows the official UZBMB task details (Oct 2025): input email 50–80 words
+# containing 3 action points; Task 1.1 informal ~50 words; Task 1.2 formal 120–150 words;
+# Task 2 prompt 30–50 words, 180–200 words, blog post / forum post / magazine article.
+
+part1_sets:
+  - set_code: ML-A
+    topic: hobbies_clubs
+    context_en: "You are a member of a photography club. You have received this email from the club manager."
+    context_uz: "Siz fotografiya klubining a'zosisiz. Klub menejeridan quyidagi xatni oldingiz."
+    input_text: |
+      Dear members,
+      We are sorry to tell you that our weekend photography workshop has been moved from Saturday to Sunday because the trainer is ill. It will now take place in City Park instead of our studio, and the price has gone up from 60,000 to 80,000 so'm to cover transport. Please let us know whether you can still come, which topic you would like to focus on, and if you need to borrow a camera.
+      Club Manager
+    action_points:
+      - {id: attend, en: "Say whether you can still come", uz: "Hali ham kela olasizmi — shuni ayting"}
+      - {id: topic, en: "Choose a topic to focus on", uz: "Qaysi mavzuga e'tibor berishni tanlang"}
+      - {id: camera, en: "Say whether you need to borrow a camera", uz: "Kamera kerakmi — shuni ayting"}
+    task_1_1:
+      instruction_en: "Write an email to your friend, who is also a club member. Tell them how you feel about the changes and what you are planning to do. Write about 50 words."
+      instruction_uz: "Klub a'zosi bo'lgan do'stingizga xat yozing. O'zgarishlar haqida qanday his qilayotganingizni va nima qilishni rejalashtirayotganingizni yozing. Taxminan 50 so'z."
+      required_points:
+        - {id: feelings, en: "Feelings about the changes", uz: "O'zgarishlar haqidagi his-tuyg'ular"}
+        - {id: plans, en: "What you plan to do", uz: "Nima qilishni rejalashtiryapsiz"}
+    task_1_2:
+      instruction_en: "Write an email to the club manager. Say how you feel about the changes and what you would like the club to do. Write 120–150 words."
+      instruction_uz: "Klub menejeriga xat yozing. O'zgarishlar haqida qanday fikrdasiz va klub nima qilishini xohlaysiz — shuni yozing. 120–150 so'z."
+      required_points:
+        - {id: feelings, en: "Feelings/opinion about the changes", uz: "O'zgarishlar haqidagi fikr va his-tuyg'u"}
+        - {id: attend, en: "Answer: can you still come?", uz: "Javob: kela olasizmi?"}
+        - {id: topic, en: "Answer: preferred topic", uz: "Javob: qaysi mavzu"}
+        - {id: camera, en: "Answer: need to borrow a camera?", uz: "Javob: kamera kerakmi?"}
+        - {id: request, en: "What you would like the club to do", uz: "Klubdan nima qilishini so'raysiz"}
+
+  - set_code: ML-B
+    topic: education_facilities
+    context_en: "You are a student at a college. You have received this email from the college library."
+    context_uz: "Siz kollej talabasisiz. Kollej kutubxonasidan quyidagi xatni oldingiz."
+    input_text: |
+      Dear students,
+      From next Monday until the end of the exam period, the library will close at 6 p.m. instead of 9 p.m. because of staff shortages. Group study rooms must now be booked online at least one day in advance, and only for two hours at a time. We would like to hear your views: tell us how these changes affect you, whether you would use a weekend opening, and what we could improve.
+      Library Services
+    action_points:
+      - {id: effect, en: "How the changes affect you", uz: "O'zgarishlar sizga qanday ta'sir qiladi"}
+      - {id: weekend, en: "Would you use a weekend opening?", uz: "Dam olish kunlari ochilsa, kelasizmi?"}
+      - {id: improve, en: "What could be improved", uz: "Nimani yaxshilash mumkin"}
+    task_1_1:
+      instruction_en: "Write an email to a classmate. Tell them how you feel about the changes and what you are going to do. Write about 50 words."
+      instruction_uz: "Kursdoshingizga xat yozing. O'zgarishlar haqida qanday his qilayotganingizni va nima qilmoqchi ekaningizni yozing. Taxminan 50 so'z."
+      required_points:
+        - {id: feelings, en: "Feelings about the changes", uz: "O'zgarishlar haqidagi his-tuyg'ular"}
+        - {id: plans, en: "What you are going to do", uz: "Nima qilmoqchisiz"}
+    task_1_2:
+      instruction_en: "Write an email to the head of Library Services. Explain how the changes affect you and suggest what the library could do. Write 120–150 words."
+      instruction_uz: "Kutubxona rahbariga xat yozing. O'zgarishlar sizga qanday ta'sir qilishini tushuntiring va kutubxona nima qilishi mumkinligini taklif qiling. 120–150 so'z."
+      required_points:
+        - {id: effect, en: "How the changes affect you", uz: "O'zgarishlar sizga qanday ta'sir qiladi"}
+        - {id: weekend, en: "Weekend opening: yes/no and why", uz: "Dam olish kuni ochilishi: ha/yo'q va nega"}
+        - {id: improve, en: "Concrete suggestion(s)", uz: "Aniq taklif(lar)"}
+
+  - set_code: ML-C
+    topic: courses_services
+    context_en: "You registered for an evening Speaking Club at a language centre. You have received this email."
+    context_uz: "Siz til markazidagi kechki Speaking Club'ga yozilgansiz. Quyidagi xatni oldingiz."
+    input_text: |
+      Dear learners,
+      Unfortunately, the evening Speaking Club will not run this term because too few people registered. Instead, we are offering an online club on Saturday mornings. If you have already paid, you can either get a full refund or move to the online club. Please reply by Friday to tell us which option you prefer, how you heard about the club, and which days suit you best.
+      Student Services
+    action_points:
+      - {id: option, en: "Refund or move online?", uz: "Pulni qaytarish yoki onlayn klubga o'tish?"}
+      - {id: heard, en: "How you heard about the club", uz: "Klub haqida qayerdan eshitgansiz"}
+      - {id: days, en: "Which days suit you", uz: "Qaysi kunlar sizga qulay"}
+    task_1_1:
+      instruction_en: "Write an email to your friend who wanted to join the club with you. Tell them how you feel and what you have decided to do. Write about 50 words."
+      instruction_uz: "Siz bilan klubga qo'shilmoqchi bo'lgan do'stingizga xat yozing. Qanday his qilayotganingizni va nima qilishga qaror qilganingizni yozing. Taxminan 50 so'z."
+      required_points:
+        - {id: feelings, en: "Feelings", uz: "His-tuyg'ular"}
+        - {id: decision, en: "Your decision", uz: "Qaroringiz"}
+    task_1_2:
+      instruction_en: "Write an email to Student Services. Say how you feel about the cancellation and answer their questions. Write 120–150 words."
+      instruction_uz: "Talabalar xizmatiga xat yozing. Bekor qilinishi haqida fikringizni bildiring va ularning savollariga javob bering. 120–150 so'z."
+      required_points:
+        - {id: feelings, en: "Feelings about the cancellation", uz: "Bekor qilinishi haqidagi fikr"}
+        - {id: option, en: "Preferred option", uz: "Tanlangan variant"}
+        - {id: heard, en: "How you heard about the club", uz: "Qayerdan eshitgansiz"}
+        - {id: days, en: "Suitable days", uz: "Qulay kunlar"}
+
+  - set_code: ML-D
+    topic: volunteering
+    context_en: "You applied to work as a volunteer at a museum this summer. You have received this email from the museum."
+    context_uz: "Siz yozda muzeyda ko'ngilli bo'lib ishlash uchun ariza bergansiz. Muzeydan quyidagi xatni oldingiz."
+    input_text: |
+      Dear volunteers,
+      Thank you for applying to help at the City History Museum this summer. Because of building work, the programme will now start in July instead of June, and volunteers will work on Saturdays as well as weekdays. Please reply to tell us which two weeks you are free, whether you would rather guide visitors or help with children's workshops, and what relevant experience you have.
+      Volunteer Coordinator
+    action_points:
+      - {id: weeks, en: "Which two weeks you are free", uz: "Qaysi ikki hafta bo'shsiz"}
+      - {id: role, en: "Guiding visitors or children's workshops?", uz: "Tashrif buyuruvchilarga gid bo'lish yoki bolalar mashg'ulotlari?"}
+      - {id: experience, en: "Relevant experience", uz: "Tegishli tajriba"}
+    task_1_1:
+      instruction_en: "Write an email to your friend, who has also applied. Tell them how you feel about the changes and what you are going to do. Write about 50 words."
+      instruction_uz: "Siz kabi ariza bergan do'stingizga xat yozing. O'zgarishlar haqida qanday his qilayotganingizni va nima qilmoqchi ekaningizni yozing. Taxminan 50 so'z."
+      required_points:
+        - {id: feelings, en: "Feelings about the changes", uz: "O'zgarishlar haqidagi his-tuyg'ular"}
+        - {id: plans, en: "What you are going to do", uz: "Nima qilmoqchisiz"}
+    task_1_2:
+      instruction_en: "Write an email to the Volunteer Coordinator. Say how you feel about the changes and answer the questions. Write 120–150 words."
+      instruction_uz: "Ko'ngillilar koordinatoriga xat yozing. O'zgarishlar haqida fikringizni bildiring va savollarga javob bering. 120–150 so'z."
+      required_points:
+        - {id: feelings, en: "Feelings/opinion about the changes", uz: "O'zgarishlar haqidagi fikr"}
+        - {id: weeks, en: "Answer: which two weeks", uz: "Javob: qaysi ikki hafta"}
+        - {id: role, en: "Answer: preferred role", uz: "Javob: qaysi vazifa"}
+        - {id: experience, en: "Answer: relevant experience", uz: "Javob: tegishli tajriba"}
+
+
+part2_prompts:
+  - set_code: ML2-P1
+    question_type: blog_post
+    topic: work
+    instruction_en: "You write a blog for young people about study and work. Some people believe that working from home makes people more productive, while others think it damages teamwork. Write a blog post giving your opinion and supporting your ideas with examples. Write 180–200 words."
+    instruction_uz: "Siz yoshlar uchun o'qish va ish haqida blog yuritasiz. Ba'zilar uydan ishlash odamlarni samaraliroq qiladi, deb hisoblaydi; boshqalar esa bu jamoaviy ishga zarar beradi, deydi. Fikringizni bildirgan va misollar bilan asoslangan blog posti yozing. 180–200 so'z."
+    required_points:
+      - {id: position, en: "A clear personal opinion", uz: "Aniq shaxsiy fikr"}
+      - {id: both_sides, en: "Engages with both views", uz: "Ikkala qarashga to'xtaladi"}
+      - {id: examples, en: "Supporting examples", uz: "Asoslovchi misollar"}
+      - {id: genre, en: "Blog-post register and audience", uz: "Blog posti uslubi va o'quvchisi"}
+  - set_code: ML2-P2
+    question_type: forum_post
+    topic: education
+    instruction_en: "An education forum is discussing this question: 'Should universities replace most lectures with recorded online videos?' Write a forum post giving your view, with reasons and examples from your own experience of studying. Write 180–200 words."
+    instruction_uz: "Ta'lim forumida shu savol muhokama qilinmoqda: «Universitetlar ma'ruzalarning ko'p qismini yozib olingan onlayn videolar bilan almashtirishi kerakmi?» O'qish tajribangizdan sabab va misollar keltirib, fikringizni bildirgan forum posti yozing. 180–200 so'z."
+    required_points:
+      - {id: position, en: "A clear view on the question", uz: "Savolga aniq munosabat"}
+      - {id: reasons, en: "Reasons and examples", uz: "Sabablar va misollar"}
+      - {id: genre, en: "Forum-post register: responds to the discussion", uz: "Forum posti uslubi: muhokamaga javob"}
+  - set_code: ML2-P3
+    question_type: magazine_article
+    topic: media
+    instruction_en: "A youth magazine is asking readers for articles with the title 'Is social media making us less social?' Write an article giving your opinion and supporting it with examples from your own life and the people you know. Write 180–200 words."
+    instruction_uz: "Yoshlar jurnali o'quvchilardan «Ijtimoiy tarmoqlar bizni kamroq muloqotga kirishuvchan qilyaptimi?» nomli maqolalar so'ramoqda. Fikringizni o'z hayotingiz va tanishlaringizdan misollar bilan asoslangan maqola yozing. 180–200 so'z."
+    required_points:
+      - {id: position, en: "A clear opinion", uz: "Aniq fikr"}
+      - {id: examples, en: "Supporting examples", uz: "Misollar"}
+      - {id: genre, en: "Article: title, engaging opening, wider readership", uz: "Maqola: sarlavha, qiziqarli boshlanish, keng o'quvchi"}

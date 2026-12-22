@@ -1,0 +1,169 @@
+slug: ml2-04-models-and-timed-task
+exam: multilevel
+task: ml_2
+unit_code: ML2-04
+sort_order: 4
+title_en: "Model texts at three levels and a timed task"
+title_uz: "Uch darajadagi namunalar va vaqtli topshiriq"
+question_type: online_publication
+tier: advanced
+cefr_target: c1
+estimated_minutes: 45
+spec_version: uzbmb-2025-10
+last_verified_at: 2026-12-21
+sources:
+  - {title: "UZBMB: Yozish bo'limi baholash mezonlari, yangi format (2025-10-13)", url: "https://api-portal.gov.uz/uploads/165/2025/10/13/b260e792-2fc6-630d-5bfe-399a2a0e55b6_media_.pdf"}
+objectives:
+  - {en: "Compare three responses to the same prompt using the official Task 2 scale.", uz: "Bitta topshiriqqa yozilgan uchta javobni rasmiy 2-topshiriq shkalasi bo'yicha solishtirish."}
+  - {en: "Identify what separates a lower-B2 text from a C1 text.", uz: "Quyi B2 matnni C1 matndan nima ajratib turishini aniqlash."}
+  - {en: "Write a complete Part 2 text in 35 minutes.", uz: "To'liq 2-qism matnini 35 daqiqada yozish."}
+body:
+  - type: explanation
+    heading_en: "The three texts below answer ML2-P1"
+    heading_uz: "Quyidagi uch matn ML2-P1 ga javob"
+    en: |
+      Prompt: *You write a blog for young people about study and work. Some people believe that working from home makes people more productive, while others think it damages teamwork. Write a blog post giving your opinion and supporting your ideas with examples. Write 180–200 words.*
+
+      Read each text, decide on a score yourself (0–6), then read the explanation. The scores are estimates made by applying the official descriptors; they are not official results.
+    uz: |
+      Topshiriq: *Siz yoshlar uchun o'qish va ish haqida blog yuritasiz. Ba'zilar uydan ishlash odamlarni samaraliroq qiladi, deb hisoblaydi; boshqalar esa bu jamoaviy ishga zarar beradi, deydi. Fikringizni bildirgan va misollar bilan asoslangan blog posti yozing. 180–200 so'z.*
+
+      Har bir matnni o'qing, o'zingiz ball qo'ying (0–6), keyin izohni o'qing. Ballar rasmiy tavsiflarni qo'llab qilingan taxmin; rasmiy natija emas.
+  - type: example
+    level: "estimated 5"
+    label_en: "Text A — estimated 5 (C1)"
+    label_uz: "A matn — taxminiy 5 (C1)"
+    text: |
+      The Home Office: Productivity Boost or Teamwork Trap?
+
+      Three years ago I swapped my office desk for my sofa, and at first I was convinced I had discovered the secret to productivity. Now I am less sure. Working from home can make us more productive, but only if teams deliberately create time to talk.
+
+      What home working gives us, above all, is uninterrupted time. Freed from the commute and the constant tap on the shoulder, many people can finally concentrate on work that demands deep thought. My cousin, a graphic designer, now finishes in a morning what used to take her a whole day.
+
+      That said, teamwork suffers in ways that are easy to miss. In my first remote job, a two-minute question at a colleague's desk turned into a day-long email chain, and new staff struggled to learn the unwritten rules that people usually pick up over coffee.
+
+      The answer, I believe, is not to choose one side but to plan the balance: focused days at home, and regular days when the whole team is together.
+
+      So, is your team talking enough? Let me know in the comments.
+    note_en: "A clear, nuanced position in paragraph 1, kept to the end. Two arguments, each developed with explanation and a concrete example, and the other view is answered. Blog features: title, personal hook, direct question to readers. Range of accurate C1 grammar (cleft 'What… is…', participle 'Freed from…', past perfect, relative clauses) and precise vocabulary (deliberately, uninterrupted, unwritten rules). Varied linking without mechanical 'Firstly/Moreover'. About 190 words."
+    note_uz: "1-paragrafda aniq va nozik pozitsiya, oxirigacha saqlangan. Ikki argument, har biri tushuntirish va aniq misol bilan rivojlangan; qarama-qarshi fikrga javob berilgan. Blog belgilari: sarlavha, shaxsiy ilmoq, o'quvchilarga savol. C1 grammatikasi xilma-xil va xatosiz («What… is…», «Freed from…», Past Perfect, nisbiy gaplar), lug'at aniq («deliberately», «uninterrupted», «unwritten rules»). Mexanik «Firstly/Moreover» siz xilma-xil bog'lanish. Taxminan 190 so'z."
+  - type: example
+    level: "estimated 3"
+    label_en: "Text B — estimated 3 (lower B2)"
+    label_uz: "B matn — taxminiy 3 (quyi B2)"
+    text: |
+      Working from home: good or bad?
+
+      Nowadays many people work from home and there are different opinions about it. In my opinion, working from home makes people more productive, but it also has some problems.
+
+      Firstly, when you work at home you don't need to travel to the office. It saves a lot of time and money. For example, my father spends two hours every day in traffic. If he works at home, he can use this time for working. Moreover, at home it is more quiet, so people can concentrate better.
+
+      Secondly, some people say that working from home damages teamwork. I agree with this partly. Colleagues cannot speak face to face and they feel lonely. Also new workers cannot learn from experienced workers easily.
+
+      In conclusion, I think working from home is more productive, but companies should organise meetings in the office sometimes. What do you think about this topic?
+    note_en: "The view is stated and both sides are covered, with one real example. But the text reads like an exam essay rather than a blog (Nowadays…, Firstly, Secondly, In conclusion), so the style does not fully fit. Development is uneven: the teamwork paragraph lists ideas without an example. Errors: 'more quiet' → 'quieter'; 'If he works at home, he can…' should be hypothetical ('If he worked… he could…'). About 150 words, below 180. This matches the official lower-B2 description."
+    note_uz: "Fikr aytilgan va ikkala tomon yoritilgan, bitta haqiqiy misol bor. Lekin matn blogdan ko'ra imtihon inshosiga o'xshaydi (Nowadays…, Firstly, Secondly, In conclusion), shuning uchun uslub to'liq mos emas. Rivojlanish notekis: jamoaviy ish paragrafi misolsiz fikrlarni sanaydi. Xatolar: «more quiet» → «quieter»; «If he works at home, he can…» faraziy bo'lishi kerak («If he worked… he could…»). Taxminan 150 so'z, 180 dan kam. Bu rasmiy «quyi B2» tavsifiga mos."
+  - type: example
+    level: "estimated 2"
+    label_en: "Text C — estimated 2 (B1)"
+    label_uz: "C matn — taxminiy 2 (B1)"
+    text: |
+      Work from home
+
+      I think work from home is very good. Because you can sleep more and you don't go to the office. It is very comfortable. You can work in your bed and eat your food. Also you can save money for bus.
+
+      But some people think it is bad for team. I don't agree. Because we have internet and we can talk in Telegram every day.
+
+      In my opinion work from home is better than office. Everybody must work from home. Thank you for reading.
+    note_en: "There is an opinion, but it is not developed and the other view is dismissed in one line. Sentences are simple; 'Because…' fragments appear twice; 'work from home' needs '-ing' as a subject. The register is uneven ('Thank you for reading') and the claim 'Everybody must…' is an overgeneralisation. About 85 words, within the official band 2 length note (38–90 words)."
+    note_uz: "Fikr bor, lekin rivojlanmagan, qarshi fikr bitta qator bilan rad etilgan. Gaplar sodda; ikki marta «Because…» bilan boshlanadigan to'liqsiz gap bor; ega vazifasida «work from home» emas, «working from home» bo'lishi kerak. Uslub notekis («Thank you for reading»), «Everybody must…» esa haddan tashqari umumlashtirish. Taxminan 85 so'z — rasmiy 2 ball hajm izohi (38–90 so'z) ichida."
+  - type: table
+    heading_en: "What separates the texts"
+    heading_uz: "Matnlarni nima ajratib turadi"
+    columns_en: ["Aspect", "Text C (2)", "Text B (3)", "Text A (5)"]
+    columns_uz: ["Jihat", "C matn (2)", "B matn (3)", "A matn (5)"]
+    rows:
+      - {en: ["Position", "Simple, not developed", "Clear but general", "Clear, nuanced, kept to the end"], uz: ["Pozitsiya", "Sodda, rivojlanmagan", "Aniq, lekin umumiy", "Aniq, nozik, oxirigacha saqlangan"]}
+      - {en: ["Development", "Listing", "Uneven, one example", "Two arguments, each with an example"], uz: ["Rivojlanish", "Sanash", "Notekis, bitta misol", "Ikki argument, har biriga misol"]}
+      - {en: ["Genre / style", "Mixed", "Essay-like", "Blog: title, hook, reader question"], uz: ["Janr / uslub", "Aralash", "Inshoga o'xshash", "Blog: sarlavha, ilmoq, o'quvchiga savol"]}
+      - {en: ["Grammar", "Simple, fragments", "Some complex, some errors", "Varied complex, accurate"], uz: ["Grammatika", "Sodda, to'liqsiz gaplar", "Bir oz murakkab, xatolar bor", "Xilma-xil murakkab, xatosiz"]}
+      - {en: ["Linking", "and, because, but", "Firstly, Moreover, In conclusion", "That said, What… is, so, not… but"], uz: ["Bog'lanish", "and, because, but", "Firstly, Moreover, In conclusion", "That said, What… is, so, not… but"]}
+      - {en: ["Length", "~85 words", "~150 words", "~190 words"], uz: ["Hajm", "~85 so'z", "~150 so'z", "~190 so'z"]}
+exercises:
+  - type: multiple_choice
+    tier: advanced
+    cefr_target: c1
+    skill_tags: [self_assessment, ml_2]
+    title_en: "Improve Text B"
+    title_uz: "B matnni yaxshilang"
+    instructions_en: "Which TWO changes would most help Text B move towards band 4–5?"
+    instructions_uz: "Qaysi IKKI o'zgarish B matnni 4–5 ballga yaqinlashtirishga eng ko'p yordam beradi?"
+    learning_objective_en: "Prioritise improvements using the descriptors."
+    learning_objective_uz: "Tavsiflar yordamida yaxshilanishlarni ustuvorlashtirish."
+    items:
+      - prompt:
+          multi: true
+          options:
+            - "Replace the essay frame with a blog hook and a reader question, and develop the teamwork paragraph with a concrete example."
+            - "Add more linking words such as Furthermore and Additionally."
+            - "Correct the comparative and the conditional, and reach 180–200 words."
+            - "Use longer, rarer words in every sentence."
+        answer: {accept: [0, 2]}
+        grading: exact
+        explanation_en: "Style, development, accuracy and length are what the descriptors separate; more mechanical linkers or rare words do not help."
+        explanation_uz: "Tavsiflar uslub, rivojlanish, aniqlik va hajmni farqlaydi; ko'proq mexanik bog'lovchi yoki noyob so'zlar yordam bermaydi."
+  - type: sentence_correction
+    tier: advanced
+    cefr_target: c1
+    skill_tags: [conditionals, comparatives, fragments]
+    error_categories: [grammar, fragment, word_form]
+    title_en: "Fix Texts B and C"
+    title_uz: "B va C matnlarni tuzating"
+    instructions_en: "Correct each sentence."
+    instructions_uz: "Har bir gapni tuzating."
+    learning_objective_en: "Correct typical B1–B2 errors in publication texts."
+    learning_objective_uz: "Nashr matnlaridagi tipik B1–B2 xatolarni tuzatish."
+    items:
+      - prompt: {stem: "At home it is more quiet, so people can concentrate better."}
+        answer: {accept: ["At home it is quieter, so people can concentrate better."]}
+        grading: any_of
+        explanation_en: "One-syllable adjective (and 'quiet'): quieter."
+        explanation_uz: "Bir bo'g'inli sifat (va «quiet»): quieter."
+      - prompt: {stem: "If he works at home, he can use this time for working. (He does not work at home now.)"}
+        answer: {accept: ["If he worked at home, he could use this time for work.", "If he worked from home, he could use this time for work."]}
+        grading: any_of
+        explanation_en: "An unreal present situation needs the second conditional."
+        explanation_uz: "Hozirgi real bo'lmagan vaziyat uchun ikkinchi tur shart gap kerak."
+      - prompt: {stem: "I think work from home is very good. Because you can sleep more."}
+        answer: {accept: ["I think working from home is very good because you can sleep more."]}
+        grading: any_of
+        explanation_en: "Use -ing as a subject and join the 'because' clause to the main clause."
+        explanation_uz: "Ega sifatida -ing ishlating va «because» gapini bosh gapga qo'shing."
+  - type: timed_writing
+    tier: advanced
+    cefr_target: c1
+    skill_tags: [ml_2, exam_practice]
+    title_en: "Exam task: ML2-P2 (forum post)"
+    title_uz: "Imtihon topshirig'i: ML2-P2 (forum posti)"
+    instructions_en: "An education forum is discussing this question: 'Should universities replace most lectures with recorded online videos?' Write a forum post giving your view, with reasons and examples from your own experience of studying. Write 180–200 words. You have 35 minutes."
+    instructions_uz: "Ta'lim forumida shu savol muhokama qilinmoqda: «Universitetlar ma'ruzalarning ko'p qismini yozib olingan onlayn videolar bilan almashtirishi kerakmi?» O'qish tajribangizdan sabab va misollar keltirib, fikringizni bildirgan forum posti yozing. 180–200 so'z. Vaqt: 35 daqiqa."
+    learning_objective_en: "Complete Part 2 under exam conditions."
+    learning_objective_uz: "2-qismni imtihon sharoitida bajarish."
+    time_limit_seconds: 2100
+    items:
+      - prompt: {question_set: ML2-P2, task: ml_2}
+        answer:
+          model: |
+            I've read the replies so far with interest, and while I understand the appeal of videos, I'd have to disagree with replacing most lectures with them.
+
+            Admittedly, recordings have real advantages. Students can pause, rewind and watch a difficult explanation as many times as they need, which is a huge help before exams. When I was preparing for my statistics module, the recordings were the reason I finally understood regression.
+
+            That said, a video cannot answer a question. What makes a live lecture valuable is not the information itself, which is often available in textbooks, but the chance to ask, challenge and hear other students' ideas. The moments I remember from university are the debates that started with one question from the back of the room.
+
+            There is also the issue of motivation. Not only do many students postpone watching recordings, but they often play them at double speed without taking notes. I have done exactly that myself, and I remembered almost nothing.
+
+            To answer the original question, then: videos should support lectures, not replace them. Universities would be wise to record their lectures while keeping the lecture halls full.
+          rubric: ["clear position", "concession + response", "personal examples", "forum features", "C1 accuracy", "180–200 words"]
+        grading: ai_rubric
+        explanation_en: "This answer goes to the AI assessor (engine ml_2) for a full report."
+        explanation_uz: "Bu javob to'liq hisobot uchun AI baholovchiga (ml_2) yuboriladi."

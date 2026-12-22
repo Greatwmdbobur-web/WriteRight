@@ -1,0 +1,267 @@
+# Original IELTS Academic practice questions (written for Writing Academy, 2026-12-21).
+# All Task 1 datasets are FICTIONAL and labelled as such; the chart is drawn from the dataset
+# and the assessor checks the learner's figures against the same dataset.
+
+task1:
+  - set_code: IT1-Q1
+    question_type: line_graph
+    topic: culture
+    instruction_en: "The graph below shows the average number of visitors per month to three museums in one city between 2000 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words."
+    instruction_uz: "Quyidagi grafikda 2000–2020-yillarda bir shahardagi uchta muzeyga oyiga o'rtacha qancha tashrif buyuruvchi kelgani ko'rsatilgan. Asosiy xususiyatlarni tanlab, ma'lumotni umumlashtiring va kerakli joyda solishtiring. Kamida 150 so'z yozing."
+    visual:
+      chart_type: line
+      title: "Average monthly visitors to three museums (thousands), 2000–2020"
+      fictional: true
+      x_label: "Year"
+      y_label: "Visitors per month (thousands)"
+      x: [2000, 2005, 2010, 2015, 2020]
+      series:
+        - {name: "Science Museum", values: [20, 28, 35, 42, 30]}
+        - {name: "Art Museum", values: [35, 33, 30, 27, 25]}
+        - {name: "History Museum", values: [10, 12, 18, 30, 32]}
+    key_features:
+      - "Art Museum highest in 2000 (35k) but declined steadily to 25k — the only fall over the whole period."
+      - "Science Museum rose steadily to a peak of 42k in 2015, then fell sharply to 30k in 2020."
+      - "History Museum lowest in 2000 (10k), grew slowly to 2010 (18k), then rapidly; overtook the Art Museum between 2010 and 2015 and ended highest (32k)."
+  - set_code: IT1-Q2
+    question_type: line_graph
+    topic: transport
+    instruction_en: "The graph below shows the number of passengers who used three types of public transport in a city between 2004 and 2024. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words."
+    instruction_uz: "Quyidagi grafikda 2004–2024-yillarda bir shaharda jamoat transportining uch turidan foydalangan yo'lovchilar soni ko'rsatilgan. Asosiy xususiyatlarni tanlab, ma'lumotni umumlashtiring va kerakli joyda solishtiring. Kamida 150 so'z yozing."
+    visual:
+      chart_type: line
+      title: "Passengers using public transport (millions per year), 2004–2024"
+      fictional: true
+      x_label: "Year"
+      y_label: "Passengers (millions)"
+      x: [2004, 2009, 2014, 2019, 2024]
+      series:
+        - {name: "Bus", values: [60, 55, 50, 46, 40]}
+        - {name: "Metro", values: [20, 28, 37, 45, 52]}
+        - {name: "Tram", values: [15, 15, 14, 16, 15]}
+    key_features:
+      - "Bus use fell steadily from 60m to 40m."
+      - "Metro use rose steadily from 20m to 52m; it was almost level with the bus in 2019 (45m vs 46m) and clearly ahead by 2024."
+      - "Tram use stayed almost unchanged at 14–16m and remained the least used."
+  - set_code: IT1-Q3
+    question_type: bar_chart
+    topic: education
+    instruction_en: "The chart below shows how students at one college travelled to the college in 2024. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words."
+    instruction_uz: "Quyidagi diagrammada 2024-yilda bir kollej talabalari kollejga qanday kelgani ko'rsatilgan. Asosiy xususiyatlarni tanlab, ma'lumotni umumlashtiring va kerakli joyda solishtiring. Kamida 150 so'z yozing."
+    visual:
+      chart_type: bar
+      title: "Main way of travelling to college, 2024 (% of students)"
+      fictional: true
+      x_label: "Mode of transport"
+      y_label: "% of students"
+      categories: ["Bus", "Walking", "Car", "Bicycle", "Metro"]
+      series:
+        - {name: "Students", values: [38, 22, 18, 12, 10]}
+    key_features:
+      - "Bus was by far the most common (38%), more than any other mode."
+      - "Walking (22%) and car (18%) were the next most common."
+      - "Bicycle (12%) and metro (10%) were the least common; together they made up under a quarter."
+  - set_code: IT1-Q4
+    question_type: pie_chart
+    topic: economy
+    instruction_en: "The pie charts below show how the average household in one country spent its income in 1995 and 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words."
+    instruction_uz: "Quyidagi doiraviy diagrammalarda bir mamlakatdagi o'rtacha oila 1995 va 2025-yillarda daromadini nimalarga sarflagani ko'rsatilgan. Asosiy xususiyatlarni tanlab, ma'lumotni umumlashtiring va kerakli joyda solishtiring. Kamida 150 so'z yozing."
+    visual:
+      chart_type: pie
+      title: "Household spending by category (% of income), 1995 and 2025"
+      fictional: true
+      categories: ["Housing", "Food", "Transport", "Leisure", "Clothing", "Other"]
+      series:
+        - {name: "1995", values: [25, 32, 12, 8, 13, 10]}
+        - {name: "2025", values: [34, 20, 15, 14, 7, 10]}
+    key_features:
+      - "Food was the largest category in 1995 (32%) but housing was the largest in 2025 (34%): the two swapped places."
+      - "Leisure almost doubled (8% to 14%) and transport rose slightly (12% to 15%)."
+      - "Clothing roughly halved (13% to 7%); other spending stayed at 10%."
+  - set_code: IT1-Q5
+    question_type: table
+    topic: lifestyle
+    instruction_en: "The table below shows the average number of hours per week that teenagers in one town spent on five activities in 2010 and 2024. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words."
+    instruction_uz: "Quyidagi jadvalda bir shahardagi o'smirlar 2010 va 2024-yillarda beshta mashg'ulotga haftasiga o'rtacha necha soat sarflagani ko'rsatilgan. Asosiy xususiyatlarni tanlab, ma'lumotni umumlashtiring va kerakli joyda solishtiring. Kamida 150 so'z yozing."
+    visual:
+      chart_type: table
+      title: "Average hours per week spent by teenagers on five activities, 2010 and 2024"
+      fictional: true
+      columns: ["2010", "2024"]
+      categories: ["Social media", "Watching TV", "Homework", "Sport", "Reading for pleasure"]
+      series:
+        - {name: "2010", values: [4, 10, 8, 7, 6]}
+        - {name: "2024", values: [14, 4, 8, 5, 3]}
+    key_features:
+      - "Social media time rose more than threefold (4 to 14 hours) and became the main activity."
+      - "Television fell sharply (10 to 4 hours); it was the main activity in 2010."
+      - "Sport and reading fell slightly; homework was the only activity that did not change (8 hours)."
+  - set_code: IT1-Q6
+    question_type: mixed_charts
+    topic: education
+    instruction_en: "The bar chart shows the number of international students at one university between 2016 and 2024, and the pie chart shows where these students came from in 2024. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words."
+    instruction_uz: "Ustunli diagrammada 2016–2024-yillarda bir universitetdagi xorijiy talabalar soni, doiraviy diagrammada esa 2024-yilda bu talabalar qayerdan kelgani ko'rsatilgan. Asosiy xususiyatlarni tanlab, ma'lumotni umumlashtiring va kerakli joyda solishtiring. Kamida 150 so'z yozing."
+    visual:
+      chart_type: mixed
+      title: "International students at one university (fictional)"
+      fictional: true
+      parts:
+        - chart_type: bar
+          title: "Number of international students (thousands), 2016–2024"
+          categories: ["2016", "2018", "2020", "2022", "2024"]
+          series:
+            - {name: "Students (thousands)", values: [4.0, 5.5, 3.0, 6.0, 8.0]}
+        - chart_type: pie
+          title: "Region of origin, 2024 (%)"
+          categories: ["Asia", "Europe", "Africa", "Americas", "Other"]
+          series:
+            - {name: "2024", values: [46, 22, 18, 10, 4]}
+      categories: ["2016", "2018", "2020", "2022", "2024"]
+      series:
+        - {name: "Students (thousands)", values: [4.0, 5.5, 3.0, 6.0, 8.0]}
+    key_features:
+      - "Numbers doubled overall (4,000 to 8,000) despite a sharp fall to 3,000 in 2020."
+      - "After 2020 numbers recovered quickly and reached their highest level in 2024."
+      - "In 2024 almost half came from Asia (46%); Europe (22%) and Africa (18%) were next; the Americas and other regions together made up 14%."
+  - set_code: IT1-Q7
+    question_type: process
+    topic: food_production
+    instruction_en: "The diagram below shows how dried apricots are produced. Summarise the information by selecting and reporting the main features. Write at least 150 words."
+    instruction_uz: "Quyidagi diagrammada quritilgan o'rik qanday tayyorlanishi ko'rsatilgan. Asosiy xususiyatlarni tanlab, ma'lumotni umumlashtiring. Kamida 150 so'z yozing."
+    visual:
+      chart_type: process
+      title: "Producing dried apricots (illustrative)"
+      fictional: true
+      stages:
+        - {n: 1, label: "Ripe apricots are picked by hand"}
+        - {n: 2, label: "Fruit is washed in clean water"}
+        - {n: 3, label: "Fruit is sorted by size; damaged fruit is removed and sent for juice"}
+        - {n: 4, label: "Each apricot is cut in half and the stone is taken out"}
+        - {n: 5, label: "Halves are laid on wooden trays"}
+        - {n: 6, label: "Drying: in the sun (6–8 days) or in a solar dryer (2–3 days)"}
+        - {n: 7, label: "Dried fruit is checked for moisture"}
+        - {n: 8, label: "Fruit is packed into bags and taken to markets"}
+      side_branches:
+        - {from: 3, label: "Damaged fruit → juice"}
+        - {from: 4, label: "Stones → sold for kernels"}
+    key_features:
+      - "Eight main stages, from picking to delivery to markets; a linear, largely manual process."
+      - "Two stages produce by-products: damaged fruit for juice and stones sold for kernels."
+      - "The drying stage has two alternatives that differ in time (sun 6–8 days, solar dryer 2–3 days)."
+  - set_code: IT1-Q8
+    question_type: maps
+    topic: urban_development
+    instruction_en: "The maps below show the village of Sariqbuloq in 2000 and in 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words."
+    instruction_uz: "Quyidagi xaritalarda Sariqbuloq qishlog'i 2000 va 2025-yillarda ko'rsatilgan. Asosiy xususiyatlarni tanlab, ma'lumotni umumlashtiring va kerakli joyda solishtiring. Kamida 150 so'z yozing."
+    visual:
+      chart_type: maps
+      title: "The village of Sariqbuloq, 2000 and 2025 (fictional village)"
+      fictional: true
+      compass: "North at the top"
+      maps:
+        - year: 2000
+          features:
+            - "A narrow main road runs from west to east through the centre"
+            - "Farmland covers the whole area north of the road"
+            - "A market square in the centre, south of the road"
+            - "A small school in the south-west"
+            - "Scattered houses in the south"
+            - "A river along the eastern edge, with no bridge"
+        - year: 2025
+          features:
+            - "The main road has been widened"
+            - "Most of the farmland in the north has been replaced by a housing estate; a small area of farmland remains in the north-west"
+            - "The market square has become a shopping centre with a car park"
+            - "A bus station has been built next to the shopping centre"
+            - "The school has been extended and a sports field added"
+            - "A bridge now crosses the river to the east"
+            - "A park has been created along the river bank"
+    key_features:
+      - "The village changed from a farming area to a more developed residential and commercial area."
+      - "The north became housing; the centre became commercial (shopping centre, car park, bus station)."
+      - "Transport improved (wider road, bridge, bus station); the school grew and a park was added."
+
+task2:
+  - set_code: IT2-Q1
+    question_type: discussion
+    topic: education
+    instruction_en: "Some people believe that university education should be free for all students, while others think that students should pay at least part of the cost. Discuss both views and give your own opinion. Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words."
+    instruction_uz: "Ba'zilar universitet ta'limi barcha talabalar uchun bepul bo'lishi kerak, deb hisoblaydi; boshqalar esa talabalar xarajatning hech bo'lmaganda bir qismini to'lashi kerak, deydi. Ikkala qarashni muhokama qiling va o'z fikringizni bildiring. Javobingizni asoslang va bilim yoki tajribangizdan misollar keltiring. Kamida 250 so'z yozing."
+    required_points:
+      - {id: view_a, en: "Discuss the view that it should be free", uz: "Bepul bo'lishi kerak degan qarashni muhokama qiling"}
+      - {id: view_b, en: "Discuss the view that students should pay part", uz: "Talabalar qisman to'lashi kerak degan qarashni muhokama qiling"}
+      - {id: opinion, en: "Give your own opinion clearly", uz: "O'z fikringizni aniq bildiring"}
+  - set_code: IT2-Q2
+    question_type: opinion
+    topic: technology
+    instruction_en: "Some people think that children under the age of twelve should not be allowed to own smartphones. To what extent do you agree or disagree? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words."
+    instruction_uz: "Ba'zilar o'n ikki yoshgacha bo'lgan bolalarga smartfonga ega bo'lishga ruxsat berilmasligi kerak, deb hisoblaydi. Bunga qay darajada rozisiz yoki rozi emassiz? Javobingizni asoslang va misollar keltiring. Kamida 250 so'z yozing."
+    required_points:
+      - {id: position, en: "A clear extent of agreement", uz: "Rozilik darajasi aniq"}
+      - {id: support, en: "Reasons and examples supporting that position", uz: "Pozitsiyani asoslovchi sabab va misollar"}
+  - set_code: IT2-Q3
+    question_type: advantages_disadvantages
+    topic: consumer_society
+    instruction_en: "Many people now buy most of the things they need online rather than in shops. What are the advantages and disadvantages of this trend? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words."
+    instruction_uz: "Hozir ko'p odamlar kerakli narsalarning aksariyatini do'kondan emas, internetdan sotib oladi. Bu tendensiyaning afzallik va kamchiliklari nimada? Javobingizni asoslang va misollar keltiring. Kamida 250 so'z yozing."
+    required_points:
+      - {id: advantages, en: "Advantages of buying online", uz: "Internetdan xarid qilish afzalliklari"}
+      - {id: disadvantages, en: "Disadvantages of buying online", uz: "Internetdan xarid qilish kamchiliklari"}
+  - set_code: IT2-Q4
+    question_type: outweigh
+    topic: education
+    instruction_en: "In many countries, more young people are choosing to study at universities abroad. Do the advantages of this outweigh the disadvantages? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words."
+    instruction_uz: "Ko'p mamlakatlarda tobora ko'proq yoshlar chet eldagi universitetlarda o'qishni tanlamoqda. Buning afzalliklari kamchiliklaridan ustun keladimi? Javobingizni asoslang va misollar keltiring. Kamida 250 so'z yozing."
+    required_points:
+      - {id: advantages, en: "Advantages discussed", uz: "Afzalliklar muhokama qilingan"}
+      - {id: disadvantages, en: "Disadvantages discussed", uz: "Kamchiliklar muhokama qilingan"}
+      - {id: verdict, en: "A clear judgement on which outweighs", uz: "Qaysi biri ustun ekani haqida aniq xulosa"}
+  - set_code: IT2-Q5
+    question_type: causes_solutions
+    topic: transport
+    instruction_en: "Traffic congestion is a growing problem in many large cities. What are the main causes of this problem, and what measures could be taken to reduce it? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words."
+    instruction_uz: "Tirbandlik ko'plab yirik shaharlarda tobora kuchayib borayotgan muammo. Uning asosiy sabablari nima va uni kamaytirish uchun qanday choralar ko'rish mumkin? Javobingizni asoslang va misollar keltiring. Kamida 250 so'z yozing."
+    required_points:
+      - {id: causes, en: "Main causes", uz: "Asosiy sabablar"}
+      - {id: measures, en: "Measures to reduce it", uz: "Kamaytirish choralari"}
+  - set_code: IT2-Q6
+    question_type: problem_solution
+    topic: work
+    instruction_en: "In many countries, fewer young people are choosing to work in farming. What problems does this cause, and what can be done to solve them? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words."
+    instruction_uz: "Ko'p mamlakatlarda qishloq xo'jaligida ishlashni tanlayotgan yoshlar kamaymoqda. Bu qanday muammolarni keltirib chiqaradi va ularni hal qilish uchun nima qilish mumkin? Javobingizni asoslang va misollar keltiring. Kamida 250 so'z yozing."
+    required_points:
+      - {id: problems, en: "Problems caused", uz: "Keltirib chiqaradigan muammolar"}
+      - {id: solutions, en: "Solutions", uz: "Yechimlar"}
+  - set_code: IT2-Q7
+    question_type: positive_negative
+    topic: communication
+    instruction_en: "Nowadays many people choose to keep in touch with friends by sending messages rather than by meeting or calling them. Is this a positive or negative development? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words."
+    instruction_uz: "Hozir ko'p odamlar do'stlari bilan uchrashish yoki qo'ng'iroq qilish o'rniga xabar yozish orqali aloqada bo'lishni tanlaydi. Bu ijobiy yoki salbiy o'zgarishmi? Javobingizni asoslang va misollar keltiring. Kamida 250 so'z yozing."
+    required_points:
+      - {id: evaluation, en: "A clear evaluation: positive, negative or mainly one", uz: "Aniq baho: ijobiy, salbiy yoki asosan biri"}
+      - {id: support, en: "Reasons and examples", uz: "Sabab va misollar"}
+  - set_code: IT2-Q8
+    question_type: two_part
+    topic: work
+    instruction_en: "In many workplaces, employees are now expected to answer emails in the evenings and at weekends. Why is this happening? Is it a positive or negative development? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words."
+    instruction_uz: "Ko'p ish joylarida xodimlardan endi kechqurun va dam olish kunlari ham elektron xatlarga javob berish kutiladi. Bu nima sababdan sodir bo'lmoqda? Bu ijobiy yoki salbiy o'zgarishmi? Javobingizni asoslang va misollar keltiring. Kamida 250 so'z yozing."
+    required_points:
+      - {id: reasons, en: "Why it is happening", uz: "Nima sababdan sodir bo'lmoqda"}
+      - {id: evaluation, en: "Positive or negative, clearly stated", uz: "Ijobiy yoki salbiy — aniq aytilgan"}
+  - set_code: IT2-Q9
+    question_type: opinion
+    topic: education
+    instruction_en: "Some people believe that all university students should be required to study a foreign language, whatever their main subject. To what extent do you agree or disagree? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words."
+    instruction_uz: "Ba'zilar barcha universitet talabalari, asosiy fanidan qat'i nazar, chet tilini o'rganishga majbur bo'lishi kerak, deb hisoblaydi. Bunga qay darajada rozisiz yoki rozi emassiz? Javobingizni asoslang va misollar keltiring. Kamida 250 so'z yozing."
+    required_points:
+      - {id: position, en: "A clear extent of agreement", uz: "Rozilik darajasi aniq"}
+      - {id: support, en: "Reasons and examples supporting that position", uz: "Pozitsiyani asoslovchi sabab va misollar"}
+  - set_code: IT2-Q10
+    question_type: discussion
+    topic: health
+    instruction_en: "Some people think that the best way to improve public health is to build more sports facilities. Others believe that this would have little effect and that other measures are needed. Discuss both views and give your own opinion. Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words."
+    instruction_uz: "Ba'zilar aholi salomatligini yaxshilashning eng yaxshi yo'li ko'proq sport inshootlari qurish, deb hisoblaydi. Boshqalar esa buning ta'siri kam bo'ladi va boshqa choralar kerak, deydi. Ikkala qarashni muhokama qiling va o'z fikringizni bildiring. Javobingizni asoslang va misollar keltiring. Kamida 250 so'z yozing."
+    required_points:
+      - {id: view_a, en: "Discuss the view that sports facilities are the best way", uz: "Sport inshootlari eng yaxshi yo'l degan qarashni muhokama qiling"}
+      - {id: view_b, en: "Discuss the view that other measures are needed", uz: "Boshqa choralar kerak degan qarashni muhokama qiling"}
+      - {id: opinion, en: "Give your own opinion clearly", uz: "O'z fikringizni aniq bildiring"}

@@ -1,0 +1,244 @@
+slug: it2-10-topic-vocabulary
+exam: ielts_academic
+task: ielts_t2
+unit_code: IT2-10
+sort_order: 10
+title_en: "Topic vocabulary banks (16 topics)"
+title_uz: "Mavzular bo'yicha lug'at banklari (16 mavzu)"
+question_type: vocabulary
+tier: upper_intermediate
+cefr_target: c1
+estimated_minutes: 60
+spec_version: ielts-wbd-2023-05
+last_verified_at: 2026-12-21
+sources:
+  - {title: "IELTS Writing Band Descriptors, public version, updated May 2023", url: "https://ielts.org/cdn/ielts-downloadable-assets/ielts-guidance-and-support/ielts-guides/ielts-writing-band-descriptors.pdf"}
+objectives:
+  - {en: "Learn precise collocations for 16 common Task 2 topics.", uz: "2-topshiriqning 16 ta keng tarqalgan mavzusi uchun aniq so'z birikmalarini o'rganish."}
+  - {en: "Use topic vocabulary naturally, not as memorised phrases.", uz: "Mavzu lug'atini yodlangan iboralar sifatida emas, tabiiy ishlatish."}
+  - {en: "Avoid common word-choice errors.", uz: "Ko'p uchraydigan so'z tanlash xatolaridan qochish."}
+body:
+  - type: explanation
+    heading_en: "Collocations, not rare words"
+    heading_uz: "Noyob so'zlar emas, so'z birikmalari"
+    en: |
+      Lexical Resource rewards a **wide range** of vocabulary used **precisely and naturally**, including less common items and **collocations** (words that usually go together, such as *widen access* or *a heavy burden*). It does not reward rare words used wrongly or long memorised sentences that do not fit the question.
+
+      Learn each item below as a phrase, with its usual partner words, and practise it in your own sentence. Five strong collocations used correctly in an essay are worth more than fifteen forced ones.
+    uz: |
+      Lexical Resource so'z boyligining **keng doirasini**, **aniq va tabiiy** ishlatilishini, jumladan kamroq uchraydigan so'zlar va **so'z birikmalarini** (odatda birga keladigan so'zlar, masalan, *widen access* yoki *a heavy burden*) rag'batlantiradi. Noto'g'ri ishlatilgan noyob so'zlar yoki savolga mos kelmaydigan uzun yodlangan gaplar rag'batlantirilmaydi.
+
+      Quyidagi har bir birikmani odatdagi hamroh so'zlari bilan ibora sifatida o'rganing va o'z gapingizda mashq qiling. Inshoda to'g'ri ishlatilgan beshta kuchli birikma zo'rma-zo'raki qo'shilgan o'n beshtasidan qimmatroq.
+  - type: phrase_bank
+    groups:
+      - name_en: "1. Education"
+        name_uz: "1. Ta'lim"
+        rows:
+          - {en: "widen access to higher education", uz: "oliy ta'limdan foydalanish imkoniyatini kengaytirmoq", note_uz: "«access to» + ot."}
+          - {en: "tuition fees", uz: "o'qish to'lovi (kontrakt)", note_uz: "«contract» emas."}
+          - {en: "practical skills / theoretical knowledge", uz: "amaliy ko'nikmalar / nazariy bilim", note_uz: "Ko'pincha juft ishlatiladi."}
+          - {en: "rote learning", uz: "yodlab o'rganish", note_uz: "Salbiy ma'noda."}
+          - {en: "lifelong learning", uz: "umrbod ta'lim", note_uz: "Kattalar ta'limi haqida."}
+      - name_en: "2. Technology"
+        name_uz: "2. Texnologiya"
+        rows:
+          - {en: "rely heavily on technology", uz: "texnologiyaga qattiq tayanmoq", note_uz: "«rely on», «depend on»."}
+          - {en: "screen time", uz: "ekran oldida o'tkaziladigan vaqt", note_uz: "Sanalmaydi."}
+          - {en: "a digital divide", uz: "raqamli tafovut", note_uz: "Texnologiyadan foydalana oladiganlar va olmaydiganlar o'rtasidagi farq."}
+          - {en: "automate routine tasks", uz: "odatiy vazifalarni avtomatlashtirmoq", note_uz: "Ish va texnologiya mavzusida."}
+          - {en: "data privacy", uz: "shaxsiy ma'lumotlar maxfiyligi", note_uz: "Internet mavzusida."}
+      - name_en: "3. Environment"
+        name_uz: "3. Atrof-muhit"
+        rows:
+          - {en: "reduce carbon emissions", uz: "uglerod chiqindilarini kamaytirmoq", note_uz: "«reduce» bilan, «decrease» kamroq tabiiy."}
+          - {en: "renewable energy sources", uz: "qayta tiklanadigan energiya manbalari", note_uz: "quyosh, shamol va hokazo."}
+          - {en: "single-use plastics", uz: "bir martalik plastmassa", note_uz: "Ko'plikda ishlatiladi."}
+          - {en: "water scarcity", uz: "suv tanqisligi", note_uz: "Mintaqamiz uchun dolzarb."}
+          - {en: "take responsibility for", uz: "... uchun mas'uliyatni o'z zimmasiga olmoq", note_uz: "Hukumat va shaxs roli haqida."}
+      - name_en: "4. Health"
+        name_uz: "4. Salomatlik"
+        rows:
+          - {en: "a sedentary lifestyle", uz: "kam harakatli turmush tarzi", note_uz: "Kun bo'yi o'tirib ishlash."}
+          - {en: "preventive healthcare", uz: "profilaktik tibbiyot", note_uz: "Kasallikning oldini olish."}
+          - {en: "put pressure on health services", uz: "sog'liqni saqlash tizimiga bosim o'tkazmoq", note_uz: "Ko'pincha «pressure on»."}
+          - {en: "a balanced diet", uz: "muvozanatli ovqatlanish", note_uz: "«balance diet» emas."}
+          - {en: "mental well-being", uz: "ruhiy farovonlik", note_uz: "Rasmiy va neytral."}
+      - name_en: "5. Work and employment"
+        name_uz: "5. Ish va bandlik"
+        rows:
+          - {en: "job security", uz: "ish o'rnining barqarorligi", note_uz: "Sanalmaydi."}
+          - {en: "work–life balance", uz: "ish va shaxsiy hayot muvozanati", note_uz: "Juda ko'p ishlatiladi."}
+          - {en: "flexible working hours", uz: "moslashuvchan ish vaqti", note_uz: "IT2-Q5, IT2-Q8 uchun."}
+          - {en: "the unemployment rate", uz: "ishsizlik darajasi", note_uz: "«the» bilan."}
+          - {en: "career prospects", uz: "martaba istiqbollari", note_uz: "Ko'plikda."}
+      - name_en: "6. Crime and law"
+        name_uz: "6. Jinoyat va qonun"
+        rows:
+          - {en: "commit a crime", uz: "jinoyat sodir etmoq", note_uz: "«do a crime» emas."}
+          - {en: "a deterrent", uz: "to'xtatuvchi omil", note_uz: "Jazo jinoyatni oldini oladimi — shu mavzuda."}
+          - {en: "rehabilitate offenders", uz: "huquqbuzarlarni qayta tarbiyalamoq", note_uz: "«offender» — huquqbuzar."}
+          - {en: "reoffend", uz: "qayta jinoyat sodir etmoq", note_uz: "Fe'l."}
+          - {en: "community service", uz: "jamoat ishlari (jazo sifatida)", note_uz: "Qamoqqa muqobil."}
+      - name_en: "7. Government and society"
+        name_uz: "7. Davlat va jamiyat"
+        rows:
+          - {en: "allocate funding to", uz: "... ga mablag' ajratmoq", note_uz: "Byudjet haqida."}
+          - {en: "public services", uz: "davlat xizmatlari", note_uz: "Ko'plikda."}
+          - {en: "raise taxes", uz: "soliqlarni oshirmoq", note_uz: "«rise taxes» emas."}
+          - {en: "social inequality", uz: "ijtimoiy tengsizlik", note_uz: "Sanalmaydi."}
+          - {en: "introduce a law / regulation", uz: "qonun / qoida joriy qilmoq", note_uz: "«introduce» — joriy qilish."}
+      - name_en: "8. Media and advertising"
+        name_uz: "8. OAV va reklama"
+        rows:
+          - {en: "target young consumers", uz: "yosh iste'molchilarni nishonga olmoq", note_uz: "Reklama mavzusida."}
+          - {en: "misleading information", uz: "chalg'ituvchi ma'lumot", note_uz: "Sanalmaydi."}
+          - {en: "freedom of the press", uz: "matbuot erkinligi", note_uz: "Turg'un ibora."}
+          - {en: "influence public opinion", uz: "jamoatchilik fikriga ta'sir qilmoq", note_uz: "«influence» — fe'l, «on» siz."}
+          - {en: "fake news", uz: "soxta yangiliklar", note_uz: "Neytral uslub."}
+      - name_en: "9. Transport and cities"
+        name_uz: "9. Transport va shaharlar"
+        rows:
+          - {en: "traffic congestion", uz: "tirbandlik", note_uz: "Rasmiyroq, «traffic jams» bilan bir ma'noda."}
+          - {en: "public transport network", uz: "jamoat transporti tarmog'i", note_uz: "Birlikda."}
+          - {en: "peak hours / rush hour", uz: "gavjum soatlar", note_uz: "«at peak times»."}
+          - {en: "urban sprawl", uz: "shaharning tartibsiz kengayishi", note_uz: "Shahar chetiga tarqalish."}
+          - {en: "affordable housing", uz: "arzon uy-joy", note_uz: "Sanalmaydi."}
+      - name_en: "10. Globalisation"
+        name_uz: "10. Globallashuv"
+        rows:
+          - {en: "international trade", uz: "xalqaro savdo", note_uz: "Sanalmaydi."}
+          - {en: "multinational companies", uz: "transmilliy kompaniyalar", note_uz: "Ko'plikda."}
+          - {en: "cultural exchange", uz: "madaniy almashinuv", note_uz: "Ijobiy ma'noda."}
+          - {en: "lose its cultural identity", uz: "madaniy o'ziga xosligini yo'qotmoq", note_uz: "«its» yoki «their»."}
+          - {en: "a global economy", uz: "global iqtisodiyot", note_uz: "Artikl bilan."}
+      - name_en: "11. Family and children"
+        name_uz: "11. Oila va bolalar"
+        rows:
+          - {en: "bring up children", uz: "bola tarbiyalamoq", note_uz: "Ibora fe'li."}
+          - {en: "role model", uz: "namuna (o'rnak bo'ladigan shaxs)", note_uz: "«be a good role model for»."}
+          - {en: "parental supervision", uz: "ota-ona nazorati", note_uz: "Sanalmaydi."}
+          - {en: "spend quality time with", uz: "... bilan mazmunli vaqt o'tkazmoq", note_uz: "Turg'un birikma."}
+          - {en: "the generation gap", uz: "avlodlar o'rtasidagi tafovut", note_uz: "«the» bilan."}
+      - name_en: "12. Culture and tradition"
+        name_uz: "12. Madaniyat va an'ana"
+        rows:
+          - {en: "preserve traditions", uz: "an'analarni saqlamoq", note_uz: "«save» emas."}
+          - {en: "cultural heritage", uz: "madaniy meros", note_uz: "Sanalmaydi."}
+          - {en: "historic buildings", uz: "tarixiy binolar", note_uz: "«historical» — tarixga oid; «historic» — tarixiy ahamiyatga ega."}
+          - {en: "fund the arts", uz: "san'atni moliyalashtirmoq", note_uz: "«the arts» — san'at sohasi."}
+          - {en: "a sense of identity", uz: "o'zlikni anglash tuyg'usi", note_uz: "Turg'un birikma."}
+      - name_en: "13. Tourism"
+        name_uz: "13. Turizm"
+        rows:
+          - {en: "boost the local economy", uz: "mahalliy iqtisodiyotni rivojlantirmoq", note_uz: "Ijobiy ta'sir."}
+          - {en: "mass tourism", uz: "ommaviy turizm", note_uz: "Ko'pincha salbiy ma'noda."}
+          - {en: "tourist attractions", uz: "sayyohlik joylari", note_uz: "Ko'plikda."}
+          - {en: "overcrowding", uz: "haddan tashqari gavjumlik", note_uz: "Sanalmaydi."}
+          - {en: "the hospitality industry", uz: "mehmondo'stlik (mehmonxona va restoran) sohasi", note_uz: "Ish o'rinlari haqida."}
+      - name_en: "14. Science and research"
+        name_uz: "14. Fan va tadqiqot"
+        rows:
+          - {en: "carry out research", uz: "tadqiqot o'tkazmoq", note_uz: "«do a research» emas; research sanalmaydi."}
+          - {en: "medical breakthroughs", uz: "tibbiyotdagi kashfiyotlar", note_uz: "Katta yutuqlar."}
+          - {en: "fund scientific research", uz: "ilmiy tadqiqotlarni moliyalashtirmoq", note_uz: "Hukumat roli haqida."}
+          - {en: "ethical concerns", uz: "axloqiy xavotirlar", note_uz: "Ko'plikda."}
+          - {en: "practical applications", uz: "amaliy qo'llanish", note_uz: "Ko'plikda."}
+      - name_en: "15. Sport and leisure"
+        name_uz: "15. Sport va bo'sh vaqt"
+        rows:
+          - {en: "take up a sport", uz: "biror sport bilan shug'ullana boshlamoq", note_uz: "Ibora fe'li."}
+          - {en: "team spirit", uz: "jamoaviy ruh", note_uz: "Sanalmaydi."}
+          - {en: "leisure activities", uz: "bo'sh vaqt mashg'ulotlari", note_uz: "Ko'plikda."}
+          - {en: "professional athletes", uz: "professional sportchilar", note_uz: "Ko'plikda."}
+          - {en: "sports facilities", uz: "sport inshootlari", note_uz: "IT2-Q10 uchun."}
+      - name_en: "16. Consumerism and money"
+        name_uz: "16. Iste'mol va pul"
+        rows:
+          - {en: "consumer spending", uz: "iste'mol xarajatlari", note_uz: "Sanalmaydi."}
+          - {en: "impulse buying", uz: "o'ylamay xarid qilish", note_uz: "Sanalmaydi."}
+          - {en: "a throwaway culture", uz: "ishlatib tashlash madaniyati", note_uz: "Ekologiya bilan bog'liq."}
+          - {en: "live within your means", uz: "daromadiga yarasha yashamoq", note_uz: "Turg'un ibora."}
+          - {en: "financial independence", uz: "moliyaviy mustaqillik", note_uz: "Yoshlar haqida."}
+  - type: common_mistake
+    wrong: "Students must pay a big contract."
+    right: "Students must pay high tuition fees."
+    why_en: "'Contract' is the agreement; 'fees' are 'high', not 'big'."
+    why_uz: "«Contract» — kelishuv; to'lov «big» emas, «high» bo'ladi."
+  - type: common_mistake
+    wrong: "Scientists did many researches."
+    right: "Scientists carried out a great deal of research."
+    why_en: "'Research' is uncountable and collocates with 'carry out' or 'conduct'."
+    why_uz: "«Research» sanalmaydi va «carry out» yoki «conduct» bilan birikadi."
+  - type: examiner_note
+    en: "Memorised introductions such as 'In this modern era of technology, …' are easy for examiners to recognise. Topic vocabulary should serve your argument, not replace it."
+    uz: "«In this modern era of technology, …» kabi yodlangan kirishlarni baholovchilar oson taniydi. Mavzu lug'ati dalilingizga xizmat qilishi kerak, uning o'rnini egallamasligi kerak."
+exercises:
+  - type: vocabulary_matching
+    tier: upper_intermediate
+    cefr_target: c1
+    skill_tags: [collocation, vocabulary]
+    error_categories: [collocation]
+    title_en: "Match the collocations"
+    title_uz: "So'z birikmalarini moslang"
+    instructions_en: "Match each verb with the noun it usually goes with."
+    instructions_uz: "Har bir fe'lni odatda birga keladigan oti bilan moslang."
+    learning_objective_en: "Learn verb–noun collocations."
+    learning_objective_uz: "Fe'l–ot birikmalarini o'rganish."
+    items:
+      - prompt:
+          stem: "commit / carry out / raise / preserve / allocate"
+          options: ["research", "a crime", "taxes", "traditions", "funding"]
+          pairs_left: ["commit", "carry out", "raise", "preserve", "allocate"]
+        answer: {pairs: [[0, 1], [1, 0], [2, 2], [3, 3], [4, 4]]}
+        grading: exact
+        explanation_en: "commit a crime; carry out research; raise taxes; preserve traditions; allocate funding."
+        explanation_uz: "commit a crime; carry out research; raise taxes; preserve traditions; allocate funding."
+  - type: gap_fill
+    tier: upper_intermediate
+    cefr_target: c1
+    skill_tags: [collocation, vocabulary]
+    error_categories: [collocation, word_choice]
+    title_en: "Complete the collocation"
+    title_uz: "Birikmani to'ldiring"
+    instructions_en: "Write one word in each gap."
+    instructions_uz: "Har bir bo'shliqqa bitta so'z yozing."
+    learning_objective_en: "Recall collocations in context."
+    learning_objective_uz: "Birikmalarni kontekstda eslash."
+    items:
+      - prompt: {stem: "Many office workers lead a ___ lifestyle and rarely exercise."}
+        answer: {accept: ["sedentary"]}
+        grading: exact
+        explanation_en: "A sedentary lifestyle = sitting most of the day."
+        explanation_uz: "«A sedentary lifestyle» — kunning ko'p qismini o'tirib o'tkazish."
+      - prompt: {stem: "Free tuition would ___ access to higher education."}
+        answer: {accept: ["widen", "improve", "increase", "broaden"]}
+        grading: any_of
+        explanation_en: "'Widen access' is the most natural collocation."
+        explanation_uz: "«Widen access» — eng tabiiy birikma."
+      - prompt: {stem: "Parents should act as good role ___ for their children."}
+        answer: {accept: ["models"]}
+        grading: exact
+        explanation_en: "'Role models' is plural because 'parents' is plural."
+        explanation_uz: "«Parents» bilan ko'plik: «role models»."
+      - prompt: {stem: "Tourism can ___ the local economy by creating jobs."}
+        answer: {accept: ["boost", "strengthen", "support"]}
+        grading: any_of
+        explanation_en: "'Boost the local economy' is the strongest collocation."
+        explanation_uz: "«Boost the local economy» — eng kuchli birikma."
+  - type: short_writing
+    tier: upper_intermediate
+    cefr_target: c1
+    skill_tags: [vocabulary, ielts_t2]
+    title_en: "Use five collocations"
+    title_uz: "Beshta birikmani ishlating"
+    instructions_en: "Choose one topic from the bank. Write a body paragraph (90–120 words) for any Task 2 question on that topic, using at least five of its collocations correctly."
+    instructions_uz: "Bankdan bitta mavzuni tanlang. Shu mavzudagi istalgan 2-topshiriq savoli uchun asosiy xatboshi yozing (90–120 so'z) va undagi kamida beshta birikmani to'g'ri ishlating."
+    learning_objective_en: "Use topic vocabulary naturally in an argument."
+    learning_objective_uz: "Mavzu lug'atini dalilda tabiiy ishlatish."
+    items:
+      - prompt: {stem: "Any topic from the bank."}
+        answer:
+          rubric: ["at least five collocations from one topic", "used accurately", "paragraph develops one idea", "90–120 words"]
+        grading: ai_rubric
+        explanation_en: "The assessor checks each collocation and whether it fits the argument."
+        explanation_uz: "Baholovchi har bir birikmani va u dalilga mos kelishini tekshiradi."

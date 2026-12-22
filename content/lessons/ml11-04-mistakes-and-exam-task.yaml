@@ -1,0 +1,115 @@
+slug: ml11-04-mistakes-and-exam-task
+exam: multilevel
+task: ml_1_1
+unit_code: ML11-04
+sort_order: 4
+title_en: "Common mistakes, self-check and a full exam task"
+title_uz: "Ko'p uchraydigan xatolar, o'zini tekshirish va to'liq topshiriq"
+question_type: informal_email
+tier: upper_intermediate
+cefr_target: b1
+estimated_minutes: 30
+spec_version: uzbmb-2025-10
+last_verified_at: 2026-12-21
+sources:
+  - {title: "UZBMB: Yozish bo'limi baholash mezonlari, yangi format (2025-10-13)", url: "https://api-portal.gov.uz/uploads/165/2025/10/13/b260e792-2fc6-630d-5bfe-399a2a0e55b6_media_.pdf"}
+objectives:
+  - {en: "Recognise and correct the most frequent Task 1.1 errors of Uzbek learners.", uz: "O'zbek o'quvchilarining 1.1 dagi eng ko'p xatolarini tanib, tuzatish."}
+  - {en: "Use a 60-second self-check before submitting.", uz: "Topshirishdan oldin 60 soniyalik o'zini tekshirishdan foydalanish."}
+  - {en: "Complete a timed Task 1.1 in exam conditions.", uz: "1.1-topshiriqni imtihon sharoitida, vaqt bilan bajarish."}
+body:
+  - type: explanation
+    heading_en: "Six frequent problems"
+    heading_uz: "Oltita tez-tez uchraydigan muammo"
+    en: |
+      1. **Missing articles** — Uzbek has no articles, so *the* and *a* are easy to forget: ~~workshop is on Sunday~~ → *the workshop is on Sunday*.
+      2. **Missing verb 'to be'** — ~~I very happy~~ → *«I'm very happy»*.
+      3. **Wrong form after a verb** — ~~I want stay~~ → *I want to stay*; ~~How about go~~ → *How about going*.
+      4. **Formal phrases in an informal email** — *Dear Sir*, *I am writing to…*, *Thank you for your attention*.
+      5. **Only feelings, no plan** (or the opposite) — one requirement is missing, so the score drops.
+      6. **Translating word by word** — ~~The price is expensive~~ → *the price is high* / *«it's expensive»*.
+    uz: |
+      1. **Artikl tushib qoladi** — o'zbek tilida artikl yo'q, shuning uchun *the* va *a* oson unutiladi: ~~workshop is on Sunday~~ → *the workshop is on Sunday*.
+      2. **«to be» fe'li tushib qoladi** — ~~I very happy~~ → *«I'm very happy»*.
+      3. **Fe'ldan keyin noto'g'ri shakl** — ~~I want stay~~ → *I want to stay*; ~~How about go~~ → *How about going*.
+      4. **Norasmiy xatda rasmiy iboralar** — *Dear Sir*, *I am writing to…*, *Thank you for your attention*.
+      5. **Faqat his-tuyg'u bor, reja yo'q** (yoki aksincha) — bitta talab bajarilmaydi va ball tushadi.
+      6. **So'zma-so'z tarjima** — ~~The price is expensive~~ («narx qimmat») → *the price is high* / *«it's expensive»*.
+  - type: checklist
+    heading_en: "60-second self-check"
+    heading_uz: "60 soniyalik tekshiruv"
+    items:
+      - {en: "Did I write to the right person in a friendly tone?", uz: "To'g'ri odamga do'stona ohangda yozdimmi?"}
+      - {en: "Are BOTH requirements there (e.g. feelings AND plans)?", uz: "IKKALA talab ham bormi (masalan, his-tuyg'u VA reja)?"}
+      - {en: "Does every noun have the right article (a/the/no article)?", uz: "Har bir otda kerakli artikl bormi (a/the/artiklsiz)?"}
+      - {en: "Does every sentence have a verb?", uz: "Har bir gapda fe'l bormi?"}
+      - {en: "Capital letters, full stops, apostrophes (I'm, don't)?", uz: "Bosh harflar, nuqtalar, apostroflar («I'm, don't») joyidami?"}
+      - {en: "About 45–60 words?", uz: "Taxminan 45–60 so'zmi?"}
+  - type: examiner_note
+    en: "Punctuation and spelling are part of every official band description. At band 4 they should be 'mostly correct' and errors must not get in the way of understanding."
+    uz: "Punktuatsiya va imlo rasmiy tavsifning har bir ball darajasida bor. 4 ball uchun ular «asosan to'g'ri» bo'lishi va xatolar tushunishga xalaqit bermasligi kerak."
+exercises:
+  - type: sentence_correction
+    tier: upper_intermediate
+    cefr_target: b1
+    skill_tags: [articles, verb_patterns, register]
+    error_categories: [article, grammar, register, collocation]
+    title_en: "Correct the sentences"
+    title_uz: "Gaplarni tuzating"
+    instructions_en: "Each sentence from a Task 1.1 email has one mistake. Write the corrected sentence."
+    instructions_uz: "1.1-xatdan olingan har bir gapda bitta xato bor. To'g'ri gapni yozing."
+    learning_objective_en: "Correct high-frequency B1 errors."
+    learning_objective_uz: "B1 darajadagi eng ko'p uchraydigan xatolarni tuzatish."
+    items:
+      - prompt: {stem: "I can't believe library closes at 6 now!"}
+        answer: {accept: ["I can't believe the library closes at 6 now!"]}
+        grading: any_of
+        explanation_en: "A specific, known library needs 'the'."
+        explanation_uz: "Ikkalangiz biladigan aniq kutubxona — «the» kerak."
+      - prompt: {stem: "I very worried about my exams."}
+        answer: {accept: ["I'm very worried about my exams.", "I am very worried about my exams."]}
+        grading: any_of
+        explanation_en: "Add the verb 'be'."
+        explanation_uz: "«be» fe'lini qo'shing."
+      - prompt: {stem: "I want study at the café with you."}
+        answer: {accept: ["I want to study at the café with you."]}
+        grading: any_of
+        explanation_en: "want + to + verb."
+        explanation_uz: "want + to + fe'l."
+      - prompt: {stem: "Dear Nodira, I am writing to tell you my news."}
+        answer: {accept: ["Hi Nodira, guess what?", "Hi Nodira, I've got some news.", "Hi Nodira! Have you heard the news?"], model: "Hi Nodira! Have you heard the news?"}
+        grading: ai_rubric
+        explanation_en: "The opening is too formal for a friend."
+        explanation_uz: "Do'st uchun boshlanish juda rasmiy."
+      - prompt: {stem: "The new price is very expensive for me."}
+        answer: {accept: ["The new price is very high for me.", "It's very expensive for me now."]}
+        grading: any_of
+        explanation_en: "A price is high or low; a thing is expensive or cheap."
+        explanation_uz: "Narx «high/low» bo'ladi; narsa esa «expensive/cheap»."
+  - type: timed_writing
+    tier: upper_intermediate
+    cefr_target: b1
+    skill_tags: [ml_1_1, exam_practice]
+    title_en: "Exam task: set ML-B, Task 1.1"
+    title_uz: "Imtihon topshirig'i: ML-B, 1.1"
+    instructions_en: "Read the library email (set ML-B). Write an email to a classmate. Tell them how you feel about the changes and what you are going to do. Write about 50 words. You have 8 minutes."
+    instructions_uz: "Kutubxona xatini o'qing (ML-B). Kursdoshingizga xat yozing. O'zgarishlar haqida qanday his qilayotganingizni va nima qilmoqchi ekaningizni yozing. Taxminan 50 so'z. Vaqt: 8 daqiqa."
+    learning_objective_en: "Complete Task 1.1 under time pressure."
+    learning_objective_uz: "1.1-topshiriqni vaqt cheklovi ostida bajarish."
+    time_limit_seconds: 480
+    items:
+      - prompt: {question_set: ML-B, task: ml_1_1}
+        answer:
+          model: |
+            Hi Bobur,
+
+            Did you see the library's email? I'm so stressed – closing at 6 during exams is a nightmare! I'm going to book a study room for the mornings and revise there before class.
+
+            Why don't you join me? We could test each other on grammar.
+
+            Take care,
+            Dilnoza
+          rubric: ["feelings", "plan", "informal register", "45–60 words", "accurate simple grammar"]
+        grading: ai_rubric
+        explanation_en: "This answer goes to the AI assessor (engine ml_1_1) for a full report."
+        explanation_uz: "Bu javob to'liq hisobot uchun AI baholovchiga (ml_1_1) yuboriladi."

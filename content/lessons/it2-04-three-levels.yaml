@@ -1,0 +1,166 @@
+slug: it2-04-three-levels
+exam: ielts_academic
+task: ielts_t2
+unit_code: IT2-04
+sort_order: 4
+title_en: "One question, three levels: model essays explained"
+title_uz: "Bitta savol, uch daraja: namunaviy insholar tahlili"
+question_type: discussion
+tier: upper_intermediate
+cefr_target: c1
+estimated_minutes: 50
+spec_version: ielts-wbd-2023-05
+last_verified_at: 2026-12-21
+sources:
+  - {title: "IELTS Writing Band Descriptors, public version, updated May 2023", url: "https://ielts.org/cdn/ielts-downloadable-assets/ielts-guidance-and-support/ielts-guides/ielts-writing-band-descriptors.pdf"}
+objectives:
+  - {en: "See how the four criteria separate essays on the same question.", uz: "Bir savolga yozilgan insholarni to'rt mezon qanday ajratishini ko'rish."}
+  - {en: "Find the changes that would raise a weaker essay.", uz: "Zaifroq inshoni yaxshilaydigan o'zgarishlarni topish."}
+  - {en: "Write a full discussion essay under exam conditions.", uz: "To'liq muhokama inshosini imtihon sharoitida yozish."}
+body:
+  - type: explanation
+    heading_en: "How to use these essays"
+    heading_uz: "Bu insholardan qanday foydalanish kerak"
+    en: |
+      The three essays below answer the same question, IT2-Q1 (free university education). They were written for teaching. The levels are **estimates** made against the public band descriptors; they are not official IELTS samples or official scores, and no band is guaranteed for any similar essay. Read them as three points on a scale: what each does well and what holds it back.
+    uz: |
+      Quyidagi uch insho bitta savolga — IT2-Q1 (bepul universitet ta'limi) ga javob beradi. Ular o'qitish uchun yozilgan. Darajalar ommaviy band descriptors asosida qilingan **taxminlar**; ular IELTS'ning rasmiy namunalari yoki rasmiy ballari emas va shunga o'xshash biror insho uchun hech qanday band kafolatlanmaydi. Ularni shkaladagi uch nuqta sifatida o'qing: har biri nimani yaxshi qiladi va nima uni ushlab turadi.
+  - type: example
+    level: "estimated 7–7.5"
+    label_en: "Essay A"
+    label_uz: "A insho"
+    text: |
+      In many countries, the question of who should pay for higher education is hotly debated. Some argue that university should cost students nothing, whereas others believe that those who benefit from a degree ought to cover part of the expense. Although free tuition has clear social advantages, I believe a modest contribution from students, combined with support for those who cannot afford it, is the fairer approach.
+
+      Supporters of free university education point out that fees discourage talented young people from poorer backgrounds. A gifted student from a rural family may decide not to apply at all if the cost seems unaffordable, and society then loses a future doctor or engineer. In addition, graduates generally pay more tax over their working lives, so the state recovers much of its investment indirectly. From this perspective, education is a public good rather than a private purchase.
+
+      On the other hand, those who favour fees argue that universities need reliable funding to maintain quality, and that taxpayers who never attend university should not carry the whole burden. There is also a reasonable argument that students who invest their own money tend to take their studies more seriously. In my view, these points are persuasive, but only if fees are kept low and are linked to grants or to loans that are repaid once graduates earn a sufficient salary. Such a system protects access while still asking the main beneficiaries to contribute.
+
+      In conclusion, while making university free would remove an important barrier, I am convinced that a small, income-linked contribution is both fairer and more sustainable, provided that no capable student is turned away because of money.
+    note_en: "TR: both views discussed and a clear, developed position kept to the end. CC: one central idea per paragraph; varied linking (whereas, In addition, From this perspective). LR: precise collocations (public good, carry the burden, income-linked). GRA: a range of complex structures with very few errors. What holds it back from higher: some ideas (e.g. graduates' tax) could be developed further."
+    note_uz: "TR: ikkala qarash muhokama qilingan, aniq va rivojlangan pozitsiya oxirigacha saqlangan. CC: har xatboshida bitta markaziy fikr; xilma-xil bog'lovchilar («whereas», «In addition», «From this perspective»). LR: aniq so'z birikmalari («public good», «carry the burden», «income-linked»). GRA: murakkab tuzilmalar xilma-xil, xatolar juda kam. Undan yuqoriga chiqishiga to'sqinlik: ba'zi fikrlar (masalan, bitiruvchilarning soliqlari) yanada rivojlantirilishi mumkin edi."
+  - type: example
+    level: "estimated 6–6.5"
+    label_en: "Essay B"
+    label_uz: "B insho"
+    text: |
+      Nowadays, many people discuss whether university education should be free or students should pay some part of the cost. In this essay I will discuss both views and I think students should pay a part of it.
+
+      On the one hand, there are many reasons why university should be free. Firstly, not all families have enough money to pay for their children's education. For example, in villages many parents have low salary and they cannot pay the contract. As a result, clever students cannot study and they start working early. Secondly, if education is free, more people will get higher education and the country will develop faster.
+
+      On the other hand, some people think that students should pay at least part of the cost. The main reason is that universities need a lot of money for teachers, buildings and equipment. If the government pays for everything, it will need to take this money from other important areas such as healthcare. Also, when students pay, they usually study more responsible because they do not want to waste their money.
+
+      In my opinion, students should pay part of the cost, but the government should help poor students. For instance, it can give grants to the best students or give loans which students can return after they find a job. In this way, everybody can have a chance to study and universities will also have enough money.
+
+      In conclusion, both views have their advantages. However, I believe that the best solution is that students pay some part and government supports students who need help.
+    note_en: "TR: all parts addressed and a position given, but the second reason in body 1 is not developed. CC: clear paragraphs, but linking is mechanical (Firstly, Secondly, Also, On the one hand). LR: adequate but general (many reasons, a lot of money); 'pay the contract' is a direct translation. GRA: mix of simple and complex sentences; errors such as 'have low salary' and 'study more responsible' do not block meaning."
+    note_uz: "TR: barcha qismlar yoritilgan va pozitsiya berilgan, lekin 1-xatboshidagi ikkinchi sabab rivojlantirilmagan. CC: xatboshilar aniq, ammo bog'lovchilar mexanik («Firstly», «Secondly», «Also», «On the one hand»). LR: yetarli, lekin umumiy («many reasons», «a lot of money»); «pay the contract» — o'zbekchadan to'g'ridan-to'g'ri tarjima («kontrakt to'lash»), ingliz tilida «pay tuition fees». GRA: oddiy va murakkab gaplar aralash; «have low salary», «study more responsible» kabi xatolar ma'noni to'smaydi."
+  - type: example
+    level: "estimated 5–5.5"
+    label_en: "Essay C"
+    label_uz: "C insho"
+    text: |
+      Education is very important for every people in the world. Some people think university must be free, other people think students must pay. I want to discuss about this topic in this essay and give my opinion about it.
+
+      Free university is good because many students are poor. They don't have money for pay. If university is free they can study and become good specialist. Also education is very important for country. Every country need educated people for develop. For example doctors, teachers and engineers. If there is no educated people the country can not develop and it will be very bad situation for everybody. So free education is very good thing for everyone and for the country.
+
+      But some people say students must pay. Because university need money. Teachers need salary and buildings need repair. Also university need computers and books for students. If students don't pay, where university take the money? This is also true and we must think about it very carefully.
+
+      In my opinion, I think both side is right. University must be free but also students must pay. Because education is important but universities also need money. Government must think about this problem and find good solution for students and for universities. If government find good solution, students will be happy and universities will be happy too.
+
+      In conclusion, education is very important and every people must study. University is the key of success, so we must solve this problem together and make education better for all students in our country.
+    note_en: "TR: both views mentioned, but the second is barely developed and the position contradicts itself ('must be free but also students must pay'). CC: paragraphs exist, but ideas are repeated and 'Because' sentences are fragments. LR: limited and repetitive (very important, good, must). GRA: frequent errors (every people, for develop, both side is right), though the meaning is usually clear."
+    note_uz: "TR: ikkala qarash tilga olingan, lekin ikkinchisi deyarli rivojlantirilmagan va pozitsiya o'ziga zid («must be free but also students must pay»). CC: xatboshilar bor, lekin fikrlar takrorlanadi va «Because» bilan boshlangan gaplar to'liq emas. LR: cheklangan va takroriy («very important», «good», «must»). GRA: xatolar ko'p («every people», «for develop», «both side is right»), ammo ma'no odatda tushunarli."
+  - type: table
+    heading_en: "From C to B to A: the key upgrades"
+    heading_uz: "C'dan B'ga, B'dan A'ga: asosiy yaxshilanishlar"
+    columns_en: ["Criterion", "C → B", "B → A"]
+    columns_uz: ["Mezon", "C → B", "B → A"]
+    rows:
+      - {en: ["Task Response", "Choose one position and keep it", "Develop each reason with explanation and a specific case"], uz: ["Task Response", "Bitta pozitsiyani tanlab, saqlab qoling", "Har bir sababni izoh va aniq misol bilan rivojlantiring"]}
+      - {en: ["Coherence and Cohesion", "Join 'Because' fragments to the main clause", "Replace list-like linkers with linking that shows the logic"], uz: ["Coherence and Cohesion", "«Because» bilan boshlangan bo'laklarni asosiy gapga qo'shing", "Sanab chiqadigan bog'lovchilarni mantiqni ko'rsatadigan bog'lovchilar bilan almashtiring"]}
+      - {en: ["Lexical Resource", "Replace 'very important' and 'good' with precise words", "Use topic collocations (tuition fees, widen access)"], uz: ["Lexical Resource", "«very important» va «good» ni aniq so'zlar bilan almashtiring", "Mavzuga oid so'z birikmalarini ishlating («tuition fees», «widen access»)"]}
+      - {en: ["Grammatical Range and Accuracy", "Fix basic agreement and article errors", "Add complex structures accurately (conditionals, relative clauses, concession)"], uz: ["Grammatical Range and Accuracy", "Asosiy moslashuv va artikl xatolarini tuzating", "Murakkab tuzilmalarni to'g'ri qo'shing (shart gaplar, nisbiy ergash gaplar, yon berish)"]}
+  - type: examiner_note
+    en: "Length alone does not raise a score: all three essays are over 250 words. What separates them is the clarity of the position, the development of ideas and the accuracy of the language."
+    uz: "Uzunlikning o'zi ballni oshirmaydi: uchala insho ham 250 so'zdan uzun. Ularni pozitsiyaning aniqligi, fikrlarning rivojlanishi va tilning to'g'riligi ajratadi."
+exercises:
+  - type: sentence_correction
+    tier: intermediate
+    cefr_target: b2
+    skill_tags: [grammar, uzbek_l1_errors]
+    error_categories: [grammar, word_choice]
+    title_en: "Correct Essay C"
+    title_uz: "C inshoni tuzating"
+    instructions_en: "Correct each sentence from Essay C."
+    instructions_uz: "C inshodagi har bir gapni tuzating."
+    learning_objective_en: "Fix frequent agreement, article and word-form errors."
+    learning_objective_uz: "Tez-tez uchraydigan moslashuv, artikl va so'z shakli xatolarini tuzatish."
+    items:
+      - prompt: {stem: "Education is very important for every people in the world."}
+        answer: {accept: ["Education is very important for everyone in the world.", "Education is very important for all people in the world.", "Education is very important for every person in the world."]}
+        grading: any_of
+        explanation_en: "'Every' takes a singular noun: every person / everyone."
+        explanation_uz: "«Every» birlikdagi ot bilan keladi: «every person» / «everyone»."
+      - prompt: {stem: "Every country need educated people for develop."}
+        answer: {accept: ["Every country needs educated people to develop.", "Every country needs educated people in order to develop."]}
+        grading: any_of
+        explanation_en: "Third person -s (needs); purpose is 'to + verb', not 'for + verb'."
+        explanation_uz: "Uchinchi shaxs -s («needs»); maqsad «for + fe'l» emas, «to + fe'l» bilan."
+      - prompt: {stem: "I want to discuss about this topic."}
+        answer: {accept: ["I want to discuss this topic."]}
+        grading: any_of
+        explanation_en: "'Discuss' takes a direct object, with no 'about'."
+        explanation_uz: "«Discuss» to'g'ridan-to'g'ri to'ldiruvchi oladi, «about» kerak emas."
+      - prompt: {stem: "Many parents cannot pay the contract."}
+        answer: {accept: ["Many parents cannot pay the tuition fees.", "Many parents cannot afford the tuition fees.", "Many parents cannot afford the fees."]}
+        grading: any_of
+        explanation_en: "In English, 'contract' is the agreement, not the money. Use 'tuition fees'."
+        explanation_uz: "Ingliz tilida «contract» — kelishuv, pul emas. «Tuition fees» ishlating."
+  - type: multiple_choice
+    tier: upper_intermediate
+    cefr_target: c1
+    skill_tags: [assessment_literacy, task_response]
+    title_en: "What would raise Essay B most?"
+    title_uz: "B inshoni eng ko'p nima yaxshilaydi?"
+    instructions_en: "Choose the change that would most improve Task Response in Essay B."
+    instructions_uz: "B inshoda Task Response'ni eng ko'p yaxshilaydigan o'zgarishni tanlang."
+    learning_objective_en: "Prioritise feedback by criterion."
+    learning_objective_uz: "Fikr-mulohazani mezon bo'yicha ustuvorlashtirish."
+    items:
+      - prompt:
+          options:
+            - "Adding more linking words such as Furthermore and Moreover."
+            - "Writing 50 more words in the conclusion."
+            - "Explaining and illustrating the second reason in body 1 (why a country develops faster)."
+            - "Replacing every simple sentence with a complex one."
+        answer: {accept: [2]}
+        grading: exact
+        explanation_en: "Task Response depends on developed, supported ideas. More linkers or words do not add development."
+        explanation_uz: "Task Response rivojlantirilgan va asoslangan fikrlarga bog'liq. Ko'proq bog'lovchi yoki so'z rivojlanish qo'shmaydi."
+  - type: timed_writing
+    tier: upper_intermediate
+    cefr_target: c1
+    skill_tags: [ielts_t2, exam_practice]
+    title_en: "Exam task: IT2-Q2 (smartphones under twelve)"
+    title_uz: "Imtihon topshirig'i: IT2-Q2 (12 yoshgacha smartfon)"
+    instructions_en: "Some people think that children under the age of twelve should not be allowed to own smartphones. To what extent do you agree or disagree? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words. You have 40 minutes."
+    instructions_uz: "Ba'zilar o'n ikki yoshgacha bo'lgan bolalarga smartfonga ega bo'lishga ruxsat berilmasligi kerak, deb hisoblaydi. Bunga qay darajada rozisiz yoki rozi emassiz? Javobingizni asoslang va misollar keltiring. Kamida 250 so'z yozing. Vaqt: 40 daqiqa."
+    learning_objective_en: "Write a full opinion essay under exam conditions."
+    learning_objective_uz: "To'liq fikr inshosini imtihon sharoitida yozish."
+    time_limit_seconds: 2400
+    items:
+      - prompt: {question_set: IT2-Q2, task: ielts_t2}
+        answer:
+          model: |
+            Smartphones have become part of daily life for adults, and children are getting them at an ever younger age. Some people believe that children under twelve should not be allowed to own one. I largely agree with this view, although I think parents should be free to give younger children a basic phone for safety.
+
+            The main reason I support this restriction is that smartphones can seriously affect young children's sleep and concentration. Many popular apps, especially games and short-video platforms, are designed to keep users watching for as long as possible, and children under twelve are much less able than adults to stop themselves. A child who takes a phone to bed may watch videos until late at night and then struggle to pay attention in lessons the next morning. Delaying ownership until secondary school therefore protects children at an important stage of their development.
+
+            Admittedly, the strongest argument against a ban is safety. Children of ten or eleven often travel to school or to clubs on their own, and parents understandably want to be able to contact them. However, this need can be met without a smartphone. A simple phone that can only make calls and send messages allows a child to reach a parent if a bus is cancelled, but it offers none of the apps that cause the problems described above. In this way, families can keep children safe without exposing them to constant online distraction.
+
+            In conclusion, I agree that children under twelve should not have their own smartphones, because the risks to their sleep and concentration outweigh the benefits. Basic phones, however, offer a sensible compromise for parents who are concerned about their children's safety.
+          rubric: ["clear extent of agreement kept throughout", "two developed body paragraphs", "opposite view addressed", "at least 250 words"]
+        grading: ai_rubric
+        explanation_en: "The model states a partial position, develops one main reason, answers the opposite view and ends with the same position."
+        explanation_uz: "Namuna qisman pozitsiyani bildiradi, bitta asosiy sababni rivojlantiradi, qarama-qarshi fikrga javob beradi va xuddi shu pozitsiya bilan tugaydi."

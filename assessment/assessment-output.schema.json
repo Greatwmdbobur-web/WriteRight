@@ -1,0 +1,171 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "writing-academy/assessment-output/0.1.0",
+  "title": "Assessment output contracts (one per engine)",
+  "description": "Phase 1 contract. Each engine returns exactly one of these objects via Claude structured outputs; the server validates it with the matching Zod schema, then runs deterministic post-processing (word-count rules, score maths) before saving. Scores the model returns are never shown until validation passes.",
+  "oneOf": [
+    { "$ref": "#/$defs/ielts_t1" },
+    { "$ref": "#/$defs/ielts_t2" },
+    { "$ref": "#/$defs/ml_1_1" },
+    { "$ref": "#/$defs/ml_1_2" },
+    { "$ref": "#/$defs/ml_2" }
+  ],
+  "$defs": {
+    "band": { "type": "number", "minimum": 0, "maximum": 9, "multipleOf": 0.5 },
+    "bilingual": {
+      "type": "object", "additionalProperties": false,
+      "required": ["en", "uz"],
+      "properties": { "en": { "type": "string" }, "uz": { "type": "string" } }
+    },
+    "evidence": {
+      "type": "array", "maxItems": 6,
+      "items": { "type": "string", "description": "Exact quote from the learner text" }
+    },
+    "ielts_criterion": {
+      "type": "object", "additionalProperties": false,
+      "required": ["code", "band", "descriptor_match", "justification", "evidence", "strengths", "weaknesses"],
+      "properties": {
+        "code": { "enum": ["TA", "TR", "CC", "LR", "GRA"] },
+        "band": { "$ref": "#/$defs/band" },
+        "descriptor_match": { "type": "string", "description": "Which published band features the script fully fits, and which negative features limited it" },
+        "justification": { "$ref": "#/$defs/bilingual" },
+        "evidence": { "$ref": "#/$defs/evidence" },
+        "strengths": { "type": "array", "items": { "$ref": "#/$defs/bilingual" } },
+        "weaknesses": { "type": "array", "items": { "$ref": "#/$defs/bilingual" } }
+      }
+    },
+    "ml_aspect": {
+      "type": "object", "additionalProperties": false,
+      "required": ["code", "observed_level", "comment", "evidence"],
+      "properties": {
+        "code": { "enum": ["ML_TASK", "ML_REGISTER", "ML_GRAMMAR", "ML_PUNCT_SPELL", "ML_VOCAB", "ML_COHESION"] },
+        "observed_level": { "type": "string", "description": "Score level whose bullet for this aspect fits best, e.g. '4 (Yuqori B2)'" },
+        "comment": { "$ref": "#/$defs/bilingual" },
+        "evidence": { "$ref": "#/$defs/evidence" }
+      }
+    },
+    "requirement_check": {
+      "type": "object", "additionalProperties": false,
+      "required": ["requirement_id", "label", "state", "comment_uz"],
+      "properties": {
+        "requirement_id": { "type": "string" },
+        "label": { "$ref": "#/$defs/bilingual" },
+        "state": { "enum": ["fully", "partially", "not_addressed"] },
+        "comment_uz": { "type": "string" }
+      }
+    },
+    "correction": {
+      "type": "object", "additionalProperties": false,
+      "required": ["sentence_index", "original", "corrected", "kind", "category", "problem_en", "explanation_uz"],
+      "properties": {
+        "sentence_index": { "type": "integer", "minimum": 1 },
+        "original": { "type": "string", "description": "Must occur verbatim in the learner text (server checks)" },
+        "corrected": { "type": "string" },
+        "kind": { "enum": ["error", "unnatural", "style", "advanced_alternative"] },
+        "category": { "enum": ["grammar", "article", "tense", "subject_verb_agreement", "word_choice", "collocation", "preposition", "punctuation", "spelling", "fragment", "run_on", "awkward_expression", "register", "word_order", "word_form", "cohesion", "other"] },
+        "problem_en": { "type": "string" },
+        "explanation_uz": { "type": "string" }
+      }
+    },
+    "vocab_item": {
+      "type": "object", "additionalProperties": false,
+      "required": ["original", "better", "meaning_uz", "explanation_uz", "example_en", "collocation", "register"],
+      "properties": {
+        "original": { "type": "string" }, "better": { "type": "string" },
+        "meaning_uz": { "type": "string" }, "explanation_uz": { "type": "string" },
+        "example_en": { "type": "string" }, "collocation": { "type": "string" },
+        "register": { "enum": ["formal", "neutral", "informal"] }
+      }
+    },
+    "next_exercise": {
+      "type": "object", "additionalProperties": false,
+      "required": ["skill_tag", "why_uz", "suggested_type"],
+      "properties": {
+        "skill_tag": { "type": "string", "description": "Matches exercises.skill_tags or an error_category" },
+        "why_uz": { "type": "string" },
+        "suggested_type": { "enum": ["multiple_choice", "drag_drop", "sentence_correction", "gap_fill", "word_formation", "paraphrasing", "sentence_transformation", "paragraph_ordering", "error_identification", "vocabulary_matching", "short_writing", "timed_writing"] }
+      }
+    },
+    "common": {
+      "type": "object",
+      "required": ["language_check", "requirement_checks", "corrections", "vocabulary", "grammar_focus", "coherence", "content_structure", "summary", "priorities", "improved_version", "next_exercises", "confidence", "limitations"],
+      "properties": {
+        "language_check": {
+          "type": "object", "additionalProperties": false,
+          "required": ["is_english", "is_on_topic", "looks_memorised_or_copied"],
+          "properties": {
+            "is_english": { "type": "boolean" },
+            "is_on_topic": { "enum": ["yes", "partly", "no"] },
+            "looks_memorised_or_copied": { "type": "boolean" }
+          }
+        },
+        "requirement_checks": { "type": "array", "items": { "$ref": "#/$defs/requirement_check" } },
+        "corrections": { "type": "array", "maxItems": 40, "items": { "$ref": "#/$defs/correction" } },
+        "vocabulary": { "type": "array", "maxItems": 10, "items": { "$ref": "#/$defs/vocab_item" } },
+        "grammar_focus": { "type": "array", "maxItems": 5, "items": { "type": "object", "additionalProperties": false, "required": ["topic", "rule_uz", "example_en"], "properties": { "topic": { "type": "string" }, "rule_uz": { "type": "string" }, "example_en": { "type": "string" } } } },
+        "coherence": {
+          "type": "object", "additionalProperties": false,
+          "required": ["progression", "paragraphing", "topic_sentences", "linking", "referencing", "repetition"],
+          "properties": {
+            "progression": { "$ref": "#/$defs/bilingual" }, "paragraphing": { "$ref": "#/$defs/bilingual" },
+            "topic_sentences": { "$ref": "#/$defs/bilingual" }, "linking": { "$ref": "#/$defs/bilingual" },
+            "referencing": { "$ref": "#/$defs/bilingual" }, "repetition": { "$ref": "#/$defs/bilingual" }
+          }
+        },
+        "content_structure": { "$ref": "#/$defs/bilingual" },
+        "summary": { "$ref": "#/$defs/bilingual" },
+        "priorities": { "type": "array", "minItems": 1, "maxItems": 3, "items": { "$ref": "#/$defs/bilingual" } },
+        "improved_version": { "type": "string", "description": "Revision of the learner's own text, same ideas; labelled as a learning example in the UI" },
+        "next_exercises": { "type": "array", "minItems": 3, "maxItems": 5, "items": { "$ref": "#/$defs/next_exercise" } },
+        "confidence": { "enum": ["high", "medium", "low"] },
+        "limitations": { "$ref": "#/$defs/bilingual" }
+      }
+    },
+    "ielts_t1": {
+      "allOf": [
+        { "$ref": "#/$defs/common" },
+        {
+          "type": "object",
+          "required": ["engine", "criteria", "overview_present", "key_features_covered", "data_accuracy_issues"],
+          "properties": {
+            "engine": { "const": "ielts_t1" },
+            "criteria": { "type": "array", "minItems": 4, "maxItems": 4, "items": { "$ref": "#/$defs/ielts_criterion" } },
+            "overview_present": { "enum": ["clear", "unclear", "missing"] },
+            "key_features_covered": { "type": "array", "items": { "type": "object", "additionalProperties": false, "required": ["feature", "covered"], "properties": { "feature": { "type": "string" }, "covered": { "type": "boolean" } } } },
+            "data_accuracy_issues": { "type": "array", "items": { "type": "object", "additionalProperties": false, "required": ["quote", "dataset_value", "comment_uz"], "properties": { "quote": { "type": "string" }, "dataset_value": { "type": "string" }, "comment_uz": { "type": "string" } } } }
+          }
+        }
+      ]
+    },
+    "ielts_t2": {
+      "allOf": [
+        { "$ref": "#/$defs/common" },
+        {
+          "type": "object",
+          "required": ["engine", "criteria", "position", "question_parts"],
+          "properties": {
+            "engine": { "const": "ielts_t2" },
+            "criteria": { "type": "array", "minItems": 4, "maxItems": 4, "items": { "$ref": "#/$defs/ielts_criterion" } },
+            "position": { "type": "object", "additionalProperties": false, "required": ["required", "clear", "consistent", "thesis_quote"], "properties": { "required": { "type": "boolean" }, "clear": { "type": "boolean" }, "consistent": { "type": "boolean" }, "thesis_quote": { "type": ["string", "null"] } } },
+            "question_parts": { "type": "array", "items": { "$ref": "#/$defs/requirement_check" } }
+          }
+        }
+      ]
+    },
+    "ml_task_base": {
+      "type": "object",
+      "required": ["engine", "holistic_score", "level_label", "why_not_higher", "why_not_lower", "aspects", "register_check"],
+      "properties": {
+        "holistic_score": { "type": "integer", "minimum": 0 },
+        "level_label": { "type": "string", "description": "Official label for that score, e.g. 'Quyi B2'" },
+        "why_not_higher": { "$ref": "#/$defs/bilingual" },
+        "why_not_lower": { "$ref": "#/$defs/bilingual" },
+        "aspects": { "type": "array", "minItems": 6, "maxItems": 6, "items": { "$ref": "#/$defs/ml_aspect" } },
+        "register_check": { "type": "object", "additionalProperties": false, "required": ["expected", "observed", "comment_uz"], "properties": { "expected": { "enum": ["informal", "formal", "publicistic"] }, "observed": { "enum": ["informal", "neutral", "formal", "mixed", "publicistic"] }, "comment_uz": { "type": "string" } } }
+      }
+    },
+    "ml_1_1": { "allOf": [ { "$ref": "#/$defs/common" }, { "$ref": "#/$defs/ml_task_base" }, { "properties": { "engine": { "const": "ml_1_1" }, "holistic_score": { "maximum": 5 } } } ] },
+    "ml_1_2": { "allOf": [ { "$ref": "#/$defs/common" }, { "$ref": "#/$defs/ml_task_base" }, { "properties": { "engine": { "const": "ml_1_2" }, "holistic_score": { "maximum": 5 } } } ] },
+    "ml_2":   { "allOf": [ { "$ref": "#/$defs/common" }, { "$ref": "#/$defs/ml_task_base" }, { "properties": { "engine": { "const": "ml_2" }, "holistic_score": { "maximum": 6 }, "genre": { "enum": ["blog_post", "forum_post", "magazine_article"] } } } ] }
+  }
+}

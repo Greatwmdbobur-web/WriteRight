@@ -1,0 +1,143 @@
+slug: it1-02-paraphrasing
+exam: ielts_academic
+task: ielts_t1
+unit_code: IT1-02
+sort_order: 2
+title_en: "Introduction: paraphrasing the question"
+title_uz: "Kirish: savolni o'z so'zlaringiz bilan berish"
+question_type: introduction
+tier: intermediate
+cefr_target: b2
+estimated_minutes: 25
+spec_version: ielts-wbd-2023-05
+last_verified_at: 2026-12-21
+sources:
+  - {title: "IELTS Writing Band Descriptors, public version, updated May 2023", url: "https://ielts.org/cdn/ielts-downloadable-assets/ielts-guidance-and-support/ielts-guides/ielts-writing-band-descriptors.pdf"}
+objectives:
+  - {en: "Write a one-sentence introduction that says what the visual shows.", uz: "Vizual nimani ko'rsatishini aytadigan bir gaplik kirish yozish."}
+  - {en: "Paraphrase with synonyms, word-class changes and reordering.", uz: "Sinonim, so'z turkumini o'zgartirish va tartibni almashtirish orqali qayta ifodalash."}
+  - {en: "Avoid copying the question and common paraphrasing errors.", uz: "Savolni ko'chirishdan va keng tarqalgan xatolardan qochish."}
+body:
+  - type: explanation
+    heading_en: "Why paraphrase?"
+    heading_uz: "Nega qayta ifodalash kerak?"
+    en: |
+      The introduction is one sentence: **what** the visual shows, **where**, and **when**. If you copy the question, those words show nothing about your own language. The band descriptors also say that copied rubric is discounted, so copied words do not count towards the 150. Paraphrase accurately — a wrong synonym that changes the meaning is worse than a simple accurate one.
+    uz: |
+      Kirish — bitta gap: vizual **nimani**, **qayerda** va **qachon** ko'rsatadi. Savolni ko'chirsangiz, bu so'zlar sizning tilingizni ko'rsatmaydi. Band descriptors'da ko'chirilgan topshiriq matni hisobga olinmasligi aytilgan, ya'ni ko'chirilgan so'zlar 150 tasiga qo'shilmaydi. Aniq qayta ifodalang — ma'noni o'zgartiradigan noto'g'ri sinonim oddiy, lekin aniq so'zdan yomonroq.
+  - type: table
+    heading_en: "Three techniques"
+    heading_uz: "Uchta usul"
+    columns_en: ["Technique", "Question words", "Paraphrase"]
+    columns_uz: ["Usul", "Savoldagi so'zlar", "Qayta ifoda"]
+    rows:
+      - {en: ["Synonyms", "The graph shows", "The line graph compares / illustrates"], uz: ["Sinonimlar", "«The graph shows»", "«The line graph compares / illustrates»"]}
+      - {en: ["Synonyms", "the number of visitors", "how many people visited"], uz: ["Sinonimlar", "«the number of visitors»", "«how many people visited»"]}
+      - {en: ["Time phrase", "between 2000 and 2020", "over a twenty-year period starting in 2000"], uz: ["Vaqt iborasi", "«between 2000 and 2020»", "«over a twenty-year period starting in 2000»"]}
+      - {en: ["Word class", "how students travelled", "students' main means of travel"], uz: ["So'z turkumi", "«how students travelled»", "«students' main means of travel»"]}
+      - {en: ["Reordering", "passengers who used three types of public transport in a city", "the use of three forms of public transport in one city, measured in passengers"], uz: ["Tartibni almashtirish", "«passengers who used three types of public transport in a city»", "«the use of three forms of public transport in one city, measured in passengers»"]}
+  - type: example
+    level: "model"
+    label_en: "Introductions for IT1-Q1, IT1-Q2, IT1-Q3"
+    label_uz: "IT1-Q1, IT1-Q2, IT1-Q3 uchun kirishlar"
+    text: |
+      Q1: The line graph compares how many people visited three museums in one city each month, on average, over a twenty-year period starting in 2000.
+      Q2: The graph illustrates changes in the number of passengers using buses, the metro and trams in a city between 2004 and 2024.
+      Q3: The bar chart gives the percentages of students at a college who used five different means of transport to get there in 2024.
+    note_en: "Each sentence keeps the exact meaning (what, where, when) and changes the wording. Names of categories (buses, metro, trams) can stay: they have no good synonyms."
+    note_uz: "Har bir gap aniq ma'noni (nima, qayerda, qachon) saqlaydi va so'zlarni o'zgartiradi. Kategoriyalar nomi (buses, metro, trams) qolishi mumkin: ularning yaxshi sinonimi yo'q."
+  - type: common_mistake
+    wrong: "The graph shows the amount of visitors to three museums."
+    right: "The graph shows the number of visitors to three museums."
+    why_en: "'Visitors' are countable: use 'number', not 'amount'."
+    why_uz: "«Visitors» sanaladi: «amount» emas, «number» ishlating."
+  - type: common_mistake
+    wrong: "The graph shows the percentage of students which travelled to college by five transport in 2024."
+    right: "The chart shows the percentage of students who travelled to college by five means of transport in 2024."
+    why_en: "'Who' for people; 'transport' is uncountable, so use 'means/modes of transport'."
+    why_uz: "Odamlar uchun «who»; «transport» sanalmaydi, shuning uchun «means/modes of transport»."
+  - type: common_mistake
+    wrong: "The graph demonstrates the visitors' amount fluctuation of museums."
+    right: "The graph shows how visitor numbers at three museums changed."
+    why_en: "Forced 'advanced' paraphrases often become ungrammatical. Clear and accurate is better."
+    why_uz: "Zo'rma-zo'raki «murakkab» qayta ifodalar ko'pincha grammatik xatoga aylanadi. Aniq va to'g'ri yaxshiroq."
+  - type: examiner_note
+    en: "Lexical Resource rewards precise and appropriate word choice, not rare words. 'The number of' accurately is better than 'the quantity of' wrongly."
+    uz: "Lexical Resource noyob so'zlarni emas, aniq va o'rinli so'z tanlovini rag'batlantiradi. To'g'ri «the number of» noto'g'ri «the quantity of» dan yaxshi."
+exercises:
+  - type: multiple_choice
+    tier: intermediate
+    cefr_target: b2
+    skill_tags: [paraphrasing, ielts_t1]
+    error_categories: [word_choice]
+    title_en: "Best paraphrase"
+    title_uz: "Eng yaxshi qayta ifoda"
+    instructions_en: "Choose the most accurate paraphrase."
+    instructions_uz: "Eng aniq qayta ifodani tanlang."
+    learning_objective_en: "Keep meaning while changing words."
+    learning_objective_uz: "So'zlarni o'zgartirib, ma'noni saqlash."
+    items:
+      - prompt:
+          stem: "The table shows the average amount of water used per person per day in four countries in 2020."
+          options:
+            - "The table illustrates how much water each person used daily, on average, in four countries in 2020."
+            - "The table describes water problems in four countries in 2020."
+            - "The table shows the number of waters used by people in four countries."
+            - "The table shows the average amount of water used per person per day in four countries in 2020."
+        answer: {accept: [0]}
+        grading: exact
+        explanation_en: "Option 1 keeps every element; 2 changes the meaning; 3 is ungrammatical; 4 is copied."
+        explanation_uz: "1-variant barcha qismlarni saqlaydi; 2 ma'noni o'zgartiradi; 3 grammatik xato; 4 ko'chirilgan."
+  - type: gap_fill
+    tier: intermediate
+    cefr_target: b2
+    skill_tags: [paraphrasing, countable_uncountable]
+    error_categories: [word_choice, grammar]
+    title_en: "Number or amount?"
+    title_uz: "Number yoki amount?"
+    instructions_en: "Write 'number' or 'amount'."
+    instructions_uz: "«number» yoki «amount» yozing."
+    learning_objective_en: "Use quantity nouns correctly."
+    learning_objective_uz: "Miqdor otlarini to'g'ri ishlatish."
+    items:
+      - prompt: {stem: "the ___ of electricity generated"}
+        answer: {accept: ["amount"]}
+        grading: exact
+        explanation_en: "Electricity is uncountable."
+        explanation_uz: "Elektr energiyasi sanalmaydi."
+      - prompt: {stem: "the ___ of tourists"}
+        answer: {accept: ["number"]}
+        grading: exact
+        explanation_en: "Tourists are countable."
+        explanation_uz: "Sayyohlar sanaladi."
+      - prompt: {stem: "the ___ of money spent on books"}
+        answer: {accept: ["amount"]}
+        grading: exact
+        explanation_en: "Money is uncountable."
+        explanation_uz: "Pul sanalmaydi."
+      - prompt: {stem: "the ___ of cars sold"}
+        answer: {accept: ["number"]}
+        grading: exact
+        explanation_en: "Cars are countable."
+        explanation_uz: "Mashinalar sanaladi."
+  - type: paraphrasing
+    tier: upper_intermediate
+    cefr_target: b2
+    skill_tags: [paraphrasing, ielts_t1]
+    title_en: "Write the introduction"
+    title_uz: "Kirishni yozing"
+    instructions_en: "Paraphrase each question into a one-sentence introduction."
+    instructions_uz: "Har bir savolni bir gaplik kirishga aylantiring."
+    learning_objective_en: "Produce accurate introductions quickly."
+    learning_objective_uz: "Aniq kirishni tez yozish."
+    items:
+      - prompt: {stem: "The chart below shows the proportion of household income spent on food, housing and transport in one country in 1990 and 2020."}
+        answer: {model: "The chart compares what share of household income was spent on food, housing and transport in one country in 1990 and 2020.", key_features: ["proportion → share", "keeps both years", "no copying"]}
+        grading: ai_rubric
+        explanation_en: "'Proportion' → 'share'; keep the three categories and both years."
+        explanation_uz: "«Proportion» → «share»; uchala kategoriya va ikkala yilni saqlang."
+      - prompt: {stem: "The diagram below shows how olive oil is produced."}
+        answer: {model: "The diagram illustrates the stages in the production of olive oil.", key_features: ["process wording", "noun 'production'"]}
+        grading: ai_rubric
+        explanation_en: "Change the verb 'is produced' into the noun 'production'."
+        explanation_uz: "«is produced» fe'lini «production» otiga aylantiring."

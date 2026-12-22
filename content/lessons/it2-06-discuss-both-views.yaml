@@ -1,0 +1,122 @@
+slug: it2-06-discuss-both-views
+exam: ielts_academic
+task: ielts_t2
+unit_code: IT2-06
+sort_order: 6
+title_en: "Discuss both views and give your opinion"
+title_uz: "Ikki qarashni muhokama qilish va fikr bildirish"
+question_type: discussion
+tier: upper_intermediate
+cefr_target: b2
+estimated_minutes: 50
+spec_version: ielts-wbd-2023-05
+last_verified_at: 2026-12-21
+sources:
+  - {title: "IELTS Writing Band Descriptors, public version, updated May 2023", url: "https://ielts.org/cdn/ielts-downloadable-assets/ielts-guidance-and-support/ielts-guides/ielts-writing-band-descriptors.pdf"}
+objectives:
+  - {en: "Present two views fairly before giving your own.", uz: "O'z fikringizni bildirishdan oldin ikki qarashni xolis bayon qilish."}
+  - {en: "Make it clear when you are reporting a view and when you are giving yours.", uz: "Qachon birovning fikrini aytayotganingiz va qachon o'zingiznikini aytayotganingizni aniq ko'rsatish."}
+  - {en: "Place your opinion clearly in the essay.", uz: "Fikringizni inshoda aniq joylashtirish."}
+body:
+  - type: explanation
+    heading_en: "Three jobs in one essay"
+    heading_uz: "Bitta inshoda uchta vazifa"
+    en: |
+      A discussion question has **three parts**: view A, view B and **your opinion**. Missing any one of them means the main parts of the prompt are not fully addressed.
+
+      The most common problem is **voice**: the reader cannot tell whether a sentence is your view or someone else's. Use **reporting language** for the two views (*Supporters of … argue that …*, *Critics point out that …*) and **personal language** for your own (*In my view, … / I believe …*). State your opinion in the introduction, show it again where it fits (often at the end of body 2), and repeat it in the conclusion.
+    uz: |
+      Muhokama savoli **uch qismdan** iborat: A qarash, B qarash va **sizning fikringiz**. Ulardan birortasi tushib qolsa, savolning asosiy qismlari to'liq yoritilmagan bo'ladi.
+
+      Eng ko'p uchraydigan muammo — **ovoz**: o'quvchi gap sizning fikringizmi yoki boshqa birovnikimi, ajrata olmaydi. Ikki qarash uchun **bayon qilish tilini** (*Supporters of … argue that …*, *Critics point out that …*), o'zingizniki uchun esa **shaxsiy tilni** (*In my view, … / I believe …*) ishlating. Fikringizni kirishda ayting, mos joyda (ko'pincha 2-xatboshi oxirida) yana ko'rsating va xulosada takrorlang.
+  - type: table
+    heading_en: "Reporting views vs giving yours"
+    heading_uz: "Qarashlarni bayon qilish va o'z fikringiz"
+    columns_en: ["Purpose", "Language"]
+    columns_uz: ["Maqsad", "Til"]
+    rows:
+      - {en: ["View A", "Those who support … believe that … / It is often argued that …"], uz: ["A qarash", "«Those who support … believe that … / It is often argued that …»"]}
+      - {en: ["View B", "On the other hand, critics point out that … / Others maintain that …"], uz: ["B qarash", "«On the other hand, critics point out that … / Others maintain that …»"]}
+      - {en: ["Your view", "In my view, … / I would argue that … / Personally, I believe …"], uz: ["Sizning fikringiz", "«In my view, … / I would argue that … / Personally, I believe …»"]}
+  - type: example
+    level: "model"
+    label_en: "Model essay — IT2-Q10 (sports facilities and public health)"
+    label_uz: "Namunaviy insho — IT2-Q10 (sport inshootlari va aholi salomatligi)"
+    text: |
+      Governments everywhere are looking for ways to improve the health of their populations. One popular suggestion is to build more sports facilities, such as gyms, pools and football pitches, while others argue that this alone would achieve little. In my view, new facilities can help, but only as part of a wider strategy.
+
+      Those who support building more sports facilities believe that many people do not exercise simply because they have nowhere convenient to do so. In many neighbourhoods, the nearest pool or gym may be expensive or a long journey away, so a free or low-cost facility nearby could encourage residents, especially young people, to become more active. Since regular exercise reduces the risk of conditions such as heart disease, the long-term savings for health services could be considerable.
+
+      On the other hand, critics point out that a facility is only useful if people choose to use it. Many adults who could already go to a gym do not, because of long working hours, a lack of motivation or habits that start in childhood. For this reason, they argue that other measures are more effective, such as better health education in schools, healthier school meals and safe walking and cycling routes that make physical activity part of everyday life. Diet also plays a major role in health, and new sports facilities cannot make up for poor eating habits.
+
+      In conclusion, I believe that building sports facilities is a useful step, particularly in areas where none exist, but it cannot improve public health on its own. It should be combined with education and changes to people's daily environment, so that healthy choices become the easy choices.
+    note_en: "Each view has its own paragraph with reporting language; the writer's opinion appears in the introduction and is developed in the conclusion. Teaching model; no band is guaranteed."
+    note_uz: "Har bir qarash o'z xatboshisida bayon qilish tili bilan berilgan; yozuvchining fikri kirishda bor va xulosada rivojlantirilgan. O'quv namunasi; hech qanday band kafolatlanmaydi."
+  - type: common_mistake
+    wrong: "Sports facilities are the best way to improve health. Sports facilities are useless because nobody uses them."
+    right: "Supporters argue that sports facilities are the best way to improve health. Critics, however, point out that facilities are useless if people do not use them."
+    why_en: "Without reporting language the essay seems to contradict itself."
+    why_uz: "Bayon qilish tilisiz insho o'ziga zid ko'rinadi."
+  - type: examiner_note
+    en: "Your opinion can agree with one view, or combine both (as in the model). What it cannot do is stay hidden until the final sentence."
+    uz: "Fikringiz bitta qarashga qo'shilishi yoki ikkalasini birlashtirishi mumkin (namunadagidek). Faqat u oxirgi gapgacha yashirin qolmasligi kerak."
+exercises:
+  - type: drag_drop
+    tier: upper_intermediate
+    cefr_target: b2
+    skill_tags: [voice, discussion]
+    title_en: "Whose view is it?"
+    title_uz: "Bu kimning fikri?"
+    instructions_en: "Put each sentence in the right group."
+    instructions_uz: "Har bir gapni to'g'ri guruhga joylang."
+    learning_objective_en: "Recognise reporting and personal language."
+    learning_objective_uz: "Bayon qilish va shaxsiy tilni ajratish."
+    items:
+      - prompt:
+          buckets: ["Reporting a view", "The writer's own view"]
+          cards:
+            - "It is often argued that homework improves discipline."
+            - "In my view, homework should be short and purposeful."
+            - "Critics maintain that homework causes unnecessary stress."
+            - "I would argue that the type of homework matters more than the amount."
+            - "Supporters of longer school days believe that pupils learn more."
+        answer: {buckets: [[0, 2, 4], [1, 3]]}
+        grading: exact
+        explanation_en: "Reporting verbs (argued, maintain, believe) attached to other people versus first-person opinion phrases."
+        explanation_uz: "Boshqa odamlarga bog'langan bayon fe'llari (argued, maintain, believe) va birinchi shaxsdagi fikr iboralari."
+  - type: short_writing
+    tier: upper_intermediate
+    cefr_target: b2
+    skill_tags: [introduction, discussion]
+    title_en: "Write the introduction"
+    title_uz: "Kirishni yozing"
+    instructions_en: "Question: 'Some people think that children should start school at the age of four. Others believe they should start at seven. Discuss both views and give your own opinion.' Write an introduction (40–60 words) that mentions both views and gives your opinion."
+    instructions_uz: "Savol: «Ba'zilar bolalar maktabga to'rt yoshdan borishi kerak deb hisoblaydi. Boshqalar yetti yoshdan borishi kerak deydi. Ikkala qarashni muhokama qiling va fikringizni bildiring.» Ikkala qarashni eslatib, fikringizni bildiradigan kirish yozing (40–60 so'z)."
+    learning_objective_en: "Introduce both views and your position."
+    learning_objective_uz: "Ikkala qarash va pozitsiyangizni kirishda berish."
+    items:
+      - prompt: {stem: "School starting age: 4 or 7?"}
+        answer:
+          model: "Opinions differ on the best age for children to begin formal schooling. Some believe that starting at four gives children an early advantage, while others argue that waiting until seven allows them more time to learn through play. In my view, a later start is generally better for young children."
+          rubric: ["both views", "paraphrased", "clear opinion", "40–60 words"]
+        grading: ai_rubric
+        explanation_en: "Background, both views in one sentence, then your view."
+        explanation_uz: "Umumiy kirish, ikki qarash bitta gapda, so'ng sizning fikringiz."
+  - type: timed_writing
+    tier: upper_intermediate
+    cefr_target: b2
+    skill_tags: [ielts_t2, exam_practice, discussion]
+    title_en: "Exam task: IT2-Q1 (free university)"
+    title_uz: "Imtihon topshirig'i: IT2-Q1 (bepul universitet)"
+    instructions_en: "Some people believe that university education should be free for all students, while others think that students should pay at least part of the cost. Discuss both views and give your own opinion. Write at least 250 words. You have 40 minutes."
+    instructions_uz: "Ba'zilar universitet ta'limi barcha talabalar uchun bepul bo'lishi kerak, deb hisoblaydi; boshqalar esa talabalar xarajatning hech bo'lmaganda bir qismini to'lashi kerak, deydi. Ikkala qarashni muhokama qiling va o'z fikringizni bildiring. Kamida 250 so'z. Vaqt: 40 daqiqa."
+    learning_objective_en: "Write a full discussion essay with a clear voice."
+    learning_objective_uz: "Aniq ovozli to'liq muhokama inshosini yozish."
+    time_limit_seconds: 2400
+    items:
+      - prompt: {question_set: IT2-Q1, task: ielts_t2}
+        answer:
+          rubric: ["view A discussed", "view B discussed", "own opinion clear in introduction and conclusion", "reporting language", "at least 250 words"]
+        grading: ai_rubric
+        explanation_en: "Afterwards, compare your essay with essays A, B and C in lesson IT2-04."
+        explanation_uz: "So'ng inshongizni IT2-04 darsidagi A, B va C insholar bilan solishtiring."

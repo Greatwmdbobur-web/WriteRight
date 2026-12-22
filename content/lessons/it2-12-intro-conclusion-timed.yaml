@@ -1,0 +1,125 @@
+slug: it2-12-intro-conclusion-timed
+exam: ielts_academic
+task: ielts_t2
+unit_code: IT2-12
+sort_order: 12
+title_en: "Introductions, conclusions and timed practice"
+title_uz: "Kirish, xulosa va vaqtli mashq"
+question_type: exam_practice
+tier: advanced
+cefr_target: c1
+estimated_minutes: 60
+spec_version: ielts-wbd-2023-05
+last_verified_at: 2026-12-21
+sources:
+  - {title: "IELTS Academic Writing format (ielts.org)", url: "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-writing"}
+  - {title: "IELTS Writing Band Descriptors, public version, updated May 2023", url: "https://ielts.org/cdn/ielts-downloadable-assets/ielts-guidance-and-support/ielts-guides/ielts-writing-band-descriptors.pdf"}
+objectives:
+  - {en: "Write a short introduction that answers the question.", uz: "Savolga javob beradigan qisqa kirish yozish."}
+  - {en: "Write a conclusion that restates the position without new ideas.", uz: "Yangi fikrsiz, pozitsiyani qayta ifodalaydigan xulosa yozish."}
+  - {en: "Manage 40 minutes for a full essay.", uz: "To'liq insho uchun 40 daqiqani boshqarish."}
+body:
+  - type: explanation
+    heading_en: "Short introduction, clear conclusion"
+    heading_uz: "Qisqa kirish, aniq xulosa"
+    en: |
+      An introduction needs only **two or three sentences**: a brief background or paraphrase of the topic, and a **thesis** that answers the question. It does not need a hook, a definition or a list of what each paragraph will say. Avoid general memorised openings that could begin any essay; they use time and words without saying anything.
+
+      A conclusion restates your **position** and the **main reasons** in new words, in one to three sentences. It should not introduce a new argument or example. If your conclusion says something different from your introduction, your position is unclear.
+    uz: |
+      Kirishga faqat **ikki-uch gap** kerak: mavzuning qisqa izohi yoki qayta ifodasi va savolga javob beradigan **tezis**. Unga qiziqtiruvchi boshlanish, ta'rif yoki har bir xatboshi nima haqida bo'lishi ro'yxati kerak emas. Istalgan inshoni boshlashi mumkin bo'lgan umumiy yodlangan boshlanishlardan qoching: ular hech narsa demay vaqt va so'z sarflaydi.
+
+      Xulosa **pozitsiyangizni** va **asosiy sabablarni** yangi so'zlar bilan, bir-uch gapda qayta aytadi. Unda yangi dalil yoki misol bo'lmasligi kerak. Xulosangiz kirishdan farqli narsa aytsa, pozitsiyangiz noaniq bo'lib qoladi.
+  - type: table
+    heading_en: "A 40-minute plan"
+    heading_uz: "40 daqiqalik reja"
+    columns_en: ["Minutes", "What to do"]
+    columns_uz: ["Daqiqa", "Nima qilish kerak"]
+    rows:
+      - {en: ["0–5", "Analyse the question (type, limits, all parts) and plan: position, two main ideas, examples."], uz: ["0–5", "Savolni tahlil qiling (turi, chegaralari, barcha qismlari) va reja tuzing: pozitsiya, ikki asosiy fikr, misollar."]}
+      - {en: ["5–8", "Write the introduction."], uz: ["5–8", "Kirishni yozing."]}
+      - {en: ["8–30", "Write two body paragraphs (about 10 minutes each)."], uz: ["8–30", "Ikki asosiy xatboshini yozing (har biri taxminan 10 daqiqa)."]}
+      - {en: ["30–35", "Write the conclusion."], uz: ["30–35", "Xulosani yozing."]}
+      - {en: ["35–40", "Check: every part answered, position consistent, personal error list."], uz: ["35–40", "Tekshiring: har bir qism javob olgan, pozitsiya izchil, shaxsiy xatolar ro'yxati."]}
+  - type: example
+    level: "model"
+    label_en: "Weak and strong introductions — IT2-Q7"
+    label_uz: "Zaif va kuchli kirishlar — IT2-Q7"
+    text: |
+      Weak: In this modern world, technology is developing day by day and it has many advantages and disadvantages for people. This is a very controversial topic nowadays. In this essay I will discuss this topic and give my opinion.
+
+      Strong: Messaging apps have changed the way many people keep in touch with their friends, and for some, a quick message has largely replaced meeting up or calling. Although this has some benefits, I believe that on balance it is a negative development.
+    note_en: "The weak introduction could begin almost any essay and never answers the question. The strong one paraphrases the topic and gives a clear evaluation."
+    note_uz: "Zaif kirish deyarli istalgan inshoni boshlashi mumkin va savolga umuman javob bermaydi. Kuchli kirish mavzuni qayta ifodalaydi va aniq baho beradi."
+  - type: example
+    level: "model"
+    label_en: "Weak and strong conclusions — IT2-Q5"
+    label_uz: "Zaif va kuchli xulosalar — IT2-Q5"
+    text: |
+      Weak: In conclusion, traffic is a big problem. Also, electric cars are very good for the environment and everyone should buy one. I hope the government will solve this problem soon.
+
+      Strong: In conclusion, traffic congestion is mainly caused by the growing number of private cars and by cities that are not planned around public transport. Better public transport, measures that make driving less attractive and more flexible working patterns could together reduce the problem significantly.
+    note_en: "The weak conclusion adds a new idea (electric cars) and a wish instead of an answer. The strong one restates both answers: causes and measures."
+    note_uz: "Zaif xulosa yangi fikr (elektromobillar) va javob o'rniga istak qo'shadi. Kuchli xulosa ikkala javobni qayta aytadi: sabablar va choralar."
+  - type: examiner_note
+    en: "Responses below 250 words are penalised in Task Response. With practice, most learners can write 270–320 words in 40 minutes; more than that often means less time for checking."
+    uz: "250 so'zdan kam javoblar Task Response'da jazolanadi. Mashq bilan ko'p o'quvchilar 40 daqiqada 270–320 so'z yoza oladi; bundan ko'pi ko'pincha tekshirishga kamroq vaqt qolishini anglatadi."
+exercises:
+  - type: multiple_choice
+    tier: advanced
+    cefr_target: c1
+    skill_tags: [introduction, ielts_t2]
+    title_en: "Choose the introduction"
+    title_uz: "Kirishni tanlang"
+    instructions_en: "IT2-Q3 (online shopping, advantages and disadvantages). Choose the best introduction."
+    instructions_uz: "IT2-Q3 (onlayn xarid, afzallik va kamchiliklar). Eng yaxshi kirishni tanlang."
+    learning_objective_en: "Recognise an efficient introduction."
+    learning_objective_uz: "Samarali kirishni tanish."
+    items:
+      - prompt:
+          question_set: IT2-Q3
+          options:
+            - "Nowadays, in the era of globalisation, shopping is a hot topic. In this essay I will talk about it."
+            - "Many people now buy most of what they need online rather than in shops. This trend offers clear benefits, such as convenience and lower prices, but it also has drawbacks for consumers and local businesses."
+            - "Online shopping is the best invention of the century and everybody should use it."
+            - "Shopping is when people buy things. There are two types of shopping: online and offline."
+        answer: {accept: [1]}
+        grading: exact
+        explanation_en: "2 paraphrases the topic and previews both sides, which is what this question asks for. 1 is memorised and empty; 3 is an unsupported opinion; 4 defines instead of answering."
+        explanation_uz: "2 mavzuni qayta ifodalaydi va savol so'ragandek ikkala tomonni ko'rsatadi. 1 — yodlangan va bo'sh; 3 — asossiz fikr; 4 — javob o'rniga ta'rif."
+  - type: sentence_correction
+    tier: advanced
+    cefr_target: c1
+    skill_tags: [conclusion, ielts_t2]
+    title_en: "Rewrite the conclusion"
+    title_uz: "Xulosani qayta yozing"
+    instructions_en: "IT2-Q2 (smartphones under twelve). This conclusion adds a new idea and weakens the position. Rewrite it in one or two sentences."
+    instructions_uz: "IT2-Q2 (12 yoshgacha smartfon). Bu xulosa yangi fikr qo'shib, pozitsiyani zaiflashtiradi. Uni bir-ikki gapda qayta yozing."
+    learning_objective_en: "Restate the position without new ideas."
+    learning_objective_uz: "Pozitsiyani yangi fikrsiz qayta ifodalash."
+    items:
+      - prompt: {question_set: IT2-Q2, stem: "In conclusion, smartphones have good and bad sides. Also, tablets are dangerous too. It depends on the family."}
+        answer:
+          model: "In conclusion, I agree that children under twelve should not own smartphones, because of the harm they can do to sleep and concentration, although a basic phone for safety is a sensible exception."
+          rubric: ["same position as the introduction", "main reason restated", "no new idea"]
+        grading: ai_rubric
+        explanation_en: "Remove the new idea (tablets) and the vague 'it depends'; restate your position and reason."
+        explanation_uz: "Yangi fikrni (planshetlar) va noaniq «it depends»ni olib tashlang; pozitsiya va sababni qayta ayting."
+  - type: timed_writing
+    tier: advanced
+    cefr_target: c1
+    skill_tags: [ielts_t2, exam_practice]
+    title_en: "Exam task: IT2-Q7 (messages instead of meeting)"
+    title_uz: "Imtihon topshirig'i: IT2-Q7 (uchrashuv o'rniga xabarlar)"
+    instructions_en: "Nowadays many people choose to keep in touch with friends by sending messages rather than by meeting or calling them. Is this a positive or negative development? Write at least 250 words. You have 40 minutes. Use the 40-minute plan, and try to reach a different evaluation from the model in IT2-09."
+    instructions_uz: "Hozir ko'p odamlar do'stlari bilan uchrashish yoki qo'ng'iroq qilish o'rniga xabar yozish orqali aloqada bo'lishni tanlaydi. Bu ijobiy yoki salbiy o'zgarishmi? Kamida 250 so'z. Vaqt: 40 daqiqa. 40 daqiqalik rejadan foydalaning va IT2-09 darsidagi namunadan farqli bahoga kelishga harakat qiling."
+    learning_objective_en: "Complete a full essay in 40 minutes with a strong introduction and conclusion."
+    learning_objective_uz: "Kuchli kirish va xulosa bilan to'liq inshoni 40 daqiqada yozish."
+    time_limit_seconds: 2400
+    items:
+      - prompt: {question_set: IT2-Q7, task: ielts_t2}
+        answer:
+          rubric: ["introduction with clear evaluation", "two developed body paragraphs", "conclusion consistent with introduction, no new ideas", "at least 250 words"]
+        grading: ai_rubric
+        explanation_en: "Check that your introduction and conclusion give the same evaluation in different words."
+        explanation_uz: "Kirish va xulosangiz bir xil bahoni turli so'zlar bilan berishini tekshiring."

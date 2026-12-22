@@ -1,0 +1,110 @@
+slug: it2-02-planning-thesis
+exam: ielts_academic
+task: ielts_t2
+unit_code: IT2-02
+sort_order: 2
+title_en: "Planning and the thesis statement"
+title_uz: "Reja va tezis"
+question_type: planning
+tier: intermediate
+cefr_target: b2
+estimated_minutes: 35
+spec_version: ielts-wbd-2023-05
+last_verified_at: 2026-12-21
+sources:
+  - {title: "IELTS Writing Band Descriptors, public version, updated May 2023", url: "https://ielts.org/cdn/ielts-downloadable-assets/ielts-guidance-and-support/ielts-guides/ielts-writing-band-descriptors.pdf"}
+objectives:
+  - {en: "Plan an essay in five minutes.", uz: "Inshoni besh daqiqada rejalashtirish."}
+  - {en: "Write a thesis that answers the question directly.", uz: "Savolga bevosita javob beradigan tezis yozish."}
+  - {en: "Keep the same position from introduction to conclusion.", uz: "Kirishdan xulosagacha bir xil pozitsiyani saqlash."}
+body:
+  - type: explanation
+    heading_en: "Why plan?"
+    heading_uz: "Nega reja kerak?"
+    en: |
+      Spending about **five minutes** on a plan saves time later and protects two criteria. Task Response needs "A clear and developed position" (Band 7 wording); Coherence and Cohesion needs **logical organisation** and a clear central topic in each paragraph. Without a plan, writers often change their opinion halfway through or repeat the same idea in two paragraphs.
+
+      A simple four-paragraph plan works for most questions: **introduction** (paraphrase + thesis), **two body paragraphs** (one main idea each, with explanation and example), **conclusion** (restate the position).
+    uz: |
+      Rejaga taxminan **besh daqiqa** sarflash keyin vaqtni tejaydi va ikki mezonni himoya qiladi. Task Response **aniq va rivojlangan pozitsiyani** talab qiladi (Band 7 ifodasi); Coherence and Cohesion esa **mantiqiy tuzilish** va har bir xatboshida aniq markaziy mavzu bo'lishini talab qiladi. Rejasiz yozuvchilar ko'pincha yarim yo'lda fikrini o'zgartiradi yoki bitta fikrni ikki xatboshida takrorlaydi.
+
+      Ko'p savollar uchun oddiy to'rt xatboshili reja mos keladi: **kirish** (qayta ifoda + tezis), **ikki asosiy xatboshi** (har birida bitta asosiy fikr, izoh va misol bilan), **xulosa** (pozitsiyani qayta aytish).
+  - type: table
+    heading_en: "Thesis statements for different question types"
+    heading_uz: "Turli savollar uchun tezislar"
+    columns_en: ["Question type", "Thesis"]
+    columns_uz: ["Savol turi", "Tezis"]
+    rows:
+      - {en: ["Opinion (IT2-Q2)", "I largely agree that children under twelve should not have their own smartphones, although parents should be free to give them a basic phone for safety."], uz: ["Fikr (IT2-Q2)", "«I largely agree that children under twelve should not have their own smartphones, although parents should be free to give them a basic phone for safety.»"]}
+      - {en: ["Discussion (IT2-Q1)", "While free tuition widens access, I believe students should contribute a modest part of the cost."], uz: ["Muhokama (IT2-Q1)", "«While free tuition widens access, I believe students should contribute a modest part of the cost.»"]}
+      - {en: ["Outweigh", "In my view, the benefits of working from home outweigh the drawbacks for most office workers."], uz: ["Ustun kelish", "«In my view, the benefits of working from home outweigh the drawbacks for most office workers.»"]}
+  - type: example
+    level: "model"
+    label_en: "A five-minute plan for IT2-Q2"
+    label_uz: "IT2-Q2 uchun besh daqiqalik reja"
+    text: |
+      Position: largely agree (no smartphones under 12; a basic phone is acceptable).
+      Body 1: smartphones harm young children's attention and sleep -> explain: games and short videos are designed to keep users watching -> example: a child who watches videos late at night is tired at school.
+      Body 2: the main argument against (safety and contact with parents) can be met in a simpler way -> explain: a basic phone allows calls and messages without apps -> example: many families give younger children a simple phone for the journey to school.
+      Conclusion: restate largely agree + the limit (basic phones are fine).
+    note_en: "The position is decided before writing. Body 2 deals with the opposite view and explains why it does not change the writer's position: this strengthens Task Response."
+    note_uz: "Pozitsiya yozishdan oldin hal qilingan. 2-xatboshi qarama-qarshi fikrni ko'rib chiqadi va u nega yozuvchining pozitsiyasini o'zgartirmasligini tushuntiradi: bu Task Response'ni kuchaytiradi."
+  - type: common_mistake
+    wrong: "This essay will discuss this topic."
+    right: "I largely agree that children under twelve should not own smartphones."
+    why_en: "An announcement is not a thesis. The examiner should know your answer from the introduction."
+    why_uz: "E'lon tezis emas. Imtihon oluvchi javobingizni kirishdanoq bilishi kerak."
+  - type: common_mistake
+    wrong: "Introduction: I completely agree. Conclusion: There are good arguments on both sides, so it depends."
+    right: "Introduction: I largely agree. Conclusion: I largely agree, with one exception — a basic phone for safety."
+    why_en: "A position that changes between introduction and conclusion is not clear, and Band 6 notes conclusions that are 'unclear, unjustified or repetitive'."
+    why_uz: "Kirish va xulosa orasida o'zgargan pozitsiya aniq emas; Band 6 tavsifida xulosalar «noaniq, asossiz yoki takroriy» bo'lishi qayd etilgan."
+  - type: examiner_note
+    en: "A partial position ('largely agree', 'agree with one exception') is completely acceptable, and often more convincing than total agreement, as long as you state it clearly and keep it."
+    uz: "Qisman pozitsiya («largely agree», «bir istisno bilan roziman») mutlaqo maqbul va ko'pincha to'liq rozilikdan ishonarliroq — faqat uni aniq aytib, saqlab qolsangiz."
+exercises:
+  - type: multiple_choice
+    tier: intermediate
+    cefr_target: b2
+    skill_tags: [thesis, ielts_t2]
+    title_en: "Choose the thesis"
+    title_uz: "Tezisni tanlang"
+    instructions_en: "IT2-Q1 (free university). Choose the best thesis."
+    instructions_uz: "IT2-Q1 (bepul universitet). Eng yaxshi tezisni tanlang."
+    learning_objective_en: "Recognise a thesis that answers the whole question."
+    learning_objective_uz: "Butun savolga javob beradigan tezisni tanish."
+    items:
+      - prompt:
+          question_set: IT2-Q1
+          options:
+            - "This essay will look at both sides of this question."
+            - "Education is very important in the modern world."
+            - "Although free university education would help poorer students, I believe it is fairer for students to pay a small part of the cost."
+            - "University should be free and students should pay."
+        answer: {accept: [2]}
+        grading: exact
+        explanation_en: "Option 3 refers to both views and gives a clear opinion. 1 announces, 2 is general, 4 contradicts itself."
+        explanation_uz: "3-variant ikkala qarashga ishora qiladi va aniq fikr beradi. 1 — e'lon, 2 — umumiy gap, 4 — o'ziga zid."
+  - type: short_writing
+    tier: upper_intermediate
+    cefr_target: b2
+    skill_tags: [planning, ielts_t2]
+    title_en: "Plan IT2-Q1"
+    title_uz: "IT2-Q1'ni rejalashtiring"
+    instructions_en: "Write a plan for IT2-Q1 in note form: your position, two body paragraphs (main idea, explanation, example) and your conclusion. Use 5 minutes."
+    instructions_uz: "IT2-Q1 uchun qisqa yozuvlar shaklida reja tuzing: pozitsiyangiz, ikki asosiy xatboshi (asosiy fikr, izoh, misol) va xulosa. 5 daqiqa."
+    learning_objective_en: "Produce a usable plan quickly."
+    learning_objective_uz: "Tez va ishlatsa bo'ladigan reja tuzish."
+    time_limit_seconds: 300
+    items:
+      - prompt: {question_set: IT2-Q1}
+        answer:
+          model: |
+            Position: students should pay a modest part.
+            Body 1 (free view): free tuition opens university to talented students from poor families -> a gifted student who cannot afford fees is lost to the country.
+            Body 2 (pay view + my view): paying a part makes students value their studies and lets the state fund quality -> a student who pays tends to attend classes; loans or grants can protect poorer students.
+            Conclusion: a fair system combines a small fee with support for those who need it.
+          rubric: ["position stated", "both views planned", "each body has idea, explanation, example", "conclusion matches position"]
+        grading: ai_rubric
+        explanation_en: "Check that both views appear and that your own opinion is clear before you start writing."
+        explanation_uz: "Yozishni boshlashdan oldin ikkala qarash borligini va o'z fikringiz aniqligini tekshiring."

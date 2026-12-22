@@ -1,0 +1,121 @@
+slug: it2-01-question-types
+exam: ielts_academic
+task: ielts_t2
+unit_code: IT2-01
+sort_order: 1
+title_en: "Understanding the question: essay types and their traps"
+title_uz: "Savolni tushunish: insho turlari va tuzoqlari"
+question_type: overview
+tier: intermediate
+cefr_target: b2
+estimated_minutes: 35
+spec_version: ielts-wbd-2023-05
+last_verified_at: 2026-12-21
+sources:
+  - {title: "IELTS Academic Writing format (ielts.org)", url: "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-writing"}
+  - {title: "IELTS Writing Band Descriptors, public version, updated May 2023", url: "https://ielts.org/cdn/ielts-downloadable-assets/ielts-guidance-and-support/ielts-guides/ielts-writing-band-descriptors.pdf"}
+objectives:
+  - {en: "Know the Task 2 format and the four criteria.", uz: "2-topshiriq formati va to'rt mezonni bilish."}
+  - {en: "Identify what each question asks you to do.", uz: "Har bir savol nimani bajarishni talab qilishini aniqlash."}
+  - {en: "Avoid answering a different question from the one set.", uz: "Berilgan savoldan boshqa savolga javob yozmaslik."}
+body:
+  - type: explanation
+    heading_en: "The format"
+    heading_uz: "Format"
+    en: |
+      In Task 2 you write an essay of **at least 250 words** in response to a point of view, argument or problem, in about **40 minutes**. Task 2 counts **twice as much** as Task 1 towards the Writing score. It is marked on four criteria of equal weight: **Task Response (TR)**, Coherence and Cohesion, Lexical Resource, and Grammatical Range and Accuracy.
+
+      Task Response asks whether you address **all the main parts** of the question, present a **clear and developed position**, and support your ideas. The May 2023 public descriptors say that at Band 5 "The main parts of the prompt are incompletely addressed", and at Band 4 "the answer is tangential, possibly due to some misunderstanding of the prompt". Reading the question carefully is therefore the first exam skill.
+    uz: |
+      2-topshiriqda fikr, dalil yoki muammoga javoban **kamida 250 so'zlik** insho yozasiz, taxminan **40 daqiqa** ichida. 2-topshiriq Writing balliga 1-topshiriqdan **ikki baravar ko'p** ta'sir qiladi. U teng vaznli to'rt mezon bo'yicha baholanadi: **Task Response (TR)**, Coherence and Cohesion, Lexical Resource va Grammatical Range and Accuracy.
+
+      Task Response savolning **barcha asosiy qismlariga** javob berganingizni, **aniq va rivojlangan pozitsiya** borligini va fikrlaringiz asoslanganini tekshiradi. 2023-yil may ommaviy descriptors'ida Band 5'da savolning asosiy qismlari to'liq yoritilmagani, Band 4'da esa javob savolni noto'g'ri tushunish sababli chetga chiqib ketishi mumkinligi aytilgan. Shuning uchun savolni diqqat bilan o'qish — imtihondagi birinchi ko'nikma.
+  - type: table
+    heading_en: "Common question types (a teaching classification, not an official IELTS list)"
+    heading_uz: "Keng tarqalgan savol turlari (o'qitish uchun tasnif, IELTS'ning rasmiy ro'yxati emas)"
+    columns_en: ["Type", "Typical wording", "What you must do"]
+    columns_uz: ["Turi", "Odatiy so'zlar", "Nima qilishingiz kerak"]
+    rows:
+      - {en: ["Opinion", "To what extent do you agree or disagree?", "State how far you agree and keep that position to the end."], uz: ["Fikr", "«To what extent do you agree or disagree?»", "Qay darajada rozi ekaningizni aytib, oxirigacha shu pozitsiyada qoling."]}
+      - {en: ["Discussion", "Discuss both views and give your own opinion.", "Explain both views fairly AND give your opinion."], uz: ["Muhokama", "«Discuss both views and give your own opinion.»", "Ikkala qarashni xolis tushuntiring VA o'z fikringizni bering."]}
+      - {en: ["Advantages and disadvantages", "What are the advantages and disadvantages?", "Cover both sides; an opinion is not required unless asked."], uz: ["Afzallik va kamchilik", "«What are the advantages and disadvantages?»", "Ikkala tomonni yoriting; so'ralmasa fikr shart emas."]}
+      - {en: ["Outweigh", "Do the advantages outweigh the disadvantages?", "Weigh the two sides and say which is greater."], uz: ["Ustun kelish", "«Do the advantages outweigh the disadvantages?»", "Ikki tomonni solishtirib, qaysi biri kattaroq ekanini ayting."]}
+      - {en: ["Problem and solution", "What problems ...? What can be done?", "Answer both questions: problems AND solutions."], uz: ["Muammo va yechim", "«What problems ...? What can be done?»", "Ikkala savolga javob bering: muammolar VA yechimlar."]}
+      - {en: ["Causes and effects / solutions", "Why is this happening? What are the effects?", "Answer both questions."], uz: ["Sabab va oqibat / yechim", "«Why is this happening? What are the effects?»", "Ikkala savolga javob bering."]}
+      - {en: ["Positive or negative development", "Is this a positive or negative development?", "Give a clear evaluation."], uz: ["Ijobiy yoki salbiy o'zgarish", "«Is this a positive or negative development?»", "Aniq baho bering."]}
+      - {en: ["Two-part (direct questions)", "Why ...? Is this a good thing?", "Answer each question directly."], uz: ["Ikki qismli (to'g'ridan-to'g'ri savollar)", "«Why ...? Is this a good thing?»", "Har bir savolga bevosita javob bering."]}
+  - type: common_mistake
+    wrong: "(Question: Discuss both views and give your opinion.) The essay explains only why university should be free."
+    right: "The essay explains why some people want it free, why others want students to pay, and states the writer's own view."
+    why_en: "One view only means part of the task is not addressed: Task Response is limited."
+    why_uz: "Faqat bitta qarash — topshiriqning bir qismi bajarilmagani demak: Task Response cheklanadi."
+  - type: common_mistake
+    wrong: "(Question about children under twelve owning smartphones.) The essay discusses whether smartphones are good for society in general."
+    right: "The essay keeps to children under twelve and to owning a smartphone."
+    why_en: "Every key word in the question limits the topic. Writing about a wider topic makes the response tangential."
+    why_uz: "Savoldagi har bir kalit so'z mavzuni cheklaydi. Kengroq mavzu haqida yozish javobni chetga chiqaradi."
+  - type: examiner_note
+    en: "Underline three things before you plan: the topic, the exact limits (age, place, group), and the instruction (agree/disagree, discuss, both questions). Return to them when you finish each paragraph."
+    uz: "Reja tuzishdan oldin uch narsaning tagiga chizing: mavzu, aniq chegaralar (yosh, joy, guruh) va ko'rsatma (rozi/rozi emas, muhokama, ikkala savol). Har bir xatboshini tugatgach ularga qayting."
+  - type: checklist
+    items:
+      - "Topic and limits underlined / Mavzu va chegaralar belgilangan"
+      - "Instruction identified / Ko'rsatma aniqlangan"
+      - "Every part of the question has a paragraph / Savolning har bir qismi uchun xatboshi bor"
+exercises:
+  - type: multiple_choice
+    tier: intermediate
+    cefr_target: b2
+    skill_tags: [question_analysis, ielts_t2]
+    title_en: "What type is it?"
+    title_uz: "Bu qaysi tur?"
+    instructions_en: "Choose the question type."
+    instructions_uz: "Savol turini tanlang."
+    learning_objective_en: "Recognise question types from the instruction."
+    learning_objective_uz: "Ko'rsatmadan savol turini tanish."
+    items:
+      - prompt:
+          stem: "More and more people are working from home. Do the advantages of this outweigh the disadvantages?"
+          options: ["Opinion", "Outweigh", "Discussion", "Problem and solution"]
+        answer: {accept: [1]}
+        grading: exact
+        explanation_en: "'Outweigh' asks you to weigh and decide which side is greater."
+        explanation_uz: "«Outweigh» ikki tomonni solishtirib, qaysi biri kattaroq ekanini hal qilishni so'raydi."
+      - prompt:
+          stem: "Many young people today know little about the history of their country. Why is this the case? What can be done to change it?"
+          options: ["Two-part (cause and solution)", "Opinion", "Advantages and disadvantages", "Discussion"]
+        answer: {accept: [0]}
+        grading: exact
+        explanation_en: "Two direct questions: causes and solutions. Both need an answer."
+        explanation_uz: "Ikki to'g'ridan-to'g'ri savol: sabablar va yechimlar. Ikkalasiga ham javob kerak."
+      - prompt:
+          question_set: IT2-Q2
+          stem: "Some people think that children under the age of twelve should not be allowed to own smartphones. To what extent do you agree or disagree?"
+          options: ["Discussion", "Opinion", "Positive or negative development", "Outweigh"]
+        answer: {accept: [1]}
+        grading: exact
+        explanation_en: "'To what extent do you agree or disagree?' is an opinion question."
+        explanation_uz: "«To what extent do you agree or disagree?» — fikr savoli."
+  - type: error_identification
+    tier: upper_intermediate
+    cefr_target: b2
+    skill_tags: [question_analysis, task_response]
+    title_en: "Which plan misses part of the task?"
+    title_uz: "Qaysi reja topshiriqning bir qismini o'tkazib yuboradi?"
+    instructions_en: "Question IT2-Q1 (free university). Choose every plan that does NOT answer the whole question."
+    instructions_uz: "IT2-Q1 savoli (bepul universitet). Butun savolga javob BERMAYDIGAN barcha rejalarni tanlang."
+    learning_objective_en: "Check a plan against every part of the question."
+    learning_objective_uz: "Rejani savolning har bir qismi bilan solishtirish."
+    items:
+      - prompt:
+          question_set: IT2-Q1
+          options:
+            - "Body 1: why free education helps society. Body 2: why it helps poor students. Conclusion: it should be free."
+            - "Body 1: arguments for free education. Body 2: arguments for students paying part. Conclusion: my view, with a reason."
+            - "Body 1: arguments for students paying. Body 2: arguments for free education. No opinion given."
+            - "Intro states my view. Body 1: the case for paying part. Body 2: the case for free education and why I find it stronger."
+          multi: true
+        answer: {accept: [0, 2]}
+        grading: exact
+        explanation_en: "Plan 1 discusses one view only; plan 3 gives no opinion. Plans 2 and 4 cover both views and an opinion."
+        explanation_uz: "1-reja faqat bitta qarashni muhokama qiladi; 3-rejada fikr yo'q. 2 va 4-rejalar ikkala qarashni va fikrni qamraydi."

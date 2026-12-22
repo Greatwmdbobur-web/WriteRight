@@ -1,0 +1,140 @@
+slug: it2-05-opinion-essays
+exam: ielts_academic
+task: ielts_t2
+unit_code: IT2-05
+sort_order: 5
+title_en: "Opinion essays: to what extent do you agree?"
+title_uz: "Fikr inshosi: qay darajada rozisiz?"
+question_type: opinion
+tier: upper_intermediate
+cefr_target: b2
+estimated_minutes: 50
+spec_version: ielts-wbd-2023-05
+last_verified_at: 2026-12-21
+sources:
+  - {title: "IELTS Writing Band Descriptors, public version, updated May 2023", url: "https://ielts.org/cdn/ielts-downloadable-assets/ielts-guidance-and-support/ielts-guides/ielts-writing-band-descriptors.pdf"}
+objectives:
+  - {en: "Choose and state an extent of agreement.", uz: "Rozilik darajasini tanlab, aniq aytish."}
+  - {en: "Organise an opinion essay in two common structures.", uz: "Fikr inshosini ikki keng tarqalgan tuzilmada tashkil qilish."}
+  - {en: "Address the opposite view without losing your position.", uz: "Pozitsiyani yo'qotmasdan qarama-qarshi fikrga to'xtalish."}
+body:
+  - type: explanation
+    heading_en: "Three possible positions"
+    heading_uz: "Uchta mumkin bo'lgan pozitsiya"
+    en: |
+      "To what extent do you agree or disagree?" asks **how far** you agree. You can **completely agree**, **completely disagree**, or take a **partial position** (agree with part of the statement or under certain conditions). All three are acceptable; what matters for Task Response is that the position is **clear and developed** from the introduction to the conclusion.
+
+      Two structures work well:
+      - **Full position:** two body paragraphs, each with a different reason for your view.
+      - **Partial position or answering the other side:** body 1 gives the side you accept; body 2 explains your limit or why the other side is weaker.
+    uz: |
+      «To what extent do you agree or disagree?» savoli qay **darajada** rozi ekaningizni so'raydi. Siz **to'liq rozi**, **umuman rozi emas** bo'lishingiz yoki **qisman pozitsiya** egallashingiz mumkin (fikrning bir qismiga yoki ma'lum shartlarda rozilik). Uchalasi ham maqbul; Task Response uchun muhimi — pozitsiya kirishdan xulosagacha **aniq va rivojlangan** bo'lishi.
+
+      Ikki tuzilma yaxshi ishlaydi:
+      - **To'liq pozitsiya:** ikki asosiy xatboshi, har birida fikringiz uchun boshqa sabab.
+      - **Qisman pozitsiya yoki qarshi tomonga javob:** 1-xatboshi siz qabul qiladigan tomonni beradi; 2-xatboshi chegarangizni yoki qarshi tomon nega zaifroq ekanini tushuntiradi.
+  - type: phrase_bank
+    groups:
+      - name_en: "Stating your position"
+        name_uz: "Pozitsiyani bildirish"
+        rows:
+          - {en: "I strongly agree that …", uz: "… ekaniga qat'iy qo'shilaman", note_uz: "To'liq rozilik."}
+          - {en: "I largely agree, although …", uz: "Asosan qo'shilaman, garchi …", note_uz: "Qisman pozitsiya."}
+          - {en: "While I agree that …, I do not believe that …", uz: "… ekaniga qo'shilsam-da, … deb hisoblamayman", note_uz: "Ikki qismli pozitsiya."}
+          - {en: "I completely disagree with the idea that …", uz: "… degan fikrga mutlaqo qo'shilmayman", note_uz: "To'liq norozilik."}
+      - name_en: "Answering the other side"
+        name_uz: "Qarshi tomonga javob berish"
+        rows:
+          - {en: "Admittedly, … However, …", uz: "To'g'ri, … Biroq, …", note_uz: "Avval tan oling, keyin javob bering."}
+          - {en: "Some would argue that … but this overlooks …", uz: "Ba'zilar … deb ta'kidlashi mumkin, lekin bu … ni e'tiborsiz qoldiradi", note_uz: "Qarshi dalilning zaif tomonini ko'rsatadi."}
+          - {en: "This could do more harm than good.", uz: "Bu foydadan ko'ra ko'proq zarar keltirishi mumkin.", note_uz: "Ehtiyotkor baho."}
+  - type: example
+    level: "model"
+    label_en: "Model essay — IT2-Q9 (compulsory foreign language)"
+    label_uz: "Namunaviy insho — IT2-Q9 (majburiy chet tili)"
+    text: |
+      In an increasingly connected world, the ability to communicate in more than one language is widely seen as an advantage. Some argue that every university student, whether they study medicine, engineering or history, should be obliged to learn a foreign language. While I agree that most students would benefit from doing so, I do not believe it should be compulsory for everyone.
+
+      There are strong reasons to encourage language learning at university. Graduates increasingly work for international companies or with foreign partners, and even a basic knowledge of another language can make them more employable. In addition, a great deal of new research in fields such as medicine and computer science is published in English, so a student who can read it directly has a clear advantage over one who must wait for translations. Learning a language also exposes students to other cultures, which can make them more open-minded.
+
+      However, making a foreign language compulsory for all students could do more harm than good. University programmes are already demanding, and in some subjects, such as nursing or law, students need every available hour for practical training and their core courses. Forcing these students to attend language classes they have little interest in may lead to poor results in both. Moreover, motivation is essential in language learning, and students who choose a course freely are far more likely to make real progress than those who are made to take it.
+
+      In conclusion, although learning a foreign language is valuable for most university students, I believe it should be strongly encouraged and well supported rather than required. Universities could achieve this by offering free, flexible courses and recognising language qualifications in students' final records.
+    note_en: "A partial position stated in the introduction ('While I agree … I do not believe …') and repeated in the conclusion. Body 1 gives the benefits the writer accepts; body 2 explains the limit. Ideas are supported with realistic examples, not invented statistics. Teaching model; no band is guaranteed."
+    note_uz: "Kirishda qisman pozitsiya aytilgan («While I agree … I do not believe …») va xulosada takrorlangan. 1-xatboshi yozuvchi qabul qiladigan foydalarni beradi; 2-xatboshi chegarani tushuntiradi. Fikrlar o'ylab topilgan statistika bilan emas, hayotiy misollar bilan asoslangan. O'quv namunasi; hech qanday band kafolatlanmaydi."
+  - type: common_mistake
+    wrong: "Introduction: I agree. Body 2: There are also many disadvantages, so it is a bad idea."
+    right: "Introduction: I largely agree, although … Body 2: explains the limit you stated."
+    why_en: "If body 2 argues against your stated view without explanation, your position becomes unclear."
+    why_uz: "Agar 2-xatboshi aytilgan fikringizga izohsiz qarshi chiqsa, pozitsiyangiz noaniq bo'lib qoladi."
+  - type: common_mistake
+    wrong: "I think it has advantages and disadvantages."
+    right: "I largely agree that … , although …"
+    why_en: "This is not an answer to 'to what extent'. Say how far you agree."
+    why_uz: "Bu «qay darajada» savoliga javob emas. Qanchalik rozi ekaningizni ayting."
+  - type: examiner_note
+    en: "You do not need a 'balanced' essay for an opinion question. Discussing the other side is useful only if it helps you explain and defend your own position."
+    uz: "Fikr savolida «muvozanatli» insho shart emas. Qarama-qarshi tomonni muhokama qilish faqat o'z pozitsiyangizni tushuntirish va himoya qilishga yordam bersagina foydali."
+exercises:
+  - type: multiple_choice
+    tier: upper_intermediate
+    cefr_target: b2
+    skill_tags: [thesis, opinion]
+    title_en: "Which thesis gives a clear extent?"
+    title_uz: "Qaysi tezis darajani aniq ko'rsatadi?"
+    instructions_en: "Question: 'Advertising aimed at children should be banned. To what extent do you agree?' Choose every thesis that states a clear extent of agreement."
+    instructions_uz: "Savol: «Bolalarga qaratilgan reklama taqiqlanishi kerak. Qay darajada rozisiz?» Rozilik darajasini aniq ko'rsatadigan barcha tezislarni tanlang."
+    learning_objective_en: "Recognise clear and unclear positions."
+    learning_objective_uz: "Aniq va noaniq pozitsiyalarni ajratish."
+    items:
+      - prompt:
+          options:
+            - "I completely agree that advertising aimed at children should be banned."
+            - "There are many opinions about advertising."
+            - "I agree that advertising for unhealthy food should be banned, but not all advertising aimed at children."
+            - "Advertising is everywhere in modern life."
+          multi: true
+        answer: {accept: [0, 2]}
+        grading: exact
+        explanation_en: "1 is a full position; 3 is a partial position with a clear limit. 2 and 4 give no position."
+        explanation_uz: "1 — to'liq pozitsiya; 3 — aniq chegarali qisman pozitsiya. 2 va 4 hech qanday pozitsiya bermaydi."
+  - type: paragraph_ordering
+    tier: upper_intermediate
+    cefr_target: b2
+    skill_tags: [coherence, opinion]
+    error_categories: [cohesion]
+    title_en: "Order the concession paragraph"
+    title_uz: "Yon berish xatboshisini tartiblang"
+    instructions_en: "Put the sentences in a logical order."
+    instructions_uz: "Gaplarni mantiqiy tartibga soling."
+    learning_objective_en: "Concede a point and then answer it."
+    learning_objective_uz: "Fikrni tan olib, so'ng unga javob berish."
+    items:
+      - prompt:
+          parts:
+            - "However, this need can be met with flexible, optional courses."
+            - "Admittedly, employers value graduates who speak another language."
+            - "In this way, students gain the benefits without losing time for their main subject."
+            - "Such courses allow motivated students to learn at their own pace."
+        answer: {order: [1, 0, 3, 2]}
+        grading: ordered
+        explanation_en: "Concession (Admittedly) → answer (However) → development → link back."
+        explanation_uz: "Tan olish (Admittedly) → javob (However) → rivojlantirish → bog'lash."
+  - type: timed_writing
+    tier: upper_intermediate
+    cefr_target: b2
+    skill_tags: [ielts_t2, exam_practice, opinion]
+    title_en: "Exam task: IT2-Q9"
+    title_uz: "Imtihon topshirig'i: IT2-Q9"
+    instructions_en: "Some people believe that all university students should be required to study a foreign language, whatever their main subject. To what extent do you agree or disagree? Write at least 250 words. You have 40 minutes. Try a different position from the model."
+    instructions_uz: "Ba'zilar barcha universitet talabalari, asosiy fanidan qat'i nazar, chet tilini o'rganishga majbur bo'lishi kerak, deb hisoblaydi. Bunga qay darajada rozisiz yoki rozi emassiz? Kamida 250 so'z. Vaqt: 40 daqiqa. Namunadagidan boshqa pozitsiyani sinab ko'ring."
+    learning_objective_en: "Write an opinion essay with a clear, developed position."
+    learning_objective_uz: "Aniq va rivojlangan pozitsiyali fikr inshosi yozish."
+    time_limit_seconds: 2400
+    items:
+      - prompt: {question_set: IT2-Q9, task: ielts_t2}
+        answer:
+          rubric: ["clear extent of agreement kept throughout", "two developed body paragraphs", "relevant examples", "at least 250 words"]
+        grading: ai_rubric
+        explanation_en: "Writing the opposite position from the model shows whether you can build your own argument."
+        explanation_uz: "Namunaga qarama-qarshi pozitsiyada yozish o'z dalilingizni tuza olishingizni ko'rsatadi."

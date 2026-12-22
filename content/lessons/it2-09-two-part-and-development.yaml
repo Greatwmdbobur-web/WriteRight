@@ -1,0 +1,121 @@
+slug: it2-09-two-part-and-development
+exam: ielts_academic
+task: ielts_t2
+unit_code: IT2-09
+sort_order: 9
+title_en: "Two-part questions and 'positive or negative development'"
+title_uz: "Ikki qismli savollar va «ijobiy yoki salbiy o'zgarish»"
+question_type: positive_negative
+tier: advanced
+cefr_target: c1
+estimated_minutes: 50
+spec_version: ielts-wbd-2023-05
+last_verified_at: 2026-12-21
+sources:
+  - {title: "IELTS Writing Band Descriptors, public version, updated May 2023", url: "https://ielts.org/cdn/ielts-downloadable-assets/ielts-guidance-and-support/ielts-guides/ielts-writing-band-descriptors.pdf"}
+objectives:
+  - {en: "Answer each direct question explicitly.", uz: "Har bir to'g'ridan-to'g'ri savolga aniq javob berish."}
+  - {en: "Give a clear evaluation of a development.", uz: "O'zgarishga aniq baho berish."}
+  - {en: "Handle mixed questions that combine two task types.", uz: "Ikki turni birlashtirgan aralash savollar bilan ishlash."}
+body:
+  - type: explanation
+    heading_en: "Answer the questions you are asked"
+    heading_uz: "Berilgan savollarga javob bering"
+    en: |
+      Some prompts describe a situation and then ask **two direct questions**, for example *Why is this happening? Is it a positive or negative development?* Each question needs its own clear answer, normally in its own paragraph. The questions may combine any two types: causes, effects, solutions, evaluation or opinion.
+
+      **"Is this a positive or negative development?"** is an evaluation. You can say it is mainly positive, mainly negative, or positive in some ways and negative in others, but you must say which on balance. A good approach is to admit the strongest point on the other side and then explain why your evaluation still holds.
+    uz: |
+      Ba'zi topshiriqlar vaziyatni tasvirlab, so'ng **ikkita to'g'ridan-to'g'ri savol** beradi, masalan, *Why is this happening? Is it a positive or negative development?* Har bir savolga odatda alohida xatboshida aniq javob kerak. Savollar istalgan ikki turni birlashtirishi mumkin: sabablar, oqibatlar, yechimlar, baho yoki fikr.
+
+      **«Is this a positive or negative development?»** — baho savoli. Uni asosan ijobiy, asosan salbiy yoki ba'zi jihatlari ijobiy, ba'zilari salbiy deyishingiz mumkin, lekin umumiy hisobda qaysi biri ekanini aytishingiz shart. Yaxshi yondashuv: qarshi tomondagi eng kuchli fikrni tan olib, so'ng bahoyingiz nega o'z kuchida qolishini tushuntirish.
+  - type: example
+    level: "model"
+    label_en: "Model essay — IT2-Q7 (messages instead of meeting or calling)"
+    label_uz: "Namunaviy insho — IT2-Q7 (uchrashish yoki qo'ng'iroq o'rniga xabar)"
+    text: |
+      Messaging apps have changed the way many people stay in contact with their friends, and for some, sending a quick message has largely replaced meeting up or making a phone call. Although this development has some benefits, I believe that on balance it is a negative one.
+
+      Admittedly, messages make it easy to stay in touch. They can be sent at any time and answered when it is convenient, which suits people with busy or unpredictable schedules. They also allow friends who live in different cities or countries to share news and photos instantly, so relationships that might otherwise fade can be maintained. For people who are shy, messages can also feel less stressful than calls, because they have time to think about what to say.
+
+      However, relying mainly on messages weakens friendships in important ways. Written messages lack tone of voice and facial expression, so they are easily misunderstood, and small disagreements can grow into larger conflicts. More importantly, short exchanges rarely allow the kind of deep conversation that builds trust; a friend may reply with an emoji to news that deserved a long talk. When someone is going through a difficult time, for example, a phone call or a visit shows a level of care that a message cannot. Over time, people may find that they have many contacts but few close friends.
+
+      In conclusion, while messaging is a convenient way to keep in touch, especially over long distances, I consider its growing role in place of face-to-face meetings and calls to be a negative development. Messages work best as a supplement to real conversation, not a substitute for it.
+    note_en: "The evaluation ('on balance … a negative one') is clear in the introduction and conclusion. Body 1 concedes the benefits; body 2 explains why the negative side is more important ('More importantly'). Teaching model; no band is guaranteed."
+    note_uz: "Baho («on balance … a negative one») kirish va xulosada aniq. 1-xatboshi foydalarni tan oladi; 2-xatboshi salbiy tomon nega muhimroq ekanini tushuntiradi («More importantly»). O'quv namunasi; hech qanday band kafolatlanmaydi."
+  - type: table
+    heading_en: "Mixed questions: plan by question"
+    heading_uz: "Aralash savollar: savol bo'yicha rejalash"
+    columns_en: ["Question pair", "Body 1", "Body 2"]
+    columns_uz: ["Savollar juftligi", "1-xatboshi", "2-xatboshi"]
+    rows:
+      - {en: ["Why is this happening? Is it positive or negative?", "Causes", "Evaluation with reasons"], uz: ["Nega sodir bo'lmoqda? Ijobiymi yoki salbiymi?", "Sabablar", "Sabablari bilan baho"]}
+      - {en: ["What are the effects? What can be done?", "Effects", "Solutions linked to the effects"], uz: ["Oqibatlari nima? Nima qilish mumkin?", "Oqibatlar", "Oqibatlarga bog'langan yechimlar"]}
+      - {en: ["Why do people …? Do you think this is a good idea?", "Reasons", "Your opinion with support"], uz: ["Nega odamlar …? Sizningcha, bu yaxshi fikrmi?", "Sabablar", "Asoslangan fikringiz"]}
+  - type: common_mistake
+    wrong: "(Why is this happening? Is it positive or negative?) An essay that explains only why it is happening."
+    right: "Body 1: reasons. Body 2: evaluation. Introduction and conclusion: both answers."
+    why_en: "Each question is a main part of the prompt."
+    why_uz: "Har bir savol topshiriqning asosiy qismi."
+  - type: examiner_note
+    en: "Use the question's own key words at the start of each body paragraph (for example, 'There are several reasons why…', 'In my view, this development is…') so the examiner can see each answer immediately."
+    uz: "Har bir asosiy xatboshi boshida savoldagi kalit so'zlardan foydalaning (masalan, «There are several reasons why…», «In my view, this development is…»), shunda baholovchi har bir javobni darhol ko'radi."
+exercises:
+  - type: multiple_choice
+    tier: advanced
+    cefr_target: c1
+    skill_tags: [question_analysis, two_part]
+    title_en: "Plan the paragraphs"
+    title_uz: "Xatboshilarni rejalang"
+    instructions_en: "IT2-Q8 (emails in the evenings and at weekends). Choose the best plan."
+    instructions_uz: "IT2-Q8 (kechqurun va dam olish kunlari elektron xatlar). Eng yaxshi rejani tanlang."
+    learning_objective_en: "Map each question to a paragraph."
+    learning_objective_uz: "Har bir savolni xatboshiga moslash."
+    items:
+      - prompt:
+          question_set: IT2-Q8
+          options:
+            - "Body 1: advantages of email. Body 2: disadvantages of email."
+            - "Body 1: why employers now expect this. Body 2: why I think it is mainly negative."
+            - "Body 1: the history of email. Body 2: my opinion."
+            - "Body 1: solutions to stress at work. Body 2: why stress is bad."
+        answer: {accept: [1]}
+        grading: exact
+        explanation_en: "Only plan 2 answers both questions: reasons, then evaluation."
+        explanation_uz: "Faqat 2-reja ikkala savolga javob beradi: avval sabablar, keyin baho."
+  - type: short_writing
+    tier: advanced
+    cefr_target: c1
+    skill_tags: [introduction, two_part]
+    title_en: "Answer both questions in the introduction"
+    title_uz: "Kirishda ikkala savolga javob bering"
+    instructions_en: "Write an introduction for IT2-Q8 (40–60 words) that answers both questions briefly."
+    instructions_uz: "IT2-Q8 uchun ikkala savolga qisqa javob beradigan kirish yozing (40–60 so'z)."
+    learning_objective_en: "Give both answers early."
+    learning_objective_uz: "Ikkala javobni boshidayoq berish."
+    items:
+      - prompt: {question_set: IT2-Q8}
+        answer:
+          model: "In many companies, staff are now expected to deal with emails outside normal working hours. This is largely because smartphones make constant contact possible and because many businesses now work across time zones. In my view, however, this is a negative development, as it harms employees' rest and, in the long run, their productivity."
+          rubric: ["paraphrase", "brief reasons", "clear evaluation", "40–60 words"]
+        grading: ai_rubric
+        explanation_en: "One sentence gives the reasons, one gives the evaluation."
+        explanation_uz: "Bir gap sabablarni, biri bahoni beradi."
+  - type: timed_writing
+    tier: advanced
+    cefr_target: c1
+    skill_tags: [ielts_t2, exam_practice, two_part]
+    title_en: "Exam task: IT2-Q8"
+    title_uz: "Imtihon topshirig'i: IT2-Q8"
+    instructions_en: "In many workplaces, employees are now expected to answer emails in the evenings and at weekends. Why is this happening? Is it a positive or negative development? Write at least 250 words. You have 40 minutes."
+    instructions_uz: "Ko'p ish joylarida xodimlardan endi kechqurun va dam olish kunlari ham elektron xatlarga javob berish kutiladi. Bu nima sababdan sodir bo'lmoqda? Bu ijobiy yoki salbiy o'zgarishmi? Kamida 250 so'z. Vaqt: 40 daqiqa."
+    learning_objective_en: "Answer a two-part question completely."
+    learning_objective_uz: "Ikki qismli savolga to'liq javob berish."
+    time_limit_seconds: 2400
+    items:
+      - prompt: {question_set: IT2-Q8, task: ielts_t2}
+        answer:
+          rubric: ["reasons explained", "clear evaluation with support", "both answers in introduction and conclusion", "at least 250 words"]
+        grading: ai_rubric
+        explanation_en: "Underline the two questions before planning, and tick each one off when you have answered it."
+        explanation_uz: "Reja tuzishdan oldin ikki savolning tagiga chizing va har biriga javob berganingizda belgilab qo'ying."
