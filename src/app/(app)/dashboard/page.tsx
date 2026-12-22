@@ -102,7 +102,7 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
         </div>
       </div>
 
-      <div className="card space-y-2">
+      <div id="class" className="card scroll-mt-6 space-y-2">
         <h2 className="font-semibold">{t("dash.class")}</h2>
         {classNames.length > 0 && <p className="text-sm">{t("dash.inClasses", { names: classNames.join(", ") })}</p>}
         <JoinClassForm />

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { getTranslations } from "next-intl/server";
+import Footer from "@/components/Footer";
 
 export default async function Home() {
   const t = await getTranslations("home");
@@ -7,7 +8,8 @@ export default async function Home() {
   const bullets = t.raw("bullets") as string[];
   return (
     <>
-      <section className="full-bleed -mt-8 bg-brand-500 text-white">
+      <main className="flex-1 pb-12">
+      <section className="bg-brand-500 text-white">
         <div className="mx-auto grid max-w-6xl gap-8 px-4 pb-32 pt-14 md:grid-cols-[1.2fr_1fr] md:items-center">
           <div>
             <h1 className="text-4xl font-bold leading-tight text-white md:text-5xl">{t("title")}</h1>
@@ -39,7 +41,7 @@ export default async function Home() {
           </div>
         </div>
       </section>
-      <section className="relative mx-auto -mt-20 grid max-w-5xl overflow-hidden rounded-lg bg-white shadow-[0_8px_30px_rgba(15,40,45,0.12)] md:grid-cols-2">
+      <section className="relative mx-4 -mt-20 grid max-w-5xl lg:mx-auto overflow-hidden rounded-lg bg-white shadow-[0_8px_30px_rgba(15,40,45,0.12)] md:grid-cols-2">
         <div className="p-8">
           <h2 className="text-2xl font-semibold">{t("learnersTitle")}</h2>
           <p className="mt-3 text-slate-600">{t("learnersText")}</p>
@@ -51,6 +53,8 @@ export default async function Home() {
           <Link href="/login" className="mt-4 inline-block font-semibold text-brand-700">{c("signIn")} →</Link>
         </div>
       </section>
+      </main>
+      <Footer />
     </>
   );
 }

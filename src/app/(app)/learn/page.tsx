@@ -5,7 +5,8 @@ import { TASKS, TASK_EXAM, pick, type TaskCode } from "@/lib/content";
 
 type LessonRow = { id: string; slug: string; task: TaskCode; unit_code: string; sort_order: number; title_en: string; title_uz: string; tier: string; estimated_minutes: number; status: string };
 
-export default async function LearnPage() {
+export default async function LearnPage({ searchParams }: { searchParams: Promise<{ task?: string }> }) {
+  const sp = await searchParams;
   const { supabase, user, profile } = await requireUser("/learn");
   const t = await getTranslations();
   const locale = await getLocale();
@@ -15,10 +16,12 @@ export default async function LearnPage() {
   ]);
   const done = new Set((progress ?? []).filter((p) => p.completed_at).map((p) => p.lesson_id));
   const rows = (lessons ?? []) as LessonRow[];
-  const tasks = [...TASKS].sort((a, b) => Number(TASK_EXAM[b] === profile.target_exam) - Number(TASK_EXAM[a] === profile.target_exam));
+  const tasks = [...TASKS]
+    .sort((a, b) => Number(TASK_EXAM[b] === profile.target_exam) - Number(TASK_EXAM[a] === profile.target_exam))
+    .filter((x) => !sp.task || x === sp.task);
   return (
     <section className="space-y-6">
-      <h1 className="text-2xl font-bold">{t("learn.title")}</h1>
+      <h1 className="text-3xl font-semibold">{sp.task && TASKS.includes(sp.task as TaskCode) ? `${t("learn.title")}: ${t(`tasks.${sp.task}`)}` : t("learn.title")}</h1>
       {rows.length === 0 && <p className="card text-sm text-slate-600">{t("learn.empty")}</p>}
       {tasks.map((task) => {
         const list = rows.filter((l) => l.task === task);
@@ -27,7 +30,7 @@ export default async function LearnPage() {
         return (
           <div key={task} className="card space-y-3">
             <div className="flex flex-wrap items-baseline justify-between gap-2">
-              <h2 className="text-lg font-semibold">{t(`tasks.${task}`)}</h2>
+              <h2 className="text-xl font-semibold">{t(`tasks.${task}`)}</h2>
               <span className="text-sm text-slate-500">{t("learn.doneOf", { done: n, total: list.length })}</span>
             </div>
             <div className="h-1.5 overflow-hidden rounded-full bg-slate-100"><div className="h-full bg-brand-500" style={{ width: `${(100 * n) / list.length}%` }} /></div>

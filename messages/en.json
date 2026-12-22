@@ -226,7 +226,13 @@
   "yesSubmit": "Yes, submit",
   "cancel": "Cancel",
   "discard": "Delete this draft",
-  "instructor_mode": "Instructor mode"
+  "instructor_mode": "Instructor mode",
+  "newTasks": "New tasks",
+  "yourWriting": "Your writing",
+  "noneYet": "You have not written anything for this task yet.",
+  "newTag": "new",
+  "allDone": "You have started every question. Pick one below to write it again.",
+  "tried": "Started tasks"
  },
  "subs": {
   "title": "My work",
@@ -268,5 +274,20 @@
   "join": "Join",
   "classNotFound": "No class has this code.",
   "joined": "You joined {name}."
+ },
+ "nav": {
+  "menu": "Menu",
+  "close": "Close",
+  "home": "Home",
+  "writingTasks": "Writing tasks",
+  "newTasks": "{n} new tasks",
+  "myWork": "My work",
+  "lessons": "Lessons",
+  "allLessons": "All lessons",
+  "account": "Account",
+  "class": "My class",
+  "teacher": "Teacher panel",
+  "admin": "Admin",
+  "settings": "Settings"
  }
 }

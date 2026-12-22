@@ -226,7 +226,13 @@
   "yesSubmit": "Ha, topshirish",
   "cancel": "Bekor qilish",
   "discard": "Qoralamani o‘chirish",
-  "instructor_mode": "O‘qituvchi rejimi"
+  "instructor_mode": "O‘qituvchi rejimi",
+  "newTasks": "Yangi topshiriqlar",
+  "yourWriting": "Yozganlaringiz",
+  "noneYet": "Bu topshiriq bo‘yicha hali ish yozmagansiz.",
+  "newTag": "yangi",
+  "allDone": "Hamma savollarni boshlagansiz. Qayta yozish uchun pastdagi ro‘yxatdan tanlang.",
+  "tried": "Boshlangan topshiriqlar"
  },
  "subs": {
   "title": "Ishlarim",
@@ -268,5 +274,20 @@
   "join": "Qo‘shilish",
   "classNotFound": "Bunday kodli guruh topilmadi.",
   "joined": "{name} guruhiga qo‘shildingiz."
+ },
+ "nav": {
+  "menu": "Menyu",
+  "close": "Yopish",
+  "home": "Bosh sahifa",
+  "writingTasks": "Yozish topshiriqlari",
+  "newTasks": "{n} ta yangi topshiriq",
+  "myWork": "Ishlarim",
+  "lessons": "Darslar",
+  "allLessons": "Barcha darslar",
+  "account": "Hisob",
+  "class": "Guruhim",
+  "teacher": "O‘qituvchi paneli",
+  "admin": "Boshqaruv",
+  "settings": "Sozlamalar"
  }
 }
