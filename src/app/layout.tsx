@@ -17,8 +17,8 @@ export default async function RootLayout({ children }: { children: React.ReactNo
       <body className="min-h-screen">
         <NextIntlClientProvider>
           <Header />
-          <main className="mx-auto w-full max-w-5xl px-4 py-8">{children}</main>
-          <footer className="mx-auto max-w-5xl px-4 pb-8 text-xs text-slate-500">{t("disclaimer")}</footer>
+          <main className="mx-auto w-full max-w-6xl px-4 py-8">{children}</main>
+          <footer className="mx-auto max-w-6xl px-4 pb-8 text-xs text-slate-500">{t("disclaimer")}</footer>
         </NextIntlClientProvider>
       </body>
     </html>

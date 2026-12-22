@@ -20,12 +20,15 @@ export default async function Header() {
   }
   return (
     <header className="border-b border-slate-200 bg-white">
-      <nav className="mx-auto flex max-w-5xl items-center gap-4 px-4 py-3 text-sm">
+      <nav className="mx-auto flex max-w-6xl flex-wrap items-center gap-4 px-4 py-3 text-sm">
         <Link href={signedIn ? "/dashboard" : "/"} className="text-base font-bold text-indigo-700">{t("appName")}</Link>
-        <div className="ml-auto flex items-center gap-3">
+        <div className="ml-auto flex flex-wrap items-center gap-3">
           {signedIn ? (
             <>
               <Link href="/dashboard">{t("dashboard")}</Link>
+              <Link href="/learn">{t("learn")}</Link>
+              <Link href="/write">{t("write")}</Link>
+              <Link href="/submissions">{t("submissions")}</Link>
               {(role === "teacher" || role === "admin") && <Link href="/teacher">{t("teacher")}</Link>}
               {role === "admin" && <Link href="/admin">{t("admin")}</Link>}
               <Link href="/settings">{t("settings")}</Link>
