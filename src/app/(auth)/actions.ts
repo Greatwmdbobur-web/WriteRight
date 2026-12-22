@@ -30,7 +30,6 @@ export async function signUp(_: FormState, fd: FormData): Promise<FormState> {
       emailRedirectTo: `${siteUrl()}/auth/callback?next=/dashboard`,
       data: {
         full_name: v.full_name,
-        invite_code: v.invite_code || undefined,
         target_exam: v.target_exam || undefined,
         interface_language: v.interface_language,
       },

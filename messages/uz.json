@@ -22,14 +22,11 @@
  "home": {
   "title": "IELTS va Multilevel yozish ko‘nikmalari uchun platforma",
   "subtitle": "IELTS Academic (Task 1, Task 2) va O‘zbekiston CEFR Multilevel (1.1, 1.2, 2) topshiriqlari bo‘yicha darslar, mashqlar va AI baholash.",
-  "cta": "Boshlash",
-  "inviteOnly": "Hozircha platformaga faqat taklif bilan kirish mumkin."
+  "cta": "Boshlash"
  },
  "auth": {
   "loginTitle": "Hisobingizga kiring",
   "signupTitle": "Hisob yarating",
-  "inviteCode": "Taklif kodi",
-  "inviteHint": "Agar taklif elektron pochtangizga yuborilgan bo‘lsa, kod shart emas.",
   "targetExam": "Qaysi imtihonga tayyorlanyapsiz?",
   "notSure": "Hali bilmayman",
   "ielts": "IELTS Academic",

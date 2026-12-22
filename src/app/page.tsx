@@ -12,7 +12,6 @@ export default async function Home() {
         <Link href="/signup" className="btn-primary">{t("cta")}</Link>
         <Link href="/login" className="btn-secondary">{c("signIn")}</Link>
       </div>
-      <p className="mt-4 text-sm text-slate-500">{t("inviteOnly")}</p>
     </section>
   );
 }

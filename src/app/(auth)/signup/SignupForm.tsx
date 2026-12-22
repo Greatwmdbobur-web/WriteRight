@@ -5,7 +5,7 @@ import { signUp } from "../actions";
 import SubmitButton from "@/components/SubmitButton";
 import FormMessage from "@/components/FormMessage";
 
-export default function SignupForm({ inviteCode }: { inviteCode?: string }) {
+export default function SignupForm() {
   const t = useTranslations();
   const locale = useLocale();
   const [state, action] = useActionState(signUp, undefined);
@@ -25,11 +25,6 @@ export default function SignupForm({ inviteCode }: { inviteCode?: string }) {
         <label className="label" htmlFor="password">{t("common.password")}</label>
         <input className="input" id="password" name="password" type="password" autoComplete="new-password" minLength={8} required />
         <p className="mt-1 text-xs text-slate-500">{t("auth.passwordHint")}</p>
-      </div>
-      <div>
-        <label className="label" htmlFor="invite_code">{t("auth.inviteCode")}</label>
-        <input className="input uppercase" id="invite_code" name="invite_code" defaultValue={inviteCode} maxLength={32} />
-        <p className="mt-1 text-xs text-slate-500">{t("auth.inviteHint")}</p>
       </div>
       <div>
         <label className="label" htmlFor="target_exam">{t("auth.targetExam")}</label>

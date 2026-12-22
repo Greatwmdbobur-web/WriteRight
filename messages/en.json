@@ -22,14 +22,11 @@
  "home": {
   "title": "A writing platform for IELTS and Multilevel",
   "subtitle": "Lessons, practice and AI feedback for IELTS Academic (Task 1, Task 2) and Uzbekistan CEFR Multilevel (1.1, 1.2, 2).",
-  "cta": "Get started",
-  "inviteOnly": "Access is currently by invitation only."
+  "cta": "Get started"
  },
  "auth": {
   "loginTitle": "Sign in to your account",
   "signupTitle": "Create an account",
-  "inviteCode": "Invite code",
-  "inviteHint": "Not needed if the invitation was sent to your email address.",
   "targetExam": "Which exam are you preparing for?",
   "notSure": "Not sure yet",
   "ielts": "IELTS Academic",

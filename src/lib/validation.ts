@@ -7,7 +7,6 @@ export const signUpSchema = z.object({
   full_name: z.string().trim().min(1).max(120),
   email,
   password,
-  invite_code: z.string().trim().max(32).optional().or(z.literal("")),
   target_exam: z.enum(["ielts_academic", "multilevel"]).optional().or(z.literal("")),
   interface_language: z.enum(["uz", "en"]).default("uz"),
 });
