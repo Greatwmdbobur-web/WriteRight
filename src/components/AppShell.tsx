@@ -11,7 +11,7 @@ function Item({ href, active, children, sub }: { href: string; active: boolean; 
     <Link
       href={href}
       aria-current={active ? "page" : undefined}
-      className={`block rounded-md px-4 py-2.5 text-[16px] no-underline transition ${active ? "bg-[#17191c] font-semibold text-white" : "text-slate-200 hover:bg-white/5 hover:text-white"}`}
+      className={`block rounded-md px-4 py-3 text-[16px] lg:py-2.5 no-underline transition ${active ? "bg-[#17191c] font-semibold text-white" : "text-slate-200 hover:bg-white/5 hover:text-white"}`}
     >
       {children}
       {sub}
@@ -100,13 +100,13 @@ export default function AppShell({ name, role, tasks, disclaimer, children }: {
         </div>
       )}
       <div className="flex min-w-0 flex-1 flex-col bg-[#eaf1f1]">
-        <div className="border-b border-slate-200 bg-white px-4 py-2 lg:hidden">
-          <button type="button" className="flex items-center gap-2 font-semibold text-ink" onClick={() => setOpen(true)} aria-expanded={open}>
+        <div className="sticky top-0 z-30 border-b border-slate-200 bg-white px-2 lg:hidden">
+          <button type="button" className="flex min-h-12 items-center gap-2 px-2 font-semibold text-ink" onClick={() => setOpen(true)} aria-expanded={open}>
             <svg viewBox="0 0 24 24" className="h-6 w-6" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" /></svg>
             {t("menu")}
           </button>
         </div>
-        <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-8 lg:px-10">{children}</main>
+        <main className="mx-auto w-full min-w-0 max-w-6xl flex-1 break-words px-3 py-5 sm:px-4 sm:py-8 lg:px-10">{children}</main>
         <p className="px-4 pb-6 text-center text-xs text-slate-500 lg:px-10">{disclaimer}</p>
       </div>
     </div>

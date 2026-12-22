@@ -23,12 +23,12 @@ export default async function EditorPage({ params }: { params: Promise<{ id: str
   const q = s.question_snapshot as QuestionRow;
   return (
     <section className="space-y-4">
-      <nav className="flex justify-between text-sm">
+      <nav className="flex flex-wrap justify-between gap-2 text-sm">
         <Link href={s.question_id ? `/write/q/${s.question_id}` : "/write"} className="text-brand-700">← {t("write.title")}</Link>
         <span className="text-slate-500">{t(`tasks.${s.task}`)} · {t(`write.${s.mode}`)} · {t("write.attempt", { n: s.attempt_no })}</span>
       </nav>
       <div className="grid gap-4 lg:grid-cols-2">
-        <div className="card max-h-[80vh] overflow-y-auto"><QuestionView q={q} /></div>
+        <div className="card max-h-[45vh] overflow-y-auto lg:max-h-[80vh]"><QuestionView q={q} /></div>
         <Editor id={s.id} task={s.task} initialText={s.text} initialSeconds={s.time_spent_seconds} spec={(spec ?? undefined) as ExamSpec | undefined} />
       </div>
       <form action={deleteDraft} className="text-right">

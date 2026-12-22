@@ -26,7 +26,7 @@ export default async function TaskPage({ params }: { params: Promise<{ task: str
   const Row = ({ q, isNew }: { q: Q; isNew: boolean }) => (
     <li className="relative border-b border-slate-100 last:border-0">
       {isNew && <span className="absolute left-0 top-0 bg-lime-400 px-1.5 text-xs font-semibold text-ink">{t("write.newTag")}</span>}
-      <Link href={`/write/q/${q.id}`} className="flex gap-4 px-6 pb-4 pt-6 text-ink no-underline hover:bg-brand-50">
+      <Link href={`/write/q/${q.id}`} className="flex gap-3 px-4 pb-4 pt-6 text-ink no-underline hover:bg-brand-50 sm:gap-4 sm:px-6">
         <span className="mt-1.5 h-4 w-4 shrink-0 rounded-full border-2 border-slate-500" aria-hidden="true" />
         <span className="min-w-0">
           <span className="block text-lg font-semibold">{nice(q.question_type)}: {nice(q.topic)}</span>
@@ -40,14 +40,14 @@ export default async function TaskPage({ params }: { params: Promise<{ task: str
   return (
     <section className="space-y-6">
       <div>
-        <h1 className="text-3xl font-semibold">{t(`tasks.${task}`)}</h1>
+        <h1 className="text-2xl font-semibold sm:text-3xl">{t(`tasks.${task}`)}</h1>
         <p className="mt-1 text-slate-600">{t(`write.length.${task}`)}</p>
       </div>
       <div className="grid items-start gap-6 xl:grid-cols-2">
         <div className="card p-0">
           <h2 className="card-title mx-0 mt-0">{t("write.newTasks")}</h2>
           {fresh.length === 0 ? (
-            <p className="px-6 pb-5 text-slate-600">{all.length === 0 ? t("write.empty") : t("write.allDone")}</p>
+            <p className="px-4 pb-5 text-slate-600 sm:px-6">{all.length === 0 ? t("write.empty") : t("write.allDone")}</p>
           ) : (
             <ul>{fresh.map((q) => <Row key={q.id} q={q} isNew />)}</ul>
           )}
@@ -61,14 +61,14 @@ export default async function TaskPage({ params }: { params: Promise<{ task: str
         <div className="card p-0">
           <h2 className="card-title mx-0 mt-0">{t("write.yourWriting")}</h2>
           {(subs ?? []).length === 0 ? (
-            <p className="px-6 pb-5 font-semibold">{t("write.noneYet")}</p>
+            <p className="px-4 pb-5 font-semibold sm:px-6">{t("write.noneYet")}</p>
           ) : (
             <ul>
               {(subs ?? []).map((s) => {
                 const q = s.question_snapshot as { topic?: string; question_type?: string };
                 return (
                   <li key={s.id} className="border-b border-slate-100 last:border-0">
-                    <Link href={s.status === "draft" ? `/write/s/${s.id}` : `/submissions/${s.id}`} className="flex items-center gap-3 px-6 py-3 text-ink no-underline hover:bg-brand-50">
+                    <Link href={s.status === "draft" ? `/write/s/${s.id}` : `/submissions/${s.id}`} className="flex items-center gap-3 px-4 py-3 text-ink no-underline hover:bg-brand-50 sm:px-6">
                       <span className="min-w-0 flex-1">
                         <span className="block font-semibold">{nice(q.question_type ?? "")}: {nice(q.topic ?? "")}</span>
                         <span className="text-sm text-slate-500">{t("write.attempt", { n: s.attempt_no })} · {t("write.words", { n: s.word_count })} · {f.dateTime(new Date(s.submitted_at ?? s.started_at), { dateStyle: "medium" })}</span>

@@ -27,8 +27,8 @@
 }
 
 @layer components {
-  .card { @apply border border-slate-200 border-t-[3px] border-t-brand-800 bg-white p-6 shadow-[0_2px_8px_rgba(15,40,45,0.08)]; }
-  .card-title { @apply -mx-6 -mt-6 mb-4 border-b border-brand-500 px-6 py-4 text-2xl font-semibold; }
+  .card { @apply border border-slate-200 border-t-[3px] border-t-brand-800 bg-white p-4 shadow-[0_2px_8px_rgba(15,40,45,0.08)] sm:p-6; }
+  .card-title { @apply -mx-4 -mt-4 mb-4 border-b border-brand-500 px-4 py-3 text-xl font-semibold sm:-mx-6 sm:-mt-6 sm:px-6 sm:py-4 sm:text-2xl; }
   .input { @apply w-full rounded-md border border-slate-300 bg-white px-3 py-2 text-base outline-none focus:border-brand-500 focus:ring-2 focus:ring-brand-100; }
   .label { @apply mb-1 block text-sm font-semibold text-ink; }
   .btn-primary { @apply inline-flex items-center justify-center rounded-md bg-accent-500 px-5 py-2.5 text-base font-semibold text-ink transition hover:bg-accent-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-600 disabled:opacity-60; }

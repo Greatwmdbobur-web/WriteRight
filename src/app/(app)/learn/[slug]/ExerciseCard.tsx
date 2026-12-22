@@ -60,9 +60,9 @@ function Item({ type, item, idx }: { type: string; item: ItemRow; idx: number })
           {isChoice && (
             <div className="space-y-1.5">
               {(p.options ?? []).map((o, i) => (
-                <label key={i} className="flex cursor-pointer items-start gap-2 rounded-lg border border-slate-200 px-3 py-2 text-sm hover:bg-slate-50">
+                <label key={i} className="flex min-h-12 cursor-pointer items-start gap-3 rounded-lg border border-slate-200 px-3 py-3 text-base hover:bg-slate-50">
                   <input
-                    type={p.multi ? "checkbox" : "radio"} name={`${item.id}-c`} className="mt-1" disabled={!!result}
+                    type={p.multi ? "checkbox" : "radio"} name={`${item.id}-c`} className="mt-1 h-5 w-5 shrink-0" disabled={!!result}
                     checked={choice.includes(i)}
                     onChange={() => setChoice((c) => (p.multi ? (c.includes(i) ? c.filter((x) => x !== i) : [...c, i]) : [i]))}
                   />
@@ -82,7 +82,7 @@ function Item({ type, item, idx }: { type: string; item: ItemRow; idx: number })
               {order.map((pi, i) => (
                 <li key={pi} className="flex items-start gap-2 rounded-lg border border-slate-200 px-3 py-2 text-sm">
                   <span className="font-semibold">{i + 1}.</span><span className="flex-1">{p.parts?.[pi]}</span>
-                  {!result && <span className="flex gap-1"><button type="button" className="btn-secondary px-2 py-0.5" onClick={() => move(i, -1)} aria-label={t("up")}>↑</button><button type="button" className="btn-secondary px-2 py-0.5" onClick={() => move(i, 1)} aria-label={t("down")}>↓</button></span>}
+                  {!result && <span className="flex gap-1"><button type="button" className="btn-secondary h-10 w-10 p-0" onClick={() => move(i, -1)} aria-label={t("up")}>↑</button><button type="button" className="btn-secondary h-10 w-10 p-0" onClick={() => move(i, 1)} aria-label={t("down")}>↓</button></span>}
                 </li>
               ))}
             </ol>
@@ -92,8 +92,8 @@ function Item({ type, item, idx }: { type: string; item: ItemRow; idx: number })
             <ul className="space-y-1.5">
               {(p.cards ?? []).map((c, ci) => (
                 <li key={ci} className="flex flex-wrap items-center gap-2 text-sm">
-                  <span className="flex-1 rounded-lg bg-slate-50 px-3 py-2">{c}</span>
-                  <select className="input w-auto" value={place[ci] ?? ""} disabled={!!result}
+                  <span className="w-full rounded-lg bg-slate-50 px-3 py-2 sm:w-auto sm:flex-1">{c}</span>
+                  <select className="input w-full sm:w-auto" value={place[ci] ?? ""} disabled={!!result}
                     onChange={(e) => setPlace((pl) => pl.map((v, k) => (k === ci ? (e.target.value === "" ? null : Number(e.target.value)) : v)))}>
                     <option value="">{t("choose")}</option>
                     {(p.buckets ?? []).map((b, bi) => <option key={bi} value={bi}>{b}</option>)}
@@ -106,9 +106,9 @@ function Item({ type, item, idx }: { type: string; item: ItemRow; idx: number })
           {type === "vocabulary_matching" && (
             <ul className="space-y-1.5">
               {(p.pairs_left ?? []).map((l, li) => (
-                <li key={li} className="flex items-center gap-2 text-sm">
-                  <span className="w-32 font-medium">{l}</span>
-                  <select className="input w-auto" value={pairs[li] ?? ""} disabled={!!result}
+                <li key={li} className="flex flex-wrap items-center gap-2 text-sm">
+                  <span className="w-full font-medium sm:w-32">{l}</span>
+                  <select className="input w-full sm:w-auto" value={pairs[li] ?? ""} disabled={!!result}
                     onChange={(e) => setPairs((pr) => pr.map((v, k) => (k === li ? (e.target.value === "" ? null : Number(e.target.value)) : v)))}>
                     <option value="">{t("choose")}</option>
                     {(p.options ?? []).map((o, oi) => <option key={oi} value={oi}>{o}</option>)}
@@ -119,7 +119,7 @@ function Item({ type, item, idx }: { type: string; item: ItemRow; idx: number })
           )}
 
           {!result && (
-            <button type="button" className="btn-primary" disabled={!ready || pending} onClick={submit}>
+            <button type="button" className="btn-primary w-full sm:w-auto" disabled={!ready || pending} onClick={submit}>
               {pending ? t("checking") : t("check")}
             </button>
           )}

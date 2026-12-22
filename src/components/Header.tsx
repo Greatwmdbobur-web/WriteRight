@@ -11,7 +11,7 @@ function Logo({ name }: { name: string }) {
         <path d="M8 21.5 13 9l3 8 3-8 5 12.5" fill="none" stroke="#fff" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" />
         <circle cx="24" cy="24" r="3" fill="#f0a800" />
       </svg>
-      <span className="text-xl font-bold tracking-tight text-ink">{name}</span>
+      <span className="hidden text-xl font-bold tracking-tight text-ink sm:inline">{name}</span>
     </span>
   );
 }
@@ -30,9 +30,9 @@ export default async function Header() {
   }
   return (
     <header className="border-b border-slate-200 bg-white">
-      <nav className={`flex flex-wrap items-center gap-x-6 gap-y-2 px-4 py-4 text-[16px] ${signedIn ? "" : "mx-auto max-w-6xl"}`}>
+      <nav className={`flex items-center gap-x-3 px-3 py-3 text-[16px] sm:gap-x-6 sm:px-4 sm:py-4 ${signedIn ? "" : "mx-auto max-w-6xl"}`}>
         <Link href={signedIn ? "/dashboard" : "/"} className="no-underline"><Logo name={t("appName")} /></Link>
-        <div className="ml-auto flex flex-wrap items-center gap-4">
+        <div className="ml-auto flex items-center gap-2 sm:gap-4">
           <LanguageSwitcher />
           {signedIn ? (
             <>
@@ -43,7 +43,7 @@ export default async function Header() {
           ) : (
             <>
               <Link href="/login" className="text-slate-700 no-underline hover:text-ink">{t("signIn")}</Link>
-              <Link href="/signup" className="btn-primary no-underline">{t("signUp")}</Link>
+              <Link href="/signup" className="btn-primary px-3 py-2 text-sm no-underline sm:px-5 sm:py-2.5 sm:text-base">{t("signUp")}</Link>
             </>
           )}
         </div>
