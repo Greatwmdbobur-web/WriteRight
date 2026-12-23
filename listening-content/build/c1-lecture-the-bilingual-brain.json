@@ -1,0 +1,698 @@
+{
+ "slug": "c1-lecture-the-bilingual-brain",
+ "title": "Lecture: Inside the Bilingual Brain",
+ "summary": "A psychology lecture on what research really shows about bilingualism: strong findings, contested claims and common myths about bilingual children. Practise note-taking and judging evidence.",
+ "level": "C1",
+ "content_type": "lecture",
+ "accent": "american",
+ "categories": [
+  "academic-lectures",
+  "psychology"
+ ],
+ "pre_listening": {
+  "intro": "This is part of a university lecture on bilingualism. The lecturer separates findings that are well supported from claims that are still debated. Listen for how confident she is about each one.",
+  "warmup": [
+   "Do you think speaking two languages changes the way a person thinks? Why or why not?",
+   "Have you ever heard advice that children should learn only one language at first?"
+  ],
+  "prediction": [
+   "The lecturer covers four topics. Predict which claims about bilingualism she will call strong and which she will call weak."
+  ],
+  "tips": [
+   "Hedging words such as \"probably\", \"seemed to\" and \"remains open\" tell you how sure the speaker is.",
+   "Listen for signposts: \"Let's begin with\", \"However\", \"Finally\", \"To sum up\".",
+   "Write key words, not full sentences."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Many people in Uzbekistan use two or three languages every day. Which parts of the lecture match your own experience?",
+   "Why do you think newspapers were so keen on the idea of a bilingual advantage?"
+  ],
+  "speaking": [
+   "Using only your notes, explain to a partner the difference between a correlation and cause and effect, with an example from the lecture."
+  ],
+  "writing": "Write a 200-250 word summary of the lecture for a parent who is worried about raising a child with two languages. Use hedging language such as \"probably\", \"there is little evidence that\" and \"the question remains open\".",
+  "critical": [
+   "The lecturer says the best reasons to be bilingual never depended on a brain-training bonus. Should research results change how we value learning languages? Why or why not?"
+  ]
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 4,
+ "duration_band": "medium",
+ "duration_sec": 329,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Dr Amara Lindqvist",
+   "role": "Lecturer in psycholinguistics",
+   "accent": "american"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/c1-lecture-the-bilingual-brain.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 10.11,
+   "speaker": "A"
+  },
+  {
+   "start": 10.45,
+   "end": 29.68,
+   "speaker": "A"
+  },
+  {
+   "start": 30.02,
+   "end": 43.14,
+   "speaker": "A"
+  },
+  {
+   "start": 43.48,
+   "end": 61.44,
+   "speaker": "A"
+  },
+  {
+   "start": 61.78,
+   "end": 77.78,
+   "speaker": "A"
+  },
+  {
+   "start": 78.12,
+   "end": 92.71,
+   "speaker": "A"
+  },
+  {
+   "start": 93.05,
+   "end": 112.85,
+   "speaker": "A"
+  },
+  {
+   "start": 113.19,
+   "end": 130.72,
+   "speaker": "A"
+  },
+  {
+   "start": 131.06,
+   "end": 145.7,
+   "speaker": "A"
+  },
+  {
+   "start": 146.04,
+   "end": 163.06,
+   "speaker": "A"
+  },
+  {
+   "start": 163.4,
+   "end": 172.98,
+   "speaker": "A"
+  },
+  {
+   "start": 173.32,
+   "end": 188.85,
+   "speaker": "A"
+  },
+  {
+   "start": 189.19,
+   "end": 202.59,
+   "speaker": "A"
+  },
+  {
+   "start": 202.93,
+   "end": 212.32,
+   "speaker": "A"
+  },
+  {
+   "start": 212.66,
+   "end": 231.19,
+   "speaker": "A"
+  },
+  {
+   "start": 231.53,
+   "end": 246.25,
+   "speaker": "A"
+  },
+  {
+   "start": 246.59,
+   "end": 256.62,
+   "speaker": "A"
+  },
+  {
+   "start": 256.96,
+   "end": 269.29,
+   "speaker": "A"
+  },
+  {
+   "start": 269.63,
+   "end": 284.03,
+   "speaker": "A"
+  },
+  {
+   "start": 284.37,
+   "end": 300.46,
+   "speaker": "A"
+  },
+  {
+   "start": 300.8,
+   "end": 315.9,
+   "speaker": "A"
+  },
+  {
+   "start": 316.24,
+   "end": 328.49,
+   "speaker": "A"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 10.11,
+   "speaker": "A",
+   "text": "Good afternoon. Today's topic is one that people tend to have strong feelings about: what happens in the brain of someone who uses two languages."
+  },
+  {
+   "start": 10.45,
+   "end": 29.68,
+   "speaker": "A",
+   "text": "I'm going to cover four things. First, what we know with reasonable confidence about how bilinguals process language. Second, the claim that bilingualism sharpens the mind more generally. Third, the research on ageing. And finally, some common myths about bilingual children."
+  },
+  {
+   "start": 30.02,
+   "end": 43.14,
+   "speaker": "A",
+   "text": "I want to flag something from the start. This is a field where popular articles often run ahead of the evidence, so part of today's job is learning to tell a robust finding from an attractive headline."
+  },
+  {
+   "start": 43.48,
+   "end": 61.44,
+   "speaker": "A",
+   "text": "Let's begin with the most solid finding. You might imagine that a bilingual brain works like a switch: one language on, the other off. The evidence suggests otherwise. Both languages appear to be active at the same time, even when a person is using only one of them."
+  },
+  {
+   "start": 61.78,
+   "end": 77.78,
+   "speaker": "A",
+   "text": "One well-known type of experiment uses eye tracking. Russian and English speakers are asked, in English, to pick up a marker. On the table there's a marker, but also a stamp, and the Russian word for stamp, marka, sounds rather like marker."
+  },
+  {
+   "start": 78.12,
+   "end": 92.71,
+   "speaker": "A",
+   "text": "Bilingual participants tend to glance at the stamp for a fraction of a second before they reach for the marker. Monolingual English speakers don't. In other words, the language that isn't being used is still listening, so to speak."
+  },
+  {
+   "start": 93.05,
+   "end": 112.85,
+   "speaker": "A",
+   "text": "Now, if both languages are constantly active, the brain needs some way of managing the competition between them, so that the right word comes out in the right conversation. That idea, that bilinguals are constantly exercising a kind of control system, led to the next, and much more controversial, claim."
+  },
+  {
+   "start": 113.19,
+   "end": 130.72,
+   "speaker": "A",
+   "text": "The argument runs like this. If bilinguals spend all day suppressing one language and selecting another, perhaps that practice strengthens what psychologists call executive function: the ability to focus attention, ignore distractions and switch between tasks."
+  },
+  {
+   "start": 131.06,
+   "end": 145.7,
+   "speaker": "A",
+   "text": "Early studies, mostly with fairly small groups, seemed to confirm this. Bilingual children and adults were faster on certain attention tasks, and the bilingual advantage became a popular story. Newspapers loved it."
+  },
+  {
+   "start": 146.04,
+   "end": 163.06,
+   "speaker": "A",
+   "text": "However, when later researchers tested much larger samples, many of them found small differences or none at all. Critics also pointed to publication bias: studies that find an exciting effect are more likely to be published than studies that find nothing."
+  },
+  {
+   "start": 163.4,
+   "end": 172.98,
+   "speaker": "A",
+   "text": "And the groups being compared often differed in other ways, such as education, income or immigration history, any of which could affect test scores."
+  },
+  {
+   "start": 173.32,
+   "end": 188.85,
+   "speaker": "A",
+   "text": "So where does that leave us? My own reading is that if there is a general advantage, it's probably smaller and less consistent than the early studies suggested. I wouldn't say it's been disproved, but I would certainly not build a language policy on it."
+  },
+  {
+   "start": 189.19,
+   "end": 202.59,
+   "speaker": "A",
+   "text": "The research on ageing follows a similar pattern. Several hospital-based studies reported that bilingual patients developed the symptoms of dementia some years later than monolingual patients."
+  },
+  {
+   "start": 202.93,
+   "end": 212.32,
+   "speaker": "A",
+   "text": "The proposed explanation is cognitive reserve: the idea that a lifetime of mental effort helps the brain to cope with damage for longer."
+  },
+  {
+   "start": 212.66,
+   "end": 231.19,
+   "speaker": "A",
+   "text": "It's an appealing idea, but note two things. These were observational studies, so they show a correlation, not cause and effect. And other studies, including some that followed people over many years, haven't found the same delay. The honest answer is that the question remains open."
+  },
+  {
+   "start": 231.53,
+   "end": 246.25,
+   "speaker": "A",
+   "text": "Finally, let's turn to children, because this is where misunderstanding does real harm. Parents are sometimes told to stop using their home language so that a child won't be confused. There's no good evidence for that advice."
+  },
+  {
+   "start": 246.59,
+   "end": 256.62,
+   "speaker": "A",
+   "text": "Children growing up with two languages reach the main milestones, such as first words and first sentences, at broadly the same ages as other children."
+  },
+  {
+   "start": 256.96,
+   "end": 269.29,
+   "speaker": "A",
+   "text": "It's true that if you count a bilingual child's vocabulary in just one language, it may be smaller. But if you count the words they know across both languages, the total is usually comparable."
+  },
+  {
+   "start": 269.63,
+   "end": 284.03,
+   "speaker": "A",
+   "text": "And mixing languages within a sentence, which worried parents often notice, is not a sign of confusion. Adult bilinguals do it all the time, and it follows quite systematic rules. Linguists call it code-switching."
+  },
+  {
+   "start": 284.37,
+   "end": 300.46,
+   "speaker": "A",
+   "text": "To sum up, then. The evidence that both languages are active at once is strong. The evidence for a general thinking advantage, and for protection against dementia, is mixed. And the fears about confusing children are largely unfounded."
+  },
+  {
+   "start": 300.8,
+   "end": 315.9,
+   "speaker": "A",
+   "text": "My final point is this. The best reasons to raise a child bilingually, or to learn a second language yourself, never depended on a brain-training bonus. They're about the people you can talk to and the cultures you can take part in."
+  },
+  {
+   "start": 316.24,
+   "end": 328.49,
+   "speaker": "A",
+   "text": "For Thursday, please read the two articles on the reading list that take opposite positions on the advantage debate, and come ready to say which methods you find more convincing. Thank you."
+  }
+ ],
+ "sections": [
+  {
+   "title": "1. Introduction",
+   "start": 0.6,
+   "end": 43.14
+  },
+  {
+   "title": "2. Two languages, always active",
+   "start": 43.14,
+   "end": 112.85
+  },
+  {
+   "title": "3. The bilingual advantage",
+   "start": 112.85,
+   "end": 188.85
+  },
+  {
+   "title": "4. Ageing",
+   "start": 188.85,
+   "end": 231.19
+  },
+  {
+   "title": "5. Bilingual children",
+   "start": 231.19,
+   "end": 329.29
+  }
+ ],
+ "questions": [
+  {
+   "type": "note_completion",
+   "prompt": "Complete the lecture notes. Write NO MORE THAN TWO WORDS for each answer.",
+   "data": {
+    "title": "The bilingual brain: lecture notes",
+    "max_words": 2,
+    "text": "Strongest finding: both languages are [[1]] at the same time\nExperiment method: eye [[2]]\nRussian word for stamp: [[3]]\nClaimed advantage: stronger executive [[4]]\nOne criticism: publication [[5]]\nExplanation for later dementia: cognitive [[6]]\nMixing languages in one sentence: [[7]]"
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "active"
+     ],
+     "2": [
+      "tracking"
+     ],
+     "3": [
+      "marka"
+     ],
+     "4": [
+      "function"
+     ],
+     "5": [
+      "bias"
+     ],
+     "6": [
+      "reserve"
+     ],
+     "7": [
+      "code-switching",
+      "code switching",
+      "codeswitching"
+     ]
+    }
+   },
+   "explanation": "1: \"Both languages appear to be active at the same time.\" 2: \"One well-known type of experiment uses eye tracking.\" 3: \"the Russian word for stamp, marka\". 4: \"what psychologists call executive function\". 5: \"Critics also pointed to publication bias.\" 6: \"The proposed explanation is cognitive reserve.\" 7: \"Linguists call it code-switching.\""
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "What does the eye-tracking experiment suggest?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Bilinguals find it harder than monolinguals to follow instructions."
+     },
+     {
+      "id": "b",
+      "text": "A bilingual's other language is still being processed while they listen."
+     },
+     {
+      "id": "c",
+      "text": "Bilinguals translate every instruction into their first language."
+     },
+     {
+      "id": "d",
+      "text": "Russian speakers confuse objects that look similar."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "Bilinguals \"glance at the stamp\" because marka sounds like marker: \"the language that isn't being used is still listening, so to speak.\" They still pick up the marker, so they follow the instruction (a). Nothing is said about translating (c), and the confusion comes from sound, not appearance (d)."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "What is the lecturer's conclusion about the \"bilingual advantage\" in executive function?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "It has now been clearly disproved."
+     },
+     {
+      "id": "b",
+      "text": "It probably exists but is weaker and less reliable than first claimed."
+     },
+     {
+      "id": "c",
+      "text": "It is strong enough to justify a change in language policy."
+     },
+     {
+      "id": "d",
+      "text": "It appears in children but disappears in adults."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"If there is a general advantage, it's probably smaller and less consistent than the early studies suggested. I wouldn't say it's been disproved\" rules out a, and \"I would certainly not build a language policy on it\" rules out c. Early studies tested both children and adults, so d is not supported."
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Do these statements agree with the lecture? Choose True, False or Not Given.",
+   "data": {
+    "mode": "tfng",
+    "statements": [
+     {
+      "id": "1",
+      "text": "The early studies of the bilingual advantage mostly used large groups of people."
+     },
+     {
+      "id": "2",
+      "text": "Bilingual and monolingual groups in some studies differed in education or income."
+     },
+     {
+      "id": "3",
+      "text": "The hospital-based studies proved that bilingualism causes a delay in dementia."
+     },
+     {
+      "id": "4",
+      "text": "Bilingual children usually say their first words later than other children."
+     },
+     {
+      "id": "5",
+      "text": "Most bilingual children prefer to speak their home language."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "F"
+     ],
+     "2": [
+      "T"
+     ],
+     "3": [
+      "F"
+     ],
+     "4": [
+      "F"
+     ],
+     "5": [
+      "NG"
+     ]
+    }
+   },
+   "explanation": "1: \"Early studies, mostly with fairly small groups\". 2: the groups \"often differed in other ways, such as education, income or immigration history\". 3: \"they show a correlation, not cause and effect\". 4: they reach milestones \"at broadly the same ages as other children\". 5: the lecturer never talks about which language children prefer."
+  },
+  {
+   "type": "speaker_attitude",
+   "prompt": "Choose the attitude the lecturer shows towards each of these.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "The finding that both languages are active at once"
+     },
+     {
+      "id": "2",
+      "text": "The general thinking advantage"
+     },
+     {
+      "id": "3",
+      "text": "The idea that bilingualism delays dementia"
+     },
+     {
+      "id": "4",
+      "text": "The advice to stop using the home language"
+     }
+    ],
+    "options": [
+     {
+      "id": "confident",
+      "text": "confident it is well supported"
+     },
+     {
+      "id": "sceptical",
+      "text": "sceptical that it is as large as claimed"
+     },
+     {
+      "id": "undecided",
+      "text": "undecided because the evidence points both ways"
+     },
+     {
+      "id": "rejecting",
+      "text": "rejecting it as having no good evidence"
+     },
+     {
+      "id": "enthusiastic",
+      "text": "enthusiastic about its practical value"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "confident"
+     ],
+     "2": [
+      "sceptical"
+     ],
+     "3": [
+      "undecided"
+     ],
+     "4": [
+      "rejecting"
+     ]
+    }
+   },
+   "explanation": "1: \"the most solid finding\" and \"The evidence ... is strong.\" 2: \"probably smaller and less consistent\". 3: \"The honest answer is that the question remains open.\" 4: \"There's no good evidence for that advice.\" She is never enthusiastic about a practical use; she warns against building policy on the advantage."
+  },
+  {
+   "type": "short_answer",
+   "prompt": "Answer the questions. Write NO MORE THAN THREE WORDS or A NUMBER.",
+   "data": {
+    "max_words": 3,
+    "items": [
+     {
+      "id": "1",
+      "text": "What kind of studies first reported later dementia symptoms in bilinguals?"
+     },
+     {
+      "id": "2",
+      "text": "How many articles must students read for Thursday?"
+     },
+     {
+      "id": "3",
+      "text": "What must students decide about the articles?"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "hospital-based studies",
+      "hospital-based",
+      "hospital based studies",
+      "hospital studies"
+     ],
+     "2": [
+      "two",
+      "2",
+      "two articles",
+      "2 articles"
+     ],
+     "3": [
+      "which methods are more convincing",
+      "which methods",
+      "more convincing methods",
+      "which is more convincing"
+     ]
+    }
+   },
+   "explanation": "1: \"Several hospital-based studies reported\". 2: \"please read the two articles on the reading list\". 3: \"come ready to say which methods you find more convincing\"."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "robust",
+   "pos": "adjective",
+   "ipa": "/rəʊˈbʌst/",
+   "definition": "strong and reliable; not easily shown to be wrong",
+   "uzbek": "ishonchli, mustahkam",
+   "example": "Learn to tell a robust finding from an attractive headline.",
+   "collocations": [
+    "robust evidence",
+    "a robust finding"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "suppress",
+   "pos": "verb",
+   "ipa": "/səˈpres/",
+   "definition": "to stop something from being active or from being shown",
+   "uzbek": "bostirmoq, to'xtatib turmoq",
+   "example": "Bilinguals spend all day suppressing one language and selecting another.",
+   "collocations": [
+    "suppress a response",
+    "suppress a feeling"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "publication bias",
+   "pos": "noun",
+   "ipa": "/ˌpʌblɪˈkeɪʃn ˌbaɪəs/",
+   "definition": "the tendency for studies with exciting results to be published more often than studies that find nothing",
+   "uzbek": "nashr tarafkashligi",
+   "example": "Critics also pointed to publication bias.",
+   "collocations": [
+    "evidence of publication bias",
+    "correct for publication bias"
+   ],
+   "cefr": "C2",
+   "approved": true
+  },
+  {
+   "word": "correlation",
+   "pos": "noun",
+   "ipa": "/ˌkɒrəˈleɪʃn/",
+   "definition": "a connection between two things that happen together, which does not prove that one causes the other",
+   "uzbek": "o'zaro bog'liqlik, korrelyatsiya",
+   "example": "They show a correlation, not cause and effect.",
+   "collocations": [
+    "a strong correlation",
+    "a correlation between"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "milestone",
+   "pos": "noun",
+   "ipa": "/ˈmaɪlstəʊn/",
+   "definition": "an important stage in development",
+   "uzbek": "muhim bosqich",
+   "example": "Children growing up with two languages reach the main milestones at broadly the same ages.",
+   "collocations": [
+    "reach a milestone",
+    "a developmental milestone"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "unfounded",
+   "pos": "adjective",
+   "ipa": "/ʌnˈfaʊndɪd/",
+   "definition": "not based on facts or evidence",
+   "uzbek": "asossiz",
+   "example": "The fears about confusing children are largely unfounded.",
+   "collocations": [
+    "unfounded fears",
+    "completely unfounded"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "systematic",
+   "pos": "adjective",
+   "ipa": "/ˌsɪstəˈmætɪk/",
+   "definition": "following a fixed plan or set of rules",
+   "uzbek": "tizimli",
+   "example": "Code-switching follows quite systematic rules.",
+   "collocations": [
+    "systematic rules",
+    "a systematic approach"
+   ],
+   "cefr": "B2",
+   "approved": true
+  }
+ ]
+}

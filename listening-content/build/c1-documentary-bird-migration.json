@@ -1,0 +1,672 @@
+{
+ "slug": "c1-documentary-bird-migration",
+ "title": "Documentary: How Birds Find Their Way",
+ "summary": "A nature documentary on bird migration: the extraordinary distances birds travel, the compasses they seem to use, what classic experiments revealed, and the new dangers they face.",
+ "level": "C1",
+ "content_type": "documentary",
+ "accent": "mixed",
+ "categories": [
+  "nature-environment",
+  "documentaries",
+  "science-technology"
+ ],
+ "pre_listening": {
+  "intro": "You will hear part of a nature documentary about bird migration. A narrator presents the facts, and a fictional ornithologist, a scientist who studies birds, comments on the research.",
+  "warmup": [
+   "Which birds leave your region in autumn and come back in spring?",
+   "How do you think a small bird could find its way across a whole continent?"
+  ],
+  "prediction": [
+   "The documentary describes several 'compasses' birds may use. Guess two of them before you listen."
+  ],
+  "tips": [
+   "Documentaries often move from facts to explanation to problems. Notice the change of topic.",
+   "Listen for how certain the scientist is: \"we're fairly sure\" is different from \"we still don't fully understand\"."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Which fact in the documentary surprised you most? Why?",
+   "Should cities be required to switch off unnecessary lights during migration seasons?"
+  ],
+  "speaking": [
+   "Explain the starling experiment to a partner in your own words, including what it showed about learning and instinct."
+  ],
+  "writing": "Write a 200-word summary of the documentary for a school science magazine. Include at least two navigation methods and one threat.",
+  "critical": [
+   "The scientist separates what is 'fairly sure' from what 'isn't settled'. Why is this distinction important when scientists talk to the public?"
+  ]
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 4,
+ "duration_band": "medium",
+ "duration_sec": 291,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "N",
+   "name": "Narrator",
+   "role": "Documentary narrator",
+   "accent": "british"
+  },
+  {
+   "id": "R",
+   "name": "Doctor Ray Delgado",
+   "role": "Ornithologist (fictional)",
+   "accent": "american"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/c1-documentary-bird-migration.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 13.4,
+   "speaker": "N"
+  },
+  {
+   "start": 13.74,
+   "end": 29.74,
+   "speaker": "N"
+  },
+  {
+   "start": 30.08,
+   "end": 44.12,
+   "speaker": "N"
+  },
+  {
+   "start": 44.71,
+   "end": 61.41,
+   "speaker": "R"
+  },
+  {
+   "start": 62.0,
+   "end": 72.41,
+   "speaker": "N"
+  },
+  {
+   "start": 73.0,
+   "end": 82.45,
+   "speaker": "R"
+  },
+  {
+   "start": 83.04,
+   "end": 97.57,
+   "speaker": "N"
+  },
+  {
+   "start": 97.91,
+   "end": 118.63,
+   "speaker": "N"
+  },
+  {
+   "start": 119.22,
+   "end": 128.2,
+   "speaker": "R"
+  },
+  {
+   "start": 128.79,
+   "end": 140.48,
+   "speaker": "N"
+  },
+  {
+   "start": 141.07,
+   "end": 158.11,
+   "speaker": "R"
+  },
+  {
+   "start": 158.7,
+   "end": 169.41,
+   "speaker": "N"
+  },
+  {
+   "start": 169.75,
+   "end": 181.74,
+   "speaker": "N"
+  },
+  {
+   "start": 182.33,
+   "end": 197.37,
+   "speaker": "R"
+  },
+  {
+   "start": 197.71,
+   "end": 210.96,
+   "speaker": "R"
+  },
+  {
+   "start": 211.55,
+   "end": 224.05,
+   "speaker": "N"
+  },
+  {
+   "start": 224.39,
+   "end": 229.92,
+   "speaker": "N"
+  },
+  {
+   "start": 230.51,
+   "end": 242.71,
+   "speaker": "R"
+  },
+  {
+   "start": 243.3,
+   "end": 256.74,
+   "speaker": "N"
+  },
+  {
+   "start": 257.33,
+   "end": 276.19,
+   "speaker": "R"
+  },
+  {
+   "start": 276.78,
+   "end": 289.92,
+   "speaker": "N"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 13.4,
+   "speaker": "N",
+   "text": "Every year, billions of birds set off on journeys that, for their size, are among the most demanding feats in the animal kingdom. Some cross deserts. Others cross entire oceans. And many of them do it at night."
+  },
+  {
+   "start": 13.74,
+   "end": 29.74,
+   "speaker": "N",
+   "text": "The champion of distance is the Arctic tern. It breeds in the far north and spends the northern winter near Antarctica, so it enjoys more daylight than almost any other creature. Some individuals have been tracked flying more than seventy thousand kilometres in a single year."
+  },
+  {
+   "start": 30.08,
+   "end": 44.12,
+   "speaker": "N",
+   "text": "Then there is the bar-tailed godwit, a wading bird that flies from Alaska to New Zealand without stopping, a journey of more than eleven thousand kilometres. It doesn't land, it doesn't feed, and it hardly sleeps, for over a week."
+  },
+  {
+   "start": 44.71,
+   "end": 61.41,
+   "speaker": "R",
+   "text": "What people often don't realise is how much preparation that takes. Before departure, a godwit puts on a huge amount of fat, and its digestive organs actually shrink, because it won't need them during the flight. It's essentially turning itself into a flying fuel tank."
+  },
+  {
+   "start": 62.0,
+   "end": 72.41,
+   "speaker": "N",
+   "text": "But distance is only half of the puzzle. The deeper question is navigation. How does a bird that weighs less than a bar of chocolate find a particular forest on another continent?"
+  },
+  {
+   "start": 73.0,
+   "end": 82.45,
+   "speaker": "R",
+   "text": "The honest answer is that birds don't rely on a single system. They seem to have several compasses, and they switch between them, or check one against another."
+  },
+  {
+   "start": 83.04,
+   "end": 97.57,
+   "speaker": "N",
+   "text": "The first is the sun. Birds that migrate by day can use the sun's position. But the sun moves across the sky, so a bird must also know the time of day. Experiments suggest that birds use an internal clock to correct for that movement."
+  },
+  {
+   "start": 97.91,
+   "end": 118.63,
+   "speaker": "N",
+   "text": "The second is the stars. In a famous series of experiments in the nineteen sixties, young songbirds were raised under the artificial sky of a planetarium. The birds learned to orient themselves by the point around which the night sky appears to turn. When the researchers moved that point to a different star, the birds changed direction to match."
+  },
+  {
+   "start": 119.22,
+   "end": 128.2,
+   "speaker": "R",
+   "text": "That was a beautiful result, because it showed the star compass isn't fully inborn. The birds learn it while they're young, by watching the sky rotate."
+  },
+  {
+   "start": 128.79,
+   "end": 140.48,
+   "speaker": "N",
+   "text": "The third compass is perhaps the most mysterious: the Earth's magnetic field. Caged migratory birds tested in changed magnetic fields shift the direction in which they try to fly."
+  },
+  {
+   "start": 141.07,
+   "end": 158.11,
+   "speaker": "R",
+   "text": "We're fairly sure birds can sense the magnetic field. How they do it is another matter. One leading idea involves special proteins in the eye, which might allow a bird to, in some sense, see the field. But I want to stress that this is still being investigated. It isn't settled."
+  },
+  {
+   "start": 158.7,
+   "end": 169.41,
+   "speaker": "N",
+   "text": "Add to these the smell of the ocean, which some seabirds appear to use, and familiar landmarks such as coastlines and mountain ranges, and you have a remarkably robust system."
+  },
+  {
+   "start": 169.75,
+   "end": 181.74,
+   "speaker": "N",
+   "text": "How much of this is inherited? In many species, young birds make their first migration alone, without adults to follow. Somehow, they already know roughly which direction to fly, and for how long."
+  },
+  {
+   "start": 182.33,
+   "end": 197.37,
+   "speaker": "R",
+   "text": "There's a classic experiment from the nineteen fifties that I love. Researchers caught thousands of starlings in the Netherlands during their autumn migration and moved them hundreds of kilometres to the south-east, to Switzerland, before releasing them."
+  },
+  {
+   "start": 197.71,
+   "end": 210.96,
+   "speaker": "R",
+   "text": "The adults corrected their course and headed towards their usual winter grounds. But the young birds simply kept flying in their original direction, so they ended up in quite the wrong place, in Spain and the south of France."
+  },
+  {
+   "start": 211.55,
+   "end": 224.05,
+   "speaker": "N",
+   "text": "The conclusion was striking. Young birds seem to carry an inherited programme, something like fly south-west for so many weeks. Only with experience do they build a true map that allows them to correct their course."
+  },
+  {
+   "start": 224.39,
+   "end": 229.92,
+   "speaker": "N",
+   "text": "These systems evolved over millions of years. The threats they now face are much more recent."
+  },
+  {
+   "start": 230.51,
+   "end": 242.71,
+   "speaker": "R",
+   "text": "Artificial light is a big one. Most songbirds migrate at night, and bright city lights can draw them off course. Many end up circling lit buildings until they're exhausted, or crashing into glass."
+  },
+  {
+   "start": 243.3,
+   "end": 256.74,
+   "speaker": "N",
+   "text": "Loss of habitat is another. Long-distance travellers depend on stopover sites, places where they rest and refuel. When a key wetland is drained, the effect can be felt by populations thousands of kilometres away."
+  },
+  {
+   "start": 257.33,
+   "end": 276.19,
+   "speaker": "R",
+   "text": "And then there's climate change, which can create a mismatch in timing. A bird's departure is often triggered by day length, which hasn't changed. But spring now arrives earlier in many places, so by the time some birds reach their breeding grounds, the peak of insects their chicks need may already have passed."
+  },
+  {
+   "start": 276.78,
+   "end": 289.92,
+   "speaker": "N",
+   "text": "Some cities have begun switching off unnecessary lights during the main migration seasons. It's a small step, but it is a reminder that these ancient journeys now depend, at least in part, on decisions made by us."
+  }
+ ],
+ "sections": [
+  {
+   "title": "Part 1: Astonishing journeys",
+   "start": 0.6,
+   "end": 61.41
+  },
+  {
+   "title": "Part 2: A set of compasses",
+   "start": 61.41,
+   "end": 169.41
+  },
+  {
+   "title": "Part 3: Born knowing, or learning on the way",
+   "start": 169.41,
+   "end": 224.05
+  },
+  {
+   "title": "Part 4: New dangers",
+   "start": 224.05,
+   "end": 290.72
+  }
+ ],
+ "questions": [
+  {
+   "type": "note_completion",
+   "prompt": "Complete the notes. Write NO MORE THAN TWO WORDS OR A NUMBER for each answer.",
+   "data": {
+    "title": "Bird migration: documentary notes",
+    "max_words": 2,
+    "text": "Arctic tern: some tracked flying over [[1]] km in one year\nBar-tailed godwit: non-stop from Alaska to [[2]]\nBefore leaving, godwit stores fat; its [[3]] organs shrink\nSun compass: needs an internal [[4]] to correct for the sun's movement\nStar compass: tested in a [[5]] in the 1960s\nMagnetic sense: one idea involves special [[6]] in the eye\nSeabirds may also use the [[7]] of the ocean"
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "seventy thousand",
+      "70,000",
+      "70000",
+      "70 000"
+     ],
+     "2": [
+      "New Zealand"
+     ],
+     "3": [
+      "digestive"
+     ],
+     "4": [
+      "clock"
+     ],
+     "5": [
+      "planetarium"
+     ],
+     "6": [
+      "proteins"
+     ],
+     "7": [
+      "smell"
+     ]
+    }
+   },
+   "explanation": "1: \"more than seventy thousand kilometres in a single year\"; eleven thousand is the godwit's flight. 2: \"from Alaska to New Zealand\". 3: \"its digestive organs actually shrink\". 4: \"birds use an internal clock to correct for that movement\". 5: \"raised under the artificial sky of a planetarium\". 6: \"special proteins in the eye\". 7: \"the smell of the ocean, which some seabirds appear to use\"."
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Do these statements agree with the documentary? Choose True, False or Not Given.",
+   "data": {
+    "mode": "tfng",
+    "statements": [
+     {
+      "id": "1",
+      "text": "Birds usually depend on just one method of navigation."
+     },
+     {
+      "id": "2",
+      "text": "The planetarium experiments showed that birds learn the star compass when they are young."
+     },
+     {
+      "id": "3",
+      "text": "Scientists have now proved exactly how birds detect the magnetic field."
+     },
+     {
+      "id": "4",
+      "text": "Arctic terns live longer than most other seabirds."
+     },
+     {
+      "id": "5",
+      "text": "Most songbirds make their migration flights during the night."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "F"
+     ],
+     "2": [
+      "T"
+     ],
+     "3": [
+      "F"
+     ],
+     "4": [
+      "NG"
+     ],
+     "5": [
+      "T"
+     ]
+    }
+   },
+   "explanation": "1: \"birds don't rely on a single system. They seem to have several compasses\". 2: \"The birds learn it while they're young, by watching the sky rotate.\" 3: \"How they do it is another matter... It isn't settled.\" 4: the tern's lifespan is never mentioned; it gets more DAYLIGHT, not a longer life. 5: \"Most songbirds migrate at night\"."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "What happened to the young starlings in the experiment from the nineteen fifties?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "They followed the adults to the usual winter grounds."
+     },
+     {
+      "id": "b",
+      "text": "They flew back to the Netherlands."
+     },
+     {
+      "id": "c",
+      "text": "They continued in their original direction and reached the wrong area."
+     },
+     {
+      "id": "d",
+      "text": "They refused to migrate at all that year."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "c"
+     ]
+    }
+   },
+   "explanation": "\"the young birds simply kept flying in their original direction, so they ended up in quite the wrong place, in Spain and the south of France.\" It was the ADULTS who \"corrected their course\" (a). Nothing suggests they returned to the Netherlands or stayed."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "What conclusion does the documentary draw from the starling experiment?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Young birds have an inherited direction and timing, but need experience to build a map."
+     },
+     {
+      "id": "b",
+      "text": "Young birds navigate better than adults."
+     },
+     {
+      "id": "c",
+      "text": "Starlings use only the magnetic field."
+     },
+     {
+      "id": "d",
+      "text": "Migration routes are learned entirely from older birds."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "a"
+     ]
+    }
+   },
+   "explanation": "\"Young birds seem to carry an inherited programme... Only with experience do they build a true map\". The young birds ended up in the wrong place, so b is wrong; they migrated alone, so d is wrong; c is never claimed."
+  },
+  {
+   "type": "matching_information",
+   "prompt": "Match each threat with the way it harms migrating birds. There is one extra option.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "Artificial light"
+     },
+     {
+      "id": "2",
+      "text": "Loss of habitat"
+     },
+     {
+      "id": "3",
+      "text": "Climate change"
+     }
+    ],
+    "options": [
+     {
+      "id": "a",
+      "text": "Birds may arrive after the food their young need has peaked."
+     },
+     {
+      "id": "b",
+      "text": "Birds lose the places where they rest and refuel on the way."
+     },
+     {
+      "id": "c",
+      "text": "Birds are pulled off course and may fly into buildings."
+     },
+     {
+      "id": "d",
+      "text": "Birds are caught by hunters at the coast."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "c"
+     ],
+     "2": [
+      "b"
+     ],
+     "3": [
+      "a"
+     ]
+    }
+   },
+   "explanation": "Light: \"bright city lights can draw them off course... crashing into glass\". Habitat: birds \"depend on stopover sites, places where they rest and refuel\". Climate: \"the peak of insects their chicks need may already have passed\". Hunting (d) is never mentioned."
+  },
+  {
+   "type": "ordering",
+   "prompt": "Put the topics in the order the documentary presents them.",
+   "data": {
+    "events": [
+     {
+      "id": "a",
+      "text": "How a godwit prepares its body for a long flight"
+     },
+     {
+      "id": "b",
+      "text": "A capture-and-release experiment with starlings"
+     },
+     {
+      "id": "c",
+      "text": "Birds raised under an artificial night sky"
+     },
+     {
+      "id": "d",
+      "text": "Cities turning off lights during migration seasons"
+     },
+     {
+      "id": "e",
+      "text": "A possible link between the eye and magnetic sense"
+     }
+    ]
+   },
+   "answer": {
+    "order": [
+     "a",
+     "c",
+     "e",
+     "b",
+     "d"
+    ]
+   },
+   "explanation": "Part 1 ends with the godwit's fat and shrinking organs. Part 2 covers the planetarium experiments and then the magnetic proteins in the eye. Part 3 describes the starling experiment. The final sentence mentions cities switching off unnecessary lights."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "feat",
+   "pos": "noun",
+   "ipa": "/fiːt/",
+   "definition": "an action that needs great skill, strength or courage",
+   "uzbek": "jasorat, katta yutuq",
+   "example": "These journeys are among the most demanding feats in the animal kingdom.",
+   "collocations": [
+    "a remarkable feat",
+    "a feat of endurance"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "orient",
+   "pos": "verb",
+   "ipa": "/ˈɔːrient/",
+   "definition": "to find your position and direction",
+   "uzbek": "yo'nalishni aniqlamoq, mo'ljal olmoq",
+   "example": "The birds learned to orient themselves by the point around which the night sky appears to turn.",
+   "collocations": [
+    "orient yourself",
+    "orient by the stars"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "inborn",
+   "pos": "adjective",
+   "ipa": "/ˌɪnˈbɔːn/",
+   "definition": "present from birth, not learned",
+   "uzbek": "tug'ma",
+   "example": "The star compass isn't fully inborn.",
+   "collocations": [
+    "an inborn ability",
+    "inborn instinct"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "robust",
+   "pos": "adjective",
+   "ipa": "/rəʊˈbʌst/",
+   "definition": "strong and unlikely to fail",
+   "uzbek": "mustahkam, ishonchli",
+   "example": "You have a remarkably robust system.",
+   "collocations": [
+    "a robust system",
+    "robust evidence"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "stopover",
+   "pos": "noun",
+   "ipa": "/ˈstɒpəʊvə/",
+   "definition": "a short stay in a place during a long journey",
+   "uzbek": "yo'l davomidagi to'xtash joyi",
+   "example": "Long-distance travellers depend on stopover sites.",
+   "collocations": [
+    "stopover site",
+    "an overnight stopover"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "mismatch",
+   "pos": "noun",
+   "ipa": "/ˈmɪsmætʃ/",
+   "definition": "a situation where two things do not fit or happen together as they should",
+   "uzbek": "nomuvofiqlik",
+   "example": "Climate change can create a mismatch in timing.",
+   "collocations": [
+    "a mismatch between",
+    "timing mismatch"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "trigger",
+   "pos": "verb",
+   "ipa": "/ˈtrɪɡə/",
+   "definition": "to cause something to start",
+   "uzbek": "qo'zg'atmoq, boshlab bermoq",
+   "example": "A bird's departure is often triggered by day length.",
+   "collocations": [
+    "trigger a reaction",
+    "triggered by"
+   ],
+   "cefr": "B2",
+   "approved": true
+  }
+ ]
+}

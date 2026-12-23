@@ -1,0 +1,866 @@
+{
+ "slug": "c1-podcast-why-conspiracy-theories-appeal",
+ "title": "Podcast: Why Conspiracy Theories Appeal",
+ "summary": "A podcast host talks to a social psychologist about the needs that conspiracy theories seem to meet, why they rarely deliver, and how to talk to someone who believes one.",
+ "level": "C1",
+ "content_type": "podcast",
+ "accent": "mixed",
+ "categories": [
+  "psychology",
+  "podcasts"
+ ],
+ "pre_listening": {
+  "intro": "You will hear an episode of a psychology podcast. The guest is a social psychologist who explains why conspiracy theories can be so attractive, and what research suggests about responding to them. The speakers are fictional.",
+  "warmup": [
+   "Why do you think some stories about secret plots spread so quickly online?",
+   "Have you ever changed your mind about something you strongly believed? What made you change it?"
+  ],
+  "prediction": [
+   "The guest talks about three 'needs' that conspiracy theories may satisfy. What could they be?"
+  ],
+  "tips": [
+   "Listen for hedging language such as \"there's some evidence\", \"studies suggest\" and \"I'd caution\". It tells you how strong a claim is.",
+   "In true, false or not given questions, 'not given' means the speakers never say it, even if it seems likely."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Which of the three needs do you think is the strongest reason people believe conspiracy theories? Why?",
+   "Owen says ridicule backfires. Have you seen this happen in real life or online?"
+  ],
+  "speaking": [
+   "Role-play: one student holds a (harmless, invented) conspiracy belief; the other uses Owen's questions to start a respectful conversation."
+  ],
+  "writing": "Write a 220-word opinion paragraph: Should schools teach 'prebunking' skills? Use at least three hedging phrases (for example, 'there is some evidence that', 'it seems likely').",
+  "critical": [
+   "Owen admits that some conspiracies were real. How can an ordinary person decide which suspicions are reasonable and which are not?"
+  ]
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 4,
+ "duration_band": "medium",
+ "duration_sec": 355,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "M",
+   "name": "Maya Collins",
+   "role": "Podcast host",
+   "accent": "american"
+  },
+  {
+   "id": "O",
+   "name": "Doctor Owen Hartley",
+   "role": "Social psychologist",
+   "accent": "british"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/c1-podcast-why-conspiracy-theories-appeal.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 8.09,
+   "speaker": "M"
+  },
+  {
+   "start": 8.43,
+   "end": 26.01,
+   "speaker": "M"
+  },
+  {
+   "start": 26.6,
+   "end": 29.16,
+   "speaker": "O"
+  },
+  {
+   "start": 29.75,
+   "end": 37.21,
+   "speaker": "M"
+  },
+  {
+   "start": 37.8,
+   "end": 56.73,
+   "speaker": "O"
+  },
+  {
+   "start": 57.07,
+   "end": 67.31,
+   "speaker": "O"
+  },
+  {
+   "start": 67.9,
+   "end": 69.88,
+   "speaker": "M"
+  },
+  {
+   "start": 70.47,
+   "end": 87.24,
+   "speaker": "O"
+  },
+  {
+   "start": 87.58,
+   "end": 97.63,
+   "speaker": "O"
+  },
+  {
+   "start": 98.22,
+   "end": 99.88,
+   "speaker": "M"
+  },
+  {
+   "start": 100.47,
+   "end": 111.95,
+   "speaker": "O"
+  },
+  {
+   "start": 112.29,
+   "end": 130.87,
+   "speaker": "O"
+  },
+  {
+   "start": 131.46,
+   "end": 134.38,
+   "speaker": "M"
+  },
+  {
+   "start": 134.97,
+   "end": 145.42,
+   "speaker": "O"
+  },
+  {
+   "start": 145.76,
+   "end": 160.87,
+   "speaker": "O"
+  },
+  {
+   "start": 161.46,
+   "end": 162.85,
+   "speaker": "M"
+  },
+  {
+   "start": 163.44,
+   "end": 176.13,
+   "speaker": "O"
+  },
+  {
+   "start": 176.47,
+   "end": 185.28,
+   "speaker": "O"
+  },
+  {
+   "start": 185.87,
+   "end": 187.77,
+   "speaker": "M"
+  },
+  {
+   "start": 188.36,
+   "end": 206.15,
+   "speaker": "O"
+  },
+  {
+   "start": 206.49,
+   "end": 213.34,
+   "speaker": "O"
+  },
+  {
+   "start": 213.93,
+   "end": 219.75,
+   "speaker": "M"
+  },
+  {
+   "start": 220.34,
+   "end": 234.53,
+   "speaker": "O"
+  },
+  {
+   "start": 234.87,
+   "end": 252.85,
+   "speaker": "O"
+  },
+  {
+   "start": 253.44,
+   "end": 254.72,
+   "speaker": "M"
+  },
+  {
+   "start": 255.31,
+   "end": 261.58,
+   "speaker": "O"
+  },
+  {
+   "start": 262.17,
+   "end": 268.98,
+   "speaker": "M"
+  },
+  {
+   "start": 269.57,
+   "end": 279.75,
+   "speaker": "O"
+  },
+  {
+   "start": 280.09,
+   "end": 290.5,
+   "speaker": "O"
+  },
+  {
+   "start": 291.09,
+   "end": 294.07,
+   "speaker": "M"
+  },
+  {
+   "start": 294.66,
+   "end": 311.45,
+   "speaker": "O"
+  },
+  {
+   "start": 311.79,
+   "end": 320.41,
+   "speaker": "O"
+  },
+  {
+   "start": 321.0,
+   "end": 323.16,
+   "speaker": "M"
+  },
+  {
+   "start": 323.75,
+   "end": 329.27,
+   "speaker": "O"
+  },
+  {
+   "start": 329.86,
+   "end": 334.0,
+   "speaker": "M"
+  },
+  {
+   "start": 334.59,
+   "end": 348.12,
+   "speaker": "O"
+  },
+  {
+   "start": 348.71,
+   "end": 352.25,
+   "speaker": "M"
+  },
+  {
+   "start": 352.84,
+   "end": 354.14,
+   "speaker": "O"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 8.09,
+   "speaker": "M",
+   "text": "Hello and welcome to The Thinking Room, the podcast where we take a closer look at the way we think. I'm Maya Collins."
+  },
+  {
+   "start": 8.43,
+   "end": 26.01,
+   "speaker": "M",
+   "text": "Today's topic comes up at almost every family dinner I've been to lately: conspiracy theories. Why do so many people find them so convincing? My guest is Doctor Owen Hartley, a social psychologist who studies belief and persuasion. Owen, welcome."
+  },
+  {
+   "start": 26.6,
+   "end": 29.16,
+   "speaker": "O",
+   "text": "Thanks, Maya. Glad to be here."
+  },
+  {
+   "start": 29.75,
+   "end": 37.21,
+   "speaker": "M",
+   "text": "Let's start with the obvious question. Are people who believe in conspiracy theories just, well, less intelligent?"
+  },
+  {
+   "start": 37.8,
+   "end": 56.73,
+   "speaker": "O",
+   "text": "That's probably the assumption I'd most like to challenge. There's some evidence that people with less formal education are slightly more likely to endorse these theories, but the link is modest, and you find conspiracy beliefs among doctors, engineers and university professors."
+  },
+  {
+   "start": 57.07,
+   "end": 67.31,
+   "speaker": "O",
+   "text": "So I'd be wary of the idea that it's simply a question of intelligence. A more useful way to think about it, I'd suggest, is in terms of needs."
+  },
+  {
+   "start": 67.9,
+   "end": 69.88,
+   "speaker": "M",
+   "text": "Needs. What do you mean by that?"
+  },
+  {
+   "start": 70.47,
+   "end": 87.24,
+   "speaker": "O",
+   "text": "Well, one influential framework in my field suggests that these theories appeal to three broad kinds of need. The first is the need to understand. We want explanations, particularly when something frightening or confusing has happened."
+  },
+  {
+   "start": 87.58,
+   "end": 97.63,
+   "speaker": "O",
+   "text": "The second is the need to feel safe and in control. And the third is social: the need to feel good about ourselves and the groups we belong to."
+  },
+  {
+   "start": 98.22,
+   "end": 99.88,
+   "speaker": "M",
+   "text": "Can you unpack those a bit?"
+  },
+  {
+   "start": 100.47,
+   "end": 111.95,
+   "speaker": "O",
+   "text": "Sure. Take the first one. When a major event happens, say, the sudden death of a famous leader, the official explanation can feel strangely unsatisfying."
+  },
+  {
+   "start": 112.29,
+   "end": 130.87,
+   "speaker": "O",
+   "text": "There's a tendency researchers call proportionality bias. We tend to assume that a big event must have had a big cause. A lone individual with a grudge feels too small to explain something that changed history, so a hidden plot can feel, oddly, more reasonable."
+  },
+  {
+   "start": 131.46,
+   "end": 134.38,
+   "speaker": "M",
+   "text": "That's fascinating. And the second need, control?"
+  },
+  {
+   "start": 134.97,
+   "end": 145.42,
+   "speaker": "O",
+   "text": "Right. Studies suggest that people who feel anxious or powerless are somewhat more drawn to conspiracy explanations. And there's a kind of paradox here."
+  },
+  {
+   "start": 145.76,
+   "end": 160.87,
+   "speaker": "O",
+   "text": "Believing that a secret group is pulling the strings sounds frightening, but at least it means the world isn't random. Someone is in charge, even if they're the villain. For some people, that may be more bearable than chaos."
+  },
+  {
+   "start": 161.46,
+   "end": 162.85,
+   "speaker": "M",
+   "text": "And the social side?"
+  },
+  {
+   "start": 163.44,
+   "end": 176.13,
+   "speaker": "O",
+   "text": "This is the one I find most interesting, actually. If you believe you've seen through a deception that fools everyone else, you get to feel special, as if you're one of the few who are awake."
+  },
+  {
+   "start": 176.47,
+   "end": 185.28,
+   "speaker": "O",
+   "text": "And if the theory blames an outside group for your own group's problems, it protects your group's image. That's quite a powerful reward."
+  },
+  {
+   "start": 185.87,
+   "end": 187.77,
+   "speaker": "M",
+   "text": "So it's almost a kind of comfort."
+  },
+  {
+   "start": 188.36,
+   "end": 206.15,
+   "speaker": "O",
+   "text": "In theory, yes. But here's the twist. The evidence so far suggests that these beliefs don't actually deliver what they promise. People who adopt them don't seem to end up feeling more in control or less anxious. If anything, some studies point the other way."
+  },
+  {
+   "start": 206.49,
+   "end": 213.34,
+   "speaker": "O",
+   "text": "So it's a bit like scratching an itch. It feels like relief at the time, but it may make things worse."
+  },
+  {
+   "start": 213.93,
+   "end": 219.75,
+   "speaker": "M",
+   "text": "Hmm. I want to push back slightly, though. Some conspiracies have turned out to be true, haven't they?"
+  },
+  {
+   "start": 220.34,
+   "end": 234.53,
+   "speaker": "O",
+   "text": "Absolutely, and I think it's important to say that. Governments and companies have, at times, genuinely conspired and covered things up. So scepticism of authority isn't irrational in itself."
+  },
+  {
+   "start": 234.87,
+   "end": 252.85,
+   "speaker": "O",
+   "text": "The difference, I'd argue, lies in how a belief responds to evidence. A healthy suspicion changes when new facts come in. A conspiracy theory, typically, absorbs everything. If there's no evidence for the plot, that just proves how well it's been hidden."
+  },
+  {
+   "start": 253.44,
+   "end": 254.72,
+   "speaker": "M",
+   "text": "So it can't lose."
+  },
+  {
+   "start": 255.31,
+   "end": 261.58,
+   "speaker": "O",
+   "text": "Exactly. Philosophers would say it's unfalsifiable, and that's usually a warning sign."
+  },
+  {
+   "start": 262.17,
+   "end": 268.98,
+   "speaker": "M",
+   "text": "Okay, a practical question. If someone at my dinner table believes one of these theories, what should I do?"
+  },
+  {
+   "start": 269.57,
+   "end": 279.75,
+   "speaker": "O",
+   "text": "The first thing I'd say is, don't mock them. Ridicule almost always backfires, because it confirms the feeling that the mainstream looks down on them."
+  },
+  {
+   "start": 280.09,
+   "end": 290.5,
+   "speaker": "O",
+   "text": "Instead, ask questions. What would change your mind? Where did you first hear about this? That gives the person room to think rather than to defend themselves."
+  },
+  {
+   "start": 291.09,
+   "end": 294.07,
+   "speaker": "M",
+   "text": "And what about preventing these beliefs in the first place?"
+  },
+  {
+   "start": 294.66,
+   "end": 311.45,
+   "speaker": "O",
+   "text": "There's a promising approach that's sometimes called prebunking. The idea is that you warn people in advance about the techniques used to mislead them, things like fake experts or highly emotional language, before they meet the actual claims."
+  },
+  {
+   "start": 311.79,
+   "end": 320.41,
+   "speaker": "O",
+   "text": "Early results look encouraging, though I'd caution that the effects seem to fade over time. So it's probably not a one-off cure."
+  },
+  {
+   "start": 321.0,
+   "end": 323.16,
+   "speaker": "M",
+   "text": "Like a vaccine that needs a booster."
+  },
+  {
+   "start": 323.75,
+   "end": 329.27,
+   "speaker": "O",
+   "text": "That's actually the metaphor researchers use, yes. They call it inoculation."
+  },
+  {
+   "start": 329.86,
+   "end": 334.0,
+   "speaker": "M",
+   "text": "Owen, this has been brilliant. Any final thought for our listeners?"
+  },
+  {
+   "start": 334.59,
+   "end": 348.12,
+   "speaker": "O",
+   "text": "Only that we're all vulnerable to this kind of thinking to some degree. The useful question isn't why those people are so foolish. It's what need this belief is meeting, and whether there's a better way to meet it."
+  },
+  {
+   "start": 348.71,
+   "end": 352.25,
+   "speaker": "M",
+   "text": "A great place to end. Doctor Owen Hartley, thank you."
+  },
+  {
+   "start": 352.84,
+   "end": 354.14,
+   "speaker": "O",
+   "text": "My pleasure."
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "type": "multiple_choice",
+   "prompt": "What does Owen say about intelligence and conspiracy beliefs?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Research shows a strong link between low intelligence and these beliefs."
+     },
+     {
+      "id": "b",
+      "text": "There is only a weak link with education, so intelligence is not a good explanation."
+     },
+     {
+      "id": "c",
+      "text": "Highly educated people are more likely to believe in conspiracies."
+     },
+     {
+      "id": "d",
+      "text": "Nobody has studied the connection yet."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "Owen says \"the link is modest\" and \"I'd be wary of the idea that it's simply a question of intelligence\". He does not call the link strong (a), he says less educated people are slightly MORE likely, not less (c), and he refers to existing evidence, so d is wrong."
+  },
+  {
+   "type": "sentence_completion",
+   "prompt": "Complete the sentences. Write NO MORE THAN TWO WORDS for each answer.",
+   "data": {
+    "max_words": 2,
+    "text": "According to proportionality bias, people assume a big event must have a big [[1]].\nA lone individual with a [[2]] can seem too small to explain a historic event.\nPeople who feel anxious or [[3]] are somewhat more drawn to conspiracy explanations.\nOwen compares adopting these beliefs to scratching an [[4]].\nOwen says that mocking a believer usually [[5]].\nWarning people in advance about misleading techniques is called [[6]].\nResearchers use the metaphor of [[7]] for this approach."
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "cause"
+     ],
+     "2": [
+      "grudge"
+     ],
+     "3": [
+      "powerless"
+     ],
+     "4": [
+      "itch"
+     ],
+     "5": [
+      "backfires",
+      "backfire"
+     ],
+     "6": [
+      "prebunking",
+      "pre-bunking"
+     ],
+     "7": [
+      "inoculation",
+      "vaccination"
+     ]
+    }
+   },
+   "explanation": "1: \"a big event must have had a big cause\". 2: \"A lone individual with a grudge\". 3: \"people who feel anxious or powerless\". 4: \"it's a bit like scratching an itch\". 5: \"Ridicule almost always backfires\". 6: \"sometimes called prebunking\". 7: \"They call it inoculation.\" Maya says \"vaccine\", but the researchers' term is inoculation."
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Do these statements agree with what Owen says? Choose True, False or Not Given.",
+   "data": {
+    "mode": "tfng",
+    "statements": [
+     {
+      "id": "1",
+      "text": "For some people, a secret enemy may be easier to accept than a random world."
+     },
+     {
+      "id": "2",
+      "text": "Research clearly shows that conspiracy beliefs reduce people's anxiety."
+     },
+     {
+      "id": "3",
+      "text": "Owen considers any distrust of governments to be irrational."
+     },
+     {
+      "id": "4",
+      "text": "Owen has personally interviewed doctors who believe in conspiracy theories."
+     },
+     {
+      "id": "5",
+      "text": "The protective effect of prebunking may weaken after a while."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "T"
+     ],
+     "2": [
+      "F"
+     ],
+     "3": [
+      "F"
+     ],
+     "4": [
+      "NG"
+     ],
+     "5": [
+      "T"
+     ]
+    }
+   },
+   "explanation": "1: \"Someone is in charge, even if they're the villain. For some people, that may be more bearable than chaos.\" 2: believers \"don't seem to end up feeling more in control or less anxious\"; some studies \"point the other way\". 3: \"scepticism of authority isn't irrational in itself\". 4: he says you find these beliefs among doctors, but never says he interviewed any. 5: \"the effects seem to fade over time\"."
+  },
+  {
+   "type": "speaker_attitude",
+   "prompt": "Choose the word that best describes Owen's attitude in each case.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "The assumption that believers are simply less intelligent"
+     },
+     {
+      "id": "2",
+      "text": "The social reasons for believing"
+     },
+     {
+      "id": "3",
+      "text": "Prebunking as a solution"
+     },
+     {
+      "id": "4",
+      "text": "Laughing at people who believe these theories"
+     }
+    ],
+    "options": [
+     {
+      "id": "doubt",
+      "text": "doubt"
+     },
+     {
+      "id": "fascination",
+      "text": "fascination"
+     },
+     {
+      "id": "cautious",
+      "text": "cautious optimism"
+     },
+     {
+      "id": "disapproval",
+      "text": "disapproval"
+     },
+     {
+      "id": "amusement",
+      "text": "amusement"
+     },
+     {
+      "id": "alarm",
+      "text": "alarm"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "doubt"
+     ],
+     "2": [
+      "fascination"
+     ],
+     "3": [
+      "cautious"
+     ],
+     "4": [
+      "disapproval"
+     ]
+    }
+   },
+   "explanation": "1: \"the assumption I'd most like to challenge\". 2: \"This is the one I find most interesting\". 3: \"Early results look encouraging, though I'd caution that the effects seem to fade\": positive but careful. 4: \"don't mock them. Ridicule almost always backfires\". He is never amused or alarmed."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "Which TWO things does Owen recommend doing when talking to someone who believes a conspiracy theory? Choose TWO.",
+   "data": {
+    "multi": true,
+    "pick": 2,
+    "options": [
+     {
+      "id": "a",
+      "text": "Ask what evidence would make them change their view."
+     },
+     {
+      "id": "b",
+      "text": "Give them a long list of facts that prove them wrong."
+     },
+     {
+      "id": "c",
+      "text": "Ask where the idea first reached them."
+     },
+     {
+      "id": "d",
+      "text": "Avoid the subject completely at family events."
+     },
+     {
+      "id": "e",
+      "text": "Tell them that most experts look down on the theory."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "a",
+      "c"
+     ]
+    }
+   },
+   "explanation": "\"Instead, ask questions. What would change your mind? Where did you first hear about this?\" He never suggests listing facts or avoiding the subject, and saying that the mainstream looks down on them is exactly what makes ridicule backfire."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "According to Owen, what most clearly separates a conspiracy theory from healthy suspicion?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Conspiracy theories are always about governments."
+     },
+     {
+      "id": "b",
+      "text": "Healthy suspicion is never proved right."
+     },
+     {
+      "id": "c",
+      "text": "A conspiracy theory treats even a lack of evidence as support for itself."
+     },
+     {
+      "id": "d",
+      "text": "A conspiracy theory is usually believed by a large group."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "c"
+     ]
+    }
+   },
+   "explanation": "\"A healthy suspicion changes when new facts come in. A conspiracy theory, typically, absorbs everything. If there's no evidence for the plot, that just proves how well it's been hidden.\" Owen mentions governments AND companies, and he admits some conspiracies were real, so a and b are wrong."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "endorse",
+   "pos": "verb",
+   "ipa": "/ɪnˈdɔːs/",
+   "definition": "to say publicly that you support or agree with something",
+   "uzbek": "qo'llab-quvvatlamoq, ma'qullamoq",
+   "example": "People with less formal education are slightly more likely to endorse these theories.",
+   "collocations": [
+    "endorse a view",
+    "publicly endorse"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "wary",
+   "pos": "adjective",
+   "ipa": "/ˈweəri/",
+   "definition": "careful because you think something may be wrong or dangerous",
+   "uzbek": "ehtiyotkor, shubha bilan qaraydigan",
+   "example": "I'd be wary of the idea that it's simply a question of intelligence.",
+   "collocations": [
+    "wary of strangers",
+    "remain wary"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "grudge",
+   "pos": "noun",
+   "ipa": "/ɡrʌdʒ/",
+   "definition": "a feeling of anger towards someone because of something they did in the past",
+   "uzbek": "adovat, gina",
+   "example": "A lone individual with a grudge feels too small to explain something that changed history.",
+   "collocations": [
+    "hold a grudge",
+    "bear a grudge"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "paradox",
+   "pos": "noun",
+   "ipa": "/ˈpærədɒks/",
+   "definition": "a situation that seems impossible because it has two opposite qualities",
+   "uzbek": "paradoks, ziddiyat",
+   "example": "There's a kind of paradox here.",
+   "collocations": [
+    "a strange paradox",
+    "the paradox of choice"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "bearable",
+   "pos": "adjective",
+   "ipa": "/ˈbeərəbl/",
+   "definition": "possible to accept or deal with, although unpleasant",
+   "uzbek": "chidasa bo'ladigan",
+   "example": "For some people, that may be more bearable than chaos.",
+   "collocations": [
+    "make life bearable",
+    "just about bearable"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "backfire",
+   "pos": "verb",
+   "ipa": "/ˌbækˈfaɪə/",
+   "definition": "to have the opposite result to the one you wanted",
+   "uzbek": "teskari natija bermoq",
+   "example": "Ridicule almost always backfires.",
+   "collocations": [
+    "the plan backfired",
+    "backfire badly"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "unfalsifiable",
+   "pos": "adjective",
+   "ipa": "/ʌnˈfɔːlsɪfaɪəbl/",
+   "definition": "impossible to prove wrong, whatever the evidence",
+   "uzbek": "rad etib bo'lmaydigan (tekshirib bo'lmaydigan)",
+   "example": "Philosophers would say it's unfalsifiable.",
+   "collocations": [
+    "an unfalsifiable claim",
+    "unfalsifiable theory"
+   ],
+   "cefr": "C2",
+   "approved": true
+  },
+  {
+   "word": "inoculation",
+   "pos": "noun",
+   "ipa": "/ɪˌnɒkjuˈleɪʃn/",
+   "definition": "protecting someone against a disease, or in a wider sense, against harmful ideas, in advance",
+   "uzbek": "emlash; oldindan himoyalash",
+   "example": "That's actually the metaphor researchers use. They call it inoculation.",
+   "collocations": [
+    "psychological inoculation",
+    "inoculation against"
+   ],
+   "cefr": "C2",
+   "approved": true
+  }
+ ]
+}

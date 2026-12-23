@@ -1,0 +1,588 @@
+{
+ "slug": "c1-ielts-style-section-4-urban-transport",
+ "title": "IELTS-style Practice: Section 4, Planning City Transport",
+ "summary": "IELTS-style Listening Section 4 practice: a university lecture on why cities are rethinking car-based planning, with bus rapid transit, cycling and a case study. Ten note-completion questions plus extra practice. Not official IELTS material.",
+ "level": "C1",
+ "content_type": "exam",
+ "accent": "british",
+ "categories": [
+  "ielts",
+  "academic-lectures",
+  "british-english"
+ ],
+ "pre_listening": {
+  "intro": "This is IELTS-style practice written for Listening Academy, not official IELTS material. In Section 4 of the IELTS Listening test you hear one speaker giving an academic talk, and you usually complete notes. You will hear the recording once.",
+  "warmup": [
+   "How do most people travel to work or university in your city? Why?",
+   "What happens to traffic when a city builds a new, wider road?"
+  ],
+  "prediction": [
+   "Read the notes for questions 31 to 40. For each gap, decide what kind of word is missing: a noun, an adjective or a verb form."
+  ],
+  "tips": [
+   "The answers come in the same order as the notes.",
+   "Write ONE WORD ONLY. Check your spelling: a wrongly spelt answer is marked wrong in the real test.",
+   "The words in the notes are often paraphrases. Listen for the meaning, not the same words."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Would bus rapid transit work in your city? Which streets could have bus lanes?",
+   "Why do you think drivers often object to bus and cycle lanes?"
+  ],
+  "speaking": [
+   "IELTS-style Speaking Part 3 practice: 'Should governments make it more expensive to drive into city centres?' Speak for two minutes, giving reasons and an example."
+  ],
+  "writing": "IELTS Writing Task 2 practice (250 words): Some people think the best way to reduce traffic is to build more roads. Others believe public transport is the answer. Discuss both views and give your opinion.",
+  "critical": [
+   "The lecturer says public trust is the most important lesson. Is a technically excellent plan worthless without public support? Give reasons."
+  ]
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 1,
+  "exam_allow_pause": false
+ },
+ "difficulty": 4,
+ "duration_band": "medium",
+ "duration_sec": 267,
+ "featured": false,
+ "exam": "ielts",
+ "speakers": [
+  {
+   "id": "N",
+   "name": "Narrator",
+   "role": "Test instructions",
+   "accent": "british"
+  },
+  {
+   "id": "L",
+   "name": "Doctor Helen Ashworth",
+   "role": "Lecturer in transport planning",
+   "accent": "british"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/c1-ielts-style-section-4-urban-transport.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 8.3,
+   "speaker": "N"
+  },
+  {
+   "start": 8.64,
+   "end": 17.3,
+   "speaker": "N"
+  },
+  {
+   "start": 23.89,
+   "end": 35.65,
+   "speaker": "L"
+  },
+  {
+   "start": 35.99,
+   "end": 53.2,
+   "speaker": "L"
+  },
+  {
+   "start": 53.54,
+   "end": 59.15,
+   "speaker": "L"
+  },
+  {
+   "start": 59.49,
+   "end": 67.9,
+   "speaker": "L"
+  },
+  {
+   "start": 68.24,
+   "end": 86.37,
+   "speaker": "L"
+  },
+  {
+   "start": 86.71,
+   "end": 95.37,
+   "speaker": "L"
+  },
+  {
+   "start": 95.71,
+   "end": 109.32,
+   "speaker": "L"
+  },
+  {
+   "start": 109.66,
+   "end": 122.76,
+   "speaker": "L"
+  },
+  {
+   "start": 123.1,
+   "end": 133.32,
+   "speaker": "L"
+  },
+  {
+   "start": 133.66,
+   "end": 143.07,
+   "speaker": "L"
+  },
+  {
+   "start": 143.41,
+   "end": 158.39,
+   "speaker": "L"
+  },
+  {
+   "start": 158.73,
+   "end": 167.96,
+   "speaker": "L"
+  },
+  {
+   "start": 168.3,
+   "end": 177.54,
+   "speaker": "L"
+  },
+  {
+   "start": 177.88,
+   "end": 194.22,
+   "speaker": "L"
+  },
+  {
+   "start": 194.56,
+   "end": 206.55,
+   "speaker": "L"
+  },
+  {
+   "start": 206.89,
+   "end": 220.29,
+   "speaker": "L"
+  },
+  {
+   "start": 220.63,
+   "end": 230.29,
+   "speaker": "L"
+  },
+  {
+   "start": 230.63,
+   "end": 240.3,
+   "speaker": "L"
+  },
+  {
+   "start": 240.64,
+   "end": 257.04,
+   "speaker": "L"
+  },
+  {
+   "start": 257.38,
+   "end": 261.29,
+   "speaker": "L"
+  },
+  {
+   "start": 261.88,
+   "end": 266.65,
+   "speaker": "N"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 8.3,
+   "speaker": "N",
+   "text": "Section 4. This is IELTS-style practice written for Listening Academy. It is not official IELTS material."
+  },
+  {
+   "start": 8.64,
+   "end": 17.3,
+   "speaker": "N",
+   "text": "You will hear part of a lecture on urban transport planning. First, you have some time to look at questions thirty-one to forty."
+  },
+  {
+   "start": 23.89,
+   "end": 35.65,
+   "speaker": "L",
+   "text": "Good afternoon. In today's lecture I want to look at how cities plan their transport systems, and in particular at why so many cities are now rethinking decisions they made fifty or sixty years ago."
+  },
+  {
+   "start": 35.99,
+   "end": 53.2,
+   "speaker": "L",
+   "text": "Let's begin with a little history. For much of the twentieth century, planners in many countries designed cities mainly around the private car. The logic seemed simple. Car ownership was rising quickly, so cities built wider roads, ring roads and large car parks to keep traffic moving."
+  },
+  {
+   "start": 53.54,
+   "end": 59.15,
+   "speaker": "L",
+   "text": "Public transport, walking and cycling were often treated as an afterthought, or simply ignored."
+  },
+  {
+   "start": 59.49,
+   "end": 67.9,
+   "speaker": "L",
+   "text": "The problem was that this approach didn't solve congestion. In fact, transport researchers noticed a pattern that's now known as induced demand."
+  },
+  {
+   "start": 68.24,
+   "end": 86.37,
+   "speaker": "L",
+   "text": "When you widen a busy road, journeys become faster for a while, so more people decide to drive, or drive more often, or choose to live further away from work. Within a few years, the new road is often just as crowded as the old one. So building more road space, on its own, rarely makes traffic disappear."
+  },
+  {
+   "start": 86.71,
+   "end": 95.37,
+   "speaker": "L",
+   "text": "So what are the alternatives? I'd like to focus on two that have attracted a lot of attention: bus rapid transit, and cycling infrastructure."
+  },
+  {
+   "start": 95.71,
+   "end": 109.32,
+   "speaker": "L",
+   "text": "Bus rapid transit developed in Latin America, and the city most often associated with it is Curitiba, in Brazil. The basic idea is to give buses many of the advantages of a metro, but on ordinary streets."
+  },
+  {
+   "start": 109.66,
+   "end": 122.76,
+   "speaker": "L",
+   "text": "First, buses run in their own separate lanes, so they aren't stuck in traffic. Second, passengers pay before boarding, at the station rather than to the driver, which greatly reduces the time each bus spends at a stop."
+  },
+  {
+   "start": 123.1,
+   "end": 133.32,
+   "speaker": "L",
+   "text": "And third, stations often have raised platforms at the same level as the bus floor. That makes getting on quicker, and much easier for people in wheelchairs or with pushchairs."
+  },
+  {
+   "start": 133.66,
+   "end": 143.07,
+   "speaker": "L",
+   "text": "The great attraction for city governments is cost. A well-designed system can carry very large numbers of passengers at a fraction of the cost of building a metro."
+  },
+  {
+   "start": 143.41,
+   "end": 158.39,
+   "speaker": "L",
+   "text": "The weakness, however, is political rather than technical. Giving lanes to buses means taking them away from cars, and drivers often object. In several cities, systems have been weakened because cars were later allowed back into the bus lanes."
+  },
+  {
+   "start": 158.73,
+   "end": 167.96,
+   "speaker": "L",
+   "text": "Turning now to cycling. Many cities have tried to encourage cycling simply by painting lines on the road. The evidence suggests that this isn't enough."
+  },
+  {
+   "start": 168.3,
+   "end": 177.54,
+   "speaker": "L",
+   "text": "Surveys consistently show that the main reason people don't cycle is that they don't feel safe. A painted line doesn't change that feeling very much."
+  },
+  {
+   "start": 177.88,
+   "end": 194.22,
+   "speaker": "L",
+   "text": "What does make a difference is a lane that's separated from traffic by a physical barrier, such as a kerb or a row of planters. Equally important is a connected network. A protected lane that suddenly ends at a busy junction is, in some ways, worse than no lane at all."
+  },
+  {
+   "start": 194.56,
+   "end": 206.55,
+   "speaker": "L",
+   "text": "Let me finish with a short case study. Westmere is a fictional city, but it's based on several real ones, so think of it as a composite. Westmere's council wanted to reduce car use in its centre."
+  },
+  {
+   "start": 206.89,
+   "end": 220.29,
+   "speaker": "L",
+   "text": "Instead of starting with a big construction project, it began by analysing anonymous ticket data from its buses. The aim was to find out where people were actually travelling, rather than where planners assumed they were travelling."
+  },
+  {
+   "start": 220.63,
+   "end": 230.29,
+   "speaker": "L",
+   "text": "That data showed that many bus routes still followed the shape of the city in the nineteen seventies, and ignored the new hospital and university on the edge of town."
+  },
+  {
+   "start": 230.63,
+   "end": 240.3,
+   "speaker": "L",
+   "text": "So the first change was a cheap one: the routes were redesigned. Only after that did the council invest in bus lanes and a network of protected cycle lanes."
+  },
+  {
+   "start": 240.64,
+   "end": 257.04,
+   "speaker": "L",
+   "text": "The council also spent a great deal of time on consultation, holding meetings in every neighbourhood. The officials involved said afterwards that this was the most important lesson of all. Without public trust, even a well-designed plan can be reversed after the next election."
+  },
+  {
+   "start": 257.38,
+   "end": 261.29,
+   "speaker": "L",
+   "text": "Next week, we'll look at how these ideas apply to freight and deliveries."
+  },
+  {
+   "start": 261.88,
+   "end": 266.65,
+   "speaker": "N",
+   "text": "That is the end of Section 4. You now have half a minute to check your answers."
+  }
+ ],
+ "sections": [
+  {
+   "title": "Questions 31–40",
+   "start": 0.6,
+   "end": 267.45
+  }
+ ],
+ "questions": [
+  {
+   "type": "note_completion",
+   "prompt": "Questions 31–40. Complete the notes. Write ONE WORD ONLY for each answer.",
+   "data": {
+    "title": "Urban transport planning",
+    "max_words": 1,
+    "text": "20th century: cities designed mainly around the [[31]] car\nWider roads lead to more traffic: known as induced [[32]]\nBus rapid transit: buses have their own separate [[33]]\nPassengers pay before [[34]], which saves time at stops\nRaised [[35]] help people in wheelchairs or with pushchairs\nMain weakness: [[36]] rather than technical\nCycling: most people do not cycle because they do not feel [[37]]\nGood lanes are protected by a kerb or a row of [[38]]\nCase study, Westmere: council first studied anonymous [[39]] data\nMost important lesson: plans need public [[40]]"
+   },
+   "answer": {
+    "items": {
+     "31": [
+      "private"
+     ],
+     "32": [
+      "demand"
+     ],
+     "33": [
+      "lanes"
+     ],
+     "34": [
+      "boarding"
+     ],
+     "35": [
+      "platforms"
+     ],
+     "36": [
+      "political"
+     ],
+     "37": [
+      "safe"
+     ],
+     "38": [
+      "planters"
+     ],
+     "39": [
+      "ticket"
+     ],
+     "40": [
+      "trust"
+     ]
+    }
+   },
+   "explanation": "31: \"designed cities mainly around the private car\". 32: \"a pattern that's now known as induced demand\". 33: \"buses run in their own separate lanes\". 34: \"passengers pay before boarding\". 35: \"stations often have raised platforms\". 36: \"The weakness, however, is political rather than technical.\" 37: \"they don't feel safe\". 38: \"a kerb or a row of planters\": kerb is already in the notes. 39: \"anonymous ticket data from its buses\". 40: \"Without public trust, even a well-designed plan can be reversed\". Consultation was the method; trust is the word in the lesson."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "Extra practice (not part of the exam task). What does the lecturer say about Westmere?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "It is a real city in the north of England."
+     },
+     {
+      "id": "b",
+      "text": "It is invented, but it combines features of several real cities."
+     },
+     {
+      "id": "c",
+      "text": "It started by building a large number of new bus lanes."
+     },
+     {
+      "id": "d",
+      "text": "Its plan was reversed after an election."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"Westmere is a fictional city, but it's based on several real ones, so think of it as a composite.\" It did NOT start with construction: \"Instead of starting with a big construction project\". The lecturer only warns that plans CAN be reversed; she does not say Westmere's was."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "Extra practice. Why does the lecturer say a protected lane that suddenly ends can be a problem?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Because it is expensive to build only a short lane."
+     },
+     {
+      "id": "b",
+      "text": "Because a network that is not connected may be worse than having no lane."
+     },
+     {
+      "id": "c",
+      "text": "Because drivers park in it."
+     },
+     {
+      "id": "d",
+      "text": "Because painted lines are clearer."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"Equally important is a connected network. A protected lane that suddenly ends at a busy junction is, in some ways, worse than no lane at all.\" Cost and parking are not mentioned for cycle lanes, and painted lines are said to be NOT enough."
+  },
+  {
+   "type": "short_answer",
+   "prompt": "Extra practice. Answer the questions. Write NO MORE THAN THREE WORDS for each answer.",
+   "data": {
+    "max_words": 3,
+    "items": [
+     {
+      "id": "1",
+      "text": "In which country is the city most associated with bus rapid transit?"
+     },
+     {
+      "id": "2",
+      "text": "Which TWO new places did Westmere's old bus routes ignore?"
+     },
+     {
+      "id": "3",
+      "text": "What will the topic of next week's lecture be?"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "Brazil"
+     ],
+     "2": [
+      "hospital and university",
+      "the hospital and university",
+      "hospital university",
+      "university and hospital"
+     ],
+     "3": [
+      "freight and deliveries",
+      "freight",
+      "deliveries",
+      "freight deliveries"
+     ]
+    }
+   },
+   "explanation": "1: \"Curitiba, in Brazil\". 2: the routes \"ignored the new hospital and university on the edge of town\". 3: \"Next week, we'll look at how these ideas apply to freight and deliveries.\""
+  }
+ ],
+ "vocab": [
+  {
+   "word": "congestion",
+   "pos": "noun",
+   "ipa": "/kənˈdʒestʃən/",
+   "definition": "a situation in which there is too much traffic and it moves slowly",
+   "uzbek": "tirbandlik",
+   "example": "This approach didn't solve congestion.",
+   "collocations": [
+    "traffic congestion",
+    "reduce congestion"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "induced demand",
+   "pos": "noun",
+   "ipa": "/ɪnˌdjuːst dɪˈmɑːnd/",
+   "definition": "the extra traffic that appears when more road space is provided",
+   "uzbek": "yuzaga keltirilgan (qo'shimcha) talab",
+   "example": "Transport researchers noticed a pattern that's now known as induced demand.",
+   "collocations": [
+    "the effect of induced demand",
+    "create induced demand"
+   ],
+   "cefr": "C2",
+   "approved": true
+  },
+  {
+   "word": "infrastructure",
+   "pos": "noun",
+   "ipa": "/ˈɪnfrəstrʌktʃə/",
+   "definition": "the basic systems and structures a city or country needs, such as roads and railways",
+   "uzbek": "infratuzilma",
+   "example": "I'd like to focus on bus rapid transit and cycling infrastructure.",
+   "collocations": [
+    "transport infrastructure",
+    "invest in infrastructure"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "a fraction of",
+   "pos": "phrase",
+   "ipa": "/ə ˈfrækʃn əv/",
+   "definition": "a very small part of an amount",
+   "uzbek": "juda oz qismi",
+   "example": "It can carry large numbers of passengers at a fraction of the cost of building a metro.",
+   "collocations": [
+    "a fraction of the cost",
+    "a fraction of the price"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "kerb",
+   "pos": "noun",
+   "ipa": "/kɜːb/",
+   "definition": "the raised edge between the road and the pavement (American English: curb)",
+   "uzbek": "yo'l chekkasidagi bordyur",
+   "example": "A lane separated from traffic by a kerb or a row of planters.",
+   "collocations": [
+    "step off the kerb",
+    "a raised kerb"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "composite",
+   "pos": "noun",
+   "ipa": "/ˈkɒmpəzɪt/",
+   "definition": "something made by putting together parts of different things",
+   "uzbek": "aralash (bir nechta qismdan tuzilgan) narsa",
+   "example": "Think of it as a composite.",
+   "collocations": [
+    "a composite picture",
+    "a composite of several cases"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "consultation",
+   "pos": "noun",
+   "ipa": "/ˌkɒnslˈteɪʃn/",
+   "definition": "the process of asking people for their opinions before making a decision",
+   "uzbek": "maslahatlashuv, jamoatchilik muhokamasi",
+   "example": "The council spent a great deal of time on consultation.",
+   "collocations": [
+    "public consultation",
+    "in consultation with"
+   ],
+   "cefr": "C1",
+   "approved": true
+  }
+ ]
+}

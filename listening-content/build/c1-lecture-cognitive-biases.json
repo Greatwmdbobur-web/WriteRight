@@ -1,0 +1,705 @@
+{
+ "slug": "c1-lecture-cognitive-biases",
+ "title": "Lecture: Three Traps in Our Thinking",
+ "summary": "An introductory psychology lecture on three well-studied cognitive biases: anchoring, confirmation bias and the sunk cost fallacy, with classic experiments and some cautious advice on reducing them.",
+ "level": "C1",
+ "content_type": "lecture",
+ "accent": "american",
+ "categories": [
+  "academic-lectures",
+  "psychology"
+ ],
+ "pre_listening": {
+  "intro": "You will hear part of a first-year university lecture in psychology. The lecturer describes three cognitive biases, which are systematic errors in the way people think, and then discusses whether we can reduce them.",
+  "warmup": [
+   "Have you ever continued watching a bad film just because you had paid for the ticket?",
+   "When you search online about something you already believe, do you look for opinions that agree or disagree with you?"
+  ],
+  "prediction": [
+   "The lecture has four parts. What do you expect the last part to be about?"
+  ],
+  "tips": [
+   "Lecturers signal structure: \"Let's start with\", \"Moving on to\", \"Finally\". Use these to follow the parts.",
+   "For each bias, note three things: a definition, an example and a consequence."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Which of the three biases do you think affects students most? Give an example.",
+   "Have you ever continued something only because of what you had already spent on it?"
+  ],
+  "speaking": [
+   "Explain one of the three experiments to a partner who did not hear the lecture. Then ask them to predict the result."
+  ],
+  "writing": "Write 200 words: describe a decision you made recently and analyse whether anchoring, confirmation bias or the sunk cost fallacy played a part. Use at least two linking phrases of contrast.",
+  "critical": [
+   "The lecturer says biases exist partly because they are efficient. When might a 'biased' shortcut actually be the better choice?"
+  ]
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 4,
+ "duration_band": "medium",
+ "duration_sec": 378,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "P",
+   "name": "Professor Daniel Reyes",
+   "role": "Lecturer in cognitive psychology",
+   "accent": "american"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/c1-lecture-cognitive-biases.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 21.27,
+   "speaker": "P"
+  },
+  {
+   "start": 21.61,
+   "end": 38.49,
+   "speaker": "P"
+  },
+  {
+   "start": 38.83,
+   "end": 51.99,
+   "speaker": "P"
+  },
+  {
+   "start": 52.33,
+   "end": 69.29,
+   "speaker": "P"
+  },
+  {
+   "start": 69.63,
+   "end": 87.93,
+   "speaker": "P"
+  },
+  {
+   "start": 88.27,
+   "end": 107.81,
+   "speaker": "P"
+  },
+  {
+   "start": 108.15,
+   "end": 127.55,
+   "speaker": "P"
+  },
+  {
+   "start": 127.89,
+   "end": 144.74,
+   "speaker": "P"
+  },
+  {
+   "start": 145.08,
+   "end": 161.59,
+   "speaker": "P"
+  },
+  {
+   "start": 161.93,
+   "end": 173.81,
+   "speaker": "P"
+  },
+  {
+   "start": 174.15,
+   "end": 196.62,
+   "speaker": "P"
+  },
+  {
+   "start": 196.96,
+   "end": 216.8,
+   "speaker": "P"
+  },
+  {
+   "start": 217.14,
+   "end": 233.78,
+   "speaker": "P"
+  },
+  {
+   "start": 234.12,
+   "end": 250.78,
+   "speaker": "P"
+  },
+  {
+   "start": 251.12,
+   "end": 268.61,
+   "speaker": "P"
+  },
+  {
+   "start": 268.95,
+   "end": 280.07,
+   "speaker": "P"
+  },
+  {
+   "start": 280.41,
+   "end": 290.46,
+   "speaker": "P"
+  },
+  {
+   "start": 290.8,
+   "end": 309.87,
+   "speaker": "P"
+  },
+  {
+   "start": 310.21,
+   "end": 328.64,
+   "speaker": "P"
+  },
+  {
+   "start": 328.98,
+   "end": 344.38,
+   "speaker": "P"
+  },
+  {
+   "start": 344.72,
+   "end": 365.12,
+   "speaker": "P"
+  },
+  {
+   "start": 365.46,
+   "end": 376.83,
+   "speaker": "P"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 21.27,
+   "speaker": "P",
+   "text": "Okay, let's get started. Today we're looking at cognitive biases, which are systematic ways in which our judgments depart from what we might call rational reasoning. I say systematic because these aren't random mistakes. They're predictable, and that's precisely what makes them interesting."
+  },
+  {
+   "start": 21.61,
+   "end": 38.49,
+   "speaker": "P",
+   "text": "There are dozens of named biases, and frankly some of them overlap. So rather than give you a long list, I want to look closely at three that are well supported by research: anchoring, confirmation bias and the sunk cost fallacy."
+  },
+  {
+   "start": 38.83,
+   "end": 51.99,
+   "speaker": "P",
+   "text": "Let's start with anchoring. Anchoring is our tendency to rely too heavily on the first piece of numerical information we encounter, even when that information is obviously irrelevant."
+  },
+  {
+   "start": 52.33,
+   "end": 69.29,
+   "speaker": "P",
+   "text": "The classic demonstration comes from the psychologists Amos Tversky and Daniel Kahneman in the nineteen seventies. Participants watched a wheel of fortune that was secretly fixed to stop on either a low number or a high number."
+  },
+  {
+   "start": 69.63,
+   "end": 87.93,
+   "speaker": "P",
+   "text": "They were then asked to estimate the percentage of African countries in the United Nations. Now, the wheel obviously had nothing to do with the question. And yet people who had seen the high number gave noticeably higher estimates than people who had seen the low one."
+  },
+  {
+   "start": 88.27,
+   "end": 107.81,
+   "speaker": "P",
+   "text": "What's striking is that expertise doesn't seem to protect us much. Studies have found that even experienced professionals, estate agents valuing a house, for instance, can be pulled towards an arbitrary asking price. And they tend to deny that it influenced them at all."
+  },
+  {
+   "start": 108.15,
+   "end": 127.55,
+   "speaker": "P",
+   "text": "Moving on to confirmation bias. This is the tendency to search for, interpret and remember information in ways that support what we already believe. Notice there are three stages there: searching, interpreting and remembering. The bias can operate at each one."
+  },
+  {
+   "start": 127.89,
+   "end": 144.74,
+   "speaker": "P",
+   "text": "A well-known early study, by the psychologist Peter Wason, gave people a sequence of three numbers, two, four, six, and asked them to discover the rule behind it. They could test their ideas by proposing other sequences."
+  },
+  {
+   "start": 145.08,
+   "end": 161.59,
+   "speaker": "P",
+   "text": "Most people quickly decided the rule was numbers going up in twos, and then tested sequences like ten, twelve, fourteen, which of course fitted. What they rarely did was test a sequence that might prove their idea wrong."
+  },
+  {
+   "start": 161.93,
+   "end": 173.81,
+   "speaker": "P",
+   "text": "The actual rule was simply any three numbers in increasing order. Because people only looked for confirmation, many of them announced the wrong rule with great confidence."
+  },
+  {
+   "start": 174.15,
+   "end": 196.62,
+   "speaker": "P",
+   "text": "I'd point out that confirmation bias isn't the same as stupidity or dishonesty. It's often a sensible shortcut in daily life. The trouble starts when the stakes are high, in a medical diagnosis, say, or a criminal investigation, where an early theory can quietly shape which evidence gets noticed."
+  },
+  {
+   "start": 196.96,
+   "end": 216.8,
+   "speaker": "P",
+   "text": "Our third trap is the sunk cost fallacy. A sunk cost is money, time or effort that you've already spent and can't get back. Rationally, it shouldn't affect future decisions, because it's gone whatever you do next. But in practice, people find it very hard to ignore."
+  },
+  {
+   "start": 217.14,
+   "end": 233.78,
+   "speaker": "P",
+   "text": "Here's a simple thought experiment. Imagine you've bought tickets for two weekend trips, and then you realise they're on the same dates. One was expensive, the other cheap, but you're fairly sure you'd enjoy the cheap one more. Which do you choose?"
+  },
+  {
+   "start": 234.12,
+   "end": 250.78,
+   "speaker": "P",
+   "text": "When researchers have put versions of this question to people, a large number choose the more expensive trip, the one they expect to enjoy less, because otherwise the money feels wasted. Of course, the money is spent either way."
+  },
+  {
+   "start": 251.12,
+   "end": 268.61,
+   "speaker": "P",
+   "text": "On a larger scale, this is sometimes called the Concorde fallacy, after the supersonic airliner, whose development continued long after it was clear it would never be commercially successful, partly because so much had already been invested."
+  },
+  {
+   "start": 268.95,
+   "end": 280.07,
+   "speaker": "P",
+   "text": "So, finally, the obvious question. Can we reduce these biases? I want to be careful here, because the evidence is more mixed than popular books suggest."
+  },
+  {
+   "start": 280.41,
+   "end": 290.46,
+   "speaker": "P",
+   "text": "Simply knowing about a bias doesn't seem to help much. People tend to recognise biases in others far more easily than in themselves."
+  },
+  {
+   "start": 290.8,
+   "end": 309.87,
+   "speaker": "P",
+   "text": "What does seem to help, at least in some studies, is a strategy called consider the opposite. Before reaching a conclusion, you deliberately ask yourself what reasons there might be for the opposite conclusion. This works against both anchoring and confirmation bias."
+  },
+  {
+   "start": 310.21,
+   "end": 328.64,
+   "speaker": "P",
+   "text": "Another technique, used in some organisations, is the pre-mortem. Before a project begins, the team imagines that it has already failed, and each person writes down why. This gives people permission to voice doubts that they might otherwise keep quiet."
+  },
+  {
+   "start": 328.98,
+   "end": 344.38,
+   "speaker": "P",
+   "text": "And for sunk costs, a useful question is this: if I were starting from zero today, knowing what I know now, would I choose this option? If the answer is no, what you've already spent is not a good reason to continue."
+  },
+  {
+   "start": 344.72,
+   "end": 365.12,
+   "speaker": "P",
+   "text": "I'd add one caution, though. Biases exist partly because they're efficient. We couldn't function if we questioned every judgment. So the realistic goal isn't to eliminate biases. It's to recognise the situations where the cost of being wrong is high, and to slow down there."
+  },
+  {
+   "start": 365.46,
+   "end": 376.83,
+   "speaker": "P",
+   "text": "For Thursday, please read the chapter on heuristics, and come with one example of a bias you've noticed in your own decisions this week. Thanks, everyone."
+  }
+ ],
+ "sections": [
+  {
+   "title": "Part 1: Introduction and anchoring",
+   "start": 0.6,
+   "end": 107.81
+  },
+  {
+   "title": "Part 2: Confirmation bias",
+   "start": 107.81,
+   "end": 196.62
+  },
+  {
+   "title": "Part 3: The sunk cost fallacy",
+   "start": 196.62,
+   "end": 268.61
+  },
+  {
+   "title": "Part 4: Can we do anything about it?",
+   "start": 268.61,
+   "end": 377.63
+  }
+ ],
+ "questions": [
+  {
+   "type": "matching_headings",
+   "prompt": "Choose the best heading for each part of the lecture. There are two extra headings.",
+   "data": {
+    "items": [
+     {
+      "id": "p1",
+      "text": "Part 1"
+     },
+     {
+      "id": "p2",
+      "text": "Part 2"
+     },
+     {
+      "id": "p3",
+      "text": "Part 3"
+     },
+     {
+      "id": "p4",
+      "text": "Part 4"
+     }
+    ],
+    "options": [
+     {
+      "id": "a",
+      "text": "Looking for agreement instead of testing ideas"
+     },
+     {
+      "id": "b",
+      "text": "When what is already spent controls what we do next"
+     },
+     {
+      "id": "c",
+      "text": "Modest remedies and a realistic aim"
+     },
+     {
+      "id": "d",
+      "text": "How an irrelevant number shapes estimates"
+     },
+     {
+      "id": "e",
+      "text": "Why experts are free from bias"
+     },
+     {
+      "id": "f",
+      "text": "The history of economics as a science"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "p1": [
+      "d"
+     ],
+     "p2": [
+      "a"
+     ],
+     "p3": [
+      "b"
+     ],
+     "p4": [
+      "c"
+     ]
+    }
+   },
+   "explanation": "Part 1: the wheel of fortune \"had nothing to do with the question\" yet shaped estimates. Part 2: people \"only looked for confirmation\". Part 3: sunk costs \"shouldn't affect future decisions\". Part 4: \"the evidence is more mixed\" and \"the realistic goal isn't to eliminate biases\". Heading e is the opposite of what he says: \"expertise doesn't seem to protect us much\"."
+  },
+  {
+   "type": "note_completion",
+   "prompt": "Complete the lecture notes. Write NO MORE THAN TWO WORDS for each answer.",
+   "data": {
+    "title": "Cognitive biases: lecture notes",
+    "max_words": 2,
+    "text": "Biases are [[1]], not random: they can be predicted\nAnchoring experiment: a fixed wheel of [[2]]\nEven estate agents are influenced by an arbitrary asking [[3]]\nConfirmation bias works at three stages: searching, interpreting and [[4]]\nWason's real rule: any three numbers in [[5]] order\nSunk cost: also called the [[6]] fallacy\nTechnique for teams: the [[7]], imagining the project has failed"
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "systematic"
+     ],
+     "2": [
+      "fortune"
+     ],
+     "3": [
+      "price"
+     ],
+     "4": [
+      "remembering"
+     ],
+     "5": [
+      "increasing",
+      "ascending"
+     ],
+     "6": [
+      "Concorde"
+     ],
+     "7": [
+      "pre-mortem",
+      "premortem",
+      "pre mortem"
+     ]
+    }
+   },
+   "explanation": "1: \"I say systematic because these aren't random mistakes.\" 2: \"a wheel of fortune that was secretly fixed\". 3: \"an arbitrary asking price\". 4: \"searching, interpreting and remembering\". 5: \"any three numbers in increasing order\"; going up in twos was the participants' WRONG idea. 6: \"the Concorde fallacy\". 7: \"the pre-mortem\"."
+  },
+  {
+   "type": "matching_information",
+   "prompt": "Match each bias with the example the lecturer uses. There is one extra example.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "Anchoring"
+     },
+     {
+      "id": "2",
+      "text": "Confirmation bias"
+     },
+     {
+      "id": "3",
+      "text": "Sunk cost fallacy"
+     }
+    ],
+    "options": [
+     {
+      "id": "a",
+      "text": "Choosing the trip you expect to enjoy less because it cost more"
+     },
+     {
+      "id": "b",
+      "text": "Testing a sequence like ten, twelve, fourteen"
+     },
+     {
+      "id": "c",
+      "text": "Guessing a higher percentage after seeing a high number"
+     },
+     {
+      "id": "d",
+      "text": "Buying a product because a famous person recommends it"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "c"
+     ],
+     "2": [
+      "b"
+     ],
+     "3": [
+      "a"
+     ]
+    }
+   },
+   "explanation": "Anchoring: people who saw the high number \"gave noticeably higher estimates\". Confirmation: participants \"tested sequences like ten, twelve, fourteen, which of course fitted\". Sunk cost: many choose \"the more expensive trip, the one they expect to enjoy less\". Option d is never mentioned."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "What does the lecturer say about simply learning about biases?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "It is the most effective way to remove them."
+     },
+     {
+      "id": "b",
+      "text": "It does not seem to help much, because we notice biases more in other people."
+     },
+     {
+      "id": "c",
+      "text": "It makes people more biased than before."
+     },
+     {
+      "id": "d",
+      "text": "It works well for experts but not for students."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"Simply knowing about a bias doesn't seem to help much. People tend to recognise biases in others far more easily than in themselves.\" He does not say it makes things worse or that it works for experts."
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Do these statements agree with the lecturer's views? Choose True, False or Not Given.",
+   "data": {
+    "mode": "tfng",
+    "statements": [
+     {
+      "id": "1",
+      "text": "The lecturer thinks some named biases overlap with each other."
+     },
+     {
+      "id": "2",
+      "text": "In Wason's study, most participants tried to disprove their own idea."
+     },
+     {
+      "id": "3",
+      "text": "The lecturer believes confirmation bias can be a reasonable shortcut in everyday life."
+     },
+     {
+      "id": "4",
+      "text": "The pre-mortem technique was invented by a medical team."
+     },
+     {
+      "id": "5",
+      "text": "The lecturer's aim is to help students get rid of biases completely."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "T"
+     ],
+     "2": [
+      "F"
+     ],
+     "3": [
+      "T"
+     ],
+     "4": [
+      "NG"
+     ],
+     "5": [
+      "F"
+     ]
+    }
+   },
+   "explanation": "1: \"frankly some of them overlap\". 2: \"What they rarely did was test a sequence that might prove their idea wrong.\" 3: \"It's often a sensible shortcut in daily life.\" 4: he says it is \"used in some organisations\" but never says who invented it. 5: \"the realistic goal isn't to eliminate biases\"."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "Which question does the lecturer suggest to avoid the sunk cost fallacy?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "How much have I already spent on this?"
+     },
+     {
+      "id": "b",
+      "text": "Would I choose this option if I were starting today with what I know now?"
+     },
+     {
+      "id": "c",
+      "text": "What would an expert advise me to do?"
+     },
+     {
+      "id": "d",
+      "text": "Which option will other people think is more sensible?"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"if I were starting from zero today, knowing what I know now, would I choose this option?\" Asking how much you have spent (a) is exactly the thinking that causes the fallacy."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "systematic",
+   "pos": "adjective",
+   "ipa": "/ˌsɪstəˈmætɪk/",
+   "definition": "happening according to a regular pattern, not by chance",
+   "uzbek": "tizimli, muntazam",
+   "example": "I say systematic because these aren't random mistakes.",
+   "collocations": [
+    "systematic error",
+    "a systematic approach"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "arbitrary",
+   "pos": "adjective",
+   "ipa": "/ˈɑːbɪtrəri/",
+   "definition": "chosen by chance, not based on a reason",
+   "uzbek": "tasodifiy, asossiz",
+   "example": "Professionals can be pulled towards an arbitrary asking price.",
+   "collocations": [
+    "an arbitrary number",
+    "arbitrary decision"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "interpret",
+   "pos": "verb",
+   "ipa": "/ɪnˈtɜːprɪt/",
+   "definition": "to decide what something means",
+   "uzbek": "talqin qilmoq",
+   "example": "We search for, interpret and remember information in ways that support what we believe.",
+   "collocations": [
+    "interpret evidence",
+    "interpret correctly"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "the stakes are high",
+   "pos": "phrase",
+   "ipa": "/ðə steɪks ɑː haɪ/",
+   "definition": "a lot can be won or lost in a situation",
+   "uzbek": "tavakkal (xavf) katta",
+   "example": "The trouble starts when the stakes are high.",
+   "collocations": [
+    "high stakes",
+    "raise the stakes"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "sunk cost",
+   "pos": "noun",
+   "ipa": "/ˌsʌŋk ˈkɒst/",
+   "definition": "money, time or effort already spent that cannot be recovered",
+   "uzbek": "qaytarib bo'lmaydigan xarajat",
+   "example": "A sunk cost is money, time or effort that you've already spent and can't get back.",
+   "collocations": [
+    "the sunk cost fallacy",
+    "ignore sunk costs"
+   ],
+   "cefr": "C2",
+   "approved": true
+  },
+  {
+   "word": "voice",
+   "pos": "verb",
+   "ipa": "/vɔɪs/",
+   "definition": "to express an opinion or feeling openly",
+   "uzbek": "ochiq aytmoq, bildirmoq",
+   "example": "This gives people permission to voice doubts.",
+   "collocations": [
+    "voice concerns",
+    "voice an opinion"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "eliminate",
+   "pos": "verb",
+   "ipa": "/ɪˈlɪmɪneɪt/",
+   "definition": "to remove something completely",
+   "uzbek": "butunlay yo'q qilmoq",
+   "example": "The realistic goal isn't to eliminate biases.",
+   "collocations": [
+    "eliminate risk",
+    "completely eliminate"
+   ],
+   "cefr": "B2",
+   "approved": true
+  }
+ ]
+}
