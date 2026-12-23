@@ -1,0 +1,450 @@
+{
+ "slug": "b1-dictation-study-tips",
+ "title": "Dictation: Smart Study Tips",
+ "summary": "A study skills adviser gives short, practical advice about studying. Write six of her sentences exactly as you hear them.",
+ "level": "B1",
+ "content_type": "dictation",
+ "accent": "american",
+ "categories": [
+  "education",
+  "american-english"
+ ],
+ "pre_listening": {
+  "intro": "First listen to the whole talk. Then write each sentence. In Practice mode you can play each sentence as many times as you need.",
+  "warmup": [
+   "How do you usually prepare for an exam?",
+   "Where do you study best: at home, in a library, or somewhere else?"
+  ],
+  "prediction": [
+   "What advice do you think a study adviser will give? Write two ideas."
+  ],
+  "tips": [
+   "Listen for small words: a, the, of, in, your.",
+   "Check verb endings: remembers, repeated, testing.",
+   "Numbers can be written as words or digits, for example twenty-five or 25."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Which tip do you already follow? Which one will you try this week?",
+   "Why do you think reading notes many times feels useful even when it isn't?"
+  ],
+  "speaking": [
+   "Explain to a partner, in your own words, the three tips you think are most useful."
+  ],
+  "writing": "Write a short paragraph (80-100 words) giving study advice to a new first-year student.",
+  "critical": [
+   "The speaker says \"Some studies suggest\" about phones. Why is this different from saying \"Studies prove\"?"
+  ]
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 3,
+  "exam_allow_pause": true
+ },
+ "difficulty": 3,
+ "duration_band": "short",
+ "duration_sec": 71,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Ms Carter",
+   "role": "Study skills adviser",
+   "accent": "american"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/b1-dictation-study-tips.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 6.0,
+   "speaker": "A"
+  },
+  {
+   "start": 6.5,
+   "end": 12.15,
+   "speaker": "A"
+  },
+  {
+   "start": 12.65,
+   "end": 18.13,
+   "speaker": "A"
+  },
+  {
+   "start": 18.63,
+   "end": 22.86,
+   "speaker": "A"
+  },
+  {
+   "start": 23.36,
+   "end": 27.9,
+   "speaker": "A"
+  },
+  {
+   "start": 28.4,
+   "end": 33.24,
+   "speaker": "A"
+  },
+  {
+   "start": 33.74,
+   "end": 38.35,
+   "speaker": "A"
+  },
+  {
+   "start": 38.85,
+   "end": 41.69,
+   "speaker": "A"
+  },
+  {
+   "start": 42.19,
+   "end": 48.18,
+   "speaker": "A"
+  },
+  {
+   "start": 48.68,
+   "end": 53.33,
+   "speaker": "A"
+  },
+  {
+   "start": 53.83,
+   "end": 58.08,
+   "speaker": "A"
+  },
+  {
+   "start": 58.58,
+   "end": 63.59,
+   "speaker": "A"
+  },
+  {
+   "start": 64.09,
+   "end": 70.13,
+   "speaker": "A"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 6.0,
+   "speaker": "A",
+   "text": "Hello, everyone. Today I want to share some simple advice about studying."
+  },
+  {
+   "start": 6.5,
+   "end": 12.15,
+   "speaker": "A",
+   "text": "These ideas come from my years of helping students, and from research on memory."
+  },
+  {
+   "start": 12.65,
+   "end": 18.13,
+   "speaker": "A",
+   "text": "First, study in short sessions of about twenty-five minutes, then take a break."
+  },
+  {
+   "start": 18.63,
+   "end": 22.86,
+   "speaker": "A",
+   "text": "Your brain remembers more when you spread your work over several days."
+  },
+  {
+   "start": 23.36,
+   "end": 27.9,
+   "speaker": "A",
+   "text": "Reading your notes again and again feels useful, but it often isn't."
+  },
+  {
+   "start": 28.4,
+   "end": 33.24,
+   "speaker": "A",
+   "text": "Instead, close the book and try to explain the topic in your own words."
+  },
+  {
+   "start": 33.74,
+   "end": 38.35,
+   "speaker": "A",
+   "text": "Testing yourself is one of the best ways to remember new information."
+  },
+  {
+   "start": 38.85,
+   "end": 41.69,
+   "speaker": "A",
+   "text": "Put your phone in another room while you are working."
+  },
+  {
+   "start": 42.19,
+   "end": 48.18,
+   "speaker": "A",
+   "text": "Some studies suggest that even a silent phone on the desk can pull your attention away."
+  },
+  {
+   "start": 48.68,
+   "end": 53.33,
+   "speaker": "A",
+   "text": "Try to sleep well, especially the night before an important exam."
+  },
+  {
+   "start": 53.83,
+   "end": 58.08,
+   "speaker": "A",
+   "text": "Studying all night usually makes your memory worse, not better."
+  },
+  {
+   "start": 58.58,
+   "end": 63.59,
+   "speaker": "A",
+   "text": "Finally, find a study partner and ask each other questions every week."
+  },
+  {
+   "start": 64.09,
+   "end": 70.13,
+   "speaker": "A",
+   "text": "Small habits, repeated every day, make the biggest difference. Good luck with your studies."
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "type": "dictation",
+   "prompt": "Sentence 1: write what you hear.",
+   "points": 2,
+   "explanation": "\"Sessions\" has double s twice. The number can be written \"twenty-five\" or \"25\". \"Then take a break\" means stop and rest.",
+   "data": {
+    "start": 12.5,
+    "end": 18.33
+   },
+   "answer": {
+    "text": "First, study in short sessions of about twenty-five minutes, then take a break."
+   }
+  },
+  {
+   "type": "dictation",
+   "prompt": "Sentence 2: write what you hear.",
+   "points": 2,
+   "explanation": "\"Remembers\" ends in -s because \"your brain\" is singular. \"Spread your work over several days\" means do a little on many days.",
+   "data": {
+    "start": 18.48,
+    "end": 23.06
+   },
+   "answer": {
+    "text": "Your brain remembers more when you spread your work over several days."
+   }
+  },
+  {
+   "type": "dictation",
+   "prompt": "Sentence 3: write what you hear.",
+   "points": 2,
+   "explanation": "\"Instead\" starts the sentence. \"In your own words\" means without copying the book.",
+   "data": {
+    "start": 28.25,
+    "end": 33.440000000000005
+   },
+   "answer": {
+    "text": "Instead, close the book and try to explain the topic in your own words."
+   }
+  },
+  {
+   "type": "dictation",
+   "prompt": "Sentence 4: write what you hear.",
+   "points": 2,
+   "explanation": "\"Testing yourself\" is the subject of the sentence. Listen for \"one of the best ways to\".",
+   "data": {
+    "start": 33.59,
+    "end": 38.550000000000004
+   },
+   "answer": {
+    "text": "Testing yourself is one of the best ways to remember new information."
+   }
+  },
+  {
+   "type": "dictation",
+   "prompt": "Sentence 5: write what you hear.",
+   "points": 2,
+   "explanation": "\"Especially\" has a double l. \"The night before\" means the evening and night just before the exam day.",
+   "data": {
+    "start": 48.53,
+    "end": 53.53
+   },
+   "answer": {
+    "text": "Try to sleep well, especially the night before an important exam."
+   }
+  },
+  {
+   "type": "dictation",
+   "prompt": "Sentence 6: write what you hear.",
+   "points": 2,
+   "explanation": "\"Finally\" introduces the last tip. \"Each other\" is two words.",
+   "data": {
+    "start": 58.43,
+    "end": 63.790000000000006
+   },
+   "answer": {
+    "text": "Finally, find a study partner and ask each other questions every week."
+   }
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "Which study method does the speaker say feels useful but often isn't?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "reading your notes many times"
+     },
+     {
+      "id": "b",
+      "text": "testing yourself"
+     },
+     {
+      "id": "c",
+      "text": "studying with a partner"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "a"
+     ]
+    }
+   },
+   "explanation": "\"Reading your notes again and again feels useful, but it often isn't.\" She recommends testing yourself (b) and a study partner (c)."
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Do these statements agree with the talk? Choose True, False or Not Given.",
+   "data": {
+    "mode": "tfng",
+    "statements": [
+     {
+      "id": "1",
+      "text": "The speaker recommends study sessions of about one hour."
+     },
+     {
+      "id": "2",
+      "text": "The speaker mentions that a phone may distract you even when it makes no sound."
+     },
+     {
+      "id": "3",
+      "text": "The speaker says studying all night helps you remember more."
+     },
+     {
+      "id": "4",
+      "text": "The speaker works in a university library."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "F"
+     ],
+     "2": [
+      "T"
+     ],
+     "3": [
+      "F"
+     ],
+     "4": [
+      "NG"
+     ]
+    }
+   },
+   "explanation": "1: \"short sessions of about twenty-five minutes\". 2: \"even a silent phone on the desk can pull your attention away\". 3: \"Studying all night usually makes your memory worse, not better.\" 4: She talks about \"helping students\", but she never says where she works."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "session",
+   "pos": "noun",
+   "definition": "a period of time spent doing one activity",
+   "uzbek": "mashg'ulot vaqti, seans",
+   "example": "Study in short sessions of about twenty-five minutes.",
+   "ipa": "/ˈseʃn/",
+   "collocations": [
+    "a study session",
+    "a short session"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "spread",
+   "pos": "verb",
+   "definition": "to divide something so that it happens over a longer time",
+   "uzbek": "taqsimlamoq, bo'lib-bo'lib qilmoq",
+   "example": "Spread your work over several days.",
+   "ipa": "/spred/",
+   "collocations": [
+    "spread something over",
+    "spread the work"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "explain",
+   "pos": "verb",
+   "definition": "to make something clear by talking about it",
+   "uzbek": "tushuntirmoq",
+   "example": "Try to explain the topic in your own words.",
+   "ipa": "/ɪkˈspleɪn/",
+   "collocations": [
+    "explain something to someone",
+    "explain in your own words"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "silent",
+   "pos": "adjective",
+   "definition": "making no sound",
+   "uzbek": "ovozsiz, jim",
+   "example": "Even a silent phone on the desk can pull your attention away.",
+   "ipa": "/ˈsaɪlənt/",
+   "collocations": [
+    "on silent",
+    "a silent phone"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "attention",
+   "pos": "noun",
+   "definition": "the act of thinking carefully about something",
+   "uzbek": "diqqat, e'tibor",
+   "example": "A phone can pull your attention away.",
+   "ipa": "/əˈtenʃn/",
+   "collocations": [
+    "pay attention",
+    "attention span"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "habit",
+   "pos": "noun",
+   "definition": "something you do often and regularly",
+   "uzbek": "odat",
+   "example": "Small habits, repeated every day, make the biggest difference.",
+   "ipa": "/ˈhæbɪt/",
+   "collocations": [
+    "a good habit",
+    "break a habit"
+   ],
+   "cefr": "B1",
+   "approved": true
+  }
+ ]
+}

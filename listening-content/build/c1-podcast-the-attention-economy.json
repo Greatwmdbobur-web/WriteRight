@@ -1,0 +1,625 @@
+{
+ "slug": "c1-podcast-the-attention-economy",
+ "title": "Podcast: Who Is Competing for Your Attention?",
+ "summary": "A technology podcast on the attention economy: why free apps want your time, three design techniques that keep you scrolling, and whether the worry about phones is justified.",
+ "level": "C1",
+ "content_type": "podcast",
+ "accent": "american",
+ "categories": [
+  "science-technology",
+  "podcasts",
+  "psychology"
+ ],
+ "pre_listening": {
+  "intro": "This is an episode of a technology podcast called Signal and Noise. The host challenges his guest with a counter-argument halfway through. Listen for how she concedes part of his point and then defends her position.",
+  "warmup": [
+   "How many times a day do you think you check your phone? Which app do you open most?",
+   "Why do you think so many popular apps are free to use?"
+  ],
+  "prediction": [
+   "The guest describes three design techniques that keep people using apps. What might they be?"
+  ],
+  "tips": [
+   "\"It's a fair question\" and \"You're right that\" signal a concession; \"But\" or \"No, that's not what I'm saying\" signal the speaker's real position.",
+   "Informal podcast English uses short reactions: \"Ha\", \"Okay\", \"Right\". Don't let them distract you."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Which of the three techniques affects you most? Give an example from an app you use.",
+   "Doctor Raman says willpower is \"the wrong frame\". Do you agree?"
+  ],
+  "speaking": [
+   "Try one of Doctor Raman's suggestions for three days. Then tell a partner what changed, in two minutes."
+  ],
+  "writing": "Write a 220-word opinion paragraph: Should apps used by teenagers be required to turn off autoplay and infinite scroll? Give reasons.",
+  "critical": [
+   "Jake compares today's worries to earlier panics about novels and television. How convincing is Doctor Raman's answer? What evidence would settle the question?"
+  ]
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 4,
+ "duration_band": "medium",
+ "duration_sec": 243,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "J",
+   "name": "Jake Moreno",
+   "role": "Podcast host",
+   "accent": "american"
+  },
+  {
+   "id": "P",
+   "name": "Doctor Priya Raman",
+   "role": "Researcher in how people use digital products",
+   "accent": "american"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/c1-podcast-the-attention-economy.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 22.02,
+   "speaker": "J"
+  },
+  {
+   "start": 22.61,
+   "end": 25.96,
+   "speaker": "P"
+  },
+  {
+   "start": 26.55,
+   "end": 33.82,
+   "speaker": "J"
+  },
+  {
+   "start": 34.41,
+   "end": 49.62,
+   "speaker": "P"
+  },
+  {
+   "start": 50.21,
+   "end": 53.22,
+   "speaker": "J"
+  },
+  {
+   "start": 53.81,
+   "end": 71.5,
+   "speaker": "P"
+  },
+  {
+   "start": 72.09,
+   "end": 76.63,
+   "speaker": "J"
+  },
+  {
+   "start": 77.22,
+   "end": 95.42,
+   "speaker": "P"
+  },
+  {
+   "start": 95.76,
+   "end": 115.41,
+   "speaker": "P"
+  },
+  {
+   "start": 115.75,
+   "end": 128.76,
+   "speaker": "P"
+  },
+  {
+   "start": 129.35,
+   "end": 145.61,
+   "speaker": "J"
+  },
+  {
+   "start": 146.2,
+   "end": 163.5,
+   "speaker": "P"
+  },
+  {
+   "start": 164.09,
+   "end": 165.39,
+   "speaker": "J"
+  },
+  {
+   "start": 165.98,
+   "end": 187.14,
+   "speaker": "P"
+  },
+  {
+   "start": 187.73,
+   "end": 195.22,
+   "speaker": "J"
+  },
+  {
+   "start": 195.81,
+   "end": 214.09,
+   "speaker": "P"
+  },
+  {
+   "start": 214.68,
+   "end": 216.28,
+   "speaker": "J"
+  },
+  {
+   "start": 216.87,
+   "end": 235.92,
+   "speaker": "P"
+  },
+  {
+   "start": 236.51,
+   "end": 242.49,
+   "speaker": "J"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 22.02,
+   "speaker": "J",
+   "text": "Hey everyone, welcome back to Signal and Noise, the show about technology and the way we live with it. I'm Jake Moreno. Quick confession before we start. I checked my phone four times while preparing this episode, which is kind of the point of today's show. My guest is Doctor Priya Raman, who studies how people interact with digital products. Priya, welcome."
+  },
+  {
+   "start": 22.61,
+   "end": 25.96,
+   "speaker": "P",
+   "text": "Thanks, Jake. And four times is pretty restrained, honestly."
+  },
+  {
+   "start": 26.55,
+   "end": 33.82,
+   "speaker": "J",
+   "text": "Ha, I'll take that. So let's start with the phrase everyone's using: the attention economy. What does it actually mean?"
+  },
+  {
+   "start": 34.41,
+   "end": 49.62,
+   "speaker": "P",
+   "text": "The basic idea is that in a world with endless information, information isn't scarce anymore. What's scarce is human attention. There are only so many hours in a day. So companies, especially the ones whose apps are free, are competing for a share of those hours."
+  },
+  {
+   "start": 50.21,
+   "end": 53.22,
+   "speaker": "J",
+   "text": "Right, because if the app is free, somebody's paying."
+  },
+  {
+   "start": 53.81,
+   "end": 71.5,
+   "speaker": "P",
+   "text": "Exactly. Many free platforms earn most of their money from advertising, and advertisers pay for attention. So the more time you spend in the app, and the more the app learns about you, the more valuable you are. People often put it this way: if you're not paying for the product, you are the product. I think that's a little too neat, but it captures something real."
+  },
+  {
+   "start": 72.09,
+   "end": 76.63,
+   "speaker": "J",
+   "text": "Okay, so walk me through the techniques. How do apps actually hold on to us?"
+  },
+  {
+   "start": 77.22,
+   "end": 95.42,
+   "speaker": "P",
+   "text": "Let me pick three. The first is removing natural stopping points. Think about a newspaper. You get to the last page and it ends. A feed with infinite scroll never ends. Video platforms that autoplay the next clip work the same way. Every stopping point is a moment where you might decide to do something else, so designers have every reason to remove them."
+  },
+  {
+   "start": 95.76,
+   "end": 115.41,
+   "speaker": "P",
+   "text": "The second is unpredictable rewards. When you pull down to refresh a feed, sometimes there's something exciting and sometimes there's nothing. Psychologists have known for a long time that rewards which arrive unpredictably tend to produce more persistent checking than rewards that arrive every time. It's the same principle that keeps people at slot machines."
+  },
+  {
+   "start": 115.75,
+   "end": 128.76,
+   "speaker": "P",
+   "text": "And the third is social feedback: likes, comments, that little notification that someone has reacted to your post. We're social animals. We care a lot about what other people think of us, and those signals tap directly into that."
+  },
+  {
+   "start": 129.35,
+   "end": 145.61,
+   "speaker": "J",
+   "text": "So here's where I want to push you a bit. Every generation has a panic about new media. People worried that novels would corrupt young readers, that radio would rot children's brains, that television would destroy family life. Isn't this just the latest version?"
+  },
+  {
+   "start": 146.2,
+   "end": 163.5,
+   "speaker": "P",
+   "text": "It's a fair question, and I take it seriously. You're right that moral panics have a long history, and some of the most dramatic claims about phones, like a whole generation being ruined, go well beyond what the evidence shows. Studies on screen time and wellbeing are genuinely mixed, and the effects, on average, tend to be small."
+  },
+  {
+   "start": 164.09,
+   "end": 165.39,
+   "speaker": "J",
+   "text": "So, no problem?"
+  },
+  {
+   "start": 165.98,
+   "end": 187.14,
+   "speaker": "P",
+   "text": "No, that's not what I'm saying. Two things are different this time. First, a novel wasn't redesigned every week using data from millions of readers to keep them turning pages. These products are constantly tested and adjusted to increase engagement. Second, averages can hide a lot. A small average effect can include some people who are hardly affected at all and others who are struggling quite seriously."
+  },
+  {
+   "start": 187.73,
+   "end": 195.22,
+   "speaker": "J",
+   "text": "That's a really useful distinction. So what can listeners actually do? Because just use your willpower doesn't seem to work for me."
+  },
+  {
+   "start": 195.81,
+   "end": 214.09,
+   "speaker": "P",
+   "text": "Willpower is the wrong frame, I think. You're one person against teams of very smart designers. It's better to change your environment. Turn off all non-essential notifications. Move the most tempting apps off your home screen. Some people switch their phone display to grayscale, which makes it surprisingly boring. And charge your phone outside the bedroom."
+  },
+  {
+   "start": 214.68,
+   "end": 216.28,
+   "speaker": "J",
+   "text": "And beyond individuals?"
+  },
+  {
+   "start": 216.87,
+   "end": 235.92,
+   "speaker": "P",
+   "text": "That's where I'm cautiously hopeful. There's growing discussion about design standards. For example, making it as easy to leave a service as it is to join, or turning off autoplay by default for younger users. But I'd be wary of anyone who promises a simple fix. The business model is the underlying issue, and business models don't change overnight."
+  },
+  {
+   "start": 236.51,
+   "end": 242.49,
+   "speaker": "J",
+   "text": "Priya, thank you. And to everyone listening, if you've made it this far without checking your phone, well done."
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "type": "summary_completion",
+   "prompt": "Complete the summary using words from the box. There are more words than gaps.",
+   "data": {
+    "word_bank": [
+     "scarce",
+     "advertising",
+     "stopping",
+     "unpredictably",
+     "environment",
+     "subscriptions",
+     "regularly",
+     "expensive",
+     "habits"
+    ],
+    "text": "In the attention economy, information is plentiful but human attention is [[1]]. Many free platforms earn most of their money from [[2]]. Designers remove natural [[3]] points, for example with infinite scroll. Rewards that arrive [[4]] encourage people to keep checking. Instead of relying on willpower, Doctor Raman suggests changing your [[5]]."
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "scarce"
+     ],
+     "2": [
+      "advertising"
+     ],
+     "3": [
+      "stopping"
+     ],
+     "4": [
+      "unpredictably"
+     ],
+     "5": [
+      "environment"
+     ]
+    }
+   },
+   "explanation": "\"What's scarce is human attention\"; \"earn most of their money from advertising\"; \"removing natural stopping points\"; \"rewards which arrive unpredictably tend to produce more persistent checking\"; \"It's better to change your environment.\" \"Regularly\" is the opposite of the idea: rewards that arrive every time are less effective."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "What does Doctor Raman think of the saying \"if you're not paying for the product, you are the product\"?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "It is completely accurate."
+     },
+     {
+      "id": "b",
+      "text": "It is too simple, but it contains some truth."
+     },
+     {
+      "id": "c",
+      "text": "It is misleading and should not be used."
+     },
+     {
+      "id": "d",
+      "text": "It was invented by advertisers to sell more."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"I think that's a little too neat, but it captures something real.\" \"Too neat\" means too simple; \"captures something real\" means it is partly true."
+  },
+  {
+   "type": "matching_information",
+   "prompt": "Match each design technique with the example Doctor Raman gives. There is one extra example.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "Removing natural stopping points"
+     },
+     {
+      "id": "2",
+      "text": "Unpredictable rewards"
+     },
+     {
+      "id": "3",
+      "text": "Social feedback"
+     }
+    ],
+    "options": [
+     {
+      "id": "a",
+      "text": "Pulling down to refresh a feed"
+     },
+     {
+      "id": "b",
+      "text": "A video platform playing the next clip automatically"
+     },
+     {
+      "id": "c",
+      "text": "A notification that someone reacted to your post"
+     },
+     {
+      "id": "d",
+      "text": "Paying for extra features in a game"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "b"
+     ],
+     "2": [
+      "a"
+     ],
+     "3": [
+      "c"
+     ]
+    }
+   },
+   "explanation": "Stopping points: \"Video platforms that autoplay the next clip work the same way.\" Unpredictable rewards: \"When you pull down to refresh a feed, sometimes there's something exciting and sometimes there's nothing.\" Social feedback: \"that little notification that someone has reacted to your post\". Paying for features is never mentioned."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "Which TWO reasons does Doctor Raman give for why worries about apps are different from earlier media panics? Choose TWO.",
+   "data": {
+    "multi": true,
+    "pick": 2,
+    "options": [
+     {
+      "id": "a",
+      "text": "The products are constantly tested and changed using data from users."
+     },
+     {
+      "id": "b",
+      "text": "Phones are more expensive than books or radios were."
+     },
+     {
+      "id": "c",
+      "text": "A small average effect can hide people who are seriously affected."
+     },
+     {
+      "id": "d",
+      "text": "Scientists now agree that phones damage a whole generation."
+     },
+     {
+      "id": "e",
+      "text": "Young people today read far fewer novels."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "a",
+      "c"
+     ]
+    }
+   },
+   "explanation": "\"These products are constantly tested and adjusted to increase engagement.\" and \"averages can hide a lot... others who are struggling quite seriously\". She explicitly says claims about \"a whole generation being ruined\" go beyond the evidence, so d is wrong."
+  },
+  {
+   "type": "speaker_attitude",
+   "prompt": "What is Doctor Raman's attitude to each of these?",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "Claims that phones have ruined a whole generation"
+     },
+     {
+      "id": "2",
+      "text": "New design standards for apps"
+     },
+     {
+      "id": "3",
+      "text": "Using willpower to control phone use"
+     }
+    ],
+    "options": [
+     {
+      "id": "exaggerated",
+      "text": "She thinks they are exaggerated."
+     },
+     {
+      "id": "hopeful",
+      "text": "She is cautiously optimistic."
+     },
+     {
+      "id": "wrong-approach",
+      "text": "She thinks it is the wrong way to think about the problem."
+     },
+     {
+      "id": "enthusiastic",
+      "text": "She is strongly enthusiastic."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "exaggerated"
+     ],
+     "2": [
+      "hopeful"
+     ],
+     "3": [
+      "wrong-approach"
+     ]
+    }
+   },
+   "explanation": "1: such claims \"go well beyond what the evidence shows\". 2: \"That's where I'm cautiously hopeful.\" She is not strongly enthusiastic because she is \"wary of anyone who promises a simple fix\". 3: \"Willpower is the wrong frame, I think.\""
+  },
+  {
+   "type": "gap_fill",
+   "prompt": "Complete the sentences. Write ONE WORD or A NUMBER for each answer.",
+   "data": {
+    "max_words": 1,
+    "text": "Jake checked his phone [[1]] times while preparing the episode.\nSome people switch their phone display to [[2]] to make it less attractive.\nDoctor Raman suggests charging your phone outside the [[3]]."
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "four",
+      "4"
+     ],
+     "2": [
+      "grayscale",
+      "greyscale"
+     ],
+     "3": [
+      "bedroom"
+     ]
+    }
+   },
+   "explanation": "\"I checked my phone four times\"; \"switch their phone display to grayscale\"; \"charge your phone outside the bedroom\"."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "scarce",
+   "pos": "adjective",
+   "ipa": "/skeəs/",
+   "definition": "not available in large amounts; hard to get",
+   "uzbek": "kam, taqchil",
+   "example": "What's scarce is human attention.",
+   "collocations": [
+    "scarce resources",
+    "become scarce"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "restrained",
+   "pos": "adjective",
+   "ipa": "/rɪˈstreɪnd/",
+   "definition": "showing control; not doing too much of something",
+   "uzbek": "o'zini tutib turadigan, vazmin",
+   "example": "Four times is pretty restrained, honestly.",
+   "collocations": [
+    "remarkably restrained",
+    "a restrained response"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "persistent",
+   "pos": "adjective",
+   "ipa": "/pəˈsɪstənt/",
+   "definition": "continuing for a long time or happening again and again",
+   "uzbek": "davomli, to'xtovsiz, qat'iyatli",
+   "example": "Unpredictable rewards produce more persistent checking.",
+   "collocations": [
+    "persistent problem",
+    "persistent effort"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "tap into",
+   "pos": "phrasal verb",
+   "ipa": "/ˌtæp ˈɪntuː/",
+   "definition": "to use or connect with a feeling, resource or need",
+   "uzbek": "foydalanmoq, ta'sir qilmoq (his-tuyg'uga)",
+   "example": "Those signals tap directly into our need for approval.",
+   "collocations": [
+    "tap into a market",
+    "tap into emotions"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "moral panic",
+   "pos": "noun",
+   "ipa": "/ˌmɒrəl ˈpænɪk/",
+   "definition": "a strong public fear that something new is dangerous to society, often exaggerated",
+   "uzbek": "ommaviy vahima (biror yangilik jamiyatga zarar deb qo'rqish)",
+   "example": "Moral panics have a long history.",
+   "collocations": [
+    "a moral panic about",
+    "spark a moral panic"
+   ],
+   "cefr": "C2",
+   "approved": true
+  },
+  {
+   "word": "engagement",
+   "pos": "noun",
+   "ipa": "/ɪnˈɡeɪdʒmənt/",
+   "definition": "how much people use and interact with something",
+   "uzbek": "faollik, jalb etilganlik",
+   "example": "These products are adjusted to increase engagement.",
+   "collocations": [
+    "user engagement",
+    "increase engagement"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "underlying",
+   "pos": "adjective",
+   "ipa": "/ˌʌndəˈlaɪɪŋ/",
+   "definition": "real and basic, but not immediately obvious",
+   "uzbek": "asosiy, tub (yashirin sabab)",
+   "example": "The business model is the underlying issue.",
+   "collocations": [
+    "underlying cause",
+    "underlying problem"
+   ],
+   "cefr": "C1",
+   "approved": true
+  }
+ ]
+}

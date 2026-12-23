@@ -1,0 +1,548 @@
+{
+ "slug": "b1-a-flat-share-problem",
+ "title": "House Rules for Two",
+ "summary": "Maya and Josh share an apartment. Maya is tired of dirty dishes and late-night guitar, so they sit down and agree some new rules.",
+ "level": "B1",
+ "content_type": "conversation",
+ "accent": "american",
+ "categories": [
+  "conversations",
+  "everyday-english",
+  "american-english"
+ ],
+ "pre_listening": {
+  "intro": "You will hear two university students who share an apartment. One of them wants to talk about some problems at home.",
+  "warmup": [
+   "Have you ever shared a room or a flat? What was easy and what was difficult?",
+   "Which household jobs do you like least?"
+  ],
+  "prediction": [
+   "What problems do you think the flatmates will talk about? Guess three."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Which rule do you think will be the hardest for Josh to follow? Why?",
+   "Is it better to share food costs or for everyone to buy their own food?"
+  ],
+  "speaking": [
+   "Role-play: you share a room with a partner. Agree on three rules about noise, cleaning and guests."
+  ],
+  "writing": "Write a list of five house rules for a shared flat, with one sentence explaining each rule (80-100 words).",
+  "critical": [
+   "Josh says talking is \"better than being angry and saying nothing\". Do you agree? When might it be better to say nothing?"
+  ]
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 3,
+ "duration_band": "short",
+ "duration_sec": 144,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "M",
+   "name": "Maya",
+   "role": "Student, flatmate",
+   "accent": "american"
+  },
+  {
+   "id": "J",
+   "name": "Josh",
+   "role": "Student, flatmate",
+   "accent": "american"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/b1-a-flat-share-problem.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 5.27,
+   "speaker": "M"
+  },
+  {
+   "start": 6.02,
+   "end": 9.56,
+   "speaker": "J"
+  },
+  {
+   "start": 10.31,
+   "end": 18.25,
+   "speaker": "M"
+  },
+  {
+   "start": 19.0,
+   "end": 30.01,
+   "speaker": "J"
+  },
+  {
+   "start": 30.76,
+   "end": 38.1,
+   "speaker": "M"
+  },
+  {
+   "start": 38.85,
+   "end": 40.15,
+   "speaker": "J"
+  },
+  {
+   "start": 40.9,
+   "end": 50.71,
+   "speaker": "M"
+  },
+  {
+   "start": 51.46,
+   "end": 55.66,
+   "speaker": "J"
+  },
+  {
+   "start": 56.41,
+   "end": 59.85,
+   "speaker": "M"
+  },
+  {
+   "start": 60.6,
+   "end": 66.87,
+   "speaker": "J"
+  },
+  {
+   "start": 67.62,
+   "end": 73.32,
+   "speaker": "M"
+  },
+  {
+   "start": 74.07,
+   "end": 81.06,
+   "speaker": "J"
+  },
+  {
+   "start": 81.81,
+   "end": 88.96,
+   "speaker": "M"
+  },
+  {
+   "start": 89.71,
+   "end": 97.6,
+   "speaker": "J"
+  },
+  {
+   "start": 98.35,
+   "end": 106.5,
+   "speaker": "M"
+  },
+  {
+   "start": 107.25,
+   "end": 116.98,
+   "speaker": "J"
+  },
+  {
+   "start": 117.73,
+   "end": 121.51,
+   "speaker": "M"
+  },
+  {
+   "start": 122.26,
+   "end": 124.41,
+   "speaker": "J"
+  },
+  {
+   "start": 125.16,
+   "end": 132.82,
+   "speaker": "M"
+  },
+  {
+   "start": 133.57,
+   "end": 143.06,
+   "speaker": "J"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 5.27,
+   "speaker": "M",
+   "text": "Josh, have you got a minute? I think we need to talk about the apartment."
+  },
+  {
+   "start": 6.02,
+   "end": 9.56,
+   "speaker": "J",
+   "text": "Uh oh. That sounds serious. Is it about the dishes?"
+  },
+  {
+   "start": 10.31,
+   "end": 18.25,
+   "speaker": "M",
+   "text": "Partly, yeah. When I got home last night, the sink was full again. I had to wash three pans before I could cook."
+  },
+  {
+   "start": 19.0,
+   "end": 30.01,
+   "speaker": "J",
+   "text": "Sorry, that was me. I made pasta for my study group, and then I was so tired that I just went to bed. I was going to do them this morning, but I overslept."
+  },
+  {
+   "start": 30.76,
+   "end": 38.1,
+   "speaker": "M",
+   "text": "I get it, but it happens quite often. And it's not only the dishes. Can I be honest about something else?"
+  },
+  {
+   "start": 38.85,
+   "end": 40.15,
+   "speaker": "J",
+   "text": "Sure, go ahead."
+  },
+  {
+   "start": 40.9,
+   "end": 50.71,
+   "speaker": "M",
+   "text": "The music at night. My first class is at eight, so I try to sleep by eleven. Last week you were playing guitar after midnight twice."
+  },
+  {
+   "start": 51.46,
+   "end": 55.66,
+   "speaker": "J",
+   "text": "Oh no, I didn't realize you could hear it. My door was closed."
+  },
+  {
+   "start": 56.41,
+   "end": 59.85,
+   "speaker": "M",
+   "text": "The walls are really thin. I can hear everything."
+  },
+  {
+   "start": 60.6,
+   "end": 66.87,
+   "speaker": "J",
+   "text": "Okay, that's fair. I'll stop playing at ten thirty on weeknights. Are weekends okay, though?"
+  },
+  {
+   "start": 67.62,
+   "end": 73.32,
+   "speaker": "M",
+   "text": "Weekends are fine, until midnight. I'm usually out on Saturdays anyway."
+  },
+  {
+   "start": 74.07,
+   "end": 81.06,
+   "speaker": "J",
+   "text": "Deal. And for the dishes, what if we have a simple rule? You wash your own things on the same day you use them."
+  },
+  {
+   "start": 81.81,
+   "end": 88.96,
+   "speaker": "M",
+   "text": "Yes. Nothing stays in the sink overnight. What about the bigger jobs, like the bathroom and the floors?"
+  },
+  {
+   "start": 89.71,
+   "end": 97.6,
+   "speaker": "J",
+   "text": "We could make a schedule. One week you do the bathroom and I do the kitchen floor and the trash. Then we swap the next week."
+  },
+  {
+   "start": 98.35,
+   "end": 106.5,
+   "speaker": "M",
+   "text": "I like that. Let's put it on the fridge so we don't forget. Oh, and one more thing. Sometimes my milk disappears."
+  },
+  {
+   "start": 107.25,
+   "end": 116.98,
+   "speaker": "J",
+   "text": "Guilty again. Actually, why don't we share the basics? Milk, bread, eggs, coffee. We each put twenty dollars a month into a jar and use that."
+  },
+  {
+   "start": 117.73,
+   "end": 121.51,
+   "speaker": "M",
+   "text": "Hmm, twenty might not be enough. You drink a lot of coffee."
+  },
+  {
+   "start": 122.26,
+   "end": 124.41,
+   "speaker": "J",
+   "text": "Okay, twenty-five each, then."
+  },
+  {
+   "start": 125.16,
+   "end": 132.82,
+   "speaker": "M",
+   "text": "Twenty-five. Perfect. Thanks for being so relaxed about this, Josh. I was nervous about bringing it up."
+  },
+  {
+   "start": 133.57,
+   "end": 143.06,
+   "speaker": "J",
+   "text": "No, I'm glad you said something. It's better than being angry and saying nothing. Let's check in again at the end of the month and see if it's working."
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "type": "multiple_choice",
+   "prompt": "Why were Josh's dishes still in the sink?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "He forgot that they were there."
+     },
+     {
+      "id": "b",
+      "text": "He felt too tired after cooking for friends, and then he woke up late."
+     },
+     {
+      "id": "c",
+      "text": "He thought it was Maya's turn to wash them."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"I made pasta for my study group, and then I was so tired that I just went to bed. I was going to do them this morning, but I overslept.\" He did not forget (a): he planned to wash them. Nobody says it was Maya's turn (c)."
+  },
+  {
+   "type": "multiple_matching",
+   "prompt": "Who says or does this? Choose Maya (M) or Josh (J).",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "has a class early in the morning"
+     },
+     {
+      "id": "2",
+      "text": "planned to wash up in the morning"
+     },
+     {
+      "id": "3",
+      "text": "suggests a cleaning plan that changes every week"
+     },
+     {
+      "id": "4",
+      "text": "wants to keep the plan somewhere they will see it"
+     },
+     {
+      "id": "5",
+      "text": "thinks the first amount of money is too small"
+     },
+     {
+      "id": "6",
+      "text": "suggests talking about the rules again later"
+     }
+    ],
+    "options": [
+     {
+      "id": "M",
+      "text": "Maya"
+     },
+     {
+      "id": "J",
+      "text": "Josh"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "M"
+     ],
+     "2": [
+      "J"
+     ],
+     "3": [
+      "J"
+     ],
+     "4": [
+      "M"
+     ],
+     "5": [
+      "M"
+     ],
+     "6": [
+      "J"
+     ]
+    }
+   },
+   "explanation": "1: Maya: \"My first class is at eight.\" 2: Josh: \"I was going to do them this morning.\" 3: Josh: \"We could make a schedule... Then we swap the next week.\" 4: Maya: \"Let's put it on the fridge so we don't forget.\" 5: Maya: \"twenty might not be enough.\" 6: Josh: \"Let's check in again at the end of the month.\""
+  },
+  {
+   "type": "sentence_completion",
+   "prompt": "Complete the new house rules. Write NO MORE THAN TWO WORDS or A NUMBER.",
+   "data": {
+    "max_words": 2,
+    "text": "On weeknights, Josh will stop playing music at [[1]].\nAt weekends, music is fine until [[2]].\nNo dishes may stay in the sink [[3]].\nEach person will put [[4]] dollars a month into a jar for basic food."
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "ten thirty",
+      "10:30",
+      "10.30",
+      "half past ten"
+     ],
+     "2": [
+      "midnight",
+      "12 o'clock",
+      "twelve o'clock"
+     ],
+     "3": [
+      "overnight"
+     ],
+     "4": [
+      "twenty-five",
+      "25",
+      "twenty five"
+     ]
+    }
+   },
+   "explanation": "\"I'll stop playing at ten thirty on weeknights.\" / \"Weekends are fine, until midnight.\" / \"Nothing stays in the sink overnight.\" / Josh first says twenty dollars, but Maya says it might not be enough, so they agree \"twenty-five each\"."
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Do these statements agree with the conversation? Choose True, False or Not Given.",
+   "data": {
+    "mode": "tfng",
+    "statements": [
+     {
+      "id": "1",
+      "text": "Josh's bedroom door was open when he played the guitar."
+     },
+     {
+      "id": "2",
+      "text": "Maya is not often at home on Saturdays."
+     },
+     {
+      "id": "3",
+      "text": "Josh plays the guitar in a band."
+     },
+     {
+      "id": "4",
+      "text": "Maya felt worried before she started the conversation."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "F"
+     ],
+     "2": [
+      "T"
+     ],
+     "3": [
+      "NG"
+     ],
+     "4": [
+      "T"
+     ]
+    }
+   },
+   "explanation": "1: \"My door was closed.\" 2: \"I'm usually out on Saturdays anyway.\" 3: We know he plays guitar at night, but a band is never mentioned. 4: \"I was nervous about bringing it up.\""
+  }
+ ],
+ "vocab": [
+  {
+   "word": "oversleep",
+   "pos": "verb",
+   "definition": "to sleep longer than you planned",
+   "uzbek": "uxlab qolmoq",
+   "example": "I was going to do them this morning, but I overslept.",
+   "ipa": "/ˌəʊvəˈsliːp/",
+   "collocations": [
+    "oversleep and miss something",
+    "oversleep by an hour"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "fair",
+   "pos": "adjective",
+   "definition": "reasonable and right in a particular situation",
+   "uzbek": "adolatli, to'g'ri",
+   "example": "Okay, that's fair.",
+   "ipa": "/feə/",
+   "collocations": [
+    "that's fair",
+    "a fair point"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "schedule",
+   "pos": "noun",
+   "definition": "a plan that shows who does what and when",
+   "uzbek": "jadval, reja",
+   "example": "We could make a schedule.",
+   "ipa": "/ˈskedʒuːl/",
+   "collocations": [
+    "make a schedule",
+    "a cleaning schedule"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "swap",
+   "pos": "verb",
+   "definition": "to change one thing or job for another",
+   "uzbek": "almashmoq, almashtirmoq",
+   "example": "Then we swap the next week.",
+   "ipa": "/swɒp/",
+   "collocations": [
+    "swap places",
+    "swap jobs"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "bring something up",
+   "pos": "phrasal verb",
+   "definition": "to start talking about a subject",
+   "uzbek": "(mavzuni) ko'tarmoq, gap ochmoq",
+   "example": "I was nervous about bringing it up.",
+   "ipa": "/brɪŋ ˈʌp/",
+   "collocations": [
+    "bring up a problem",
+    "bring up a subject"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "check in",
+   "pos": "phrasal verb",
+   "definition": "to talk again later to see how things are going",
+   "uzbek": "holatni qayta tekshirib (gaplashib) ko'rmoq",
+   "example": "Let's check in again at the end of the month.",
+   "ipa": "/tʃek ˈɪn/",
+   "collocations": [
+    "check in with someone",
+    "check in again"
+   ],
+   "cefr": "B2",
+   "approved": true
+  }
+ ]
+}

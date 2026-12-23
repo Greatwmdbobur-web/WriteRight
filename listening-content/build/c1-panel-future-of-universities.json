@@ -1,0 +1,588 @@
+{
+ "slug": "c1-panel-future-of-universities",
+ "title": "Panel: Will the Campus Survive Online Learning?",
+ "summary": "A university leader and a digital education researcher debate online learning, the cost of a degree and what students really pay for. Listen for agreement, concession and subtle disagreement.",
+ "level": "C1",
+ "content_type": "debate",
+ "accent": "mixed",
+ "categories": [
+  "education",
+  "debates"
+ ],
+ "pre_listening": {
+  "intro": "This is a panel discussion at a public event on the future of higher education. The two panellists agree more than you might expect, so listen carefully for exactly where they differ.",
+  "warmup": [
+   "Have you ever taken an online course? How was it different from studying on campus?",
+   "What do you think students are really paying for when they pay university fees?"
+  ],
+  "prediction": [
+   "One panellist leads a traditional university and the other researches online learning. Predict one point each might make."
+  ],
+  "tips": [
+   "Phrases like \"Where I'd push back is\" and \"I'd be wary of\" introduce disagreement politely.",
+   "\"I'd agree with that entirely\" and \"On that, we're completely in agreement\" show common ground."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Which panellist do you agree with more about the future of the campus? Why?",
+   "Maya says online learning is \"a threat to lazy teaching\". What do you think she means?"
+  ],
+  "speaking": [
+   "Imagine you are on the panel. Give a one-minute final statement on the future of universities in Uzbekistan."
+  ],
+  "writing": "Write a 250-word essay: \"Within twenty years, most university study will happen online.\" To what extent do you agree?",
+  "critical": [
+   "Richard argues that the campus experience is a public good. What would a government need to do if it agreed with him?"
+  ]
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 4,
+ "duration_band": "medium",
+ "duration_sec": 271,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "H",
+   "name": "Hannah Clarke",
+   "role": "Moderator",
+   "accent": "british"
+  },
+  {
+   "id": "R",
+   "name": "Professor Richard Ellison",
+   "role": "Vice-Chancellor of a university",
+   "accent": "british"
+  },
+  {
+   "id": "M",
+   "name": "Doctor Maya Torres",
+   "role": "Researcher in digital education",
+   "accent": "american"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/c1-panel-future-of-universities.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 21.1,
+   "speaker": "H"
+  },
+  {
+   "start": 21.69,
+   "end": 47.44,
+   "speaker": "M"
+  },
+  {
+   "start": 48.03,
+   "end": 73.48,
+   "speaker": "R"
+  },
+  {
+   "start": 74.07,
+   "end": 84.4,
+   "speaker": "H"
+  },
+  {
+   "start": 84.99,
+   "end": 108.3,
+   "speaker": "R"
+  },
+  {
+   "start": 108.89,
+   "end": 129.27,
+   "speaker": "M"
+  },
+  {
+   "start": 129.86,
+   "end": 143.11,
+   "speaker": "R"
+  },
+  {
+   "start": 143.7,
+   "end": 149.05,
+   "speaker": "H"
+  },
+  {
+   "start": 149.64,
+   "end": 183.04,
+   "speaker": "M"
+  },
+  {
+   "start": 183.63,
+   "end": 186.38,
+   "speaker": "H"
+  },
+  {
+   "start": 186.97,
+   "end": 190.52,
+   "speaker": "M"
+  },
+  {
+   "start": 191.11,
+   "end": 198.74,
+   "speaker": "H"
+  },
+  {
+   "start": 199.33,
+   "end": 220.52,
+   "speaker": "R"
+  },
+  {
+   "start": 221.11,
+   "end": 237.62,
+   "speaker": "M"
+  },
+  {
+   "start": 238.21,
+   "end": 251.09,
+   "speaker": "R"
+  },
+  {
+   "start": 251.68,
+   "end": 256.33,
+   "speaker": "H"
+  },
+  {
+   "start": 256.92,
+   "end": 262.28,
+   "speaker": "M"
+  },
+  {
+   "start": 262.87,
+   "end": 270.7,
+   "speaker": "R"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 21.1,
+   "speaker": "H",
+   "text": "Welcome to this evening's panel. Our question is a big one: will the traditional university survive the rise of online learning? With me are Professor Richard Ellison, Vice-Chancellor of Northfield University, and Doctor Maya Torres, who researches digital education. Maya, let me start with you. Is the campus becoming obsolete?"
+  },
+  {
+   "start": 21.69,
+   "end": 47.44,
+   "speaker": "M",
+   "text": "Obsolete is too strong a word, but I do think the campus is losing its monopoly. A decade ago, if you wanted a serious qualification, you had to move to a city, pay rent and attend lectures at fixed times. Now a student in a small town can follow a well-designed course at midnight after a shift at work. For many people, that's not a second-best option. It's the only option."
+  },
+  {
+   "start": 48.03,
+   "end": 73.48,
+   "speaker": "R",
+   "text": "I'd agree with the access point entirely. Where I'd push back is on the idea that a course is the same thing as a university education. What students value most, when we ask them years later, is rarely the content of a particular lecture. It's the seminar where someone challenged their assumptions, the lab where an experiment went wrong, the friends they argued with until two in the morning."
+  },
+  {
+   "start": 74.07,
+   "end": 84.4,
+   "speaker": "H",
+   "text": "Let's talk about money, though, because that's what worries families most. Richard, can universities justify their fees when so much content is available free online?"
+  },
+  {
+   "start": 84.99,
+   "end": 108.3,
+   "speaker": "R",
+   "text": "It's a fair challenge, and I won't pretend every university has spent its money wisely. But the content was never really what students paid for. Lecture notes have been available in libraries for centuries. What costs money is expert feedback on your work, supervision, laboratories and support services. Those things don't scale cheaply, online or off."
+  },
+  {
+   "start": 108.89,
+   "end": 129.27,
+   "speaker": "M",
+   "text": "That's true, but it rather proves my point. If the expensive part is feedback and contact, why are so many first-year students sitting in lecture halls of four hundred people, getting almost no individual feedback at all? Delivering the lecture part online could free up money for exactly the things Richard values."
+  },
+  {
+   "start": 129.86,
+   "end": 143.11,
+   "speaker": "R",
+   "text": "In principle, yes. In practice, I'd be wary of assuming the savings would be reinvested. Too often, going online has been an excuse to cut costs rather than to improve teaching."
+  },
+  {
+   "start": 143.7,
+   "end": 149.05,
+   "speaker": "H",
+   "text": "Maya, what does the research actually say about outcomes? Do students learn as well online?"
+  },
+  {
+   "start": 149.64,
+   "end": 183.04,
+   "speaker": "M",
+   "text": "The honest answer is that it depends heavily on who the student is and how the course is designed. Well-structured online courses with regular deadlines and active tutors can produce results comparable to face-to-face teaching. But completion rates for open, self-paced courses have often been very low, and the students who benefit most tend to be the ones who are already confident and well organised. So without careful design, online learning can actually widen gaps rather than close them."
+  },
+  {
+   "start": 183.63,
+   "end": 186.38,
+   "speaker": "H",
+   "text": "That's a surprising admission from an advocate."
+  },
+  {
+   "start": 186.97,
+   "end": 190.52,
+   "speaker": "M",
+   "text": "I'd rather be an honest advocate than an uncritical one."
+  },
+  {
+   "start": 191.11,
+   "end": 198.74,
+   "speaker": "H",
+   "text": "Then let's turn to value. Employers increasingly talk about skills rather than degrees. Richard, does the degree still matter?"
+  },
+  {
+   "start": 199.33,
+   "end": 220.52,
+   "speaker": "R",
+   "text": "It matters, but it's no longer sufficient on its own. I suspect we'll see degrees become more flexible: shorter modules that can be stacked together over a working life, some on campus and some online. The universities that survive will be the ones that stop treating eighteen-year-olds as their only customers."
+  },
+  {
+   "start": 221.11,
+   "end": 237.62,
+   "speaker": "M",
+   "text": "On that, we're completely in agreement. Where I'd still differ is on the campus itself. I think many students will spend a semester or two on campus rather than three or four years. The full residential experience may become something of a luxury."
+  },
+  {
+   "start": 238.21,
+   "end": 251.09,
+   "speaker": "R",
+   "text": "Possibly. Though I'd argue that what you call a luxury is something closer to a public good. A society that can only offer that experience to the wealthy has lost something important."
+  },
+  {
+   "start": 251.68,
+   "end": 256.33,
+   "speaker": "H",
+   "text": "A good place to finish. Final thoughts, in one sentence each. Maya?"
+  },
+  {
+   "start": 256.92,
+   "end": 262.28,
+   "speaker": "M",
+   "text": "Online learning isn't a threat to good teaching. It's a threat to lazy teaching."
+  },
+  {
+   "start": 262.87,
+   "end": 270.7,
+   "speaker": "R",
+   "text": "And the campus isn't a building. It's a community, and that's worth paying for, provided we keep it open to everyone."
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "type": "matching_speakers",
+   "prompt": "Who expresses each idea? Choose Richard (R), Maya (M) or both (B).",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "Online learning has made study possible for people who could not attend before."
+     },
+     {
+      "id": "2",
+      "text": "Money saved by teaching online may not be spent on better teaching."
+     },
+     {
+      "id": "3",
+      "text": "Poorly designed online courses can increase inequality between students."
+     },
+     {
+      "id": "4",
+      "text": "Qualifications will increasingly be built from shorter units over a lifetime."
+     },
+     {
+      "id": "5",
+      "text": "Most students will spend less time living on campus in future."
+     },
+     {
+      "id": "6",
+      "text": "Limiting the campus experience to rich students would be a loss to society."
+     }
+    ],
+    "options": [
+     {
+      "id": "R",
+      "text": "Richard"
+     },
+     {
+      "id": "M",
+      "text": "Maya"
+     },
+     {
+      "id": "B",
+      "text": "Both"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "B"
+     ],
+     "2": [
+      "R"
+     ],
+     "3": [
+      "M"
+     ],
+     "4": [
+      "B"
+     ],
+     "5": [
+      "M"
+     ],
+     "6": [
+      "R"
+     ]
+    }
+   },
+   "explanation": "1: Maya describes the student in a small town and Richard says \"I'd agree with the access point entirely\". 2: Richard: \"I'd be wary of assuming the savings would be reinvested.\" 3: Maya: online learning \"can actually widen gaps\". 4: Richard predicts \"shorter modules that can be stacked\" and Maya says \"we're completely in agreement\". 5: Maya: \"a semester or two on campus rather than three or four years\". 6: Richard: a society that offers it only \"to the wealthy has lost something important\"."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "According to Richard, what have students always really paid for?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Access to lecture content"
+     },
+     {
+      "id": "b",
+      "text": "Expert feedback, supervision and facilities"
+     },
+     {
+      "id": "c",
+      "text": "The reputation of the university's name"
+     },
+     {
+      "id": "d",
+      "text": "Accommodation in the city"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"The content was never really what students paid for... What costs money is expert feedback on your work, supervision, laboratories and support services.\" Content (a) is exactly what he says they did not pay for; reputation and accommodation are not mentioned."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "Why does the moderator call Maya's comment \"a surprising admission\"?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Maya admits that she has never taught an online course."
+     },
+     {
+      "id": "b",
+      "text": "Maya supports online learning but admits it can make inequality worse."
+     },
+     {
+      "id": "c",
+      "text": "Maya agrees with Richard that fees are too low."
+     },
+     {
+      "id": "d",
+      "text": "Maya says that research on online learning cannot be trusted."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "Maya, an advocate of online learning, says \"online learning can actually widen gaps rather than close them\". She then says \"I'd rather be an honest advocate than an uncritical one.\" She does not say research is unreliable; she reports what it shows."
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Are these statements True, False or Not Given according to the discussion?",
+   "data": {
+    "statements": [
+     {
+      "id": "1",
+      "text": "Richard believes that every university has used its money wisely."
+     },
+     {
+      "id": "2",
+      "text": "Maya says first-year students often sit in lectures with hundreds of other students."
+     },
+     {
+      "id": "3",
+      "text": "Open, self-paced courses have often had low completion rates."
+     },
+     {
+      "id": "4",
+      "text": "Richard thinks employers no longer care about degrees at all."
+     },
+     {
+      "id": "5",
+      "text": "Northfield University is planning to move all its first-year teaching online."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "F"
+     ],
+     "2": [
+      "T"
+     ],
+     "3": [
+      "T"
+     ],
+     "4": [
+      "F"
+     ],
+     "5": [
+      "NG"
+     ]
+    }
+   },
+   "explanation": "1: \"I won't pretend every university has spent its money wisely.\" 2: \"lecture halls of four hundred people\". 3: \"completion rates for open, self-paced courses have often been very low\". 4: \"It matters, but it's no longer sufficient on its own.\" 5: Northfield's plans are never mentioned."
+  },
+  {
+   "type": "sentence_completion",
+   "prompt": "Complete the sentences. Write NO MORE THAN TWO WORDS for each answer.",
+   "data": {
+    "max_words": 2,
+    "text": "Maya says the campus is losing its [[1]].\nRichard points out that lecture notes have been available in [[2]] for centuries.\nMaya thinks the full residential experience may become a [[3]].\nRichard describes that experience as something closer to a public [[4]]."
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "monopoly"
+     ],
+     "2": [
+      "libraries"
+     ],
+     "3": [
+      "luxury"
+     ],
+     "4": [
+      "good"
+     ]
+    }
+   },
+   "explanation": "\"the campus is losing its monopoly\"; \"Lecture notes have been available in libraries for centuries\"; \"may become something of a luxury\"; \"something closer to a public good\"."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "obsolete",
+   "pos": "adjective",
+   "ipa": "/ˈɒbsəliːt/",
+   "definition": "no longer used or needed because something newer exists",
+   "uzbek": "eskirgan, iste'moldan chiqqan",
+   "example": "Is the campus becoming obsolete?",
+   "collocations": [
+    "become obsolete",
+    "obsolete technology"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "monopoly",
+   "pos": "noun",
+   "ipa": "/məˈnɒpəli/",
+   "definition": "complete control of something, so that others cannot compete",
+   "uzbek": "monopoliya, yakka hukmronlik",
+   "example": "The campus is losing its monopoly.",
+   "collocations": [
+    "have a monopoly on",
+    "break a monopoly"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "push back",
+   "pos": "phrasal verb",
+   "ipa": "/ˌpʊʃ ˈbæk/",
+   "definition": "to disagree with or resist an idea",
+   "uzbek": "e'tiroz bildirmoq, qarshi chiqmoq",
+   "example": "Where I'd push back is on the idea that a course is the same as a university education.",
+   "collocations": [
+    "push back on an idea",
+    "push back against"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "wary",
+   "pos": "adjective",
+   "ipa": "/ˈweəri/",
+   "definition": "careful because you think something may be a problem",
+   "uzbek": "ehtiyotkor, shubha bilan qaraydigan",
+   "example": "I'd be wary of assuming the savings would be reinvested.",
+   "collocations": [
+    "wary of strangers",
+    "be wary of assuming"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "advocate",
+   "pos": "noun",
+   "ipa": "/ˈædvəkət/",
+   "definition": "a person who publicly supports an idea or policy",
+   "uzbek": "tarafdor, himoyachi",
+   "example": "I'd rather be an honest advocate than an uncritical one.",
+   "collocations": [
+    "a strong advocate",
+    "an advocate of reform"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "sufficient",
+   "pos": "adjective",
+   "ipa": "/səˈfɪʃnt/",
+   "definition": "enough for a particular purpose",
+   "uzbek": "yetarli",
+   "example": "A degree is no longer sufficient on its own.",
+   "collocations": [
+    "sufficient evidence",
+    "sufficient on its own"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "public good",
+   "pos": "noun",
+   "ipa": "/ˌpʌblɪk ˈɡʊd/",
+   "definition": "something that benefits society as a whole",
+   "uzbek": "jamiyat uchun foydali ne'mat, umumiy manfaat",
+   "example": "That experience is something closer to a public good.",
+   "collocations": [
+    "serve the public good",
+    "education as a public good"
+   ],
+   "cefr": "C1",
+   "approved": true
+  }
+ ]
+}

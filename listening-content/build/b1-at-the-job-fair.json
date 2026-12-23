@@ -1,0 +1,578 @@
+{
+ "slug": "b1-at-the-job-fair",
+ "title": "At the Job Fair",
+ "summary": "Kamila, a final-year tourism and English student, visits two stands at a university job fair: a hotel group and a company that makes language-learning apps.",
+ "level": "B1",
+ "content_type": "conversation",
+ "accent": "mixed",
+ "categories": [
+  "business-english",
+  "conversations",
+  "education"
+ ],
+ "pre_listening": {
+  "intro": "You will hear two short conversations at a university job fair. The companies are fictional.",
+  "warmup": [
+   "Have you ever been to a job fair or an open day? What happened there?",
+   "What questions would you ask an employer before you apply for a job?"
+  ],
+  "prediction": [
+   "A tourism student talks to a hotel company and an app company. What might each company want from her?"
+  ],
+  "tips": [
+   "You will compare two employers. Make two columns in your notebook, one for each company, and take short notes."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Which job would you choose, Harbourline or Nextwave? Why?",
+   "Is it better to work from home or in an office? Give two reasons."
+  ],
+  "speaking": [
+   "Role-play a job fair. One student is a recruiter for an invented company, the other is a student. Ask and answer five questions."
+  ],
+  "writing": "Write a short email (100-120 words) to one of the companies. Introduce yourself and ask two questions about the job.",
+  "critical": [
+   "Rachel says the salary is lower \"but we pay for training courses\". Why do companies mention benefits like this? Is training worth a lower salary?"
+  ]
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 3,
+ "duration_band": "short",
+ "duration_sec": 155,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "K",
+   "name": "Kamila",
+   "role": "Final-year student",
+   "accent": "british"
+  },
+  {
+   "id": "T",
+   "name": "Tom",
+   "role": "Recruiter, Harbourline Hotels",
+   "accent": "british"
+  },
+  {
+   "id": "R",
+   "name": "Rachel",
+   "role": "Recruiter, Nextwave",
+   "accent": "american"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/b1-at-the-job-fair.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 7.68,
+   "speaker": "T"
+  },
+  {
+   "start": 8.43,
+   "end": 18.59,
+   "speaker": "K"
+  },
+  {
+   "start": 19.34,
+   "end": 33.29,
+   "speaker": "T"
+  },
+  {
+   "start": 34.04,
+   "end": 38.46,
+   "speaker": "K"
+  },
+  {
+   "start": 39.21,
+   "end": 46.84,
+   "speaker": "T"
+  },
+  {
+   "start": 47.59,
+   "end": 54.89,
+   "speaker": "K"
+  },
+  {
+   "start": 55.64,
+   "end": 67.33,
+   "speaker": "T"
+  },
+  {
+   "start": 68.08,
+   "end": 71.04,
+   "speaker": "K"
+  },
+  {
+   "start": 71.79,
+   "end": 76.77,
+   "speaker": "T"
+  },
+  {
+   "start": 77.52,
+   "end": 81.18,
+   "speaker": "R"
+  },
+  {
+   "start": 81.93,
+   "end": 88.21,
+   "speaker": "K"
+  },
+  {
+   "start": 88.96,
+   "end": 101.99,
+   "speaker": "R"
+  },
+  {
+   "start": 102.74,
+   "end": 108.03,
+   "speaker": "K"
+  },
+  {
+   "start": 108.78,
+   "end": 116.5,
+   "speaker": "R"
+  },
+  {
+   "start": 117.25,
+   "end": 123.06,
+   "speaker": "K"
+  },
+  {
+   "start": 123.81,
+   "end": 137.06,
+   "speaker": "R"
+  },
+  {
+   "start": 137.81,
+   "end": 139.98,
+   "speaker": "K"
+  },
+  {
+   "start": 140.73,
+   "end": 150.61,
+   "speaker": "R"
+  },
+  {
+   "start": 151.36,
+   "end": 154.28,
+   "speaker": "K"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 7.68,
+   "speaker": "T",
+   "text": "Hi there, welcome to the Harbourline Hotels stand. Are you interested in working in hospitality?"
+  },
+  {
+   "start": 8.43,
+   "end": 18.59,
+   "speaker": "K",
+   "text": "Hi, yes, maybe. I'm Kamila. I'm in my final year, studying tourism and English, and I'm looking for a graduate job or an internship."
+  },
+  {
+   "start": 19.34,
+   "end": 33.29,
+   "speaker": "T",
+   "text": "Great. I'm Tom, from the recruitment team. We have a graduate programme that lasts eighteen months. You spend six months in three different departments: reception, events and sales. At the end, you choose the area you like best."
+  },
+  {
+   "start": 34.04,
+   "end": 38.46,
+   "speaker": "K",
+   "text": "That sounds interesting. Do I need experience in a hotel?"
+  },
+  {
+   "start": 39.21,
+   "end": 46.84,
+   "speaker": "T",
+   "text": "Not necessarily. We look for people who are friendly and good at solving problems. Have you worked with customers before?"
+  },
+  {
+   "start": 47.59,
+   "end": 54.89,
+   "speaker": "K",
+   "text": "Yes, I worked in a bookshop for two summers, and last year I helped to organise a student conference."
+  },
+  {
+   "start": 55.64,
+   "end": 67.33,
+   "speaker": "T",
+   "text": "The conference is a big plus for our events team. Just so you know, the programme involves shift work, so sometimes evenings and weekends. And you might have to move to another city."
+  },
+  {
+   "start": 68.08,
+   "end": 71.04,
+   "speaker": "K",
+   "text": "I don't mind moving. How do I apply?"
+  },
+  {
+   "start": 71.79,
+   "end": 76.77,
+   "speaker": "T",
+   "text": "Online, before the thirtieth of March. Here's a card with the website."
+  },
+  {
+   "start": 77.52,
+   "end": 81.18,
+   "speaker": "R",
+   "text": "Hello! Come and try our app. Do you like learning languages?"
+  },
+  {
+   "start": 81.93,
+   "end": 88.21,
+   "speaker": "K",
+   "text": "I love it. But I'm not a computer science student. I study tourism and English."
+  },
+  {
+   "start": 88.96,
+   "end": 101.99,
+   "speaker": "R",
+   "text": "That's okay. We're Nextwave, and we make language-learning apps. We need people in customer support and in content, which means writing lessons and checking translations. Do you speak other languages?"
+  },
+  {
+   "start": 102.74,
+   "end": 108.03,
+   "speaker": "K",
+   "text": "Uzbek and Russian, and English, of course. And I'm learning some German."
+  },
+  {
+   "start": 108.78,
+   "end": 116.5,
+   "speaker": "R",
+   "text": "Wow, that's really useful. The job is mainly from home. You come to the office once a week, on Wednesdays, for the team meeting."
+  },
+  {
+   "start": 117.25,
+   "end": 123.06,
+   "speaker": "K",
+   "text": "Working from home sounds nice, but I think I'd miss having colleagues around me."
+  },
+  {
+   "start": 123.81,
+   "end": 137.06,
+   "speaker": "R",
+   "text": "A lot of people say that. That's why we have the Wednesday meeting, and there's a team lunch every month too. To be honest, the starting salary is a bit lower than at some big companies, but we pay for training courses."
+  },
+  {
+   "start": 137.81,
+   "end": 139.98,
+   "speaker": "K",
+   "text": "Do you have internships?"
+  },
+  {
+   "start": 140.73,
+   "end": 150.61,
+   "speaker": "R",
+   "text": "Yes, a three-month paid internship starting in July. You'd need to send a CV and a short piece of writing, maybe a mini lesson about your own language."
+  },
+  {
+   "start": 151.36,
+   "end": 154.28,
+   "speaker": "K",
+   "text": "That sounds fun. Thank you so much."
+  }
+ ],
+ "sections": [
+  {
+   "title": "Part 1: Harbourline Hotels",
+   "start": 0.6,
+   "end": 76.77
+  },
+  {
+   "title": "Part 2: Nextwave",
+   "start": 76.77,
+   "end": 155.08
+  }
+ ],
+ "questions": [
+  {
+   "type": "matching_information",
+   "prompt": "Which company does this describe? Choose Harbourline Hotels (a) or Nextwave (b).",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "Most of the work is done at home."
+     },
+     {
+      "id": "2",
+      "text": "You may need to live in a different city."
+     },
+     {
+      "id": "3",
+      "text": "You must send an example of your writing."
+     },
+     {
+      "id": "4",
+      "text": "You work in several departments before choosing one."
+     },
+     {
+      "id": "5",
+      "text": "The company pays for your training."
+     },
+     {
+      "id": "6",
+      "text": "You will sometimes work at weekends."
+     }
+    ],
+    "options": [
+     {
+      "id": "a",
+      "text": "Harbourline Hotels"
+     },
+     {
+      "id": "b",
+      "text": "Nextwave"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "b"
+     ],
+     "2": [
+      "a"
+     ],
+     "3": [
+      "b"
+     ],
+     "4": [
+      "a"
+     ],
+     "5": [
+      "b"
+     ],
+     "6": [
+      "a"
+     ]
+    }
+   },
+   "explanation": "1: Rachel: \"The job is mainly from home.\" 2: Tom: \"you might have to move to another city\". 3: Rachel: \"a short piece of writing, maybe a mini lesson\". 4: Tom: \"six months in three different departments... you choose the area you like best\". 5: Rachel: \"we pay for training courses\". 6: Tom: \"shift work, so sometimes evenings and weekends\"."
+  },
+  {
+   "type": "short_answer",
+   "prompt": "Answer the questions. Write NO MORE THAN THREE WORDS or A DATE.",
+   "data": {
+    "max_words": 3,
+    "items": [
+     {
+      "id": "1",
+      "text": "Where did Kamila work for two summers?"
+     },
+     {
+      "id": "2",
+      "text": "What is the last date to apply to Harbourline?"
+     },
+     {
+      "id": "3",
+      "text": "On which day do Nextwave staff meet in the office?"
+     },
+     {
+      "id": "4",
+      "text": "When does the Nextwave internship start?"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "in a bookshop",
+      "a bookshop",
+      "bookshop",
+      "a bookstore"
+     ],
+     "2": [
+      "the thirtieth of March",
+      "30 March",
+      "30th March",
+      "March 30",
+      "March 30th",
+      "thirtieth of March"
+     ],
+     "3": [
+      "Wednesday",
+      "Wednesdays",
+      "on Wednesdays"
+     ],
+     "4": [
+      "July",
+      "in July"
+     ]
+    }
+   },
+   "explanation": "1: \"I worked in a bookshop for two summers\". 2: \"Online, before the thirtieth of March.\" 3: \"once a week, on Wednesdays, for the team meeting\". 4: \"a three-month paid internship starting in July\"."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "Why does Tom think Kamila's conference experience is useful?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "It shows she is good with computers."
+     },
+     {
+      "id": "b",
+      "text": "It is similar to the work of one of the hotel's departments."
+     },
+     {
+      "id": "c",
+      "text": "It means she will not need any training."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"The conference is a big plus for our events team.\" Events is one of the three departments. Computers are not mentioned by Tom (a), and he never says she will not need training (c)."
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Do these statements agree with the conversations? Choose True, False or Not Given.",
+   "data": {
+    "mode": "tfng",
+    "statements": [
+     {
+      "id": "1",
+      "text": "Kamila studies computer science."
+     },
+     {
+      "id": "2",
+      "text": "Kamila is worried she might feel lonely working from home."
+     },
+     {
+      "id": "3",
+      "text": "Nextwave pays new staff more than most big companies."
+     },
+     {
+      "id": "4",
+      "text": "Tom has worked for Harbourline for many years."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "F"
+     ],
+     "2": [
+      "T"
+     ],
+     "3": [
+      "F"
+     ],
+     "4": [
+      "NG"
+     ]
+    }
+   },
+   "explanation": "1: \"I'm not a computer science student. I study tourism and English.\" 2: \"I think I'd miss having colleagues around me.\" 3: \"the starting salary is a bit lower than at some big companies\". 4: Tom says he is \"from the recruitment team\", but not how long he has worked there."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "hospitality",
+   "pos": "noun",
+   "definition": "the business of hotels, restaurants and looking after guests",
+   "uzbek": "mehmondo'stlik sohasi (mehmonxona va restoran biznesi)",
+   "example": "Are you interested in working in hospitality?",
+   "ipa": "/ˌhɒspɪˈtæləti/",
+   "collocations": [
+    "the hospitality industry",
+    "work in hospitality"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "internship",
+   "pos": "noun",
+   "definition": "a short period of work to get experience, often for students",
+   "uzbek": "amaliyot, stajirovka",
+   "example": "We have a three-month paid internship starting in July.",
+   "ipa": "/ˈɪntɜːnʃɪp/",
+   "collocations": [
+    "a paid internship",
+    "apply for an internship"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "department",
+   "pos": "noun",
+   "definition": "one part of a company with its own job",
+   "uzbek": "bo'lim",
+   "example": "You spend six months in three different departments.",
+   "ipa": "/dɪˈpɑːtmənt/",
+   "collocations": [
+    "sales department",
+    "head of department"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "shift work",
+   "pos": "noun",
+   "definition": "work at different times of day, including nights or weekends",
+   "uzbek": "smenali ish",
+   "example": "The programme involves shift work.",
+   "ipa": "/ˈʃɪft wɜːk/",
+   "collocations": [
+    "do shift work",
+    "a night shift"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "a big plus",
+   "pos": "phrase",
+   "definition": "a strong advantage",
+   "uzbek": "katta afzallik, katta ustunlik",
+   "example": "The conference is a big plus for our events team.",
+   "ipa": "/ə bɪɡ ˈplʌs/",
+   "collocations": [
+    "a big plus for",
+    "is a real plus"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "salary",
+   "pos": "noun",
+   "definition": "money you are paid for your job, usually every month",
+   "uzbek": "maosh, ish haqi",
+   "example": "The starting salary is a bit lower than at some big companies.",
+   "ipa": "/ˈsæləri/",
+   "collocations": [
+    "starting salary",
+    "a good salary"
+   ],
+   "cefr": "B1",
+   "approved": true
+  }
+ ]
+}

@@ -1,0 +1,799 @@
+{
+ "slug": "b1-preliminary-style-short-clips",
+ "title": "B1 Preliminary-style practice: Seven Short Clips",
+ "summary": "Practice in the style of B1 Preliminary Listening Part 1: seven short, separate recordings, each with one three-option question, plus extra practice. Not official Cambridge material.",
+ "level": "B1",
+ "content_type": "exam",
+ "accent": "mixed",
+ "categories": [
+  "cambridge",
+  "everyday-english"
+ ],
+ "pre_listening": {
+  "intro": "This is a practice task in the style of B1 Preliminary Listening Part 1. It is not official Cambridge material. In this part of the exam you hear seven short recordings. For each one there is a question with three options. In the real exam you hear each recording twice and the options are often pictures; here the options are written. Read each question before you listen.",
+  "warmup": [
+   "In which situations do you listen to short messages or announcements in your daily life?",
+   "Is it easier to understand a conversation or an announcement? Why?"
+  ],
+  "prediction": [
+   "Read the seven questions. For each one, underline the key word, for example \"time\", \"bring\" or \"platform\"."
+  ],
+  "tips": [
+   "Speakers often mention all three options. Listen for the one that is finally chosen or correct.",
+   "Listen for words like \"but\", \"actually\", \"that was yesterday\" and \"not\". They often show that a first idea has changed.",
+   "If you miss an answer, move on and listen again on the second play."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Which question was the most difficult? Which word in the recording tricked you?",
+   "Why do you think exam writers mention all three options in the recordings?"
+  ],
+  "speaking": [
+   "Work in pairs. Write a short dialogue like clip 5, where two people reject two ideas and choose a third. Perform it for another pair and ask them to find the answer."
+  ],
+  "writing": "Write a short voice message (50-70 words) to a friend asking them to bring one thing to an event and NOT to bring two other things.",
+  "critical": [
+   "In clip 4, the screens show the wrong platform. Why is it important to listen to announcements even when you can read information?"
+  ]
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 3,
+ "duration_band": "short",
+ "duration_sec": 203,
+ "featured": false,
+ "exam": "b1_preliminary",
+ "speakers": [
+  {
+   "id": "N",
+   "name": "Narrator",
+   "role": "Test instructions",
+   "accent": "british"
+  },
+  {
+   "id": "A",
+   "name": "Lucy",
+   "role": "Friend (clip 1)",
+   "accent": "american"
+  },
+  {
+   "id": "B",
+   "name": "Sam",
+   "role": "Friend (clip 1)",
+   "accent": "american"
+  },
+  {
+   "id": "C",
+   "name": "Anna",
+   "role": "Caller leaving a message (clip 2)",
+   "accent": "british"
+  },
+  {
+   "id": "D",
+   "name": "Paul",
+   "role": "Man back from holiday (clip 3)",
+   "accent": "british"
+  },
+  {
+   "id": "E",
+   "name": "Announcer",
+   "role": "Station announcer (clip 4)",
+   "accent": "american"
+  },
+  {
+   "id": "F",
+   "name": "Mia",
+   "role": "Sister (clip 5)",
+   "accent": "american"
+  },
+  {
+   "id": "G",
+   "name": "Leo",
+   "role": "Brother (clip 5)",
+   "accent": "british"
+  },
+  {
+   "id": "H",
+   "name": "Mrs Wood",
+   "role": "Teacher (clip 6)",
+   "accent": "american"
+  },
+  {
+   "id": "J",
+   "name": "Chris",
+   "role": "Friend (clip 7)",
+   "accent": "american"
+  },
+  {
+   "id": "K",
+   "name": "Jess",
+   "role": "Friend (clip 7)",
+   "accent": "british"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/b1-preliminary-style-short-clips.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 12.03,
+   "speaker": "N"
+  },
+  {
+   "start": 14.53,
+   "end": 17.46,
+   "speaker": "N"
+  },
+  {
+   "start": 18.21,
+   "end": 23.6,
+   "speaker": "A"
+  },
+  {
+   "start": 24.35,
+   "end": 33.74,
+   "speaker": "B"
+  },
+  {
+   "start": 34.49,
+   "end": 36.9,
+   "speaker": "A"
+  },
+  {
+   "start": 39.65,
+   "end": 43.36,
+   "speaker": "N"
+  },
+  {
+   "start": 44.11,
+   "end": 61.33,
+   "speaker": "C"
+  },
+  {
+   "start": 64.08,
+   "end": 67.92,
+   "speaker": "N"
+  },
+  {
+   "start": 68.67,
+   "end": 84.2,
+   "speaker": "D"
+  },
+  {
+   "start": 86.95,
+   "end": 91.26,
+   "speaker": "N"
+  },
+  {
+   "start": 92.01,
+   "end": 109.84,
+   "speaker": "E"
+  },
+  {
+   "start": 112.59,
+   "end": 116.58,
+   "speaker": "N"
+  },
+  {
+   "start": 117.33,
+   "end": 124.16,
+   "speaker": "F"
+  },
+  {
+   "start": 124.91,
+   "end": 130.01,
+   "speaker": "G"
+  },
+  {
+   "start": 130.76,
+   "end": 143.13,
+   "speaker": "F"
+  },
+  {
+   "start": 143.88,
+   "end": 147.3,
+   "speaker": "G"
+  },
+  {
+   "start": 150.05,
+   "end": 153.25,
+   "speaker": "N"
+  },
+  {
+   "start": 154.0,
+   "end": 172.43,
+   "speaker": "H"
+  },
+  {
+   "start": 175.18,
+   "end": 177.84,
+   "speaker": "N"
+  },
+  {
+   "start": 178.59,
+   "end": 181.37,
+   "speaker": "J"
+  },
+  {
+   "start": 182.12,
+   "end": 187.13,
+   "speaker": "K"
+  },
+  {
+   "start": 187.88,
+   "end": 194.37,
+   "speaker": "J"
+  },
+  {
+   "start": 195.12,
+   "end": 197.16,
+   "speaker": "K"
+  },
+  {
+   "start": 199.91,
+   "end": 202.62,
+   "speaker": "N"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 12.03,
+   "speaker": "N",
+   "text": "B1 Preliminary-style practice. Listening, Part 1. There are seven questions in this part. For each question, choose the correct answer. Look at question one."
+  },
+  {
+   "start": 14.53,
+   "end": 17.46,
+   "speaker": "N",
+   "text": "One. What time does the film start?"
+  },
+  {
+   "start": 18.21,
+   "end": 23.6,
+   "speaker": "A",
+   "text": "Shall we meet at the cinema at seven? The film starts at quarter past, doesn't it?"
+  },
+  {
+   "start": 24.35,
+   "end": 33.74,
+   "speaker": "B",
+   "text": "That was yesterday. On Sundays the first show is later, at quarter to eight. Let's meet at half past seven and get some popcorn first."
+  },
+  {
+   "start": 34.49,
+   "end": 36.9,
+   "speaker": "A",
+   "text": "Fine. Half past seven, then."
+  },
+  {
+   "start": 39.65,
+   "end": 43.36,
+   "speaker": "N",
+   "text": "Two. What does Anna want her friend to bring to the picnic?"
+  },
+  {
+   "start": 44.11,
+   "end": 61.33,
+   "speaker": "C",
+   "text": "Hi Kate, it's Anna, about the picnic tomorrow. Don't worry about food, I've made loads of sandwiches. And forget the umbrella, the forecast says sunshine all day. But could you bring your camera? Mine's broken, and I'd love some photos of the lake. See you at ten!"
+  },
+  {
+   "start": 64.08,
+   "end": 67.92,
+   "speaker": "N",
+   "text": "Three. What did the man enjoy most about his holiday?"
+  },
+  {
+   "start": 68.67,
+   "end": 84.2,
+   "speaker": "D",
+   "text": "Everyone told me the beaches would be the best part. They were nice, but really crowded. The food was good too, although it was a bit too spicy for me. What I'll really remember is the museum in the old town. I spent a whole day there and still didn't see everything."
+  },
+  {
+   "start": 86.95,
+   "end": 91.26,
+   "speaker": "N",
+   "text": "Four. Which platform does the train to Kingsbridge leave from?"
+  },
+  {
+   "start": 92.01,
+   "end": 109.84,
+   "speaker": "E",
+   "text": "Attention, please. The eleven fifteen train to Kingsbridge will now leave from platform six, not platform four as shown on the screens. Passengers for Kingsbridge, please go to platform six. The train on platform four is the eleven twenty service to Hillford."
+  },
+  {
+   "start": 112.59,
+   "end": 116.58,
+   "speaker": "N",
+   "text": "Five. What will the children buy for their father's birthday?"
+  },
+  {
+   "start": 117.33,
+   "end": 124.16,
+   "speaker": "F",
+   "text": "What about a new wallet for Dad? His old one is falling apart."
+  },
+  {
+   "start": 124.91,
+   "end": 130.01,
+   "speaker": "G",
+   "text": "Grandma gave him one at New Year. What about a book on gardening?"
+  },
+  {
+   "start": 130.76,
+   "end": 143.13,
+   "speaker": "F",
+   "text": "He's got about twenty of those. You know what he keeps saying? That he needs a good pair of gloves for working in the garden."
+  },
+  {
+   "start": 143.88,
+   "end": 147.3,
+   "speaker": "G",
+   "text": "Oh yes, that's perfect. Let's get those."
+  },
+  {
+   "start": 150.05,
+   "end": 153.25,
+   "speaker": "N",
+   "text": "Six. What must the students do for homework?"
+  },
+  {
+   "start": 154.0,
+   "end": 172.43,
+   "speaker": "H",
+   "text": "Okay, everyone, before you go. You don't need to finish the reading on page forty. We'll do that together on Monday. For homework, please write a short paragraph about your favorite place in your town, about a hundred words. And no, you don't need to draw a picture this time."
+  },
+  {
+   "start": 175.18,
+   "end": 177.84,
+   "speaker": "N",
+   "text": "Seven. Where will the friends meet?"
+  },
+  {
+   "start": 178.59,
+   "end": 181.37,
+   "speaker": "J",
+   "text": "Let's meet outside the library at two."
+  },
+  {
+   "start": 182.12,
+   "end": 187.13,
+   "speaker": "K",
+   "text": "The library's closed on Saturdays. How about the café next to the bank?"
+  },
+  {
+   "start": 187.88,
+   "end": 194.37,
+   "speaker": "J",
+   "text": "That café is always so busy. Let's just meet at the bank entrance and walk to the market from there."
+  },
+  {
+   "start": 195.12,
+   "end": 197.16,
+   "speaker": "K",
+   "text": "Okay, the bank, then."
+  },
+  {
+   "start": 199.91,
+   "end": 202.62,
+   "speaker": "N",
+   "text": "That is the end of Part 1."
+  }
+ ],
+ "sections": [
+  {
+   "title": "Question 1",
+   "start": 14.03,
+   "end": 38.9
+  },
+  {
+   "title": "Question 2",
+   "start": 38.9,
+   "end": 63.33
+  },
+  {
+   "title": "Question 3",
+   "start": 63.33,
+   "end": 86.2
+  },
+  {
+   "title": "Question 4",
+   "start": 86.2,
+   "end": 111.84
+  },
+  {
+   "title": "Question 5",
+   "start": 111.84,
+   "end": 149.3
+  },
+  {
+   "title": "Question 6",
+   "start": 149.3,
+   "end": 174.43
+  },
+  {
+   "title": "Question 7",
+   "start": 174.43,
+   "end": 203.42
+  }
+ ],
+ "questions": [
+  {
+   "type": "multiple_choice",
+   "prompt": "1. What time does the film start?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "7.15"
+     },
+     {
+      "id": "b",
+      "text": "7.30"
+     },
+     {
+      "id": "c",
+      "text": "7.45"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "c"
+     ]
+    }
+   },
+   "explanation": "Sam says the first show on Sundays is \"at quarter to eight\" (7.45). Quarter past seven (a) \"was yesterday\". Half past seven (b) is when they meet, not when the film starts."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "2. What does Anna want her friend to bring to the picnic?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "some sandwiches"
+     },
+     {
+      "id": "b",
+      "text": "an umbrella"
+     },
+     {
+      "id": "c",
+      "text": "a camera"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "c"
+     ]
+    }
+   },
+   "explanation": "\"could you bring your camera? Mine's broken\". Anna has already made sandwiches (a), and she says \"forget the umbrella\" (b)."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "3. What did the man enjoy most about his holiday?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "the beaches"
+     },
+     {
+      "id": "b",
+      "text": "the food"
+     },
+     {
+      "id": "c",
+      "text": "a museum"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "c"
+     ]
+    }
+   },
+   "explanation": "\"What I'll really remember is the museum in the old town.\" The beaches were \"really crowded\" (a) and the food was \"a bit too spicy\" for him (b)."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "4. Which platform does the train to Kingsbridge leave from?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "platform 4"
+     },
+     {
+      "id": "b",
+      "text": "platform 6"
+     },
+     {
+      "id": "c",
+      "text": "platform 11"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"will now leave from platform six, not platform four as shown on the screens\". Platform four is for the train to Hillford. Eleven is part of the times, not a platform."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "5. What will the children buy for their father's birthday?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "a wallet"
+     },
+     {
+      "id": "b",
+      "text": "a gardening book"
+     },
+     {
+      "id": "c",
+      "text": "a pair of gloves"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "c"
+     ]
+    }
+   },
+   "explanation": "Mia says he \"needs a good pair of gloves\" and Leo agrees: \"that's perfect. Let's get those.\" Grandma already gave him a wallet (a), and he has \"about twenty\" gardening books (b)."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "6. What must the students do for homework?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "finish some reading"
+     },
+     {
+      "id": "b",
+      "text": "write a paragraph"
+     },
+     {
+      "id": "c",
+      "text": "draw a picture"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"For homework, please write a short paragraph about your favorite place in your town\". \"You don't need to finish the reading\" (a), and \"you don't need to draw a picture this time\" (c)."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "7. Where will the friends meet?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "outside the library"
+     },
+     {
+      "id": "b",
+      "text": "in a café"
+     },
+     {
+      "id": "c",
+      "text": "at the bank"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "c"
+     ]
+    }
+   },
+   "explanation": "\"Let's just meet at the bank entrance\" and Jess agrees: \"Okay, the bank, then.\" The library is closed on Saturdays (a), and the café is \"always so busy\" (b)."
+  },
+  {
+   "type": "short_answer",
+   "prompt": "Extra practice. Answer the questions. Write NO MORE THAN THREE WORDS or A NUMBER.",
+   "data": {
+    "max_words": 3,
+    "items": [
+     {
+      "id": "1",
+      "text": "What is wrong with Anna's own camera?"
+     },
+     {
+      "id": "2",
+      "text": "What time is the train to Hillford?"
+     },
+     {
+      "id": "3",
+      "text": "About how many words should the homework paragraph be?"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "it's broken",
+      "broken",
+      "it is broken"
+     ],
+     "2": [
+      "eleven twenty",
+      "11.20",
+      "11:20"
+     ],
+     "3": [
+      "a hundred",
+      "100",
+      "about a hundred",
+      "one hundred"
+     ]
+    }
+   },
+   "explanation": "1: \"Mine's broken\". 2: \"The train on platform four is the eleven twenty service to Hillford.\" 3: \"about a hundred words\"."
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Extra practice. Do these statements agree with the recordings? Choose True, False or Not Given.",
+   "data": {
+    "mode": "tfng",
+    "statements": [
+     {
+      "id": "1",
+      "text": "Rain is expected on the day of Anna's picnic."
+     },
+     {
+      "id": "2",
+      "text": "The man found the food on holiday too spicy."
+     },
+     {
+      "id": "3",
+      "text": "Leo suggested a book as a present."
+     },
+     {
+      "id": "4",
+      "text": "The teacher will give the class a test on Monday."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "F"
+     ],
+     "2": [
+      "T"
+     ],
+     "3": [
+      "T"
+     ],
+     "4": [
+      "NG"
+     ]
+    }
+   },
+   "explanation": "1: \"the forecast says sunshine all day\". 2: \"it was a bit too spicy for me\". 3: Leo: \"What about a book on gardening?\" 4: On Monday they will do the reading \"together\". A test is not mentioned."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "forecast",
+   "pos": "noun",
+   "definition": "a statement about what the weather will be like",
+   "uzbek": "ob-havo ma'lumoti, prognoz",
+   "example": "The forecast says sunshine all day.",
+   "ipa": "/ˈfɔːkɑːst/",
+   "collocations": [
+    "the weather forecast",
+    "the forecast says"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "crowded",
+   "pos": "adjective",
+   "definition": "full of people",
+   "uzbek": "gavjum, odam ko'p",
+   "example": "The beaches were nice, but really crowded.",
+   "ipa": "/ˈkraʊdɪd/",
+   "collocations": [
+    "a crowded beach",
+    "get crowded"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "spicy",
+   "pos": "adjective",
+   "definition": "having a strong, hot taste",
+   "uzbek": "achchiq (ziravorli)",
+   "example": "The food was a bit too spicy for me.",
+   "ipa": "/ˈspaɪsi/",
+   "collocations": [
+    "spicy food",
+    "too spicy"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "passenger",
+   "pos": "noun",
+   "definition": "a person who is travelling in a train, bus, plane or car",
+   "uzbek": "yo'lovchi",
+   "example": "Passengers for Kingsbridge, please go to platform six.",
+   "ipa": "/ˈpæsɪndʒə/",
+   "collocations": [
+    "train passengers",
+    "passengers for"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "fall apart",
+   "pos": "phrasal verb",
+   "definition": "to break into pieces because it is old or weak",
+   "uzbek": "titilib ketmoq, buzilib ketmoq",
+   "example": "His old wallet is falling apart.",
+   "ipa": "/fɔːl əˈpɑːt/",
+   "collocations": [
+    "fall apart completely",
+    "be falling apart"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "entrance",
+   "pos": "noun",
+   "definition": "the door or place where you go into a building",
+   "uzbek": "kirish joyi, eshik",
+   "example": "Let's just meet at the bank entrance.",
+   "ipa": "/ˈentrəns/",
+   "collocations": [
+    "main entrance",
+    "at the entrance"
+   ],
+   "cefr": "A2",
+   "approved": true
+  }
+ ]
+}

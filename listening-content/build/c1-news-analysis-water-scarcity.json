@@ -1,0 +1,677 @@
+{
+ "slug": "c1-news-analysis-water-scarcity",
+ "title": "News Analysis: A River Basin Running Dry",
+ "summary": "A news analysis from a fictional river basin where reservoirs are at a record low. A reporter, a hydrologist and a farmer explain why drought is not the whole story and why saving water on each farm may not save water overall.",
+ "level": "C1",
+ "content_type": "news",
+ "accent": "mixed",
+ "categories": [
+  "news",
+  "geography",
+  "nature-environment"
+ ],
+ "pre_listening": {
+  "intro": "This is an evening news analysis. The Selmar River basin, its towns and the people interviewed are fictional, but the problems they describe are common in many dry regions of the world, including Central Asia.",
+  "warmup": [
+   "Where does the water in your home come from? Has there ever been a shortage?",
+   "Which uses more water in your region: cities, industry or farming?"
+  ],
+  "prediction": [
+   "The report says drought is not the only cause of the crisis. What else might be to blame?"
+  ],
+  "tips": [
+   "News reports contain many numbers. Write them down quickly as digits.",
+   "The reporter sometimes reports other people's views (\"Supporters say\", \"critics fear\"). Notice whose opinion is whose."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Many parts of Central Asia face similar water problems. Which of the three proposals would suit your region best?",
+   "Is it fair to ask farmers to use less water when they produce the food that cities need?"
+  ],
+  "speaking": [
+   "Role-play a town meeting: one student is a farmer, one a city resident, one a fisher from downstream. Each has one minute to argue for their preferred solution."
+  ],
+  "writing": "Write a 250-word letter to a regional newspaper giving your view on how the Selmar basin should share its water.",
+  "critical": [
+   "The report suggests that efficiency alone does not guarantee savings. Can you think of another situation where using something more efficiently leads people to use more of it?"
+  ]
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 4,
+ "duration_band": "medium",
+ "duration_sec": 269,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "G",
+   "name": "Grace Holloway",
+   "role": "News presenter",
+   "accent": "american"
+  },
+  {
+   "id": "T",
+   "name": "Tom Reyes",
+   "role": "Environment correspondent",
+   "accent": "american"
+  },
+  {
+   "id": "H",
+   "name": "Doctor Hana Lindqvist",
+   "role": "Hydrologist",
+   "accent": "british"
+  },
+  {
+   "id": "M",
+   "name": "Mateo Ruiz",
+   "role": "Fruit and vegetable farmer",
+   "accent": "british"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/c1-news-analysis-water-scarcity.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 18.18,
+   "speaker": "G"
+  },
+  {
+   "start": 18.77,
+   "end": 38.1,
+   "speaker": "T"
+  },
+  {
+   "start": 38.69,
+   "end": 41.01,
+   "speaker": "G"
+  },
+  {
+   "start": 41.6,
+   "end": 65.05,
+   "speaker": "T"
+  },
+  {
+   "start": 65.39,
+   "end": 71.62,
+   "speaker": "T"
+  },
+  {
+   "start": 72.21,
+   "end": 90.89,
+   "speaker": "H"
+  },
+  {
+   "start": 91.23,
+   "end": 104.85,
+   "speaker": "H"
+  },
+  {
+   "start": 105.44,
+   "end": 110.3,
+   "speaker": "G"
+  },
+  {
+   "start": 110.89,
+   "end": 133.91,
+   "speaker": "T"
+  },
+  {
+   "start": 134.5,
+   "end": 153.63,
+   "speaker": "M"
+  },
+  {
+   "start": 154.22,
+   "end": 166.6,
+   "speaker": "T"
+  },
+  {
+   "start": 167.19,
+   "end": 190.48,
+   "speaker": "H"
+  },
+  {
+   "start": 191.07,
+   "end": 193.95,
+   "speaker": "G"
+  },
+  {
+   "start": 194.54,
+   "end": 213.25,
+   "speaker": "T"
+  },
+  {
+   "start": 213.59,
+   "end": 228.91,
+   "speaker": "T"
+  },
+  {
+   "start": 229.5,
+   "end": 232.49,
+   "speaker": "G"
+  },
+  {
+   "start": 233.08,
+   "end": 247.11,
+   "speaker": "T"
+  },
+  {
+   "start": 247.7,
+   "end": 250.03,
+   "speaker": "G"
+  },
+  {
+   "start": 250.62,
+   "end": 265.34,
+   "speaker": "T"
+  },
+  {
+   "start": 265.93,
+   "end": 268.08,
+   "speaker": "G"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 18.18,
+   "speaker": "G",
+   "text": "Good evening. Tonight, a closer look at the Selmar River basin, where reservoir levels have fallen to their lowest point in more than thirty years, and towns along the river have begun rationing water. Our environment correspondent Tom Reyes has spent the past week in the region. Tom, how serious is the situation?"
+  },
+  {
+   "start": 18.77,
+   "end": 38.1,
+   "speaker": "T",
+   "text": "Grace, it's serious. The main reservoir that supplies the city of Port Avelin is at about twenty-two per cent of capacity. A normal level at this time of year would be somewhere around sixty per cent. Residents in several towns now have running water for only eight hours a day, and the authorities have banned watering gardens and washing cars."
+  },
+  {
+   "start": 38.69,
+   "end": 41.01,
+   "speaker": "G",
+   "text": "Is this simply a drought?"
+  },
+  {
+   "start": 41.6,
+   "end": 65.05,
+   "speaker": "T",
+   "text": "That's the question everyone here is asking, and the short answer is no, or at least, not only. Rainfall in the basin has been below average for three years running, and that's certainly made things worse. But the experts I spoke to were very clear that the underlying problem is what they call water stress. The region has been using more water than nature can reliably replace, year after year. The drought didn't create that gap. It exposed it."
+  },
+  {
+   "start": 65.39,
+   "end": 71.62,
+   "speaker": "T",
+   "text": "I spoke to Doctor Hana Lindqvist, a hydrologist who has studied the basin for over a decade."
+  },
+  {
+   "start": 72.21,
+   "end": 90.89,
+   "speaker": "H",
+   "text": "People tend to imagine that a crisis like this arrives suddenly. It doesn't. Demand in this basin has been rising steadily for thirty years, through population growth, new industry and, above all, irrigation. In a wet year, you can hide the deficit. You pump a bit more groundwater, and nobody notices."
+  },
+  {
+   "start": 91.23,
+   "end": 104.85,
+   "speaker": "H",
+   "text": "But groundwater is like a savings account. You can borrow from it for a while, but eventually the balance runs out. In parts of the valley, wells now have to be drilled more than twice as deep as they were twenty years ago."
+  },
+  {
+   "start": 105.44,
+   "end": 110.3,
+   "speaker": "G",
+   "text": "Tom, you mentioned irrigation. How much of the water goes to farming?"
+  },
+  {
+   "start": 110.89,
+   "end": 133.91,
+   "speaker": "T",
+   "text": "In the Selmar basin, agriculture uses roughly three-quarters of all the water taken from the river and from underground. That's not unusual, by the way. Globally, farming accounts for around seventy per cent of the fresh water that people withdraw. But it puts farmers at the centre of this story, and many of them feel unfairly blamed. Mateo Ruiz grows fruit and vegetables on land his family has farmed for three generations."
+  },
+  {
+   "start": 134.5,
+   "end": 153.63,
+   "speaker": "M",
+   "text": "Everyone in the city talks as if we're wasting water. We're growing the food they eat. Five years ago, I spent most of my savings putting in drip irrigation, which sends water straight to the roots of each plant instead of flooding the whole field. I use far less water per tree than my father did. What I can't do is grow peaches with no water at all."
+  },
+  {
+   "start": 154.22,
+   "end": 166.6,
+   "speaker": "T",
+   "text": "And that's where the story gets complicated. Drip irrigation is often presented as the solution, and on an individual farm, it clearly saves water. But Doctor Lindqvist told me something that surprised me."
+  },
+  {
+   "start": 167.19,
+   "end": 190.48,
+   "speaker": "H",
+   "text": "When farmers become more efficient, they often use the water they've saved to expand. They plant more land, or switch to more profitable but thirstier crops. That's completely rational for each farmer. But across the whole basin, total water use can stay the same, or even rise. This is sometimes called the rebound effect. Efficiency alone doesn't guarantee savings. You need a limit on the total amount that's taken."
+  },
+  {
+   "start": 191.07,
+   "end": 193.95,
+   "speaker": "G",
+   "text": "So what are the options for the region?"
+  },
+  {
+   "start": 194.54,
+   "end": 213.25,
+   "speaker": "T",
+   "text": "There are three main proposals on the table. The regional government favours a cap on total withdrawals, with each farm given an allocation that can be bought and sold. Supporters say this rewards farmers who save water. Critics fear that large agricultural companies will simply buy up the allocations of smaller farms."
+  },
+  {
+   "start": 213.59,
+   "end": 228.91,
+   "speaker": "T",
+   "text": "The second proposal is to repair the old canal network. Engineers estimate that roughly a third of the water in some canals is lost through leaks before it ever reaches a field. And the third proposal, which is the most controversial, is a new dam upstream."
+  },
+  {
+   "start": 229.5,
+   "end": 232.49,
+   "speaker": "G",
+   "text": "Why is the dam so controversial?"
+  },
+  {
+   "start": 233.08,
+   "end": 247.11,
+   "speaker": "T",
+   "text": "Because communities downstream, especially fishing villages near the river mouth, say it would protect the city at their expense. And Doctor Lindqvist warned that in a hotter climate, large open reservoirs lose a lot of water to evaporation."
+  },
+  {
+   "start": 247.7,
+   "end": 250.03,
+   "speaker": "G",
+   "text": "And what's the mood there tonight?"
+  },
+  {
+   "start": 250.62,
+   "end": 265.34,
+   "speaker": "T",
+   "text": "Tense, but not hopeless. The rationing will probably continue at least until the autumn rains. The real question is whether this crisis leads to long-term change, or whether, as one farmer put it to me, everyone forgets about water as soon as it rains again."
+  },
+  {
+   "start": 265.93,
+   "end": 268.08,
+   "speaker": "G",
+   "text": "Tom Reyes, thank you."
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "type": "number_recognition",
+   "prompt": "Listen for the numbers. Write them as digits.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "Current level of the main reservoir: ... per cent"
+     },
+     {
+      "id": "2",
+      "text": "Normal level at this time of year: about ... per cent"
+     },
+     {
+      "id": "3",
+      "text": "Hours of running water per day in several towns"
+     },
+     {
+      "id": "4",
+      "text": "Number of years of below-average rainfall"
+     },
+     {
+      "id": "5",
+      "text": "Share of water in the basin used by agriculture: roughly ... per cent"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "22",
+      "22%",
+      "twenty-two"
+     ],
+     "2": [
+      "60",
+      "60%",
+      "sixty"
+     ],
+     "3": [
+      "8",
+      "eight"
+     ],
+     "4": [
+      "3",
+      "three"
+     ],
+     "5": [
+      "75",
+      "75%",
+      "three-quarters",
+      "three quarters",
+      "3/4"
+     ]
+    }
+   },
+   "explanation": "\"about twenty-two per cent of capacity\"; \"somewhere around sixty per cent\"; \"running water for only eight hours a day\"; \"below average for three years running\"; \"roughly three-quarters of all the water\" (= 75 per cent). Seventy per cent is the global figure, not the basin's."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "According to the report, what is the underlying cause of the crisis?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Three years of unusually low rainfall"
+     },
+     {
+      "id": "b",
+      "text": "Using more water than nature can reliably replace over many years"
+     },
+     {
+      "id": "c",
+      "text": "The construction of a new dam upstream"
+     },
+     {
+      "id": "d",
+      "text": "Leaking pipes in the city of Port Avelin"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"the underlying problem is what they call water stress. The region has been using more water than nature can reliably replace\". The drought \"made things worse\" and \"exposed\" the gap, but \"didn't create\" it (a). The dam is only a proposal (c); leaks are in canals, not city pipes (d)."
+  },
+  {
+   "type": "matching_speakers",
+   "prompt": "Who expresses or reports each idea? Choose Tom (T), Hana (H) or Mateo (M).",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "Farmers are wrongly treated as the people wasting water."
+     },
+     {
+      "id": "2",
+      "text": "The crisis built up slowly over decades."
+     },
+     {
+      "id": "3",
+      "text": "Some people fear big companies will benefit from trading water allocations."
+     },
+     {
+      "id": "4",
+      "text": "Groundwater can only be relied on for a limited time."
+     },
+     {
+      "id": "5",
+      "text": "New technology has cut my own water use."
+     }
+    ],
+    "options": [
+     {
+      "id": "T",
+      "text": "Tom Reyes"
+     },
+     {
+      "id": "H",
+      "text": "Hana Lindqvist"
+     },
+     {
+      "id": "M",
+      "text": "Mateo Ruiz"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "M"
+     ],
+     "2": [
+      "H"
+     ],
+     "3": [
+      "T"
+     ],
+     "4": [
+      "H"
+     ],
+     "5": [
+      "M"
+     ]
+    }
+   },
+   "explanation": "1: Mateo: \"Everyone in the city talks as if we're wasting water.\" 2: Hana: \"Demand in this basin has been rising steadily for thirty years.\" 3: Tom reports that \"Critics fear that large agricultural companies will simply buy up the allocations\". 4: Hana: \"You can borrow from it for a while, but eventually the balance runs out.\" 5: Mateo: \"I use far less water per tree than my father did.\""
+  },
+  {
+   "type": "summary_completion",
+   "prompt": "Complete the summary using words from the box. There are more words than gaps.",
+   "data": {
+    "word_bank": [
+     "drip",
+     "expand",
+     "rebound",
+     "limit",
+     "flood",
+     "save",
+     "greenhouse",
+     "subsidy"
+    ],
+    "text": "When farmers install [[1]] irrigation, each farm uses less water. However, farmers often use the water they have saved to [[2]], for example by planting more land. As a result, total water use across the basin may not fall. This is sometimes called the [[3]] effect. For this reason, Doctor Lindqvist argues that a [[4]] on the total amount of water taken is necessary."
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "drip"
+     ],
+     "2": [
+      "expand"
+     ],
+     "3": [
+      "rebound"
+     ],
+     "4": [
+      "limit"
+     ]
+    }
+   },
+   "explanation": "\"putting in drip irrigation\"; \"they often use the water they've saved to expand\"; \"This is sometimes called the rebound effect\"; \"You need a limit on the total amount that's taken.\" \"Flood\" describes the old method, and \"save\" would reverse the argument."
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Are these statements True, False or Not Given?",
+   "data": {
+    "statements": [
+     {
+      "id": "1",
+      "text": "Washing cars is currently banned in parts of the basin."
+     },
+     {
+      "id": "2",
+      "text": "Mateo paid for his drip irrigation with a government grant."
+     },
+     {
+      "id": "3",
+      "text": "Engineers say up to a third of the water in some canals leaks away."
+     },
+     {
+      "id": "4",
+      "text": "Fishing villages near the river mouth support the new dam."
+     },
+     {
+      "id": "5",
+      "text": "Work on the new dam has already started."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "T"
+     ],
+     "2": [
+      "F"
+     ],
+     "3": [
+      "T"
+     ],
+     "4": [
+      "F"
+     ],
+     "5": [
+      "NG"
+     ]
+    }
+   },
+   "explanation": "1: \"the authorities have banned watering gardens and washing cars\". 2: \"I spent most of my savings putting in drip irrigation\". 3: \"roughly a third of the water in some canals is lost through leaks\". 4: they say it \"would protect the city at their expense\". 5: the dam is only one of the \"proposals on the table\"; no construction is mentioned."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "Why does Doctor Lindqvist compare groundwater to a savings account?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "It can be used for a while to cover a shortfall, but it eventually runs out."
+     },
+     {
+      "id": "b",
+      "text": "It slowly increases in value if it is left alone."
+     },
+     {
+      "id": "c",
+      "text": "Only wealthy farmers are able to use it."
+     },
+     {
+      "id": "d",
+      "text": "It is controlled by banks and regional governments."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "a"
+     ]
+    }
+   },
+   "explanation": "\"You can borrow from it for a while, but eventually the balance runs out.\" She explains that in wet years people \"hide the deficit\" by pumping more groundwater."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "rationing",
+   "pos": "noun",
+   "ipa": "/ˈræʃənɪŋ/",
+   "definition": "controlling the amount of something people are allowed to have because there is not enough",
+   "uzbek": "me'yorlab berish, cheklab taqsimlash",
+   "example": "The rationing will probably continue until the autumn rains.",
+   "collocations": [
+    "water rationing",
+    "introduce rationing"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "deficit",
+   "pos": "noun",
+   "ipa": "/ˈdefɪsɪt/",
+   "definition": "the amount by which something is less than what is needed",
+   "uzbek": "taqchillik, kamomad",
+   "example": "In a wet year, you can hide the deficit.",
+   "collocations": [
+    "water deficit",
+    "budget deficit"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "expose",
+   "pos": "verb",
+   "ipa": "/ɪkˈspəʊz/",
+   "definition": "to make something hidden become visible or known",
+   "uzbek": "fosh qilmoq, yuzaga chiqarmoq",
+   "example": "The drought didn't create that gap. It exposed it.",
+   "collocations": [
+    "expose a weakness",
+    "expose the truth"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "allocation",
+   "pos": "noun",
+   "ipa": "/ˌæləˈkeɪʃn/",
+   "definition": "an amount of something officially given to a person or group",
+   "uzbek": "ajratilgan ulush, taqsimot",
+   "example": "Each farm would be given an allocation that can be bought and sold.",
+   "collocations": [
+    "water allocation",
+    "budget allocation"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "withdrawal",
+   "pos": "noun",
+   "ipa": "/wɪðˈdrɔːəl/",
+   "definition": "the act of taking something out, such as water from a river or money from a bank",
+   "uzbek": "olish, tortib olish (suv olish)",
+   "example": "The government favours a cap on total withdrawals.",
+   "collocations": [
+    "water withdrawals",
+    "cash withdrawal"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "controversial",
+   "pos": "adjective",
+   "ipa": "/ˌkɒntrəˈvɜːʃl/",
+   "definition": "causing a lot of public disagreement",
+   "uzbek": "munozarali, bahsli",
+   "example": "The third proposal is the most controversial.",
+   "collocations": [
+    "a controversial decision",
+    "highly controversial"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "at someone's expense",
+   "pos": "phrase",
+   "ipa": "/ət ˈsʌmwʌnz ɪkˈspens/",
+   "definition": "in a way that harms or costs another person or group",
+   "uzbek": "birovning hisobiga, birovga zarar yetkazib",
+   "example": "The dam would protect the city at their expense.",
+   "collocations": [
+    "at the expense of others",
+    "at their own expense"
+   ],
+   "cefr": "C1",
+   "approved": true
+  }
+ ]
+}

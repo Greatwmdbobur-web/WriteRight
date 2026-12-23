@@ -1,0 +1,448 @@
+{
+ "slug": "b1-navruz-celebrations",
+ "title": "Navruz: Welcoming the Spring",
+ "summary": "A teacher from Samarkand explains to international students how Navruz is celebrated in Uzbekistan: the date, the preparations, a night of cooking sumalak, and the customs of the holiday.",
+ "level": "B1",
+ "content_type": "monologue",
+ "accent": "american",
+ "categories": [
+  "culture-traditions",
+  "geography"
+ ],
+ "pre_listening": {
+  "intro": "Malika, a university teacher in Samarkand, is talking to a group of international exchange students who will spend the spring in Uzbekistan.",
+  "warmup": [
+   "What is your favourite holiday of the year? Why?",
+   "What do you know about Navruz? Tell a partner three things."
+  ],
+  "prediction": [
+   "Malika will talk about food. Which dishes do you think she will mention?"
+  ],
+  "tips": [
+   "Malika explains each custom and then gives a reason. Listen for \"because\" and \"so\"."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Which Navruz custom do you like most? Why?",
+   "Are there similar spring or new year festivals in other countries you know?"
+  ],
+  "speaking": [
+   "Imagine a foreign friend is visiting your family at Navruz. Explain to them what will happen during the day and what they should do."
+  ],
+  "writing": "Write a short blog post (100–120 words) for foreign visitors about how your family celebrates Navruz.",
+  "critical": [
+   "Malika says you shouldn't carry old problems into the new year. Why do you think so many cultures connect a new year with a fresh start?"
+  ]
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 3,
+ "duration_band": "short",
+ "duration_sec": 174,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "M",
+   "name": "Malika",
+   "role": "University teacher from Samarkand",
+   "accent": "american"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/b1-navruz-celebrations.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 14.64,
+   "speaker": "M"
+  },
+  {
+   "start": 15.14,
+   "end": 36.47,
+   "speaker": "M"
+  },
+  {
+   "start": 36.97,
+   "end": 61.53,
+   "speaker": "M"
+  },
+  {
+   "start": 62.03,
+   "end": 83.1,
+   "speaker": "M"
+  },
+  {
+   "start": 83.6,
+   "end": 105.64,
+   "speaker": "M"
+  },
+  {
+   "start": 106.14,
+   "end": 128.05,
+   "speaker": "M"
+  },
+  {
+   "start": 128.55,
+   "end": 138.49,
+   "speaker": "M"
+  },
+  {
+   "start": 138.99,
+   "end": 161.5,
+   "speaker": "M"
+  },
+  {
+   "start": 162.0,
+   "end": 173.07,
+   "speaker": "M"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 14.64,
+   "speaker": "M",
+   "text": "Good morning, everyone. You arrived in Uzbekistan at a wonderful time, because in a few weeks we will celebrate Navruz, our spring festival. So let me tell you what to expect."
+  },
+  {
+   "start": 15.14,
+   "end": 36.47,
+   "speaker": "M",
+   "text": "First, the name. Navruz comes from Persian, and it means new day. We celebrate it on the twenty-first of March. That's the time of the spring equinox, when day and night are about the same length. For us, it is the real start of the new year, because nature wakes up again after the winter."
+  },
+  {
+   "start": 36.97,
+   "end": 61.53,
+   "speaker": "M",
+   "text": "Navruz is very old. People in this region have celebrated it for thousands of years, and today it is celebrated in many countries, for example Iran, Azerbaijan, Tajikistan and Kazakhstan. UNESCO has recognised it as an important part of world culture. In Uzbekistan it is a public holiday, so schools and most offices are closed."
+  },
+  {
+   "start": 62.03,
+   "end": 83.1,
+   "speaker": "M",
+   "text": "Preparation starts early. Families clean their homes from top to bottom and repair anything that is broken. People also try to pay back money they owe, and to make peace with anyone they have argued with. The idea is simple. You shouldn't carry old problems into the new year."
+  },
+  {
+   "start": 83.6,
+   "end": 105.64,
+   "speaker": "M",
+   "text": "Now, the most famous part of Navruz is sumalak. It's a thick, brown, sweet dish made from wheat. First, the wheat grows in water for several days until it has green sprouts. Then the sprouts are crushed, and the juice is mixed with flour and oil. After that, it is cooked in a huge pot for about a whole day, usually all night."
+  },
+  {
+   "start": 106.14,
+   "end": 128.05,
+   "speaker": "M",
+   "text": "And someone must stir it all the time, or it will burn. So women from the neighbourhood take turns, and they sing and talk until morning. It's hard work, but it's one of my favourite memories from childhood. Before cooking, people also put small, clean stones at the bottom of the pot. If you find a stone in your bowl, people say your wish will come true."
+  },
+  {
+   "start": 128.55,
+   "end": 138.49,
+   "speaker": "M",
+   "text": "Here's something surprising. Sumalak tastes sweet, but there is no sugar in it at all. The sweetness comes from the wheat itself."
+  },
+  {
+   "start": 138.99,
+   "end": 161.5,
+   "speaker": "M",
+   "text": "Other Navruz dishes include halim, which is made with wheat and meat, and somsa filled with fresh spring greens. During the holiday, people visit older relatives, there are concerts and fairs in every town, and in some villages you can watch horse riders play a traditional game called kupkari. Many people plant trees, too."
+  },
+  {
+   "start": 162.0,
+   "end": 173.07,
+   "speaker": "M",
+   "text": "So, if a neighbour invites you to help with the sumalak, please say yes. You may not sleep much, but you will understand Navruz much better."
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "type": "note_completion",
+   "prompt": "Complete the students' notes. Write NO MORE THAN TWO WORDS or A NUMBER for each answer.",
+   "data": {
+    "title": "Navruz: notes",
+    "max_words": 2,
+    "text": "Meaning of the name: [[1]]\nDate: 21 March, at the time of the spring [[2]]\nBefore Navruz, families clean and repair their [[3]]\nSumalak is made from [[4]]\nIt is cooked in a huge pot, usually all [[5]]\nIt tastes sweet, but contains no [[6]]"
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "new day"
+     ],
+     "2": [
+      "equinox"
+     ],
+     "3": [
+      "homes",
+      "home",
+      "houses"
+     ],
+     "4": [
+      "wheat"
+     ],
+     "5": [
+      "night"
+     ],
+     "6": [
+      "sugar"
+     ]
+    }
+   },
+   "explanation": "\"it means new day\" / \"the time of the spring equinox\" / \"Families clean their homes from top to bottom and repair anything that is broken\" / \"a thick, brown, sweet dish made from wheat\" / \"for about a whole day, usually all night\" / \"there is no sugar in it at all\"."
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Do these statements agree with what Malika says? Choose True, False or Not Given.",
+   "data": {
+    "mode": "tfng",
+    "statements": [
+     {
+      "id": "1",
+      "text": "Navruz is celebrated only in Uzbekistan."
+     },
+     {
+      "id": "2",
+      "text": "Most offices in Uzbekistan close for Navruz."
+     },
+     {
+      "id": "3",
+      "text": "People try to end arguments before the new year."
+     },
+     {
+      "id": "4",
+      "text": "Sumalak can be bought in supermarkets all year."
+     },
+     {
+      "id": "5",
+      "text": "Malika has happy memories of cooking sumalak as a child."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "F"
+     ],
+     "2": [
+      "T"
+     ],
+     "3": [
+      "T"
+     ],
+     "4": [
+      "NG"
+     ],
+     "5": [
+      "T"
+     ]
+    }
+   },
+   "explanation": "1: \"it is celebrated in many countries, for example Iran, Azerbaijan, Tajikistan and Kazakhstan\". 2: \"it is a public holiday, so schools and most offices are closed\". 3: people \"make peace with anyone they have argued with\". 4: shops and supermarkets are not mentioned. 5: \"it's one of my favourite memories from childhood\"."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "Why do people put small stones in the sumalak pot?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "to make the sumalak cook faster"
+     },
+     {
+      "id": "b",
+      "text": "because finding one is believed to make a wish come true"
+     },
+     {
+      "id": "c",
+      "text": "to make the sumalak sweeter"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"If you find a stone in your bowl, people say your wish will come true.\" The sweetness comes \"from the wheat itself\", not from stones, and cooking time is not connected to the stones."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "Why must someone stir the sumalak all the time?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "so that it does not burn"
+     },
+     {
+      "id": "b",
+      "text": "so that the women can sing together"
+     },
+     {
+      "id": "c",
+      "text": "so that the sprouts grow"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "a"
+     ]
+    }
+   },
+   "explanation": "\"someone must stir it all the time, or it will burn.\" The women do sing, but that is not the reason for stirring. The sprouts grow before cooking, in water."
+  },
+  {
+   "type": "short_answer",
+   "prompt": "Answer the questions. Write NO MORE THAN THREE WORDS.",
+   "data": {
+    "max_words": 3,
+    "items": [
+     {
+      "id": "1",
+      "text": "Which dish is made with wheat and meat?"
+     },
+     {
+      "id": "2",
+      "text": "What is the traditional game with horse riders called?"
+     },
+     {
+      "id": "3",
+      "text": "Who do people visit during the holiday?"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "halim"
+     ],
+     "2": [
+      "kupkari",
+      "kopkari",
+      "ko'pkari"
+     ],
+     "3": [
+      "older relatives",
+      "relatives",
+      "their older relatives"
+     ]
+    }
+   },
+   "explanation": "\"halim, which is made with wheat and meat\" / \"a traditional game called kupkari\" / \"people visit older relatives\"."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "equinox",
+   "pos": "noun",
+   "definition": "one of the two days in the year when day and night are about the same length",
+   "uzbek": "kun-tun tengligi",
+   "example": "We celebrate it at the time of the spring equinox.",
+   "ipa": "/ˈiːkwɪnɒks/",
+   "collocations": [
+    "the spring equinox",
+    "the autumn equinox"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "public holiday",
+   "pos": "noun",
+   "definition": "a day when most people do not go to work or school",
+   "uzbek": "bayram kuni, dam olish kuni (rasmiy)",
+   "example": "In Uzbekistan it is a public holiday.",
+   "ipa": "/ˌpʌblɪk ˈhɒlədeɪ/",
+   "collocations": [
+    "a national public holiday",
+    "on a public holiday"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "make peace",
+   "pos": "phrase",
+   "definition": "to stop arguing and become friends again",
+   "uzbek": "yarashmoq",
+   "example": "People try to make peace with anyone they have argued with.",
+   "ipa": "/meɪk piːs/",
+   "collocations": [
+    "make peace with someone",
+    "try to make peace"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "sprout",
+   "pos": "noun",
+   "definition": "a new young part growing from a seed",
+   "uzbek": "maysa, unib chiqqan nihol",
+   "example": "The wheat grows in water until it has green sprouts.",
+   "ipa": "/spraʊt/",
+   "collocations": [
+    "green sprouts",
+    "wheat sprouts"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "stir",
+   "pos": "verb",
+   "definition": "to move a spoon round and round in food or liquid",
+   "uzbek": "aralashtirmoq, kovlamoq",
+   "example": "Someone must stir it all the time, or it will burn.",
+   "ipa": "/stɜː/",
+   "collocations": [
+    "stir slowly",
+    "stir the soup"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "take turns",
+   "pos": "phrase",
+   "definition": "to do something one after another",
+   "uzbek": "navbatma-navbat qilmoq",
+   "example": "Women from the neighbourhood take turns.",
+   "ipa": "/teɪk tɜːnz/",
+   "collocations": [
+    "take turns to do something",
+    "take it in turns"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "come true",
+   "pos": "phrase",
+   "definition": "(of a wish or dream) to really happen",
+   "uzbek": "ro'yobga chiqmoq, amalga oshmoq",
+   "example": "People say your wish will come true.",
+   "ipa": "/kʌm truː/",
+   "collocations": [
+    "a dream come true",
+    "a wish comes true"
+   ],
+   "cefr": "B1",
+   "approved": true
+  }
+ ]
+}

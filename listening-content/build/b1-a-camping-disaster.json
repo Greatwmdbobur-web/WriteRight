@@ -1,0 +1,416 @@
+{
+ "slug": "b1-a-camping-disaster",
+ "title": "The Camping Trip That Went Wrong",
+ "summary": "A man who hates the outdoors goes camping with his friend and his cousin. There are no tent poles, a hungry raccoon and a storm, but the morning brings a surprise.",
+ "level": "B1",
+ "content_type": "story",
+ "accent": "american",
+ "categories": [
+  "short-stories",
+  "american-english"
+ ],
+ "pre_listening": {
+  "intro": "You will hear a man tell a funny story about a camping trip with two friends.",
+  "warmup": [
+   "Have you ever slept in a tent? Did you enjoy it?",
+   "What things do people need to take on a camping trip?"
+  ],
+  "prediction": [
+   "The title says the trip went wrong. Guess three things that could go wrong on a camping trip."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Why do you think the friends laughed so much in the morning?",
+   "Would you like to go camping? Where would you go?"
+  ],
+  "speaking": [
+   "Tell a partner about a trip or a day when things went wrong. How did it end?"
+  ],
+  "writing": "Write a short story (100-120 words) about a trip that went wrong but ended well. Use \"first\", \"next\", \"then\" and \"in the end\".",
+  "critical": [
+   "Danny says he would go camping again. Why might a bad experience make a good memory?"
+  ]
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 3,
+ "duration_band": "short",
+ "duration_sec": 113,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Danny",
+   "role": "Narrator",
+   "accent": "american"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/b1-a-camping-disaster.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 17.07,
+   "speaker": "A"
+  },
+  {
+   "start": 17.57,
+   "end": 30.69,
+   "speaker": "A"
+  },
+  {
+   "start": 31.19,
+   "end": 43.9,
+   "speaker": "A"
+  },
+  {
+   "start": 44.4,
+   "end": 55.65,
+   "speaker": "A"
+  },
+  {
+   "start": 56.15,
+   "end": 71.34,
+   "speaker": "A"
+  },
+  {
+   "start": 71.84,
+   "end": 87.35,
+   "speaker": "A"
+  },
+  {
+   "start": 87.85,
+   "end": 100.84,
+   "speaker": "A"
+  },
+  {
+   "start": 101.34,
+   "end": 112.6,
+   "speaker": "A"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 17.07,
+   "speaker": "A",
+   "text": "Last summer, my friend Ben and my cousin Rosa persuaded me to go camping. Now, I'm not an outdoors person. My idea of nature is a park with a coffee shop. But they promised it would be fun, so one Friday afternoon we drove two hours to Pine Lake."
+  },
+  {
+   "start": 17.57,
+   "end": 30.69,
+   "speaker": "A",
+   "text": "The first problem appeared as soon as we arrived. Ben opened the tent bag, looked inside, and went very quiet. Where are the poles, he asked. We looked everywhere. The poles were still in his garage, next to his bike."
+  },
+  {
+   "start": 31.19,
+   "end": 43.9,
+   "speaker": "A",
+   "text": "Rosa, who is the most practical person I know, didn't panic. She tied one end of the tent to a tree and the other end to the roof of the car. It looked terrible, like a giant blue sock, but it stood up."
+  },
+  {
+   "start": 44.4,
+   "end": 55.65,
+   "speaker": "A",
+   "text": "Next, dinner. Ben had brought sausages, and he was very proud of the fire he made. While he was looking for more wood, and Rosa and I were filling water bottles at the lake, we heard a noise."
+  },
+  {
+   "start": 56.15,
+   "end": 71.34,
+   "speaker": "A",
+   "text": "A raccoon was standing on our picnic table, holding a sausage in its little hands. It looked at us, completely calm, and walked off into the trees. It came back twice more. In the end, it ate better than we did. We had bread and chips for dinner."
+  },
+  {
+   "start": 71.84,
+   "end": 87.35,
+   "speaker": "A",
+   "text": "At around midnight, it started to rain. Not a little rain. A real storm. Our sock tent slowly filled with water, and at two in the morning we gave up and climbed into the car. Three adults, one small car, and three wet sleeping bags. I don't think anyone slept."
+  },
+  {
+   "start": 87.85,
+   "end": 100.84,
+   "speaker": "A",
+   "text": "But here's the strange part. When the sun came up, the lake was absolutely beautiful, with mist on the water and birds everywhere. We sat on the wet grass and laughed for about ten minutes without stopping."
+  },
+  {
+   "start": 101.34,
+   "end": 112.6,
+   "speaker": "A",
+   "text": "Then we drove to a little diner in the nearest town and ate the biggest pancakes of our lives. Would I go camping again? Actually, yes. But next time, I'm checking the bag myself."
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "type": "ordering",
+   "prompt": "Put the events of the story in the correct order.",
+   "data": {
+    "events": [
+     {
+      "id": "a",
+      "text": "Ben discovered that something important was missing."
+     },
+     {
+      "id": "b",
+      "text": "Rosa found a way to put the tent up."
+     },
+     {
+      "id": "c",
+      "text": "An animal took some of their food."
+     },
+     {
+      "id": "d",
+      "text": "Heavy rain started."
+     },
+     {
+      "id": "e",
+      "text": "The friends moved into the car."
+     },
+     {
+      "id": "f",
+      "text": "They had a big breakfast in town."
+     }
+    ]
+   },
+   "answer": {
+    "order": [
+     "a",
+     "b",
+     "c",
+     "d",
+     "e",
+     "f"
+    ]
+   },
+   "explanation": "Ben found the poles were missing, Rosa tied the tent to a tree and the car, the raccoon took sausages at dinner, the storm began \"at around midnight\", they climbed into the car \"at two in the morning\", and in the morning they drove to a diner for pancakes."
+  },
+  {
+   "type": "summary_completion",
+   "prompt": "Complete the summary with words from the box. There are more words than gaps.",
+   "data": {
+    "max_words": 1,
+    "text": "Danny is not an [[1]] person, but his friend and his cousin persuaded him to go camping.\nRosa stayed calm because she is very [[2]].\nThe tent looked like a giant blue [[3]].\nFor dinner, the friends only had bread and [[4]].\nIn the morning, there was [[5]] on the lake.",
+    "word_bank": [
+     "outdoors",
+     "practical",
+     "sock",
+     "chips",
+     "mist",
+     "nervous",
+     "bag",
+     "sausages",
+     "ice",
+     "angry"
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "outdoors"
+     ],
+     "2": [
+      "practical"
+     ],
+     "3": [
+      "sock"
+     ],
+     "4": [
+      "chips"
+     ],
+     "5": [
+      "mist"
+     ]
+    }
+   },
+   "explanation": "\"I'm not an outdoors person\" / \"Rosa, who is the most practical person I know, didn't panic\" / \"like a giant blue sock\" / \"We had bread and chips for dinner.\" The raccoon ate the sausages, so \"sausages\" is wrong. / \"with mist on the water\"."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "Why did the friends spend the night in the car?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "It was too cold outside."
+     },
+     {
+      "id": "b",
+      "text": "Water got into the tent."
+     },
+     {
+      "id": "c",
+      "text": "They were afraid of the raccoon."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"Our sock tent slowly filled with water, and at two in the morning we gave up and climbed into the car.\" Cold is not mentioned (a). The raccoon was calm and only wanted food (c)."
+  },
+  {
+   "type": "speaker_attitude",
+   "prompt": "How did the people in the story feel? Choose the best word for each. There is one extra word.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "Ben, when he looked inside the tent bag"
+     },
+     {
+      "id": "2",
+      "text": "Rosa, when they had no poles"
+     },
+     {
+      "id": "3",
+      "text": "Ben, about the fire he made"
+     },
+     {
+      "id": "4",
+      "text": "The three friends, when the sun came up"
+     }
+    ],
+    "options": [
+     {
+      "id": "shocked",
+      "text": "shocked"
+     },
+     {
+      "id": "calm",
+      "text": "calm"
+     },
+     {
+      "id": "proud",
+      "text": "proud"
+     },
+     {
+      "id": "amused",
+      "text": "amused and happy"
+     },
+     {
+      "id": "bored",
+      "text": "bored"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "shocked"
+     ],
+     "2": [
+      "calm"
+     ],
+     "3": [
+      "proud"
+     ],
+     "4": [
+      "amused"
+     ]
+    }
+   },
+   "explanation": "1: Ben \"went very quiet\" when he saw the poles were missing. 2: Rosa \"didn't panic\". 3: \"he was very proud of the fire he made\". 4: \"We sat on the wet grass and laughed for about ten minutes\". Nobody is bored."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "persuade",
+   "pos": "verb",
+   "definition": "to make someone agree to do something by giving reasons",
+   "uzbek": "ko'ndirmoq, ishontirmoq",
+   "example": "My friend and my cousin persuaded me to go camping.",
+   "ipa": "/pəˈsweɪd/",
+   "collocations": [
+    "persuade someone to do something",
+    "try to persuade"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "practical",
+   "pos": "adjective",
+   "definition": "good at dealing with real problems and making things work",
+   "uzbek": "amaliy, ishbilarmon",
+   "example": "Rosa is the most practical person I know.",
+   "ipa": "/ˈpræktɪkl/",
+   "collocations": [
+    "a practical person",
+    "practical advice"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "panic",
+   "pos": "verb",
+   "definition": "to suddenly feel so worried that you cannot think clearly",
+   "uzbek": "vahimaga tushmoq, sarosimaga tushmoq",
+   "example": "Rosa didn't panic.",
+   "ipa": "/ˈpænɪk/",
+   "collocations": [
+    "don't panic",
+    "start to panic"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "give up",
+   "pos": "phrasal verb",
+   "definition": "to stop trying to do something",
+   "uzbek": "taslim bo'lmoq, voz kechmoq",
+   "example": "At two in the morning we gave up and climbed into the car.",
+   "ipa": "/ɡɪv ˈʌp/",
+   "collocations": [
+    "give up trying",
+    "never give up"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "mist",
+   "pos": "noun",
+   "definition": "a thin cloud of very small drops of water near the ground",
+   "uzbek": "tuman (yengil)",
+   "example": "There was mist on the water.",
+   "ipa": "/mɪst/",
+   "collocations": [
+    "morning mist",
+    "thick mist"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "diner",
+   "pos": "noun",
+   "definition": "in the US, a small, simple restaurant",
+   "uzbek": "kichik oddiy restoran, kafe",
+   "example": "We drove to a little diner in the nearest town.",
+   "ipa": "/ˈdaɪnə/",
+   "collocations": [
+    "a roadside diner",
+    "eat at a diner"
+   ],
+   "cefr": "B2",
+   "approved": true
+  }
+ ]
+}

@@ -1,0 +1,424 @@
+{
+ "slug": "b1-a-tour-of-khiva",
+ "title": "A Walking Tour of Khiva",
+ "summary": "A local guide welcomes a group to Itchan Kala, the old inner town of Khiva, and introduces its walls, the unfinished Kalta Minor minaret and other famous sights.",
+ "level": "B1",
+ "content_type": "monologue",
+ "accent": "british",
+ "categories": [
+  "travel",
+  "history",
+  "culture-traditions"
+ ],
+ "pre_listening": {
+  "intro": "You will hear a tour guide at the start of a walking tour in Khiva, in the Khorezm region of Uzbekistan. The guide is a fictional character, but the places she describes are real.",
+  "warmup": [
+   "Have you been to Khiva, Bukhara or Samarkand? What do you remember?",
+   "What do tourists usually want to know when they visit an old city?"
+  ],
+  "prediction": [
+   "The guide talks about an unfinished minaret. Why might a building never be finished? Guess one reason."
+  ],
+  "tips": [
+   "Guides often give numbers and dates. Listen for \"about\" and \"more than\", which show the number is not exact."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Which place in Khiva would you most like to see? Why?",
+   "Is it good that families still live inside a historic town like Itchan Kala? What are the advantages and problems?"
+  ],
+  "speaking": [
+   "Be a tour guide. Give a one-minute welcome talk about a historic place in your own town or region."
+  ],
+  "writing": "Write a short paragraph (100-120 words) for a travel website describing one historic building in Uzbekistan.",
+  "critical": [
+   "The guide says the well story is \"a legend, not history\". Why is it important for guides to separate legends from facts?"
+  ]
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 3,
+ "duration_band": "short",
+ "duration_sec": 139,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Dilnoza",
+   "role": "Tour guide in Khiva",
+   "accent": "british"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/b1-a-tour-of-khiva.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 18.22,
+   "speaker": "A"
+  },
+  {
+   "start": 18.72,
+   "end": 36.58,
+   "speaker": "A"
+  },
+  {
+   "start": 37.08,
+   "end": 53.99,
+   "speaker": "A"
+  },
+  {
+   "start": 54.49,
+   "end": 68.51,
+   "speaker": "A"
+  },
+  {
+   "start": 69.01,
+   "end": 94.63,
+   "speaker": "A"
+  },
+  {
+   "start": 95.13,
+   "end": 107.1,
+   "speaker": "A"
+  },
+  {
+   "start": 107.6,
+   "end": 121.64,
+   "speaker": "A"
+  },
+  {
+   "start": 122.14,
+   "end": 131.27,
+   "speaker": "A"
+  },
+  {
+   "start": 131.77,
+   "end": 138.19,
+   "speaker": "A"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 18.22,
+   "speaker": "A",
+   "text": "Good morning, everyone, and welcome to Khiva. My name is Dilnoza, and I'll be your guide this morning. We're standing in front of the west gate of Itchan Kala, the old inner town. Please stay close to me, because the streets inside are narrow and it's easy to get lost."
+  },
+  {
+   "start": 18.72,
+   "end": 36.58,
+   "speaker": "A",
+   "text": "First, look at these walls. They're made of mud brick, and in places they're about ten metres high. They go all the way around the old town, for more than two kilometres. In the past, they protected the city from attacks and from the desert winds. There are four gates, one on each side."
+  },
+  {
+   "start": 37.08,
+   "end": 53.99,
+   "speaker": "A",
+   "text": "In nineteen ninety, Itchan Kala became the first place in Uzbekistan on the UNESCO World Heritage List. But it isn't just a museum. Families still live here, and you'll see children playing and people selling carpets, fur hats and wooden boxes."
+  },
+  {
+   "start": 54.49,
+   "end": 68.51,
+   "speaker": "A",
+   "text": "There's an old legend about how Khiva began. People say that long ago a well was dug here in the desert, and the town grew around it. Of course, it's a legend, not history, but local people love to tell it."
+  },
+  {
+   "start": 69.01,
+   "end": 94.63,
+   "speaker": "A",
+   "text": "Now, let's walk inside. The short, wide tower in front of you, covered in blue and green tiles, is the Kalta Minor minaret. Kalta means short. Its story is a little sad. In the eighteen fifties, the ruler of Khiva, Muhammad Amin Khan, started building it. He wanted it to be one of the tallest minarets in the region. Some people say he wanted to see all the way to Bukhara from the top."
+  },
+  {
+   "start": 95.13,
+   "end": 107.1,
+   "speaker": "A",
+   "text": "But the khan died in eighteen fifty-five, and the work stopped. So it stayed unfinished, at around thirty metres. Many visitors think it's the most beautiful building in the city."
+  },
+  {
+   "start": 107.6,
+   "end": 121.64,
+   "speaker": "A",
+   "text": "If you want a really tall tower, you'll see the Islam Khodja minaret later. It was built in the early twentieth century, and it's the tallest in Khiva. You can climb it, but there are a lot of steps, so bring water."
+  },
+  {
+   "start": 122.14,
+   "end": 131.27,
+   "speaker": "A",
+   "text": "After that, we'll visit the Juma Mosque. Inside, there are more than two hundred carved wooden columns, and some of them are many centuries old."
+  },
+  {
+   "start": 131.77,
+   "end": 138.19,
+   "speaker": "A",
+   "text": "Our tour lasts about two hours, and we'll stop for tea at eleven. Any questions before we start?"
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "type": "sentence_completion",
+   "prompt": "Complete the sentences. Write NO MORE THAN TWO WORDS or A NUMBER.",
+   "data": {
+    "max_words": 2,
+    "text": "The walls of Itchan Kala are made of mud [[1]].\nThe walls are more than [[2]] kilometres long.\nItchan Kala joined the UNESCO World Heritage List in [[3]].\nThe group will stop for tea at [[4]]."
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "brick",
+      "bricks"
+     ],
+     "2": [
+      "two",
+      "2"
+     ],
+     "3": [
+      "nineteen ninety",
+      "1990"
+     ],
+     "4": [
+      "eleven",
+      "11",
+      "11 o'clock",
+      "eleven o'clock"
+     ]
+    }
+   },
+   "explanation": "\"They're made of mud brick\" / \"for more than two kilometres\" (ten is the height in metres, not the length) / \"In nineteen ninety, Itchan Kala became the first place in Uzbekistan on the UNESCO World Heritage List\" / \"we'll stop for tea at eleven\"."
+  },
+  {
+   "type": "matching_information",
+   "prompt": "Which place does each sentence describe? You may use a letter more than once.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "It was never completed."
+     },
+     {
+      "id": "2",
+      "text": "It has many old wooden columns."
+     },
+     {
+      "id": "3",
+      "text": "It protected people from the wind."
+     },
+     {
+      "id": "4",
+      "text": "Visitors can go up to the top."
+     },
+     {
+      "id": "5",
+      "text": "Its name describes its height."
+     }
+    ],
+    "options": [
+     {
+      "id": "a",
+      "text": "the city walls"
+     },
+     {
+      "id": "b",
+      "text": "the Kalta Minor minaret"
+     },
+     {
+      "id": "c",
+      "text": "the Islam Khodja minaret"
+     },
+     {
+      "id": "d",
+      "text": "the Juma Mosque"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "b"
+     ],
+     "2": [
+      "d"
+     ],
+     "3": [
+      "a"
+     ],
+     "4": [
+      "c"
+     ],
+     "5": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "1: Kalta Minor \"stayed unfinished\". 2: The Juma Mosque has \"more than two hundred carved wooden columns\". 3: The walls \"protected the city from attacks and from the desert winds\". 4: The Islam Khodja minaret: \"You can climb it\". 5: \"Kalta means short.\""
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Do these statements agree with the guide's talk? Choose True, False or Not Given.",
+   "data": {
+    "mode": "tfng",
+    "statements": [
+     {
+      "id": "1",
+      "text": "Nobody lives inside Itchan Kala today."
+     },
+     {
+      "id": "2",
+      "text": "The guide presents the story of the well as historical fact."
+     },
+     {
+      "id": "3",
+      "text": "The Kalta Minor is decorated with blue and green tiles."
+     },
+     {
+      "id": "4",
+      "text": "Visitors must pay extra to climb the Islam Khodja minaret."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "F"
+     ],
+     "2": [
+      "F"
+     ],
+     "3": [
+      "T"
+     ],
+     "4": [
+      "NG"
+     ]
+    }
+   },
+   "explanation": "1: \"Families still live here\". 2: \"it's a legend, not history\". 3: \"covered in blue and green tiles\". 4: She says you can climb it and should bring water, but she says nothing about a ticket or price."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "Why was the Kalta Minor never finished?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "The ruler ran out of money."
+     },
+     {
+      "id": "b",
+      "text": "The ruler who started it died."
+     },
+     {
+      "id": "c",
+      "text": "The tower became too dangerous to build."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"the khan died in eighteen fifty-five, and the work stopped.\" Money (a) and danger (c) are not mentioned."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "narrow",
+   "pos": "adjective",
+   "definition": "not wide",
+   "uzbek": "tor",
+   "example": "The streets inside are narrow.",
+   "ipa": "/ˈnærəʊ/",
+   "collocations": [
+    "a narrow street",
+    "narrow lanes"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "protect",
+   "pos": "verb",
+   "definition": "to keep someone or something safe from harm",
+   "uzbek": "himoya qilmoq",
+   "example": "They protected the city from attacks and from the desert winds.",
+   "ipa": "/prəˈtekt/",
+   "collocations": [
+    "protect from",
+    "protect the city"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "legend",
+   "pos": "noun",
+   "definition": "an old, popular story that may not be true",
+   "uzbek": "afsona, rivoyat",
+   "example": "There's an old legend about how Khiva began.",
+   "ipa": "/ˈledʒənd/",
+   "collocations": [
+    "an old legend",
+    "according to legend"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "minaret",
+   "pos": "noun",
+   "definition": "a tall, thin tower that is part of or near a mosque",
+   "uzbek": "minora",
+   "example": "The short, wide tower is the Kalta Minor minaret.",
+   "ipa": "/ˌmɪnəˈret/",
+   "collocations": [
+    "climb a minaret",
+    "a tiled minaret"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "unfinished",
+   "pos": "adjective",
+   "definition": "not completed",
+   "uzbek": "tugallanmagan, chala qolgan",
+   "example": "It stayed unfinished, at around thirty metres.",
+   "ipa": "/ʌnˈfɪnɪʃt/",
+   "collocations": [
+    "an unfinished building",
+    "remain unfinished"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "carved",
+   "pos": "adjective",
+   "definition": "cut into a shape or pattern, often in wood or stone",
+   "uzbek": "o'ymakor, naqshinkor (o'yib ishlangan)",
+   "example": "There are more than two hundred carved wooden columns.",
+   "ipa": "/kɑːvd/",
+   "collocations": [
+    "carved wood",
+    "carved columns"
+   ],
+   "cefr": "B2",
+   "approved": true
+  }
+ ]
+}

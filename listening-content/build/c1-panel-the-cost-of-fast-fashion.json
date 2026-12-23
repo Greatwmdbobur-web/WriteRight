@@ -1,0 +1,709 @@
+{
+ "slug": "c1-panel-the-cost-of-fast-fashion",
+ "title": "Panel: Who Really Pays for Fast Fashion?",
+ "summary": "A designer, an economist and a campaigner debate cheap clothing: jobs and low prices on one side, waste and workers' rights on the other. Follow three positions that overlap more than they first seem to.",
+ "level": "C1",
+ "content_type": "debate",
+ "accent": "mixed",
+ "categories": [
+  "business-english",
+  "debates",
+  "nature-environment"
+ ],
+ "pre_listening": {
+  "intro": "You will hear a panel discussion from a business and society radio programme. Three guests discuss the true cost of cheap, quickly changing fashion. They agree on some points and disagree sharply on others.",
+  "warmup": [
+   "How many items of clothing do you buy in a typical year? How many do you stop wearing quickly?",
+   "Do you know where your favourite piece of clothing was made?"
+  ],
+  "prediction": [
+   "What do you think an economist, a designer and a campaigner might each say about cheap clothes?"
+  ],
+  "tips": [
+   "Track who says what. Speakers often concede a point before disagreeing: \"I accept that, but\".",
+   "Listen for the attitude behind polite language, such as \"with respect\" or \"that's a fair challenge\"."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Which speaker did you find most convincing, and why?",
+   "Would you pay more for clothes if you knew exactly where and how they were made?"
+  ],
+  "speaking": [
+   "Role-play: in groups of three, take the positions of Lucia, Martin and Sam and discuss whether your university should sell cheap branded clothing."
+  ],
+  "writing": "Write a 250-word opinion essay: \"Cheap clothing does more good than harm.\" Refer to at least two arguments from the panel.",
+  "critical": [
+   "Martin says most people care about ethics but buy the cheaper option anyway. Is this a reason to regulate, or a reason to respect shoppers' choices?"
+  ]
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 4,
+ "duration_band": "medium",
+ "duration_sec": 259,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "H",
+   "name": "Hannah Cole",
+   "role": "Moderator",
+   "accent": "british"
+  },
+  {
+   "id": "L",
+   "name": "Lucia Ferrante",
+   "role": "Fashion designer with a small label",
+   "accent": "american"
+  },
+  {
+   "id": "M",
+   "name": "Doctor Martin Okafor",
+   "role": "Development economist",
+   "accent": "british"
+  },
+  {
+   "id": "S",
+   "name": "Sam Rivera",
+   "role": "Campaigner for garment workers",
+   "accent": "american"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/c1-panel-the-cost-of-fast-fashion.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 18.43,
+   "speaker": "H"
+  },
+  {
+   "start": 19.02,
+   "end": 43.62,
+   "speaker": "L"
+  },
+  {
+   "start": 44.21,
+   "end": 48.59,
+   "speaker": "H"
+  },
+  {
+   "start": 49.18,
+   "end": 77.69,
+   "speaker": "M"
+  },
+  {
+   "start": 78.28,
+   "end": 80.76,
+   "speaker": "H"
+  },
+  {
+   "start": 81.35,
+   "end": 101.53,
+   "speaker": "S"
+  },
+  {
+   "start": 102.12,
+   "end": 109.39,
+   "speaker": "H"
+  },
+  {
+   "start": 109.98,
+   "end": 131.96,
+   "speaker": "S"
+  },
+  {
+   "start": 132.55,
+   "end": 153.94,
+   "speaker": "M"
+  },
+  {
+   "start": 154.53,
+   "end": 174.52,
+   "speaker": "L"
+  },
+  {
+   "start": 175.11,
+   "end": 178.18,
+   "speaker": "H"
+  },
+  {
+   "start": 178.77,
+   "end": 195.67,
+   "speaker": "L"
+  },
+  {
+   "start": 196.26,
+   "end": 197.56,
+   "speaker": "H"
+  },
+  {
+   "start": 198.15,
+   "end": 215.35,
+   "speaker": "M"
+  },
+  {
+   "start": 215.94,
+   "end": 217.86,
+   "speaker": "H"
+  },
+  {
+   "start": 218.45,
+   "end": 235.68,
+   "speaker": "S"
+  },
+  {
+   "start": 236.27,
+   "end": 247.05,
+   "speaker": "M"
+  },
+  {
+   "start": 247.64,
+   "end": 254.02,
+   "speaker": "L"
+  },
+  {
+   "start": 254.61,
+   "end": 258.19,
+   "speaker": "H"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 18.43,
+   "speaker": "H",
+   "text": "Good evening. Our topic tonight is fast fashion: clothing designed, made and sold very quickly and very cheaply, with new styles arriving in shops almost every week. Is it a democratic success story or an environmental and social disaster? Lucia, you design clothes. Let's start with you."
+  },
+  {
+   "start": 19.02,
+   "end": 43.62,
+   "speaker": "L",
+   "text": "Thanks, Hannah. I'll be honest: I run a small label, I make clothes in short runs, and some pieces only to order. So I'm hardly neutral. My problem with fast fashion isn't that clothes are cheap. It's that they're designed to be disposable. When a shirt is made to look good on a phone screen rather than to survive thirty washes, something has gone wrong in the design process itself."
+  },
+  {
+   "start": 44.21,
+   "end": 48.59,
+   "speaker": "H",
+   "text": "Martin, you're an economist who works on manufacturing in developing countries."
+  },
+  {
+   "start": 49.18,
+   "end": 77.69,
+   "speaker": "M",
+   "text": "Yes, and I'd like to complicate the story a little. Garment factories have been, historically, one of the first steps out of farming for millions of workers, very often young women. The wages are low by European standards, sometimes shockingly low, but for many workers they're higher than the alternatives available to them. And at the other end of the chain, cheap clothing genuinely matters to families on tight budgets in rich countries too. So I'm wary of any argument that treats low prices as simply bad."
+  },
+  {
+   "start": 78.28,
+   "end": 80.76,
+   "speaker": "H",
+   "text": "Sam, you campaign for garment workers."
+  },
+  {
+   "start": 81.35,
+   "end": 101.53,
+   "speaker": "S",
+   "text": "And with respect to Martin, the fact that a job is better than a worse job doesn't make it a good job. We're talking about workers who are often pushed to meet impossible targets, who may lose their jobs if they try to organise, and who sometimes work in buildings that are not safe. The low price on the label is possible partly because those costs are paid by somebody else."
+  },
+  {
+   "start": 102.12,
+   "end": 109.39,
+   "speaker": "H",
+   "text": "Let's widen it to the environment. Sam, the industry increasingly talks about recycling. Does that answer the problem?"
+  },
+  {
+   "start": 109.98,
+   "end": 131.96,
+   "speaker": "S",
+   "text": "Frankly, no. Recycling is the industry's favourite word and its weakest promise. Most clothing is made from blends of fibres that are very hard to separate, so only a tiny share of old clothes is turned into new clothes. A lot of what you drop into a collection bin is exported, sold cheaply or, in the end, thrown away. Putting a recycling logo on a cheap dress can be a form of greenwashing."
+  },
+  {
+   "start": 132.55,
+   "end": 153.94,
+   "speaker": "M",
+   "text": "I don't disagree with that, actually. Where I'd put it differently is the solution. As an economist, I'd say the core problem is that the price of a garment doesn't include its full cost: the pollution, the waste, the water. Economists call these externalities. So rather than banning cheap clothes, I'd make producers pay for what happens to their products at the end of their life. If that raises prices a bit, so be it."
+  },
+  {
+   "start": 154.53,
+   "end": 174.52,
+   "speaker": "L",
+   "text": "Which, I'd point out, is exactly what small designers already experience. My prices are higher because I'm paying something closer to the real cost. But I'll admit, and this is uncomfortable for me, that my clothes are out of reach for a lot of people. A student can't buy a coat from me every winter."
+  },
+  {
+   "start": 175.11,
+   "end": 178.18,
+   "speaker": "H",
+   "text": "So what would each of you actually change? Lucia?"
+  },
+  {
+   "start": 178.77,
+   "end": 195.67,
+   "speaker": "L",
+   "text": "Design for repair. Stronger seams, spare buttons, simple fabrics that can be recycled. And I'd love to see repair services in every shopping street again. Making clothes last longer is the cheapest environmental policy there is."
+  },
+  {
+   "start": 196.26,
+   "end": 197.56,
+   "speaker": "H",
+   "text": "Martin?"
+  },
+  {
+   "start": 198.15,
+   "end": 215.35,
+   "speaker": "M",
+   "text": "Make brands responsible for their whole supply chain, by law, and for the waste their products create. But do it in cooperation with producing countries, not by suddenly moving orders elsewhere. If brands simply leave a country because the rules got tougher, the workers we're trying to help are the first to lose."
+  },
+  {
+   "start": 215.94,
+   "end": 217.86,
+   "speaker": "H",
+   "text": "Sam, you're shaking your head."
+  },
+  {
+   "start": 218.45,
+   "end": 235.68,
+   "speaker": "S",
+   "text": "Only slightly. I agree about legal responsibility. Voluntary codes have been tried for decades, and they haven't worked well enough. But I'd add transparency. Brands should publish where their clothes are made, factory by factory. Once that information is public, journalists, unions and shoppers can do the rest."
+  },
+  {
+   "start": 236.27,
+   "end": 247.05,
+   "speaker": "M",
+   "text": "That's a fair challenge, and I'd support it. I'd simply warn against assuming that shoppers will do the rest. Most people say they care about ethics and then buy the cheaper option anyway."
+  },
+  {
+   "start": 247.64,
+   "end": 254.02,
+   "speaker": "L",
+   "text": "Which is why it can't be left to shoppers alone. It has to be built into the rules and into the design."
+  },
+  {
+   "start": 254.61,
+   "end": 258.19,
+   "speaker": "H",
+   "text": "On that rare note of agreement, we'll have to stop. Thank you all."
+  }
+ ],
+ "sections": [
+  {
+   "title": "Opening positions",
+   "start": 0.6,
+   "end": 101.53
+  },
+  {
+   "title": "The environmental question",
+   "start": 101.53,
+   "end": 174.52
+  },
+  {
+   "title": "What should change?",
+   "start": 174.52,
+   "end": 258.99
+  }
+ ],
+ "questions": [
+  {
+   "type": "matching_speakers",
+   "prompt": "Who expresses each opinion? Choose Lucia (L), Martin (M) or Sam (S).",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "Low-paid factory work can still be better than the other jobs available."
+     },
+     {
+      "id": "2",
+      "text": "The real problem starts at the design stage."
+     },
+     {
+      "id": "3",
+      "text": "Recycling claims can mislead customers."
+     },
+     {
+      "id": "4",
+      "text": "Brands leaving a country could hurt the people reforms are meant to protect."
+     },
+     {
+      "id": "5",
+      "text": "My own products are too expensive for some people."
+     }
+    ],
+    "options": [
+     {
+      "id": "L",
+      "text": "Lucia"
+     },
+     {
+      "id": "M",
+      "text": "Martin"
+     },
+     {
+      "id": "S",
+      "text": "Sam"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "M"
+     ],
+     "2": [
+      "L"
+     ],
+     "3": [
+      "S"
+     ],
+     "4": [
+      "M"
+     ],
+     "5": [
+      "L"
+     ]
+    }
+   },
+   "explanation": "1 Martin: wages \"are higher than the alternatives available to them\". 2 Lucia: \"something has gone wrong in the design process itself\". 3 Sam: a recycling logo \"can be a form of greenwashing\". 4 Martin: \"the workers we're trying to help are the first to lose\". 5 Lucia: \"my clothes are out of reach for a lot of people\"."
+  },
+  {
+   "type": "multiple_matching",
+   "prompt": "Which speaker or speakers support each idea? Choose ONE OR MORE speakers for each.",
+   "data": {
+    "multi": true,
+    "items": [
+     {
+      "id": "1",
+      "text": "Brands should be legally responsible for their supply chains."
+     },
+     {
+      "id": "2",
+      "text": "Shoppers' choices alone will not solve the problem."
+     },
+     {
+      "id": "3",
+      "text": "Brands should publish the names of the factories they use."
+     },
+     {
+      "id": "4",
+      "text": "Only a small amount of clothing is recycled into new clothes."
+     }
+    ],
+    "options": [
+     {
+      "id": "L",
+      "text": "Lucia"
+     },
+     {
+      "id": "M",
+      "text": "Martin"
+     },
+     {
+      "id": "S",
+      "text": "Sam"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "M",
+      "S"
+     ],
+     "2": [
+      "L",
+      "M"
+     ],
+     "3": [
+      "S",
+      "M"
+     ],
+     "4": [
+      "S",
+      "M"
+     ]
+    }
+   },
+   "explanation": "1 Martin wants brands responsible \"by law\" and Sam says \"I agree about legal responsibility\". 2 Martin warns \"against assuming that shoppers will do the rest\" and Lucia says it \"can't be left to shoppers alone\". 3 Sam proposes publishing factories and Martin says \"I'd support it\". 4 Sam says \"only a tiny share\" is turned into new clothes, and Martin replies \"I don't disagree with that\". Lucia talks about recyclable fabrics, but not about how much is recycled."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "What does Martin mean by \"externalities\"?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "costs of making clothes in factories abroad"
+     },
+     {
+      "id": "b",
+      "text": "costs that are not included in the price the shopper pays"
+     },
+     {
+      "id": "c",
+      "text": "taxes that governments add to imported clothing"
+     },
+     {
+      "id": "d",
+      "text": "profits that brands send to other countries"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "He says \"the price of a garment doesn't include its full cost: the pollution, the waste, the water. Economists call these externalities.\" Factories abroad (a) are discussed elsewhere; taxes (c) and profits (d) are not what he defines."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "Why does Lucia call repair \"the cheapest environmental policy there is\"?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Repair services are paid for by the government."
+     },
+     {
+      "id": "b",
+      "text": "Clothes that last longer mean fewer new clothes need to be made."
+     },
+     {
+      "id": "c",
+      "text": "Repaired clothes can be sold at higher prices."
+     },
+     {
+      "id": "d",
+      "text": "Repair is cheaper for brands than recycling."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "She argues for \"making clothes last longer\"; the implication is that durable clothes reduce the need for new production. She does not mention government funding, resale prices or a cost comparison with recycling."
+  },
+  {
+   "type": "speaker_attitude",
+   "prompt": "Choose the best description of each speaker's attitude at that moment.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "Martin, at the start, about arguments against low prices"
+     },
+     {
+      "id": "2",
+      "text": "Sam, about the industry's recycling promises"
+     },
+     {
+      "id": "3",
+      "text": "Lucia, about the price of her own clothes"
+     },
+     {
+      "id": "4",
+      "text": "Sam, about Martin's plan for legal responsibility"
+     }
+    ],
+    "options": [
+     {
+      "id": "wary",
+      "text": "cautious and sceptical"
+     },
+     {
+      "id": "scornful",
+      "text": "openly dismissive"
+     },
+     {
+      "id": "uneasy",
+      "text": "uncomfortably self-critical"
+     },
+     {
+      "id": "partial",
+      "text": "mostly in agreement, with an addition"
+     },
+     {
+      "id": "neutral",
+      "text": "uninterested"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "wary"
+     ],
+     "2": [
+      "scornful"
+     ],
+     "3": [
+      "uneasy"
+     ],
+     "4": [
+      "partial"
+     ]
+    }
+   },
+   "explanation": "Martin: \"I'm wary of any argument that treats low prices as simply bad.\" Sam calls recycling \"the industry's favourite word and its weakest promise\". Lucia: \"this is uncomfortable for me\". Sam shakes his head \"only slightly\", agrees about legal responsibility and adds transparency. Nobody is uninterested."
+  },
+  {
+   "type": "summary_completion",
+   "prompt": "Complete the summary using words from the box. There are more words than gaps.",
+   "data": {
+    "word_bank": [
+     "disposable",
+     "cooperation",
+     "transparency",
+     "externalities",
+     "greenwashing",
+     "seams",
+     "voluntary",
+     "luxury",
+     "targets"
+    ],
+    "text": "Lucia believes fast fashion is designed to be [[1]], and she wants clothes with stronger [[2]] that can be repaired. Sam says that some recycling claims are really [[3]], and that [[4]] codes have not worked. Martin wants prices to reflect [[5]], and he argues that new rules should be made in [[6]] with producing countries. Sam adds that [[7]] would let journalists and unions check where clothes are made."
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "disposable"
+     ],
+     "2": [
+      "seams"
+     ],
+     "3": [
+      "greenwashing"
+     ],
+     "4": [
+      "voluntary"
+     ],
+     "5": [
+      "externalities"
+     ],
+     "6": [
+      "cooperation"
+     ],
+     "7": [
+      "transparency"
+     ]
+    }
+   },
+   "explanation": "\"designed to be disposable\"; \"Stronger seams, spare buttons\"; \"a form of greenwashing\"; \"Voluntary codes have been tried for decades\"; \"Economists call these externalities\"; \"in cooperation with producing countries\"; \"I'd add transparency\". \"Targets\" are mentioned (impossible targets) but do not fit the meaning; \"luxury\" is never used."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "disposable",
+   "pos": "adjective",
+   "definition": "made to be used for a short time and then thrown away",
+   "uzbek": "bir martalik",
+   "example": "They're designed to be disposable.",
+   "ipa": "/dɪˈspəʊzəbl/",
+   "collocations": [
+    "disposable income",
+    "disposable products"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "supply chain",
+   "pos": "noun",
+   "definition": "all the companies and steps involved in making a product and getting it to the customer",
+   "uzbek": "ta'minot zanjiri",
+   "example": "Make brands responsible for their whole supply chain.",
+   "ipa": "/səˈplaɪ tʃeɪn/",
+   "collocations": [
+    "a global supply chain",
+    "supply chain transparency"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "greenwashing",
+   "pos": "noun",
+   "definition": "making a product or company seem better for the environment than it really is",
+   "uzbek": "soxta ekologik reklama",
+   "example": "Putting a recycling logo on a cheap dress can be a form of greenwashing.",
+   "ipa": "/ˈɡriːnwɒʃɪŋ/",
+   "collocations": [
+    "accuse a company of greenwashing",
+    "a form of greenwashing"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "externality",
+   "pos": "noun",
+   "definition": "a cost or benefit that affects people outside a deal and is not included in its price",
+   "uzbek": "tashqi xarajat (eksternaliya)",
+   "example": "Economists call these externalities.",
+   "ipa": "/ˌekstɜːˈnæləti/",
+   "collocations": [
+    "negative externalities",
+    "environmental externalities"
+   ],
+   "cefr": "C2",
+   "approved": true
+  },
+  {
+   "word": "wary",
+   "pos": "adjective",
+   "definition": "careful because you think something could be wrong or dangerous",
+   "uzbek": "ehtiyotkor, shubha bilan qaraydigan",
+   "example": "I'm wary of any argument that treats low prices as simply bad.",
+   "ipa": "/ˈweəri/",
+   "collocations": [
+    "wary of",
+    "remain wary"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "out of reach",
+   "pos": "phrase",
+   "definition": "too expensive or difficult for someone to get",
+   "uzbek": "qo'l yetmaydigan, hamyonbop emas",
+   "example": "My clothes are out of reach for a lot of people.",
+   "ipa": "/aʊt əv riːtʃ/",
+   "collocations": [
+    "financially out of reach",
+    "put something out of reach"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "concede",
+   "pos": "verb",
+   "definition": "to admit that something is true, often unwillingly",
+   "uzbek": "tan olmoq (istamay)",
+   "example": "Lucia concedes that her prices exclude some customers.",
+   "ipa": "/kənˈsiːd/",
+   "collocations": [
+    "concede a point",
+    "reluctantly concede"
+   ],
+   "cefr": "C1",
+   "approved": true
+  }
+ ]
+}

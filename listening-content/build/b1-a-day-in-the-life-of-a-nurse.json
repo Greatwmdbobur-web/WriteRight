@@ -1,0 +1,529 @@
+{
+ "slug": "b1-a-day-in-the-life-of-a-nurse",
+ "title": "Night Shift: A Nurse's Story",
+ "summary": "A student reporter interviews Grace, a hospital nurse who works nights. She describes a typical shift, the hardest hours and the moments that make the job worth it.",
+ "level": "B1",
+ "content_type": "interview",
+ "accent": "american",
+ "categories": [
+  "health-lifestyle",
+  "interviews"
+ ],
+ "pre_listening": {
+  "intro": "You will hear an interview for a university radio series called Working Lives. Josh talks to Grace, a nurse at Riverside General Hospital.",
+  "warmup": [
+   "Would you like to work at night? Why or why not?",
+   "What qualities does a good nurse need?"
+  ],
+  "prediction": [
+   "What do you think is the most difficult part of working at night in a hospital?"
+  ],
+  "tips": [
+   "Times are important in this interview. Write them as numbers while you listen."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Grace says the hardest part is missing family events. Which jobs have the same problem?",
+   "Do you agree that you must care for yourself before you can care for others?"
+  ],
+  "speaking": [
+   "Interview a partner about a job they know well (their own, or a family member's). Ask about a typical day, the hardest part and the best part."
+  ],
+  "writing": "Write a short paragraph (80–100 words) about a job you respect and why.",
+  "critical": [
+   "Grace says sitting with a patient for ten minutes can be the most important thing she does. Why might listening be as important as medicine?"
+  ]
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 3,
+ "duration_band": "short",
+ "duration_sec": 143,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "J",
+   "name": "Josh",
+   "role": "Student reporter",
+   "accent": "american"
+  },
+  {
+   "id": "G",
+   "name": "Grace",
+   "role": "Night nurse",
+   "accent": "american"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/b1-a-day-in-the-life-of-a-nurse.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 8.58,
+   "speaker": "J"
+  },
+  {
+   "start": 9.33,
+   "end": 17.9,
+   "speaker": "G"
+  },
+  {
+   "start": 18.65,
+   "end": 21.47,
+   "speaker": "J"
+  },
+  {
+   "start": 22.22,
+   "end": 28.73,
+   "speaker": "G"
+  },
+  {
+   "start": 29.48,
+   "end": 32.29,
+   "speaker": "J"
+  },
+  {
+   "start": 33.04,
+   "end": 47.78,
+   "speaker": "G"
+  },
+  {
+   "start": 48.53,
+   "end": 49.9,
+   "speaker": "J"
+  },
+  {
+   "start": 50.65,
+   "end": 65.84,
+   "speaker": "G"
+  },
+  {
+   "start": 66.59,
+   "end": 69.0,
+   "speaker": "J"
+  },
+  {
+   "start": 69.75,
+   "end": 84.43,
+   "speaker": "G"
+  },
+  {
+   "start": 85.18,
+   "end": 88.01,
+   "speaker": "J"
+  },
+  {
+   "start": 88.76,
+   "end": 103.21,
+   "speaker": "G"
+  },
+  {
+   "start": 103.96,
+   "end": 105.79,
+   "speaker": "J"
+  },
+  {
+   "start": 106.54,
+   "end": 127.51,
+   "speaker": "G"
+  },
+  {
+   "start": 128.26,
+   "end": 132.55,
+   "speaker": "J"
+  },
+  {
+   "start": 133.3,
+   "end": 142.47,
+   "speaker": "G"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 8.58,
+   "speaker": "J",
+   "text": "Grace, thanks for talking to us. You've been a nurse for six years, and for the last two you've worked nights. What time does your shift start?"
+  },
+  {
+   "start": 9.33,
+   "end": 17.9,
+   "speaker": "G",
+   "text": "I start at seven in the evening and finish at seven thirty in the morning. So it's a twelve and a half hour shift, three nights a week."
+  },
+  {
+   "start": 18.65,
+   "end": 21.47,
+   "speaker": "J",
+   "text": "Only three nights? That sounds quite good."
+  },
+  {
+   "start": 22.22,
+   "end": 28.73,
+   "speaker": "G",
+   "text": "Everyone says that! But after three long nights, you need a whole day just to feel normal again."
+  },
+  {
+   "start": 29.48,
+   "end": 32.29,
+   "speaker": "J",
+   "text": "Can you take us through a typical night?"
+  },
+  {
+   "start": 33.04,
+   "end": 47.78,
+   "speaker": "G",
+   "text": "Sure. It starts with the handover. The day nurses tell us about every patient: who's had surgery, who's in pain, who needs extra attention. Then I go around and introduce myself to my patients. Usually I have about eight."
+  },
+  {
+   "start": 48.53,
+   "end": 49.9,
+   "speaker": "J",
+   "text": "And after that?"
+  },
+  {
+   "start": 50.65,
+   "end": 65.84,
+   "speaker": "G",
+   "text": "At around ten I give out the evening medicines. Then the ward slowly gets quiet. But we still check every patient every four hours, their temperature, blood pressure and so on, even if they're asleep. People are often surprised by that."
+  },
+  {
+   "start": 66.59,
+   "end": 69.0,
+   "speaker": "J",
+   "text": "What's the hardest part of the night?"
+  },
+  {
+   "start": 69.75,
+   "end": 84.43,
+   "speaker": "G",
+   "text": "Between three and five in the morning. Your body really wants to sleep. I always eat my break meal at three, and I walk up and down the stairs to wake myself up. Coffee helps a bit, but not after four, or I can't sleep when I get home."
+  },
+  {
+   "start": 85.18,
+   "end": 88.01,
+   "speaker": "J",
+   "text": "And sleeping in the day must be hard."
+  },
+  {
+   "start": 88.76,
+   "end": 103.21,
+   "speaker": "G",
+   "text": "It is. I have very dark curtains and I turn off my phone. The worst part, honestly, is missing things. Family dinners, friends' birthdays. My friends have stopped inviting me to things on weekday evenings, which is a bit sad."
+  },
+  {
+   "start": 103.96,
+   "end": 105.79,
+   "speaker": "J",
+   "text": "So why do you do it?"
+  },
+  {
+   "start": 106.54,
+   "end": 127.51,
+   "speaker": "G",
+   "text": "Because night is when patients are often most frightened. It's dark, their family has gone home, and they're alone with their worries. Sometimes the most important thing I do all night is sit with someone for ten minutes and listen. Last month, an older man gave me a card when he went home. He wrote, you made the nights less lonely. I keep it in my locker."
+  },
+  {
+   "start": 128.26,
+   "end": 132.55,
+   "speaker": "J",
+   "text": "That's beautiful. What would you say to students who want to become nurses?"
+  },
+  {
+   "start": 133.3,
+   "end": 142.47,
+   "speaker": "G",
+   "text": "Be ready to work hard and to feel tired. But also, look after yourself. You can't care for other people if you don't care for yourself first."
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "type": "number_recognition",
+   "prompt": "Write the numbers or times you hear.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "Years Grace has worked as a nurse:"
+     },
+     {
+      "id": "2",
+      "text": "Time her shift finishes:"
+     },
+     {
+      "id": "3",
+      "text": "Number of patients she usually has:"
+     },
+     {
+      "id": "4",
+      "text": "Patients are checked every ... hours:"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "6",
+      "six"
+     ],
+     "2": [
+      "7:30",
+      "7.30",
+      "seven thirty",
+      "7:30 am",
+      "7.30 am",
+      "seven thirty in the morning"
+     ],
+     "3": [
+      "8",
+      "eight",
+      "about eight"
+     ],
+     "4": [
+      "4",
+      "four"
+     ]
+    }
+   },
+   "explanation": "\"You've been a nurse for six years\" (two years is how long she has worked nights). \"finish at seven thirty in the morning\" (seven is the start time). \"Usually I have about eight.\" \"we still check every patient every four hours\"."
+  },
+  {
+   "type": "ordering",
+   "prompt": "Put the parts of Grace's night in the correct order.",
+   "data": {
+    "events": [
+     {
+      "id": "d",
+      "text": "She eats her break meal."
+     },
+     {
+      "id": "b",
+      "text": "She meets each of her patients."
+     },
+     {
+      "id": "a",
+      "text": "The day nurses give information about the patients."
+     },
+     {
+      "id": "c",
+      "text": "She gives out the evening medicines."
+     }
+    ]
+   },
+   "answer": {
+    "order": [
+     "a",
+     "b",
+     "c",
+     "d"
+    ]
+   },
+   "explanation": "\"It starts with the handover\", then \"I go around and introduce myself to my patients\", then \"At around ten I give out the evening medicines\", and \"I always eat my break meal at three\"."
+  },
+  {
+   "type": "sentence_completion",
+   "prompt": "Complete the sentences. Write NO MORE THAN TWO WORDS or A NUMBER.",
+   "data": {
+    "max_words": 2,
+    "text": "The hardest time is between three and [[1]] in the morning.\nGrace does not drink coffee after [[2]] o'clock.\nTo sleep in the day, she uses very [[3]] and turns off her phone.\nShe keeps a patient's card in her [[4]]."
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "five",
+      "5"
+     ],
+     "2": [
+      "four",
+      "4"
+     ],
+     "3": [
+      "dark curtains"
+     ],
+     "4": [
+      "locker"
+     ]
+    }
+   },
+   "explanation": "\"Between three and five in the morning.\" / \"not after four\" / \"I have very dark curtains\" / \"I keep it in my locker.\""
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "Why does Grace think night work is especially important for patients?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Most operations happen at night."
+     },
+     {
+      "id": "b",
+      "text": "Patients often feel scared and alone at night."
+     },
+     {
+      "id": "c",
+      "text": "There are fewer doctors in the hospital at night."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"night is when patients are often most frightened. It's dark, their family has gone home, and they're alone with their worries.\" She does not talk about operations or the number of doctors."
+  },
+  {
+   "type": "speaker_attitude",
+   "prompt": "How does Grace feel about these things? Choose the best word. There is one extra word.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "the idea that three nights a week is easy"
+     },
+     {
+      "id": "2",
+      "text": "her friends no longer inviting her on weekday evenings"
+     },
+     {
+      "id": "3",
+      "text": "the card from the older man"
+     }
+    ],
+    "options": [
+     {
+      "id": "disagree",
+      "text": "she disagrees"
+     },
+     {
+      "id": "sad",
+      "text": "a little sad"
+     },
+     {
+      "id": "proud",
+      "text": "touched and proud"
+     },
+     {
+      "id": "bored",
+      "text": "bored"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "disagree"
+     ],
+     "2": [
+      "sad"
+     ],
+     "3": [
+      "proud"
+     ]
+    }
+   },
+   "explanation": "1: \"Everyone says that! But after three long nights, you need a whole day just to feel normal again.\" 2: \"which is a bit sad\". 3: She remembers his words and \"I keep it in my locker\", so it means a lot to her."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "shift",
+   "pos": "noun",
+   "definition": "a period of time when a group of people work, for example at night",
+   "uzbek": "smena, navbatchilik",
+   "example": "It's a twelve and a half hour shift.",
+   "ipa": "/ʃɪft/",
+   "collocations": [
+    "a night shift",
+    "work long shifts"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "handover",
+   "pos": "noun",
+   "definition": "the time when one group of workers gives information and responsibility to the next group",
+   "uzbek": "navbatni topshirish",
+   "example": "The night starts with the handover.",
+   "ipa": "/ˈhændəʊvə/",
+   "collocations": [
+    "a shift handover",
+    "at handover"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "surgery",
+   "pos": "noun",
+   "definition": "medical treatment in which a doctor cuts open the body",
+   "uzbek": "jarrohlik amaliyoti",
+   "example": "The day nurses tell us who's had surgery.",
+   "ipa": "/ˈsɜːdʒəri/",
+   "collocations": [
+    "have surgery",
+    "after surgery"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "ward",
+   "pos": "noun",
+   "definition": "a large room in a hospital with beds for patients",
+   "uzbek": "palata, bo'lim",
+   "example": "Then the ward slowly gets quiet.",
+   "ipa": "/wɔːd/",
+   "collocations": [
+    "a hospital ward",
+    "on the ward"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "frightened",
+   "pos": "adjective",
+   "definition": "afraid",
+   "uzbek": "qo'rqqan",
+   "example": "Night is when patients are often most frightened.",
+   "ipa": "/ˈfraɪtənd/",
+   "collocations": [
+    "frightened of something",
+    "feel frightened"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "lonely",
+   "pos": "adjective",
+   "definition": "unhappy because you are alone",
+   "uzbek": "yolg'iz, tanho",
+   "example": "You made the nights less lonely.",
+   "ipa": "/ˈləʊnli/",
+   "collocations": [
+    "feel lonely",
+    "a lonely night"
+   ],
+   "cefr": "B1",
+   "approved": true
+  }
+ ]
+}

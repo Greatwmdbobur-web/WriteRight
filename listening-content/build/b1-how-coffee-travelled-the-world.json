@@ -1,0 +1,522 @@
+{
+ "slug": "b1-how-coffee-travelled-the-world",
+ "title": "How Coffee Travelled the World",
+ "summary": "A short documentary follows coffee from the forests of Ethiopia to Yemen, Istanbul, London and Brazil. Where did the drink come from, and why did some rulers dislike coffee houses?",
+ "level": "B1",
+ "content_type": "documentary",
+ "accent": "mixed",
+ "categories": [
+  "history",
+  "interesting-facts",
+  "documentaries"
+ ],
+ "pre_listening": {
+  "intro": "You will hear part of a radio documentary about the history of coffee. A narrator talks with a food historian.",
+  "warmup": [
+   "Do you drink coffee or tea? When and why?",
+   "Where do you think coffee first came from?"
+  ],
+  "prediction": [
+   "Look at the title. Which countries or cities do you think the documentary will mention?"
+  ],
+  "tips": [
+   "Listen for place names in order: the documentary moves from one place to the next.",
+   "In the true or false task, Not Given means the documentary does not say."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Coffee houses were places to meet and talk about the news. What places do people use for this today?",
+   "Which fact in the documentary surprised you most? Why?"
+  ],
+  "speaking": [
+   "Choose a food or drink that is popular in Uzbekistan, for example green tea or plov. Tell a partner what you know about its history."
+  ],
+  "writing": "Write a short paragraph (80–100 words) about the history of a food or drink you like. Use time expressions such as \"at first\", \"later\" and \"today\".",
+  "critical": [
+   "The narrator says \"what we do know\" after the Kaldi story. Why is it important to separate legends from facts in history?"
+  ]
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 3,
+ "duration_band": "short",
+ "duration_sec": 203,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "N",
+   "name": "Narrator",
+   "role": "Documentary narrator",
+   "accent": "british"
+  },
+  {
+   "id": "R",
+   "name": "Doctor Ruth Adler",
+   "role": "Food historian",
+   "accent": "american"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/b1-how-coffee-travelled-the-world.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 15.09,
+   "speaker": "N"
+  },
+  {
+   "start": 15.84,
+   "end": 28.17,
+   "speaker": "R"
+  },
+  {
+   "start": 28.92,
+   "end": 33.25,
+   "speaker": "N"
+  },
+  {
+   "start": 34.0,
+   "end": 53.64,
+   "speaker": "R"
+  },
+  {
+   "start": 54.39,
+   "end": 61.26,
+   "speaker": "N"
+  },
+  {
+   "start": 62.01,
+   "end": 78.08,
+   "speaker": "R"
+  },
+  {
+   "start": 78.83,
+   "end": 91.24,
+   "speaker": "N"
+  },
+  {
+   "start": 91.99,
+   "end": 108.14,
+   "speaker": "R"
+  },
+  {
+   "start": 108.89,
+   "end": 120.63,
+   "speaker": "N"
+  },
+  {
+   "start": 121.38,
+   "end": 140.15,
+   "speaker": "R"
+  },
+  {
+   "start": 140.9,
+   "end": 149.37,
+   "speaker": "N"
+  },
+  {
+   "start": 150.12,
+   "end": 164.78,
+   "speaker": "R"
+  },
+  {
+   "start": 165.53,
+   "end": 168.43,
+   "speaker": "N"
+  },
+  {
+   "start": 169.18,
+   "end": 187.89,
+   "speaker": "R"
+  },
+  {
+   "start": 188.64,
+   "end": 202.03,
+   "speaker": "N"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 15.09,
+   "speaker": "N",
+   "text": "Every morning, millions of people start the day with a cup of coffee. But very few of them know about the long journey this drink made before it reached their kitchen. Today we follow that journey with food historian Doctor Ruth Adler."
+  },
+  {
+   "start": 15.84,
+   "end": 28.17,
+   "speaker": "R",
+   "text": "Thanks for having me. Well, the story begins in Ethiopia, in East Africa. That's where the coffee plant first grew wild, in the forests of the highlands."
+  },
+  {
+   "start": 28.92,
+   "end": 33.25,
+   "speaker": "N",
+   "text": "There's a famous story about how coffee was discovered, isn't there?"
+  },
+  {
+   "start": 34.0,
+   "end": 53.64,
+   "speaker": "R",
+   "text": "Yes, the story of Kaldi, a young goat herder. He noticed that his goats became very lively after they ate red berries from a certain bush. It's a lovely story, but historians think it's probably just a legend. There's no real evidence for it."
+  },
+  {
+   "start": 54.39,
+   "end": 61.26,
+   "speaker": "N",
+   "text": "What we do know is that by the fifteenth century, people in Yemen, across the Red Sea, were drinking coffee."
+  },
+  {
+   "start": 62.01,
+   "end": 78.08,
+   "speaker": "R",
+   "text": "That's right. Religious men called Sufis drank it to stay awake during long prayers at night. And the port of Mocha in Yemen became so famous for coffee that we still use its name today, for a type of coffee drink."
+  },
+  {
+   "start": 78.83,
+   "end": 91.24,
+   "speaker": "N",
+   "text": "From Yemen, coffee spread to cities like Mecca, Cairo and Istanbul. Coffee houses opened, and they became popular places to meet friends, play games and discuss the news."
+  },
+  {
+   "start": 91.99,
+   "end": 108.14,
+   "speaker": "R",
+   "text": "And not everyone liked that. Some rulers worried that people in coffee houses were talking about politics, so at different times they tried to close them. But it never worked for long. People simply loved coffee too much."
+  },
+  {
+   "start": 108.89,
+   "end": 120.63,
+   "speaker": "N",
+   "text": "In the sixteen hundreds, coffee arrived in Europe, partly through trading cities like Venice. At first, some people were suspicious of this dark, bitter drink from far away."
+  },
+  {
+   "start": 121.38,
+   "end": 140.15,
+   "speaker": "R",
+   "text": "But it soon became fashionable. In London, coffee houses were sometimes called penny universities, because for the price of a cup, you could sit and listen to clever conversation. Some famous businesses actually started in coffee houses."
+  },
+  {
+   "start": 140.9,
+   "end": 149.37,
+   "speaker": "N",
+   "text": "For a long time, most of the world's coffee came from Yemen. But eventually, coffee plants were taken to other parts of the world."
+  },
+  {
+   "start": 150.12,
+   "end": 164.78,
+   "speaker": "R",
+   "text": "The Dutch grew coffee on the island of Java, in what is now Indonesia. That's why some people still call coffee java. Later, coffee plants reached the Caribbean and South America."
+  },
+  {
+   "start": 165.53,
+   "end": 168.43,
+   "speaker": "N",
+   "text": "And there, coffee found its biggest home."
+  },
+  {
+   "start": 169.18,
+   "end": 187.89,
+   "speaker": "R",
+   "text": "Exactly. Brazil turned out to have perfect conditions, and today it produces more coffee than any other country. But we must also remember that a lot of this coffee was grown by enslaved people. The history of coffee isn't only a happy one."
+  },
+  {
+   "start": 188.64,
+   "end": 202.03,
+   "speaker": "N",
+   "text": "So next time you drink a cup, think about where it came from. A plant from the forests of Ethiopia, a port in Yemen, coffee houses in Istanbul and London, and farms on the other side of the world."
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "type": "ordering",
+   "prompt": "Put the stages of coffee's journey in the order they happened.",
+   "data": {
+    "events": [
+     {
+      "id": "c",
+      "text": "Coffee houses open in Cairo and Istanbul."
+     },
+     {
+      "id": "a",
+      "text": "Coffee plants grow wild in the forests of Ethiopia."
+     },
+     {
+      "id": "e",
+      "text": "Brazil becomes the biggest coffee producer."
+     },
+     {
+      "id": "b",
+      "text": "Sufis in Yemen drink coffee during night prayers."
+     },
+     {
+      "id": "d",
+      "text": "Coffee arrives in Europe through cities like Venice."
+     }
+    ]
+   },
+   "answer": {
+    "order": [
+     "a",
+     "b",
+     "c",
+     "d",
+     "e"
+    ]
+   },
+   "explanation": "The plant \"first grew wild\" in Ethiopia. \"By the fifteenth century\" people in Yemen were drinking it. \"From Yemen, coffee spread to cities like Mecca, Cairo and Istanbul.\" Then \"in the sixteen hundreds, coffee arrived in Europe\". Brazil is the last stage: \"today it produces more coffee than any other country\"."
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Do these statements agree with the documentary? Choose True, False or Not Given.",
+   "data": {
+    "mode": "tfng",
+    "statements": [
+     {
+      "id": "1",
+      "text": "Historians are sure that the story of Kaldi really happened."
+     },
+     {
+      "id": "2",
+      "text": "Some religious men drank coffee so they would not fall asleep."
+     },
+     {
+      "id": "3",
+      "text": "Coffee was cheaper in Cairo than in Istanbul."
+     },
+     {
+      "id": "4",
+      "text": "Some rulers tried to close coffee houses because of political talk."
+     },
+     {
+      "id": "5",
+      "text": "Everyone in Europe liked coffee as soon as it arrived."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "F"
+     ],
+     "2": [
+      "T"
+     ],
+     "3": [
+      "NG"
+     ],
+     "4": [
+      "T"
+     ],
+     "5": [
+      "F"
+     ]
+    }
+   },
+   "explanation": "1: historians think \"it's probably just a legend. There's no real evidence for it.\" 2: Sufis \"drank it to stay awake during long prayers at night\". 3: prices in different cities are never mentioned. 4: rulers \"worried that people in coffee houses were talking about politics, so ... they tried to close them\". 5: \"At first, some people were suspicious of this dark, bitter drink\"."
+  },
+  {
+   "type": "summary_completion",
+   "prompt": "Complete the summary with words from the box. There are more words than gaps.",
+   "data": {
+    "max_words": 1,
+    "text": "In London, coffee houses were sometimes called penny [[1]].\nFor the price of a [[2]], people could listen to clever conversation.\nThe Dutch grew coffee on the island of [[3]].\nToday, [[4]] produces more coffee than any other country.",
+    "word_bank": [
+     "universities",
+     "schools",
+     "cup",
+     "meal",
+     "Java",
+     "Jamaica",
+     "Brazil",
+     "Ethiopia"
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "universities"
+     ],
+     "2": [
+      "cup"
+     ],
+     "3": [
+      "Java"
+     ],
+     "4": [
+      "Brazil"
+     ]
+    }
+   },
+   "explanation": "\"coffee houses were sometimes called penny universities, because for the price of a cup, you could sit and listen to clever conversation\" / \"The Dutch grew coffee on the island of Java\" / \"Brazil ... today it produces more coffee than any other country\". Ethiopia is where coffee started, not the biggest producer today."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "Why does the documentary mention the port of Mocha?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "It is the place where the coffee plant first grew."
+     },
+     {
+      "id": "b",
+      "text": "Its name is still used today for a coffee drink."
+     },
+     {
+      "id": "c",
+      "text": "It is where Kaldi found the red berries."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"the port of Mocha in Yemen became so famous for coffee that we still use its name today, for a type of coffee drink.\" The plant first grew in Ethiopia, not Yemen, and the Kaldi story is not connected to Mocha."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "What does Doctor Adler want listeners to remember about coffee in Brazil and the Caribbean?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "The coffee there was of lower quality than coffee from Yemen."
+     },
+     {
+      "id": "b",
+      "text": "Much of it was produced by people who were not free."
+     },
+     {
+      "id": "c",
+      "text": "Coffee grew there only for a short time."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"a lot of this coffee was grown by enslaved people. The history of coffee isn't only a happy one.\" She never compares quality, and Brazil is still the biggest producer today, so it was not a short time."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "legend",
+   "pos": "noun",
+   "definition": "an old story that many people know but that is probably not true",
+   "uzbek": "afsona, rivoyat",
+   "example": "It's a lovely story, but it's probably just a legend.",
+   "ipa": "/ˈledʒənd/",
+   "collocations": [
+    "according to legend",
+    "an old legend"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "evidence",
+   "pos": "noun",
+   "definition": "facts or information that show something is true",
+   "uzbek": "dalil, isbot",
+   "example": "There's no real evidence for it.",
+   "ipa": "/ˈevɪdəns/",
+   "collocations": [
+    "evidence for something",
+    "no real evidence"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "spread",
+   "pos": "verb",
+   "definition": "to move to more and more places",
+   "uzbek": "tarqalmoq, yoyilmoq",
+   "example": "From Yemen, coffee spread to cities like Cairo and Istanbul.",
+   "ipa": "/spred/",
+   "collocations": [
+    "spread quickly",
+    "spread to other countries"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "suspicious",
+   "pos": "adjective",
+   "definition": "not trusting something or someone, thinking it may be bad",
+   "uzbek": "shubhali, ishonmaydigan",
+   "example": "Some people were suspicious of this dark, bitter drink.",
+   "ipa": "/səˈspɪʃəs/",
+   "collocations": [
+    "suspicious of something",
+    "become suspicious"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "fashionable",
+   "pos": "adjective",
+   "definition": "popular at a particular time",
+   "uzbek": "urfdagi, modaga kirgan",
+   "example": "But coffee soon became fashionable.",
+   "ipa": "/ˈfæʃənəbəl/",
+   "collocations": [
+    "become fashionable",
+    "a fashionable place"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "conditions",
+   "pos": "noun",
+   "definition": "the weather, soil and other things that affect how something grows or happens",
+   "uzbek": "sharoit",
+   "example": "Brazil turned out to have perfect conditions for coffee.",
+   "ipa": "/kənˈdɪʃənz/",
+   "collocations": [
+    "perfect conditions",
+    "weather conditions"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "enslaved",
+   "pos": "adjective",
+   "definition": "made into a slave; forced to work without freedom or pay",
+   "uzbek": "qul qilingan",
+   "example": "A lot of this coffee was grown by enslaved people.",
+   "ipa": "/ɪnˈsleɪvd/",
+   "collocations": [
+    "enslaved people",
+    "enslaved workers"
+   ],
+   "cefr": "B2",
+   "approved": true
+  }
+ ]
+}

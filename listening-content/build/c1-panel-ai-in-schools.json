@@ -1,0 +1,760 @@
+{
+ "slug": "c1-panel-ai-in-schools",
+ "title": "Panel: AI Tools in the Classroom",
+ "summary": "Two teachers and an education researcher debate whether AI writing tools help or harm learning, why detection software failed one teacher, and how assessment may need to change.",
+ "level": "C1",
+ "content_type": "debate",
+ "accent": "mixed",
+ "categories": [
+  "education",
+  "debates",
+  "science-technology"
+ ],
+ "pre_listening": {
+  "intro": "This is a recorded panel discussion at an education forum. The three guests agree on some points but differ in their experience and emphasis. Listen for concessions such as \"I'll concede\" and \"That said\".",
+  "warmup": [
+   "Have you or your classmates ever used an AI tool for homework? What for?",
+   "Should teachers be allowed to use AI to prepare lessons? Why, or why not?"
+  ],
+  "prediction": [
+   "Which of the three speakers do you expect to be most critical: a history teacher, an English teacher or a researcher?"
+  ],
+  "tips": [
+   "Notice how speakers change position slightly during a debate, for example \"I've softened a bit\".",
+   "The researcher hedges a lot: \"I'd suggest\", \"there are concerns\". This is part of his meaning."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Whose position is closest to yours: Marcus, Dilnoza or Owen? Why?",
+   "Do you think AI detection software should be used in universities in Uzbekistan? What are the risks?"
+  ],
+  "speaking": [
+   "In pairs, prepare a short policy for your faculty on AI use in written assignments. Present three rules and explain each in one sentence."
+  ],
+  "writing": "Write a 250-word opinion essay: \"Students should be allowed to use AI tools for feedback on their writing.\" Refer to at least two ideas from the panel.",
+  "critical": [
+   "Marcus says \"Protect the struggle\". Is all difficulty in learning useful? How could a teacher tell useful struggle from useless struggle?"
+  ]
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 4,
+ "duration_band": "medium",
+ "duration_sec": 293,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "H",
+   "name": "Helen Price",
+   "role": "Moderator",
+   "accent": "british"
+  },
+  {
+   "id": "M",
+   "name": "Marcus Webb",
+   "role": "History teacher at an international secondary school",
+   "accent": "american"
+  },
+  {
+   "id": "D",
+   "name": "Dilnoza Karimova",
+   "role": "English teacher at an academic lyceum in Samarkand",
+   "accent": "british"
+  },
+  {
+   "id": "O",
+   "name": "Professor Owen Hart",
+   "role": "Researcher in education and technology",
+   "accent": "british"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/c1-panel-ai-in-schools.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 12.01,
+   "speaker": "H"
+  },
+  {
+   "start": 12.35,
+   "end": 30.93,
+   "speaker": "H"
+  },
+  {
+   "start": 31.52,
+   "end": 44.75,
+   "speaker": "M"
+  },
+  {
+   "start": 45.09,
+   "end": 63.67,
+   "speaker": "M"
+  },
+  {
+   "start": 64.26,
+   "end": 67.19,
+   "speaker": "H"
+  },
+  {
+   "start": 67.78,
+   "end": 82.22,
+   "speaker": "D"
+  },
+  {
+   "start": 82.56,
+   "end": 98.11,
+   "speaker": "D"
+  },
+  {
+   "start": 98.45,
+   "end": 112.64,
+   "speaker": "D"
+  },
+  {
+   "start": 113.23,
+   "end": 115.17,
+   "speaker": "H"
+  },
+  {
+   "start": 115.76,
+   "end": 136.58,
+   "speaker": "O"
+  },
+  {
+   "start": 136.92,
+   "end": 161.79,
+   "speaker": "O"
+  },
+  {
+   "start": 162.13,
+   "end": 173.85,
+   "speaker": "O"
+  },
+  {
+   "start": 174.44,
+   "end": 178.36,
+   "speaker": "H"
+  },
+  {
+   "start": 178.95,
+   "end": 190.83,
+   "speaker": "M"
+  },
+  {
+   "start": 191.17,
+   "end": 198.43,
+   "speaker": "M"
+  },
+  {
+   "start": 199.02,
+   "end": 214.21,
+   "speaker": "O"
+  },
+  {
+   "start": 214.8,
+   "end": 216.93,
+   "speaker": "H"
+  },
+  {
+   "start": 217.52,
+   "end": 237.38,
+   "speaker": "D"
+  },
+  {
+   "start": 237.97,
+   "end": 257.3,
+   "speaker": "M"
+  },
+  {
+   "start": 257.89,
+   "end": 274.91,
+   "speaker": "O"
+  },
+  {
+   "start": 275.5,
+   "end": 278.68,
+   "speaker": "H"
+  },
+  {
+   "start": 279.27,
+   "end": 280.55,
+   "speaker": "M"
+  },
+  {
+   "start": 281.14,
+   "end": 284.62,
+   "speaker": "D"
+  },
+  {
+   "start": 285.21,
+   "end": 289.48,
+   "speaker": "O"
+  },
+  {
+   "start": 290.07,
+   "end": 291.75,
+   "speaker": "H"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 12.01,
+   "speaker": "H",
+   "text": "Good evening, and welcome to this month's Education Forum. Tonight's question is one that almost every school is now facing: should artificial intelligence tools have a place in the classroom?"
+  },
+  {
+   "start": 12.35,
+   "end": 30.93,
+   "speaker": "H",
+   "text": "With me are Marcus Webb, who teaches history at an international secondary school, Dilnoza Karimova, an English teacher at an academic lyceum in Samarkand, and Owen Hart, a professor of education who studies how technology affects learning. Marcus, let's start with you. You've been fairly critical."
+  },
+  {
+   "start": 31.52,
+   "end": 44.75,
+   "speaker": "M",
+   "text": "I have, yes. Last year I set a research essay, and when I read the first batch, something felt off. The essays were fluent, well organised and, frankly, rather empty. They all made the same three points in the same order."
+  },
+  {
+   "start": 45.09,
+   "end": 63.67,
+   "speaker": "M",
+   "text": "When I asked a few students to talk me through their arguments, several couldn't. They'd handed in an essay without ever doing the thinking that an essay is supposed to train. So my worry isn't cheating as such. It's that the struggle of writing is where the learning happens, and these tools make it very easy to skip the struggle."
+  },
+  {
+   "start": 64.26,
+   "end": 67.19,
+   "speaker": "H",
+   "text": "Dilnoza, you've taken a rather different approach."
+  },
+  {
+   "start": 67.78,
+   "end": 82.22,
+   "speaker": "D",
+   "text": "I have, though I understand Marcus's frustration completely. I teach English as a foreign language, and my classes are large, often more than thirty students. I simply can't give each student detailed feedback on every draft."
+  },
+  {
+   "start": 82.56,
+   "end": 98.11,
+   "speaker": "D",
+   "text": "So I use AI in two ways. First, I use it myself to produce reading texts at different levels, so that weaker and stronger students can work on the same topic. Second, my students use it to get feedback on a draft before they show it to me."
+  },
+  {
+   "start": 98.45,
+   "end": 112.64,
+   "speaker": "D",
+   "text": "But there's a rule. They have to keep the first draft, the AI's comments, and a short note explaining which suggestions they accepted, which they rejected, and why. Honestly, that note tells me more about their thinking than the essay does."
+  },
+  {
+   "start": 113.23,
+   "end": 115.17,
+   "speaker": "H",
+   "text": "Owen, what does the research say?"
+  },
+  {
+   "start": 115.76,
+   "end": 136.58,
+   "speaker": "O",
+   "text": "Well, I have to be honest: much less than people would like. These tools are very new, and most of the studies so far are short, small, and often run by the companies that make the products. So anyone who tells you confidently that AI will transform learning, or destroy it, is going beyond the evidence."
+  },
+  {
+   "start": 136.92,
+   "end": 161.79,
+   "speaker": "O",
+   "text": "That said, there is older research that I think is relevant. One concept is what psychologists call cognitive offloading, which is when we hand a mental task over to a tool. Sometimes that's perfectly sensible. Nobody needs to memorise phone numbers any more. But if the task you offload is the very skill you're trying to learn, you may finish the work and learn very little."
+  },
+  {
+   "start": 162.13,
+   "end": 173.85,
+   "speaker": "O",
+   "text": "So the key distinction, I'd suggest, is between using AI to produce the work and using it to practise. Dilnoza's note is a good example of the second."
+  },
+  {
+   "start": 174.44,
+   "end": 178.36,
+   "speaker": "H",
+   "text": "Marcus, many schools have turned to detection software. Have you?"
+  },
+  {
+   "start": 178.95,
+   "end": 190.83,
+   "speaker": "M",
+   "text": "I did, for about a term. Then it flagged an essay by one of my best students, whose first language is Korean, as almost certainly machine-written. She had written every word herself. I had her drafts."
+  },
+  {
+   "start": 191.17,
+   "end": 198.43,
+   "speaker": "M",
+   "text": "That was the end of detection software for me. I'm not willing to accuse a student on the basis of a percentage I can't check."
+  },
+  {
+   "start": 199.02,
+   "end": 214.21,
+   "speaker": "O",
+   "text": "And that's consistent with what we know. These detection tools are unreliable, and there are concerns that they're more likely to flag writing by people using a second language, because that writing can be more predictable."
+  },
+  {
+   "start": 214.8,
+   "end": 216.93,
+   "speaker": "H",
+   "text": "So what should schools actually do?"
+  },
+  {
+   "start": 217.52,
+   "end": 237.38,
+   "speaker": "D",
+   "text": "Start with a clear policy that students understand, and then teach them how these tools work, including how they get things wrong. I'd also say schools have to think about fairness. In my classes, some students pay for the best versions at home, and some don't even have a laptop. If AI becomes essential, that gap will only grow."
+  },
+  {
+   "start": 237.97,
+   "end": 257.3,
+   "speaker": "M",
+   "text": "I'll concede that I've softened a bit. I now use AI to help me plan lessons, and I think Dilnoza's draft note is clever. But I've also moved most of my assessed writing back into the classroom, on paper, under time limits. Not because I think it's the future, but because I need to see what students can do on their own."
+  },
+  {
+   "start": 257.89,
+   "end": 274.91,
+   "speaker": "O",
+   "text": "I'd add that assessment has to change. If we only grade the final product, we're inviting the shortcut. If we grade the process, the drafts, the decisions, a short conversation about the work, then the shortcut becomes much less attractive."
+  },
+  {
+   "start": 275.5,
+   "end": 278.68,
+   "speaker": "H",
+   "text": "A final word from each of you, in one sentence, please."
+  },
+  {
+   "start": 279.27,
+   "end": 280.55,
+   "speaker": "M",
+   "text": "Protect the struggle."
+  },
+  {
+   "start": 281.14,
+   "end": 284.62,
+   "speaker": "D",
+   "text": "Teach students to argue with the machine, not to obey it."
+  },
+  {
+   "start": 285.21,
+   "end": 289.48,
+   "speaker": "O",
+   "text": "Keep watching the evidence, because it's going to change quickly."
+  },
+  {
+   "start": 290.07,
+   "end": 291.75,
+   "speaker": "H",
+   "text": "Thank you all very much."
+  }
+ ],
+ "sections": [
+  {
+   "title": "Part 1: Opening positions",
+   "start": 0.6,
+   "end": 112.64
+  },
+  {
+   "title": "Part 2: What the research says",
+   "start": 112.64,
+   "end": 173.85
+  },
+  {
+   "title": "Part 3: Detection software",
+   "start": 173.85,
+   "end": 214.21
+  },
+  {
+   "title": "Part 4: What schools should do",
+   "start": 214.21,
+   "end": 292.55
+  }
+ ],
+ "questions": [
+  {
+   "type": "matching_speakers",
+   "prompt": "Who expresses each idea? Choose Marcus (M), Dilnoza (D) or Owen (O).",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "The difficulty of writing is an essential part of learning."
+     },
+     {
+      "id": "2",
+      "text": "Much of the current research may not be independent."
+     },
+     {
+      "id": "3",
+      "text": "Students do not all have equal access to these tools."
+     },
+     {
+      "id": "4",
+      "text": "Grading how work was produced makes shortcuts less tempting."
+     },
+     {
+      "id": "5",
+      "text": "AI can create texts at several levels on the same topic."
+     },
+     {
+      "id": "6",
+      "text": "Writing done in class on paper shows what students can really do."
+     }
+    ],
+    "options": [
+     {
+      "id": "M",
+      "text": "Marcus"
+     },
+     {
+      "id": "D",
+      "text": "Dilnoza"
+     },
+     {
+      "id": "O",
+      "text": "Owen"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "M"
+     ],
+     "2": [
+      "O"
+     ],
+     "3": [
+      "D"
+     ],
+     "4": [
+      "O"
+     ],
+     "5": [
+      "D"
+     ],
+     "6": [
+      "M"
+     ]
+    }
+   },
+   "explanation": "1: Marcus: \"the struggle of writing is where the learning happens\". 2: Owen: studies are \"often run by the companies that make the products\". 3: Dilnoza: \"some students pay for the best versions at home, and some don't even have a laptop\". 4: Owen: \"If we grade the process... the shortcut becomes much less attractive.\" 5: Dilnoza: \"reading texts at different levels, so that weaker and stronger students can work on the same topic\". 6: Marcus: \"on paper, under time limits... I need to see what students can do on their own\". Marcus also uses AI, but only to plan his own lessons, not to make levelled texts."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "Why did Marcus stop using detection software?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "His school decided it was too expensive."
+     },
+     {
+      "id": "b",
+      "text": "It wrongly identified a student's own work as machine-written."
+     },
+     {
+      "id": "c",
+      "text": "His students quickly learned how to avoid it."
+     },
+     {
+      "id": "d",
+      "text": "It could not read essays written by hand."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "The software flagged an essay \"as almost certainly machine-written\", but \"She had written every word herself. I had her drafts.\" Cost, avoidance and handwriting are never mentioned."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "What does Dilnoza value most about the note her students write?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "It saves her from reading the final essay."
+     },
+     {
+      "id": "b",
+      "text": "It proves that students did not use AI at all."
+     },
+     {
+      "id": "c",
+      "text": "It reveals how students made decisions about feedback."
+     },
+     {
+      "id": "d",
+      "text": "It helps her choose texts at the right level."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "c"
+     ]
+    }
+   },
+   "explanation": "The note explains \"which suggestions they accepted, which they rejected, and why\", and \"that note tells me more about their thinking than the essay does\". Students are allowed to use AI for feedback, so b is wrong; she still reads the essay, so a is wrong."
+  },
+  {
+   "type": "summary_completion",
+   "prompt": "Complete the summary of Owen's views using words from the box. There are more words than gaps.",
+   "data": {
+    "word_bank": [
+     "companies",
+     "offloading",
+     "skill",
+     "process",
+     "unreliable",
+     "teachers",
+     "memory",
+     "accurate",
+     "product"
+    ],
+    "text": "Owen says research on AI in classrooms is limited, partly because studies are often run by the [[1]] that make the tools.\nHe explains the idea of cognitive [[2]], which means handing a mental task over to a tool.\nThis becomes a problem when the task is the very [[3]] a student is trying to learn.\nHe believes schools should grade the [[4]], not only the final piece of work.\nHe also agrees that detection tools are [[5]]."
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "companies"
+     ],
+     "2": [
+      "offloading"
+     ],
+     "3": [
+      "skill"
+     ],
+     "4": [
+      "process"
+     ],
+     "5": [
+      "unreliable"
+     ]
+    }
+   },
+   "explanation": "\"often run by the companies that make the products\" / \"what psychologists call cognitive offloading\" / \"the very skill you're trying to learn\" / \"If we grade the process\" / \"These detection tools are unreliable\". \"Product\" is a trap: Owen warns against grading only the final product."
+  },
+  {
+   "type": "speaker_attitude",
+   "prompt": "Choose the attitude that best matches each speaker in each situation.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "Marcus, about the first batch of essays he read"
+     },
+     {
+      "id": "2",
+      "text": "Marcus, about Dilnoza's draft note"
+     },
+     {
+      "id": "3",
+      "text": "Owen, about confident predictions that AI will transform or destroy learning"
+     },
+     {
+      "id": "4",
+      "text": "Dilnoza, about students' access to paid tools and laptops"
+     }
+    ],
+    "options": [
+     {
+      "id": "disappointed",
+      "text": "disappointed"
+     },
+     {
+      "id": "appreciative",
+      "text": "appreciative"
+     },
+     {
+      "id": "doubtful",
+      "text": "doubtful that they are justified"
+     },
+     {
+      "id": "worried",
+      "text": "worried about fairness"
+     },
+     {
+      "id": "enthusiastic",
+      "text": "enthusiastic about new technology"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "disappointed"
+     ],
+     "2": [
+      "appreciative"
+     ],
+     "3": [
+      "doubtful"
+     ],
+     "4": [
+      "worried"
+     ]
+    }
+   },
+   "explanation": "1: the essays were \"fluent, well organised and, frankly, rather empty\". 2: \"I think Dilnoza's draft note is clever.\" 3: anyone who says this \"is going beyond the evidence\". 4: \"schools have to think about fairness... that gap will only grow.\" Nobody is simply enthusiastic: even Dilnoza sets strict rules."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "Which TWO changes has Marcus made since his first experience? Choose TWO.",
+   "data": {
+    "multi": true,
+    "pick": 2,
+    "options": [
+     {
+      "id": "a",
+      "text": "He uses AI to help him plan lessons."
+     },
+     {
+      "id": "b",
+      "text": "He has moved most assessed writing into the classroom."
+     },
+     {
+      "id": "c",
+      "text": "He asks students to submit their AI comments."
+     },
+     {
+      "id": "d",
+      "text": "He has started using a different detection tool."
+     },
+     {
+      "id": "e",
+      "text": "He has stopped setting research essays."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "a",
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"I now use AI to help me plan lessons\" and \"I've also moved most of my assessed writing back into the classroom\". Submitting AI comments is Dilnoza's rule (c). He stopped using detection software altogether (d). He never says he stopped setting research essays (e)."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "fluent",
+   "pos": "adjective",
+   "definition": "smooth and easy to read or hear, without mistakes or pauses",
+   "uzbek": "ravon, silliq",
+   "example": "The essays were fluent, well organised and rather empty.",
+   "ipa": "/ˈfluːənt/",
+   "collocations": [
+    "fluent writing",
+    "fluent in English"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "offload",
+   "pos": "verb",
+   "definition": "to pass a task or responsibility to someone or something else",
+   "uzbek": "yukni boshqaga o'tkazmoq, zimmasidan soqit qilmoq",
+   "example": "If the task you offload is the skill you're learning, you learn very little.",
+   "ipa": "/ˌɒfˈləʊd/",
+   "collocations": [
+    "offload a task",
+    "offload responsibility"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "flag",
+   "pos": "verb",
+   "definition": "to mark something as needing attention or as a possible problem",
+   "uzbek": "belgilab qo'ymoq, shubhali deb ko'rsatmoq",
+   "example": "The software flagged an essay as machine-written.",
+   "ipa": "/flæɡ/",
+   "collocations": [
+    "flag a problem",
+    "flag something as suspicious"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "concede",
+   "pos": "verb",
+   "definition": "to admit, often unwillingly, that something is true",
+   "uzbek": "tan olmoq, (bahsda) yon bermoq",
+   "example": "I'll concede that I've softened a bit.",
+   "ipa": "/kənˈsiːd/",
+   "collocations": [
+    "concede a point",
+    "concede defeat"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "soften",
+   "pos": "verb",
+   "definition": "to become less strict or less extreme in your opinion",
+   "uzbek": "yumshamoq, qarashini yumshatmoq",
+   "example": "Marcus has softened a bit since last year.",
+   "ipa": "/ˈsɒfn/",
+   "collocations": [
+    "soften your position",
+    "soften your tone"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "on the basis of",
+   "pos": "phrase",
+   "definition": "using something as the reason for a decision",
+   "uzbek": "asosida, ...ga tayanib",
+   "example": "I won't accuse a student on the basis of a percentage I can't check.",
+   "ipa": "/ɒn ðə ˈbeɪsɪs əv/",
+   "collocations": [
+    "on the basis of evidence",
+    "on the basis of a test"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "shortcut",
+   "pos": "noun",
+   "definition": "a quicker way of doing something, often one that avoids the hard part",
+   "uzbek": "qisqa yo'l, oson yo'l",
+   "example": "If we only grade the final product, we're inviting the shortcut.",
+   "ipa": "/ˈʃɔːtkʌt/",
+   "collocations": [
+    "take a shortcut",
+    "there are no shortcuts"
+   ],
+   "cefr": "B2",
+   "approved": true
+  }
+ ]
+}

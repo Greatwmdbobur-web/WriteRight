@@ -1,0 +1,722 @@
+{
+ "slug": "b1-ielts-style-section-1-gym",
+ "title": "IELTS-style practice: Section 1, Joining a Gym",
+ "summary": "IELTS-style practice for Listening Section 1: a woman phones a fitness club to become a member. Form completion and multiple choice, ten questions. Not official IELTS material.",
+ "level": "B1",
+ "content_type": "exam",
+ "accent": "british",
+ "categories": [
+  "ielts",
+  "british-english",
+  "everyday-english"
+ ],
+ "pre_listening": {
+  "intro": "This is IELTS-style practice written for Listening Academy, not official IELTS material. In Section 1 of the test you hear a conversation about an everyday situation and complete a form. Read the questions before you listen.",
+  "warmup": [
+   "Have you ever joined a gym or a sports club? What information did they ask for?",
+   "What questions would you ask before you join a gym?"
+  ],
+  "prediction": [
+   "Look at the form. What kind of answer goes in each gap: a name, a number, a date or a word?"
+  ],
+  "tips": [
+   "Names are often spelt out letter by letter. Write each letter carefully.",
+   "Speakers often give a wrong answer first and then correct it. Wait for the final answer.",
+   "Write NO MORE THAN TWO WORDS AND/OR A NUMBER for questions 1 to 6."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Which answers changed during the conversation? How did you notice?",
+   "Which question was hardest for you, and why?"
+  ],
+  "speaking": [
+   "Role-play: Student A works at a sports club, Student B wants to join. Student A completes a form with B's name (spelt out), address, phone number and start date."
+  ],
+  "writing": "Write an email (80–100 words) to a gym asking about prices, opening times and classes.",
+  "critical": [
+   "Owen first suggests indoor cycling. Why do you think Lisa doesn't accept it? What does this tell you about listening for reasons in IELTS?"
+  ]
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 3,
+ "duration_band": "medium",
+ "duration_sec": 236,
+ "featured": false,
+ "exam": "ielts",
+ "speakers": [
+  {
+   "id": "X",
+   "name": "Narrator",
+   "role": "Test instructions",
+   "accent": "british"
+  },
+  {
+   "id": "O",
+   "name": "Owen",
+   "role": "Fitness club receptionist",
+   "accent": "british"
+  },
+  {
+   "id": "L",
+   "name": "Lisa Kowalski",
+   "role": "Caller",
+   "accent": "british"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/b1-ielts-style-section-1-gym.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 14.15,
+   "speaker": "X"
+  },
+  {
+   "start": 29.9,
+   "end": 35.53,
+   "speaker": "O"
+  },
+  {
+   "start": 36.28,
+   "end": 40.89,
+   "speaker": "L"
+  },
+  {
+   "start": 41.64,
+   "end": 47.63,
+   "speaker": "O"
+  },
+  {
+   "start": 48.38,
+   "end": 53.1,
+   "speaker": "L"
+  },
+  {
+   "start": 53.85,
+   "end": 56.0,
+   "speaker": "O"
+  },
+  {
+   "start": 56.75,
+   "end": 58.78,
+   "speaker": "L"
+  },
+  {
+   "start": 59.53,
+   "end": 62.39,
+   "speaker": "O"
+  },
+  {
+   "start": 63.14,
+   "end": 65.01,
+   "speaker": "L"
+  },
+  {
+   "start": 65.76,
+   "end": 68.0,
+   "speaker": "O"
+  },
+  {
+   "start": 68.75,
+   "end": 73.7,
+   "speaker": "L"
+  },
+  {
+   "start": 74.45,
+   "end": 83.28,
+   "speaker": "O"
+  },
+  {
+   "start": 84.03,
+   "end": 90.2,
+   "speaker": "L"
+  },
+  {
+   "start": 90.95,
+   "end": 94.88,
+   "speaker": "O"
+  },
+  {
+   "start": 95.63,
+   "end": 101.62,
+   "speaker": "L"
+  },
+  {
+   "start": 102.37,
+   "end": 109.2,
+   "speaker": "O"
+  },
+  {
+   "start": 109.95,
+   "end": 113.25,
+   "speaker": "L"
+  },
+  {
+   "start": 114.0,
+   "end": 119.53,
+   "speaker": "O"
+  },
+  {
+   "start": 120.28,
+   "end": 124.69,
+   "speaker": "L"
+  },
+  {
+   "start": 125.44,
+   "end": 128.9,
+   "speaker": "O"
+  },
+  {
+   "start": 129.65,
+   "end": 136.56,
+   "speaker": "X"
+  },
+  {
+   "start": 152.31,
+   "end": 155.02,
+   "speaker": "L"
+  },
+  {
+   "start": 155.77,
+   "end": 167.89,
+   "speaker": "O"
+  },
+  {
+   "start": 168.64,
+   "end": 171.71,
+   "speaker": "L"
+  },
+  {
+   "start": 172.46,
+   "end": 180.76,
+   "speaker": "O"
+  },
+  {
+   "start": 181.51,
+   "end": 185.73,
+   "speaker": "L"
+  },
+  {
+   "start": 186.48,
+   "end": 196.94,
+   "speaker": "O"
+  },
+  {
+   "start": 197.69,
+   "end": 202.23,
+   "speaker": "L"
+  },
+  {
+   "start": 202.98,
+   "end": 209.74,
+   "speaker": "O"
+  },
+  {
+   "start": 210.49,
+   "end": 216.19,
+   "speaker": "L"
+  },
+  {
+   "start": 216.94,
+   "end": 226.28,
+   "speaker": "O"
+  },
+  {
+   "start": 227.03,
+   "end": 229.23,
+   "speaker": "L"
+  },
+  {
+   "start": 229.98,
+   "end": 235.42,
+   "speaker": "X"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 14.15,
+   "speaker": "X",
+   "text": "IELTS-style listening practice, Section 1. This is not official IELTS material. You will hear a woman phoning a fitness club to become a member. First, you have some time to look at questions one to six."
+  },
+  {
+   "start": 29.9,
+   "end": 35.53,
+   "speaker": "O",
+   "text": "Good afternoon, Northgate Fitness Club, Owen speaking. How can I help?"
+  },
+  {
+   "start": 36.28,
+   "end": 40.89,
+   "speaker": "L",
+   "text": "Hello. I'd like to join the gym, please. Can I do that over the phone?"
+  },
+  {
+   "start": 41.64,
+   "end": 47.63,
+   "speaker": "O",
+   "text": "Yes, of course. I'll just take a few details. Can I have your name, please?"
+  },
+  {
+   "start": 48.38,
+   "end": 53.1,
+   "speaker": "L",
+   "text": "It's Lisa Kowalski. That's K, O, W, A, L, S, K, I."
+  },
+  {
+   "start": 53.85,
+   "end": 56.0,
+   "speaker": "O",
+   "text": "Thank you. And your address?"
+  },
+  {
+   "start": 56.75,
+   "end": 58.78,
+   "speaker": "L",
+   "text": "It's fourteen Elm Road."
+  },
+  {
+   "start": 59.53,
+   "end": 62.39,
+   "speaker": "O",
+   "text": "Sorry, was that forty or fourteen?"
+  },
+  {
+   "start": 63.14,
+   "end": 65.01,
+   "speaker": "L",
+   "text": "Fourteen. One four."
+  },
+  {
+   "start": 65.76,
+   "end": 68.0,
+   "speaker": "O",
+   "text": "Got it. And a phone number?"
+  },
+  {
+   "start": 68.75,
+   "end": 73.7,
+   "speaker": "L",
+   "text": "My mobile is oh seven nine six two, four four eight, one three five."
+  },
+  {
+   "start": 74.45,
+   "end": 83.28,
+   "speaker": "O",
+   "text": "Lovely. Now, what kind of membership are you interested in? We have full membership, which means any time, or off-peak."
+  },
+  {
+   "start": 84.03,
+   "end": 90.2,
+   "speaker": "L",
+   "text": "I was going to choose full membership, but I work in the evenings, so off-peak would be better, I think."
+  },
+  {
+   "start": 90.95,
+   "end": 94.88,
+   "speaker": "O",
+   "text": "Okay, off-peak. And when would you like to start?"
+  },
+  {
+   "start": 95.63,
+   "end": 101.62,
+   "speaker": "L",
+   "text": "Next Monday, if possible. Oh, wait, I'm away next week. Let's say the third of June."
+  },
+  {
+   "start": 102.37,
+   "end": 109.2,
+   "speaker": "O",
+   "text": "The third of June, no problem. Can I ask how you heard about us? Was it our website?"
+  },
+  {
+   "start": 109.95,
+   "end": 113.25,
+   "speaker": "L",
+   "text": "No, actually, someone put a leaflet through my door."
+  },
+  {
+   "start": 114.0,
+   "end": 119.53,
+   "speaker": "O",
+   "text": "Good to know. And do you have any injuries or health problems we should know about?"
+  },
+  {
+   "start": 120.28,
+   "end": 124.69,
+   "speaker": "L",
+   "text": "Just an old knee injury from running. It's fine most of the time."
+  },
+  {
+   "start": 125.44,
+   "end": 128.9,
+   "speaker": "O",
+   "text": "Okay, I'll make a note of that for the trainers."
+  },
+  {
+   "start": 129.65,
+   "end": 136.56,
+   "speaker": "X",
+   "text": "Before you hear the rest of the conversation, you have some time to look at questions seven to ten."
+  },
+  {
+   "start": 152.31,
+   "end": 155.02,
+   "speaker": "L",
+   "text": "So how much is off-peak membership?"
+  },
+  {
+   "start": 155.77,
+   "end": 167.89,
+   "speaker": "O",
+   "text": "Full membership is forty pounds a month, and off-peak is twenty-eight. There's usually a joining fee of fifteen pounds, but we're not charging that this month."
+  },
+  {
+   "start": 168.64,
+   "end": 171.71,
+   "speaker": "L",
+   "text": "Great. And what exactly does off-peak mean?"
+  },
+  {
+   "start": 172.46,
+   "end": 180.76,
+   "speaker": "O",
+   "text": "You can come any time before four o'clock in the afternoon from Monday to Friday, and at any time at the weekend."
+  },
+  {
+   "start": 181.51,
+   "end": 185.73,
+   "speaker": "L",
+   "text": "Perfect. I'd also like to try a class. Is there yoga?"
+  },
+  {
+   "start": 186.48,
+   "end": 196.94,
+   "speaker": "O",
+   "text": "There is, but yoga is only in the evenings, and it's usually full. How about indoor cycling? That's very popular in the mornings."
+  },
+  {
+   "start": 197.69,
+   "end": 202.23,
+   "speaker": "L",
+   "text": "Hmm, I'm not sure that's good for my knee. Do you have anything in the pool?"
+  },
+  {
+   "start": 202.98,
+   "end": 209.74,
+   "speaker": "O",
+   "text": "Yes, there's a swimming technique class on Tuesday mornings. It's gentle on the knees."
+  },
+  {
+   "start": 210.49,
+   "end": 216.19,
+   "speaker": "L",
+   "text": "That sounds ideal. I'll try that first. Do I need to bring anything on my first visit?"
+  },
+  {
+   "start": 216.94,
+   "end": 226.28,
+   "speaker": "O",
+   "text": "We'll take a photo for your membership card here, so you don't need one. But please bring a padlock for the lockers. We don't sell them."
+  },
+  {
+   "start": 227.03,
+   "end": 229.23,
+   "speaker": "L",
+   "text": "Okay, thank you so much."
+  },
+  {
+   "start": 229.98,
+   "end": 235.42,
+   "speaker": "X",
+   "text": "That is the end of Section 1. You now have some time to check your answers."
+  }
+ ],
+ "sections": [
+  {
+   "title": "Questions 1 to 6",
+   "start": 0.6,
+   "end": 151.56
+  },
+  {
+   "title": "Questions 7 to 10",
+   "start": 151.56,
+   "end": 236.22
+  }
+ ],
+ "questions": [
+  {
+   "type": "note_completion",
+   "prompt": "Questions 1–6. Complete the form. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+   "data": {
+    "title": "Northgate Fitness Club: new member form",
+    "max_words": 2,
+    "text": "First name: Lisa\nSurname: [[1]]\nAddress: [[2]] Elm Road\nType of membership: [[3]]\nStart date: [[4]]\nHeard about the club from: a [[5]]\nHealth notes: old [[6]] injury"
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "Kowalski"
+     ],
+     "2": [
+      "14",
+      "fourteen"
+     ],
+     "3": [
+      "off-peak",
+      "off peak",
+      "offpeak"
+     ],
+     "4": [
+      "3 June",
+      "third of June",
+      "3rd June",
+      "June 3",
+      "June 3rd",
+      "3/6",
+      "the third of June"
+     ],
+     "5": [
+      "leaflet"
+     ],
+     "6": [
+      "knee"
+     ]
+    }
+   },
+   "explanation": "1: spelt \"K, O, W, A, L, S, K, I\". 2: \"Fourteen. One four.\" (not forty). 3: \"I was going to choose full membership, but ... off-peak would be better\". 4: she first says next Monday, then changes: \"Let's say the third of June.\" 5: not the website: \"someone put a leaflet through my door\". 6: \"an old knee injury from running\"."
+  },
+  {
+   "type": "number_recognition",
+   "prompt": "Extra practice: write Lisa's mobile number.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "Mobile number:"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "07962448135",
+      "07962 448135",
+      "07962 448 135",
+      "0796 2448 135"
+     ]
+    }
+   },
+   "explanation": "\"oh seven nine six two, four four eight, one three five\". In British English \"oh\" often means zero in phone numbers."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "Question 7. How much will Lisa pay each month?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "£15"
+     },
+     {
+      "id": "b",
+      "text": "£28"
+     },
+     {
+      "id": "c",
+      "text": "£40"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "She chose off-peak: \"off-peak is twenty-eight\". Forty pounds is full membership, and fifteen pounds is the joining fee, which \"we're not charging this month\"."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "Question 8. Off-peak members can use the club",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "only at weekends."
+     },
+     {
+      "id": "b",
+      "text": "before 4 p.m. on weekdays and at any time at weekends."
+     },
+     {
+      "id": "c",
+      "text": "after 4 p.m. on weekdays only."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"You can come any time before four o'clock in the afternoon from Monday to Friday, and at any time at the weekend.\""
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "Question 9. Which class will Lisa try first?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "yoga"
+     },
+     {
+      "id": "b",
+      "text": "indoor cycling"
+     },
+     {
+      "id": "c",
+      "text": "swimming technique"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "c"
+     ]
+    }
+   },
+   "explanation": "She asks about yoga, but it is \"only in the evenings, and it's usually full\". She thinks indoor cycling may not be \"good for my knee\". About the swimming technique class she says: \"That sounds ideal. I'll try that first.\""
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "Question 10. What does Lisa need to bring on her first visit?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "a photo"
+     },
+     {
+      "id": "b",
+      "text": "a padlock"
+     },
+     {
+      "id": "c",
+      "text": "a letter from her doctor"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"We'll take a photo for your membership card here, so you don't need one. But please bring a padlock for the lockers.\" A doctor's letter is never mentioned."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "membership",
+   "pos": "noun",
+   "definition": "the state of belonging to a club or group, usually after paying",
+   "uzbek": "a'zolik",
+   "example": "What kind of membership are you interested in?",
+   "ipa": "/ˈmembəʃɪp/",
+   "collocations": [
+    "full membership",
+    "a membership card"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "off-peak",
+   "pos": "adjective",
+   "definition": "at a time when fewer people use something, so it is often cheaper",
+   "uzbek": "gavjum bo'lmagan vaqtdagi (arzonroq)",
+   "example": "Off-peak is twenty-eight pounds a month.",
+   "ipa": "/ˌɒf ˈpiːk/",
+   "collocations": [
+    "off-peak membership",
+    "off-peak travel"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "joining fee",
+   "pos": "noun",
+   "definition": "money you pay once when you become a member",
+   "uzbek": "a'zolik badali (bir martalik)",
+   "example": "There's usually a joining fee of fifteen pounds.",
+   "ipa": "/ˈdʒɔɪnɪŋ fiː/",
+   "collocations": [
+    "pay a joining fee",
+    "no joining fee"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "leaflet",
+   "pos": "noun",
+   "definition": "a small printed paper with information or advertising",
+   "uzbek": "varaqa, buklet",
+   "example": "Someone put a leaflet through my door.",
+   "ipa": "/ˈliːflət/",
+   "collocations": [
+    "hand out leaflets",
+    "a leaflet about something"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "injury",
+   "pos": "noun",
+   "definition": "harm to the body, for example after an accident or sport",
+   "uzbek": "jarohat, shikast",
+   "example": "Just an old knee injury from running.",
+   "ipa": "/ˈɪndʒəri/",
+   "collocations": [
+    "a knee injury",
+    "an old injury"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "gentle",
+   "pos": "adjective",
+   "definition": "not strong or hard; not likely to cause harm",
+   "uzbek": "yumshoq, ehtiyotkor",
+   "example": "It's gentle on the knees.",
+   "ipa": "/ˈdʒentəl/",
+   "collocations": [
+    "gentle on something",
+    "gentle exercise"
+   ],
+   "cefr": "B1",
+   "approved": true
+  }
+ ]
+}
