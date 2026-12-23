@@ -1,0 +1,511 @@
+{
+ "slug": "a1-at-the-cafe",
+ "title": "At the Café",
+ "summary": "Anna orders breakfast in a small café in London. Listen for food, drinks and prices.",
+ "level": "A1",
+ "content_type": "conversation",
+ "accent": "british",
+ "categories": [
+  "everyday-english",
+  "conversations",
+  "british-english"
+ ],
+ "pre_listening": {
+  "intro": "You are going to hear a short conversation in a café. A woman orders breakfast.",
+  "warmup": [
+   "What do you usually have for breakfast?",
+   "Do you like tea or coffee?"
+  ],
+  "prediction": [
+   "What food can you buy in a café?",
+   "How much is a cup of coffee in your town?"
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "What do you order in a café?",
+   "Do you prefer to eat in a café or take food away?"
+  ],
+  "speaking": [
+   "Work with a partner. One person is the waiter and one is the customer. Order breakfast and pay."
+  ],
+  "writing": "Write 3–4 sentences about your favourite café: what you order and how much it costs."
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 1,
+ "duration_band": "short",
+ "duration_sec": 108,
+ "featured": true,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Tom",
+   "role": "Waiter",
+   "accent": "british"
+  },
+  {
+   "id": "B",
+   "name": "Anna",
+   "role": "Customer",
+   "accent": "british"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/a1-at-the-cafe.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 5.21,
+   "speaker": "A"
+  },
+  {
+   "start": 6.46,
+   "end": 10.06,
+   "speaker": "B"
+  },
+  {
+   "start": 11.31,
+   "end": 13.96,
+   "speaker": "A"
+  },
+  {
+   "start": 15.21,
+   "end": 19.54,
+   "speaker": "B"
+  },
+  {
+   "start": 20.79,
+   "end": 24.99,
+   "speaker": "A"
+  },
+  {
+   "start": 26.24,
+   "end": 29.63,
+   "speaker": "B"
+  },
+  {
+   "start": 30.88,
+   "end": 33.25,
+   "speaker": "A"
+  },
+  {
+   "start": 34.5,
+   "end": 36.89,
+   "speaker": "B"
+  },
+  {
+   "start": 38.14,
+   "end": 44.54,
+   "speaker": "A"
+  },
+  {
+   "start": 45.79,
+   "end": 49.76,
+   "speaker": "B"
+  },
+  {
+   "start": 51.01,
+   "end": 56.11,
+   "speaker": "A"
+  },
+  {
+   "start": 57.36,
+   "end": 60.9,
+   "speaker": "B"
+  },
+  {
+   "start": 62.15,
+   "end": 69.34,
+   "speaker": "A"
+  },
+  {
+   "start": 70.59,
+   "end": 73.26,
+   "speaker": "B"
+  },
+  {
+   "start": 74.51,
+   "end": 78.26,
+   "speaker": "A"
+  },
+  {
+   "start": 79.51,
+   "end": 81.79,
+   "speaker": "B"
+  },
+  {
+   "start": 83.04,
+   "end": 88.59,
+   "speaker": "A"
+  },
+  {
+   "start": 89.84,
+   "end": 93.47,
+   "speaker": "B"
+  },
+  {
+   "start": 94.72,
+   "end": 97.72,
+   "speaker": "A"
+  },
+  {
+   "start": 98.97,
+   "end": 101.79,
+   "speaker": "B"
+  },
+  {
+   "start": 103.04,
+   "end": 107.03,
+   "speaker": "A"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 5.21,
+   "speaker": "A",
+   "text": "Good morning! Welcome to the Corner Café."
+  },
+  {
+   "start": 6.46,
+   "end": 10.06,
+   "speaker": "B",
+   "text": "Good morning. Can I see the menu, please?"
+  },
+  {
+   "start": 11.31,
+   "end": 13.96,
+   "speaker": "A",
+   "text": "Of course. Here you are."
+  },
+  {
+   "start": 15.21,
+   "end": 19.54,
+   "speaker": "B",
+   "text": "Thank you. Hmm. I'd like a cheese sandwich, please."
+  },
+  {
+   "start": 20.79,
+   "end": 24.99,
+   "speaker": "A",
+   "text": "A cheese sandwich. Anything to drink?"
+  },
+  {
+   "start": 26.24,
+   "end": 29.63,
+   "speaker": "B",
+   "text": "Yes. A cup of tea, please. With milk."
+  },
+  {
+   "start": 30.88,
+   "end": 33.25,
+   "speaker": "A",
+   "text": "Milk, no sugar?"
+  },
+  {
+   "start": 34.5,
+   "end": 36.89,
+   "speaker": "B",
+   "text": "No sugar, thank you."
+  },
+  {
+   "start": 38.14,
+   "end": 44.54,
+   "speaker": "A",
+   "text": "Would you like a cake too? The chocolate cake is very good today."
+  },
+  {
+   "start": 45.79,
+   "end": 49.76,
+   "speaker": "B",
+   "text": "No, thank you. Just the sandwich and the tea."
+  },
+  {
+   "start": 51.01,
+   "end": 56.11,
+   "speaker": "A",
+   "text": "OK. Is that to eat here or to take away?"
+  },
+  {
+   "start": 57.36,
+   "end": 60.9,
+   "speaker": "B",
+   "text": "To eat here. I'm sitting by the window."
+  },
+  {
+   "start": 62.15,
+   "end": 69.34,
+   "speaker": "A",
+   "text": "Great. That's four pounds fifty for the sandwich, and two pounds for the tea."
+  },
+  {
+   "start": 70.59,
+   "end": 73.26,
+   "speaker": "B",
+   "text": "So, six pounds fifty?"
+  },
+  {
+   "start": 74.51,
+   "end": 78.26,
+   "speaker": "A",
+   "text": "Yes, six pounds fifty, please."
+  },
+  {
+   "start": 79.51,
+   "end": 81.79,
+   "speaker": "B",
+   "text": "Here's ten pounds."
+  },
+  {
+   "start": 83.04,
+   "end": 88.59,
+   "speaker": "A",
+   "text": "Thank you. And here's your change. Three pounds fifty."
+  },
+  {
+   "start": 89.84,
+   "end": 93.47,
+   "speaker": "B",
+   "text": "Thanks. Oh, what time do you close today?"
+  },
+  {
+   "start": 94.72,
+   "end": 97.72,
+   "speaker": "A",
+   "text": "We close at five o'clock."
+  },
+  {
+   "start": 98.97,
+   "end": 101.79,
+   "speaker": "B",
+   "text": "Lovely. Thank you very much."
+  },
+  {
+   "start": 103.04,
+   "end": 107.03,
+   "speaker": "A",
+   "text": "You're welcome. Enjoy your breakfast!"
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "type": "multiple_choice",
+   "prompt": "What food does Anna order?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "A cheese sandwich"
+     },
+     {
+      "id": "b",
+      "text": "A chocolate cake"
+     },
+     {
+      "id": "c",
+      "text": "An egg sandwich"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "a"
+     ]
+    }
+   },
+   "explanation": "Anna says: \"I'd like a cheese sandwich, please.\" The waiter offers chocolate cake, but she says no."
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Are these sentences true or false?",
+   "data": {
+    "mode": "tf",
+    "statements": [
+     {
+      "id": "1",
+      "text": "Anna wants milk in her tea."
+     },
+     {
+      "id": "2",
+      "text": "Anna wants sugar in her tea."
+     },
+     {
+      "id": "3",
+      "text": "Anna eats her breakfast in the café."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "T"
+     ],
+     "2": [
+      "F"
+     ],
+     "3": [
+      "T"
+     ]
+    }
+   },
+   "explanation": "She asks for tea \"with milk\" and says \"No sugar\". She says \"To eat here\", so she stays in the café."
+  },
+  {
+   "type": "number_recognition",
+   "prompt": "Listen for the numbers. Write them as numbers, for example £3.20 or 7:00.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "The sandwich costs £"
+     },
+     {
+      "id": "2",
+      "text": "Anna pays a total of £"
+     },
+     {
+      "id": "3",
+      "text": "Anna gets £ ... change."
+     },
+     {
+      "id": "4",
+      "text": "The café closes at ... o'clock."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "4.50",
+      "4,50",
+      "£4.50",
+      "four pounds fifty"
+     ],
+     "2": [
+      "6.50",
+      "6,50",
+      "£6.50",
+      "six pounds fifty"
+     ],
+     "3": [
+      "3.50",
+      "3,50",
+      "£3.50",
+      "three pounds fifty"
+     ],
+     "4": [
+      "5",
+      "5:00",
+      "five",
+      "5.00"
+     ]
+    }
+   },
+   "explanation": "Sandwich £4.50 + tea £2 = £6.50. She pays with £10, so the change is £3.50. The café closes at five o'clock."
+  },
+  {
+   "type": "gap_fill",
+   "prompt": "Complete the sentences with ONE word from the conversation.",
+   "data": {
+    "text": "Anna is sitting by the [[1]].\nThe waiter says the chocolate cake is very [[2]] today.",
+    "max_words": 1
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "window"
+     ],
+     "2": [
+      "good"
+     ]
+    }
+   },
+   "explanation": "\"I'm sitting by the window.\" / \"The chocolate cake is very good today.\""
+  }
+ ],
+ "vocab": [
+  {
+   "word": "menu",
+   "pos": "noun",
+   "definition": "a list of the food and drinks in a café or restaurant",
+   "uzbek": "menyu, taomnoma",
+   "example": "Can I see the menu, please?",
+   "ipa": "/ˈmenjuː/",
+   "collocations": [
+    "see the menu",
+    "on the menu"
+   ],
+   "cefr": "A1",
+   "approved": true
+  },
+  {
+   "word": "order",
+   "pos": "verb",
+   "definition": "to ask for food or drink in a café or restaurant",
+   "uzbek": "buyurtma bermoq",
+   "example": "Anna orders a cheese sandwich.",
+   "ipa": "/ˈɔːdə/",
+   "collocations": [
+    "order food",
+    "order a coffee"
+   ],
+   "cefr": "A1",
+   "approved": true
+  },
+  {
+   "word": "take away",
+   "pos": "phrase",
+   "definition": "food that you buy in a café and eat somewhere else",
+   "uzbek": "olib ketish uchun",
+   "example": "Is that to eat here or to take away?",
+   "ipa": "/teɪk əˈweɪ/",
+   "collocations": [
+    "to take away",
+    "a takeaway coffee"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "change",
+   "pos": "noun",
+   "definition": "the money you get back when you pay too much",
+   "uzbek": "qaytim",
+   "example": "Here's your change.",
+   "ipa": "/tʃeɪndʒ/",
+   "collocations": [
+    "your change",
+    "keep the change"
+   ],
+   "cefr": "A1",
+   "approved": true
+  },
+  {
+   "word": "close",
+   "pos": "verb",
+   "definition": "to stop working for the day (a shop, café, bank)",
+   "uzbek": "yopilmoq",
+   "example": "We close at five o'clock.",
+   "ipa": "/kləʊz/",
+   "collocations": [
+    "close at five",
+    "close early"
+   ],
+   "cefr": "A1",
+   "approved": true
+  }
+ ]
+}

@@ -1,0 +1,713 @@
+{
+ "slug": "c1-lecture-urban-heat",
+ "title": "Lecture: Why Cities Are Hotter Than the Countryside",
+ "summary": "An introductory geography lecture on the urban heat island effect: what causes it, who it harms most, and which solutions work. Practise note-taking.",
+ "level": "C1",
+ "content_type": "lecture",
+ "accent": "british",
+ "categories": [
+  "academic-lectures",
+  "geography",
+  "science-technology",
+  "nature-environment",
+  "british-english"
+ ],
+ "pre_listening": {
+  "intro": "This is part of a first-year university lecture. The lecturer organises her talk in four parts. Use the notes task to guide your note-taking.",
+  "warmup": [
+   "Have you noticed that cities feel hotter than villages in summer? Why might that be?",
+   "What materials are most city streets and roofs made of?"
+  ],
+  "prediction": [
+   "Predict two causes and two solutions before you listen."
+  ],
+  "tips": [
+   "Listen for signposting: \"First of all\", \"Let's turn to\", \"To sum up\".",
+   "Write key words, not full sentences.",
+   "Numbers and contrasts (day versus night) are often tested."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Which part of your city is the hottest in summer? Why?",
+   "If your city had money for only one solution, which would you choose and why?"
+  ],
+  "speaking": [
+   "Give a two-minute summary of the lecture to a partner using only your notes."
+  ],
+  "writing": "Write a 200-word summary of the lecture for a classmate who missed it. Use: is caused by, as a result, in contrast, to sum up.",
+  "critical": [
+   "The lecturer calls the heat island a social issue, not only an environmental one. Do you agree? What evidence would you need?"
+  ]
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 1,
+  "exam_allow_pause": false
+ },
+ "difficulty": 4,
+ "duration_band": "medium",
+ "duration_sec": 345,
+ "featured": true,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Dr Eleanor Marsh",
+   "role": "Lecturer in urban geography",
+   "accent": "british"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/c1-lecture-urban-heat.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 9.54,
+   "speaker": "A"
+  },
+  {
+   "start": 9.88,
+   "end": 27.03,
+   "speaker": "A"
+  },
+  {
+   "start": 27.37,
+   "end": 50.77,
+   "speaker": "A"
+  },
+  {
+   "start": 51.11,
+   "end": 68.05,
+   "speaker": "A"
+  },
+  {
+   "start": 68.39,
+   "end": 72.15,
+   "speaker": "A"
+  },
+  {
+   "start": 72.49,
+   "end": 105.08,
+   "speaker": "A"
+  },
+  {
+   "start": 105.42,
+   "end": 128.95,
+   "speaker": "A"
+  },
+  {
+   "start": 129.29,
+   "end": 154.16,
+   "speaker": "A"
+  },
+  {
+   "start": 154.5,
+   "end": 176.26,
+   "speaker": "A"
+  },
+  {
+   "start": 176.6,
+   "end": 189.21,
+   "speaker": "A"
+  },
+  {
+   "start": 189.55,
+   "end": 213.91,
+   "speaker": "A"
+  },
+  {
+   "start": 214.25,
+   "end": 235.1,
+   "speaker": "A"
+  },
+  {
+   "start": 235.44,
+   "end": 242.37,
+   "speaker": "A"
+  },
+  {
+   "start": 242.71,
+   "end": 258.13,
+   "speaker": "A"
+  },
+  {
+   "start": 258.47,
+   "end": 275.69,
+   "speaker": "A"
+  },
+  {
+   "start": 276.03,
+   "end": 298.09,
+   "speaker": "A"
+  },
+  {
+   "start": 298.43,
+   "end": 312.08,
+   "speaker": "A"
+  },
+  {
+   "start": 312.42,
+   "end": 333.76,
+   "speaker": "A"
+  },
+  {
+   "start": 334.1,
+   "end": 343.95,
+   "speaker": "A"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 9.54,
+   "speaker": "A",
+   "text": "Good morning, everyone. Today we're looking at a phenomenon that affects most of you every summer, whether or not you've heard its name: the urban heat island."
+  },
+  {
+   "start": 9.88,
+   "end": 27.03,
+   "speaker": "A",
+   "text": "Put simply, an urban heat island is a city, or part of a city, that is noticeably warmer than the rural areas around it. If you drive from the countryside into a large city on a summer evening, the temperature on your car's display can rise by several degrees in the space of half an hour."
+  },
+  {
+   "start": 27.37,
+   "end": 50.77,
+   "speaker": "A",
+   "text": "Now, one point that surprises students every year is when the difference is greatest. You might expect it to be at midday, when the sun is strongest. In fact, the gap between city and countryside is usually largest at night, particularly on calm, clear nights. The countryside cools down quickly after sunset. The city does not. And that, as we'll see later, has serious consequences for health."
+  },
+  {
+   "start": 51.11,
+   "end": 68.05,
+   "speaker": "A",
+   "text": "I'd also like you to note that the effect is not uniform. Within a single city you can find differences of several degrees between a leafy park and a car park only a few streets away. So when we talk about a city's heat island, we're really talking about a patchwork of hotter and cooler zones."
+  },
+  {
+   "start": 68.39,
+   "end": 72.15,
+   "speaker": "A",
+   "text": "So what causes it? Let's go through the four main factors."
+  },
+  {
+   "start": 72.49,
+   "end": 105.08,
+   "speaker": "A",
+   "text": "The first is the materials cities are built from. Asphalt, concrete, brick and dark roofing materials absorb a great deal of the sun's energy during the day. Geographers use the term albedo to describe how much light a surface reflects. Fresh snow has a very high albedo; it reflects most of the sunlight that hits it. Fresh asphalt has a very low albedo; it absorbs most of it. These materials also store heat, and they release it slowly through the evening and night, which is precisely why cities stay warm after dark."
+  },
+  {
+   "start": 105.42,
+   "end": 128.95,
+   "speaker": "A",
+   "text": "The second factor is the lack of vegetation. Plants cool their surroundings through a process called evapotranspiration. Essentially, water evaporates from soil and from the leaves of plants, and evaporation uses energy, which cools the air. It's the same principle as sweat cooling your skin. When we replace fields and trees with roads and buildings, we lose much of this natural air conditioning."
+  },
+  {
+   "start": 129.29,
+   "end": 154.16,
+   "speaker": "A",
+   "text": "The third factor is the shape of the city itself. Tall buildings lining narrow streets create what we call urban canyons. During the day, sunlight bounces between the walls instead of escaping back into the sky. At night, the heat radiating from the ground is partly blocked by the buildings, so it is trapped close to street level. Tall buildings can also reduce wind speed, which removes another way of carrying heat away."
+  },
+  {
+   "start": 154.5,
+   "end": 176.26,
+   "speaker": "A",
+   "text": "And finally, there is waste heat from human activity: car engines, factories, and, ironically, air conditioning units, which cool the inside of a building by pumping heat outside onto the street. On a hot day, the more people turn on their air conditioning, the hotter the street becomes, which makes people want even more air conditioning. It's a rather vicious circle."
+  },
+  {
+   "start": 176.6,
+   "end": 189.21,
+   "speaker": "A",
+   "text": "Let's turn to the consequences. The most obvious one is energy use. Hotter cities need more electricity for cooling, which raises costs and, depending on how that electricity is produced, emissions."
+  },
+  {
+   "start": 189.55,
+   "end": 213.91,
+   "speaker": "A",
+   "text": "But the more serious consequence is for human health, and this is where the night-time effect matters. During a heatwave, the body can cope with a very hot day if it has a chance to recover at night. When night-time temperatures stay high, people can't sleep properly, and that recovery doesn't happen. The risk is greatest for older people, young children, people with heart or breathing conditions, and people who work outdoors."
+  },
+  {
+   "start": 214.25,
+   "end": 235.1,
+   "speaker": "A",
+   "text": "There's also an important question of fairness here. In many cities, the hottest neighbourhoods tend to be the poorer ones. They often have fewer trees and parks, more dense housing, more traffic, and residents who are less able to afford air conditioning or to leave the city during a heatwave. So the heat island isn't just an environmental issue; it's a social one."
+  },
+  {
+   "start": 235.44,
+   "end": 242.37,
+   "speaker": "A",
+   "text": "So what can cities do? I'll mention four approaches, and I'd like you to think about the costs and benefits of each."
+  },
+  {
+   "start": 242.71,
+   "end": 258.13,
+   "speaker": "A",
+   "text": "The first is cool roofs: roofs painted white or covered in reflective materials. They're relatively cheap and can reduce the temperature inside top-floor flats considerably. Their limitation is that they mainly help the building itself, not the street below."
+  },
+  {
+   "start": 258.47,
+   "end": 275.69,
+   "speaker": "A",
+   "text": "The second is green roofs, which are covered with plants. They cool through evapotranspiration, they absorb rainwater, and they provide habitats for insects. However, they're more expensive, they need maintenance, and not every roof is strong enough to carry the extra weight of soil and water."
+  },
+  {
+   "start": 276.03,
+   "end": 298.09,
+   "speaker": "A",
+   "text": "Third, and in my view the most effective tool at street level, is trees. A large tree shades pavements and walls, and cools the air around it. But trees take years, sometimes decades, to grow to a useful size, and they need space for their roots, which is a real challenge in crowded streets full of underground pipes and cables. So planting needs to be planned for the long term."
+  },
+  {
+   "start": 298.43,
+   "end": 312.08,
+   "speaker": "A",
+   "text": "And fourth, cities can change the surfaces of streets and squares, for example by using lighter-coloured paving, or permeable surfaces that let rainwater soak into the ground, where it can evaporate later and cool the area."
+  },
+  {
+   "start": 312.42,
+   "end": 333.76,
+   "speaker": "A",
+   "text": "To sum up: urban heat islands are caused by dark, heat-storing materials, a lack of vegetation, the geometry of streets and waste heat. They matter most at night and for vulnerable people. And no single solution is enough; the cities making real progress combine several approaches and, crucially, start with the hottest and poorest neighbourhoods."
+  },
+  {
+   "start": 334.1,
+   "end": 343.95,
+   "speaker": "A",
+   "text": "For next week, please read chapter six and find one example of a city that has tried to reduce its heat island. Be ready to evaluate whether it worked. Thank you."
+  }
+ ],
+ "sections": [
+  {
+   "title": "1. Defining the problem",
+   "start": 0.6,
+   "end": 68.05
+  },
+  {
+   "title": "2. Causes",
+   "start": 68.05,
+   "end": 176.26
+  },
+  {
+   "title": "3. Who is affected",
+   "start": 176.26,
+   "end": 235.1
+  },
+  {
+   "title": "4. Solutions",
+   "start": 235.1,
+   "end": 344.75
+  }
+ ],
+ "questions": [
+  {
+   "type": "note_completion",
+   "prompt": "Complete the lecture notes. Write NO MORE THAN TWO WORDS for each answer.",
+   "data": {
+    "title": "Urban heat islands – lecture notes",
+    "max_words": 2,
+    "text": "Definition: city warmer than surrounding [[1]] areas\nBiggest difference: usually at [[2]], esp. calm, clear conditions\nCause 1: materials – low [[3]] = absorb sunlight, release heat slowly\nCause 2: fewer plants → less [[4]] (natural cooling)\nCause 3: urban [[5]] trap heat, reduce wind\nCause 4: waste heat, e.g. engines, [[6]] units"
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "rural",
+      "countryside"
+     ],
+     "2": [
+      "night",
+      "night time",
+      "night-time"
+     ],
+     "3": [
+      "albedo"
+     ],
+     "4": [
+      "evapotranspiration",
+      "evaporation"
+     ],
+     "5": [
+      "canyons",
+      "canyon"
+     ],
+     "6": [
+      "air conditioning",
+      "air-conditioning",
+      "AC"
+     ]
+    }
+   },
+   "explanation": "Each answer follows the lecturer's own terms: rural areas; the gap is largest at night; albedo; evapotranspiration; urban canyons; air conditioning units."
+  },
+  {
+   "type": "matching_headings",
+   "prompt": "The lecture has four parts. Choose the best summary for each part.",
+   "data": {
+    "items": [
+     {
+      "id": "s1",
+      "text": "Part 1"
+     },
+     {
+      "id": "s2",
+      "text": "Part 2"
+     },
+     {
+      "id": "s3",
+      "text": "Part 3"
+     },
+     {
+      "id": "s4",
+      "text": "Part 4"
+     }
+    ],
+    "options": [
+     {
+      "id": "a",
+      "text": "Why the city stays hot: four physical and human factors"
+     },
+     {
+      "id": "b",
+      "text": "A heat problem that is also a question of social justice"
+     },
+     {
+      "id": "c",
+      "text": "Combining several imperfect responses"
+     },
+     {
+      "id": "d",
+      "text": "A patchwork of warmer and cooler zones, worst after dark"
+     },
+     {
+      "id": "e",
+      "text": "How climate change will make heat islands disappear"
+     },
+     {
+      "id": "f",
+      "text": "The history of city planning in Europe"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "s1": [
+      "d"
+     ],
+     "s2": [
+      "a"
+     ],
+     "s3": [
+      "b"
+     ],
+     "s4": [
+      "c"
+     ]
+    }
+   },
+   "explanation": "Part 1 defines the effect and stresses night-time and the \"patchwork\". Part 2 lists four causes. Part 3 covers health and fairness. Part 4 says \"no single solution is enough\". Headings e and f are never discussed."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "Why is the night-time heat especially dangerous, according to the lecturer?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Most heatwaves begin at night."
+     },
+     {
+      "id": "b",
+      "text": "People's bodies cannot recover from the heat of the day."
+     },
+     {
+      "id": "c",
+      "text": "Air conditioning does not work well at night."
+     },
+     {
+      "id": "d",
+      "text": "Pollution levels are highest after dark."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"The body can cope with a very hot day if it has a chance to recover at night. When night-time temperatures stay high... that recovery doesn't happen.\""
+  },
+  {
+   "type": "matching_information",
+   "prompt": "Match each solution with the limitation the lecturer mentions.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "Cool roofs"
+     },
+     {
+      "id": "2",
+      "text": "Green roofs"
+     },
+     {
+      "id": "3",
+      "text": "Street trees"
+     }
+    ],
+    "options": [
+     {
+      "id": "a",
+      "text": "They take a long time to become effective and need underground space."
+     },
+     {
+      "id": "b",
+      "text": "They mainly benefit the building rather than the street."
+     },
+     {
+      "id": "c",
+      "text": "Some buildings cannot support their weight."
+     },
+     {
+      "id": "d",
+      "text": "They make streets darker and less safe at night."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "b"
+     ],
+     "2": [
+      "c"
+     ],
+     "3": [
+      "a"
+     ]
+    }
+   },
+   "explanation": "Cool roofs \"mainly help the building itself, not the street below\". Green roofs need strong roofs to carry \"the extra weight\". Trees \"take years, sometimes decades\" and need \"space for their roots\". Option d is never mentioned."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "Which TWO points does the lecturer make about poorer neighbourhoods? Choose TWO.",
+   "data": {
+    "multi": true,
+    "pick": 2,
+    "options": [
+     {
+      "id": "a",
+      "text": "They often have fewer trees and parks."
+     },
+     {
+      "id": "b",
+      "text": "They are usually built with lighter materials."
+     },
+     {
+      "id": "c",
+      "text": "Their residents may be less able to pay for cooling."
+     },
+     {
+      "id": "d",
+      "text": "They are mostly located in the countryside."
+     },
+     {
+      "id": "e",
+      "text": "They are always the first to receive new trees."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "a",
+      "c"
+     ]
+    }
+   },
+   "explanation": "Poorer areas \"often have fewer trees and parks\" and residents are \"less able to afford air conditioning\". She recommends starting with them, but doesn't say they always receive trees first."
+  },
+  {
+   "type": "sentence_completion",
+   "prompt": "Complete the sentences. Write NO MORE THAN TWO WORDS.",
+   "data": {
+    "max_words": 2,
+    "text": "The lecturer compares evapotranspiration to the way [[1]] cools human skin.\nPermeable surfaces allow [[2]] to soak into the ground.\nFor next week, students must read chapter [[3]]."
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "sweat"
+     ],
+     "2": [
+      "rainwater",
+      "rain water",
+      "rain",
+      "water"
+     ],
+     "3": [
+      "six",
+      "6"
+     ]
+    }
+   },
+   "explanation": "\"It's the same principle as sweat cooling your skin.\" / \"surfaces that let rainwater soak into the ground\" / \"please read chapter six\"."
+  },
+  {
+   "type": "speaker_attitude",
+   "prompt": "What is the lecturer's attitude in each case?",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "Her view of trees as a solution"
+     },
+     {
+      "id": "2",
+      "text": "Her comment that air conditioning heats the street \"ironically\""
+     },
+     {
+      "id": "3",
+      "text": "Her view of any single solution on its own"
+     }
+    ],
+    "options": [
+     {
+      "id": "confidence",
+      "text": "confident support"
+     },
+     {
+      "id": "irony",
+      "text": "noting an unexpected contradiction"
+     },
+     {
+      "id": "doubt",
+      "text": "doubt that it is enough"
+     },
+     {
+      "id": "enthusiasm",
+      "text": "excitement about new technology"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "confidence"
+     ],
+     "2": [
+      "irony"
+     ],
+     "3": [
+      "doubt"
+     ]
+    }
+   },
+   "explanation": "Trees are \"in my view the most effective tool at street level\". \"Ironically\" signals a contradiction: a cooling machine heats the street. \"No single solution is enough.\""
+  }
+ ],
+ "vocab": [
+  {
+   "word": "phenomenon",
+   "pos": "noun",
+   "definition": "something that happens or exists, especially one that is studied",
+   "uzbek": "hodisa",
+   "example": "The urban heat island is a well-known phenomenon.",
+   "ipa": "/fəˈnɒmɪnən/",
+   "collocations": [
+    "a natural phenomenon",
+    "a global phenomenon"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "albedo",
+   "pos": "noun",
+   "definition": "how much light a surface reflects",
+   "uzbek": "albedo (sirtning nur qaytarish darajasi)",
+   "example": "Asphalt has a very low albedo.",
+   "ipa": "/ælˈbiːdəʊ/",
+   "collocations": [
+    "high albedo",
+    "low albedo"
+   ],
+   "cefr": "C2",
+   "approved": true
+  },
+  {
+   "word": "vegetation",
+   "pos": "noun",
+   "definition": "plants in general, especially in a particular area",
+   "uzbek": "o'simliklar qoplami",
+   "example": "Cities lack vegetation.",
+   "ipa": "/ˌvedʒəˈteɪʃn/",
+   "collocations": [
+    "dense vegetation",
+    "lack of vegetation"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "vicious circle",
+   "pos": "noun",
+   "definition": "a situation in which one problem causes another, which makes the first one worse",
+   "uzbek": "berk (yomon) doira",
+   "example": "It's a rather vicious circle.",
+   "ipa": "/ˌvɪʃəs ˈsɜːkl/",
+   "collocations": [
+    "break the vicious circle",
+    "trapped in a vicious circle"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "vulnerable",
+   "pos": "adjective",
+   "definition": "easily harmed physically or emotionally",
+   "uzbek": "zaif, himoyasiz",
+   "example": "Heat matters most for vulnerable people.",
+   "ipa": "/ˈvʌlnərəbl/",
+   "collocations": [
+    "vulnerable groups",
+    "vulnerable to heat"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "permeable",
+   "pos": "adjective",
+   "definition": "allowing liquid or gas to pass through",
+   "uzbek": "o'tkazuvchan",
+   "example": "Permeable surfaces let rainwater soak in.",
+   "ipa": "/ˈpɜːmiəbl/",
+   "collocations": [
+    "permeable surfaces",
+    "permeable membrane"
+   ],
+   "cefr": "C2",
+   "approved": true
+  },
+  {
+   "word": "uniform",
+   "pos": "adjective",
+   "definition": "the same everywhere",
+   "uzbek": "bir xil, bir tekis",
+   "example": "The effect is not uniform.",
+   "ipa": "/ˈjuːnɪfɔːm/",
+   "collocations": [
+    "uniform in size",
+    "not uniform across"
+   ],
+   "cefr": "C1",
+   "approved": true
+  }
+ ]
+}

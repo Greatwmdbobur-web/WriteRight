@@ -1,0 +1,100 @@
+{
+ "slug": "b2-why-we-put-things-off",
+ "title": "Why We Put Things Off",
+ "summary": "Two podcast hosts discuss procrastination: why we delay important tasks, why \"just be more disciplined\" rarely works, and what actually helps.",
+ "level": "B2", "content_type": "podcast", "accent": "american", "difficulty": 3, "featured": true,
+ "categories": ["psychology", "podcasts", "education", "american-english"],
+ "speakers": [
+  {"id": "A", "name": "Kim", "role": "Podcast host", "voice": "af_sarah", "accent": "american"},
+  {"id": "B", "name": "Jordan", "role": "Podcast host", "voice": "am_eric", "accent": "american"}
+ ],
+ "settings": {"transcript": "after", "exam_max_plays": 2, "exam_allow_pause": false},
+ "pre_listening": {
+  "intro": "You will hear two hosts of a podcast about everyday psychology. They don't always agree.",
+  "warmup": ["What kind of tasks do you usually put off?", "What do you do instead when you are avoiding work?"],
+  "prediction": ["Is procrastination a problem of laziness, time management or feelings? Decide before you listen."]
+ },
+ "lines": [
+  {"s": "A", "t": "Hi everyone, and welcome back to Mind the Gap, the podcast about the little puzzles of everyday psychology. I'm Kim."},
+  {"s": "B", "t": "And I'm Jordan. And today's topic is one I've been avoiding for about three weeks, which is kind of perfect. Procrastination."},
+  {"s": "A", "t": "I love that you procrastinated on the procrastination episode."},
+  {"s": "B", "t": "It felt right. But seriously, I think most people believe procrastination is basically laziness. You know, if you just tried harder, you'd get things done."},
+  {"s": "A", "t": "And that's the first thing I want to challenge. Lazy people don't usually feel guilty about not working. Procrastinators feel terrible. They're often busy all day, just not with the thing that matters."},
+  {"s": "B", "t": "Like me, cleaning my entire kitchen instead of writing a report."},
+  {"s": "A", "t": "Exactly. Your kitchen has never been cleaner than in exam season. So, a lot of researchers who study this now describe procrastination as a problem of managing emotions, not managing time. The task makes us feel something unpleasant, maybe boredom, maybe fear of failing, maybe confusion about where to start. And putting it off makes that bad feeling go away, immediately."},
+  {"s": "B", "t": "For a few minutes."},
+  {"s": "A", "t": "For a few minutes. And then the deadline gets closer, the stress grows, and the task feels even worse. So it's a loop."},
+  {"s": "B", "t": "OK, I'll be honest, I'm only half convinced. Sometimes I put things off because I genuinely work better under pressure. When the deadline is tomorrow, I focus. I'm fast."},
+  {"s": "A", "t": "A lot of people say that. But fast isn't the same as good. When you leave everything until the last night, you have no time to check your work, to get feedback, or to fix mistakes. You feel productive because of the adrenaline, but the result is often weaker than you think."},
+  {"s": "B", "t": "Hmm. That hurts a bit, because it's probably true."},
+  {"s": "A", "t": "There's another interesting idea, which is about how we think of our future selves. When I plan to start my essay tomorrow, I'm sort of imagining that tomorrow's Kim is a different person. A more organised, more energetic person who will happily do the work. So today's Kim relaxes and hands the problem to a stranger."},
+  {"s": "B", "t": "And tomorrow's Kim turns out to be exactly the same as today's Kim."},
+  {"s": "A", "t": "Every single time."},
+  {"s": "B", "t": "So what actually helps? Because I've tried the classic advice. Make a schedule, be disciplined, turn off your phone. And it works for about two days."},
+  {"s": "A", "t": "Right, because those tips focus on time, not on the feeling. One method that does seem to help is making the first step ridiculously small. Not write the report. Just open the document and write one sentence. Or read the first page of the instructions. The point is that starting is the hardest part, and once you've started, the task usually feels less threatening."},
+  {"s": "B", "t": "I actually do something like that. I tell myself I'll work for ten minutes, and if I hate it, I can stop. I almost never stop."},
+  {"s": "A", "t": "That's a great example. Another thing is being kinder to yourself. That sounds soft, but some studies suggest that students who forgave themselves for procrastinating on one exam procrastinated less before the next one."},
+  {"s": "B", "t": "Wait, really? I would have guessed the opposite. I thought being hard on yourself would push you to do better."},
+  {"s": "A", "t": "It's a common belief. But if you feel ashamed every time you think about the task, the task becomes even more unpleasant, and you avoid it even more."},
+  {"s": "B", "t": "OK. So the plan is, start tiny, stop feeling guilty, and don't trust tomorrow's Kim."},
+  {"s": "A", "t": "Never trust tomorrow's Kim. That's the title of my autobiography."},
+  {"s": "B", "t": "Which you'll start writing next week."},
+  {"s": "A", "t": "Definitely next week. Thanks for listening, everyone."}
+ ],
+ "questions": [
+  {"type": "matching_speakers", "prompt": "Who expresses each idea? Choose Kim (K), Jordan (J) or both (B).",
+   "data": {"items": [
+     {"id": "1", "text": "Procrastinators often feel guilty, unlike lazy people."},
+     {"id": "2", "text": "Working close to a deadline helps me concentrate."},
+     {"id": "3", "text": "Common advice like making schedules only helps for a short time."},
+     {"id": "4", "text": "Being strict with yourself should improve your results."},
+     {"id": "5", "text": "Doing a task for a few minutes often leads to doing more."}],
+    "options": [{"id": "K", "text": "Kim"}, {"id": "J", "text": "Jordan"}, {"id": "B", "text": "Both"}]},
+   "answer": {"items": {"1": ["K"], "2": ["J"], "3": ["B"], "4": ["J"], "5": ["B"]}},
+   "explanation": "1: Kim says lazy people don't feel guilty. 2: Jordan says \"When the deadline is tomorrow, I focus.\" 3: Jordan says the classic advice works \"for about two days\" and Kim agrees those tips focus on time, not feeling. 4: Jordan \"thought being hard on yourself would push you to do better\". 5: Kim recommends a tiny first step and Jordan describes his ten-minute rule."},
+  {"type": "summary_completion", "prompt": "Complete the summary using words from the box. There are more words than gaps.",
+   "data": {"word_bank": ["emotions", "time", "relief", "pressure", "stranger", "deadline", "starting", "shame", "schedule"],
+            "text": "Many researchers see procrastination as a problem of managing [[1]] rather than time. Delaying a task gives immediate [[2]] from an unpleasant feeling, but the stress returns as the [[3]] gets closer. People also imagine their future self as a kind of [[4]] who will do the work. The hardest part of a task is often [[5]], so a tiny first step can help. Feeling [[6]] about delaying tends to make people avoid the task even more."},
+   "answer": {"items": {"1": ["emotions"], "2": ["relief"], "3": ["deadline"], "4": ["stranger"], "5": ["starting"], "6": ["shame"]}},
+   "explanation": "Kim: \"a problem of managing emotions, not managing time\"; putting it off makes the bad feeling \"go away, immediately\" (relief); \"the deadline gets closer\"; today's Kim \"hands the problem to a stranger\"; \"starting is the hardest part\"; \"if you feel ashamed... you avoid it even more\". \"Pressure\" and \"schedule\" are mentioned but do not fit the meaning."},
+  {"type": "multiple_choice", "prompt": "Why does Kim mention Jordan's clean kitchen?",
+   "data": {"options": [
+     {"id": "a", "text": "To show that procrastinators are often active, but on the wrong tasks."},
+     {"id": "b", "text": "To suggest that cleaning helps people concentrate."},
+     {"id": "c", "text": "To prove that Jordan is not a lazy person in general."},
+     {"id": "d", "text": "To give advice about organising a work space."}]},
+   "answer": {"items": {"q": ["a"]}},
+   "explanation": "Kim has just said procrastinators are \"busy all day, just not with the thing that matters\". The kitchen is an example of this. Option c is close, but her point is about procrastination in general, not about Jordan's character."},
+  {"type": "multiple_choice", "prompt": "What is Kim's view of working \"under pressure\"?",
+   "data": {"options": [
+     {"id": "a", "text": "It produces the best work for most people."},
+     {"id": "b", "text": "It feels efficient, but the quality usually suffers."},
+     {"id": "c", "text": "It should be avoided because it causes health problems."},
+     {"id": "d", "text": "It only works for creative tasks."}]},
+   "answer": {"items": {"q": ["b"]}},
+   "explanation": "\"Fast isn't the same as good... You feel productive because of the adrenaline, but the result is often weaker than you think.\" She never mentions health or creative tasks."},
+  {"type": "speaker_attitude", "prompt": "Choose the attitude that best describes each moment.",
+   "data": {"items": [
+     {"id": "1", "text": "Jordan's reaction to the idea that procrastination is about emotions: \"I'm only half convinced.\""},
+     {"id": "2", "text": "Jordan's reaction to the research on forgiving yourself: \"Wait, really?\""},
+     {"id": "3", "text": "Kim's view of the \"classic advice\" about schedules"}],
+    "options": [{"id": "doubt", "text": "doubt"}, {"id": "surprise", "text": "surprise"}, {"id": "criticism", "text": "criticism"}, {"id": "agreement", "text": "full agreement"}, {"id": "enthusiasm", "text": "enthusiasm"}]},
+   "answer": {"items": {"1": ["doubt"], "2": ["surprise"], "3": ["criticism"]}},
+   "explanation": "\"Half convinced\" shows doubt. \"Wait, really? I would have guessed the opposite\" shows surprise. Kim says those tips fail \"because those tips focus on time, not on the feeling\", which is a criticism."}
+ ],
+ "vocab": [
+  {"word": "procrastination", "pos": "noun", "definition": "delaying something you should do, usually because it is unpleasant", "uzbek": "ishni paysalga solish, kechiktirish", "example": "Procrastination is often about feelings, not time.", "ipa": "/prəˌkræstɪˈneɪʃn/", "collocations": ["chronic procrastination", "beat procrastination"], "cefr": "C1", "approved": true},
+  {"word": "put off", "pos": "phrasal verb", "definition": "to delay doing something", "uzbek": "keyinga qoldirmoq", "example": "Why do we put things off?", "ipa": "/pʊt ɒf/", "collocations": ["put off doing something", "keep putting it off"], "cefr": "B1", "approved": true},
+  {"word": "guilty", "pos": "adjective", "definition": "feeling bad because you have done something wrong or not done something", "uzbek": "aybdor his qiladigan", "example": "Procrastinators feel guilty.", "ipa": "/ˈɡɪlti/", "collocations": ["feel guilty about", "a guilty conscience"], "cefr": "B1", "approved": true},
+  {"word": "deadline", "pos": "noun", "definition": "the time or date by which something must be finished", "uzbek": "muddat, oxirgi muddat", "example": "The deadline gets closer.", "ipa": "/ˈdedlaɪn/", "collocations": ["meet a deadline", "miss a deadline", "a tight deadline"], "cefr": "B1", "approved": true},
+  {"word": "threatening", "pos": "adjective", "definition": "seeming likely to cause harm or difficulty", "uzbek": "qo'rqinchli, xavfli tuyuladigan", "example": "Once you've started, the task feels less threatening.", "ipa": "/ˈθretnɪŋ/", "collocations": ["less threatening", "a threatening situation"], "cefr": "B2", "approved": true},
+  {"word": "ashamed", "pos": "adjective", "definition": "feeling bad and embarrassed about something you did", "uzbek": "uyalgan, sharmanda bo'lgan", "example": "If you feel ashamed, you avoid the task more.", "ipa": "/əˈʃeɪmd/", "collocations": ["ashamed of yourself", "feel ashamed"], "cefr": "B1", "approved": true},
+  {"word": "half convinced", "pos": "phrase", "definition": "only partly believing that something is true", "uzbek": "qisman ishongan", "example": "I'm only half convinced.", "ipa": "", "collocations": [], "cefr": "B2", "approved": true}
+ ],
+ "post_listening": {
+  "discussion": ["Do you agree that procrastination is about feelings? Give an example from your life.", "Jordan says he works better under pressure. Do you?"],
+  "speaking": ["Explain the \"future self\" idea to a partner in your own words, then give an example."],
+  "writing": "Write a paragraph (120–150 words) giving advice to a first-year student who always leaves essays until the last night.",
+  "critical": ["Kim says \"some studies suggest\". Why is that phrase more careful than \"science proves\"?"]
+ }
+}

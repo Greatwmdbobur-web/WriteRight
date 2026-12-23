@@ -2,7 +2,7 @@ import { createServerClient } from "@supabase/ssr";
 import { NextResponse, type NextRequest } from "next/server";
 import { supabasePublicKey, supabaseUrl } from "@/lib/env";
 
-const PROTECTED = ["/dashboard", "/settings", "/teacher", "/admin", "/learn", "/write", "/submissions"];
+const PROTECTED = ["/dashboard", "/settings", "/teacher", "/admin", "/learn", "/write", "/submissions", "/listening"];
 
 /** Refreshes the Supabase session cookie on every request and sends signed-out users to /login. */
 export async function updateSession(request: NextRequest) {

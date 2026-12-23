@@ -1,0 +1,371 @@
+{
+ "slug": "a2-dictation-a-busy-morning",
+ "title": "Dictation: A Busy Morning",
+ "summary": "Listen to Kevin describe his busy morning, then write five sentences exactly as you hear them.",
+ "level": "A2",
+ "content_type": "dictation",
+ "accent": "american",
+ "categories": [
+  "everyday-english",
+  "american-english"
+ ],
+ "pre_listening": {
+  "intro": "First listen to the whole story. Then write each sentence. Press the sentence's play button as many times as you need in Practice mode.",
+  "warmup": [
+   "What time do you get up on weekdays?",
+   "What do you do before you leave home?"
+  ],
+  "tips": [
+   "Write what you hear first, then check spelling.",
+   "Listen for small words: a, the, to, at.",
+   "Capital letters and commas don't change your score, but full words do."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Is your morning calm or busy?",
+   "What do you do when you are late?"
+  ],
+  "speaking": [
+   "Tell a partner about a morning when something went wrong."
+  ],
+  "writing": "Write 5 sentences about your morning yesterday. Use: first, then, after that, in the end."
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 3,
+  "exam_allow_pause": true
+ },
+ "difficulty": 2,
+ "duration_band": "short",
+ "duration_sec": 66,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Kevin",
+   "role": "Office worker",
+   "accent": "american"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/a2-dictation-a-busy-morning.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 5.04,
+   "speaker": "A"
+  },
+  {
+   "start": 5.84,
+   "end": 10.02,
+   "speaker": "A"
+  },
+  {
+   "start": 10.82,
+   "end": 14.32,
+   "speaker": "A"
+  },
+  {
+   "start": 15.12,
+   "end": 19.41,
+   "speaker": "A"
+  },
+  {
+   "start": 20.21,
+   "end": 24.58,
+   "speaker": "A"
+  },
+  {
+   "start": 25.38,
+   "end": 29.11,
+   "speaker": "A"
+  },
+  {
+   "start": 29.91,
+   "end": 34.39,
+   "speaker": "A"
+  },
+  {
+   "start": 35.19,
+   "end": 41.36,
+   "speaker": "A"
+  },
+  {
+   "start": 42.16,
+   "end": 48.07,
+   "speaker": "A"
+  },
+  {
+   "start": 48.87,
+   "end": 52.94,
+   "speaker": "A"
+  },
+  {
+   "start": 53.74,
+   "end": 59.42,
+   "speaker": "A"
+  },
+  {
+   "start": 60.22,
+   "end": 64.72,
+   "speaker": "A"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 5.04,
+   "speaker": "A",
+   "text": "My alarm rings at six thirty every morning."
+  },
+  {
+   "start": 5.84,
+   "end": 10.02,
+   "speaker": "A",
+   "text": "I usually stay in bed for five more minutes."
+  },
+  {
+   "start": 10.82,
+   "end": 14.32,
+   "speaker": "A",
+   "text": "Then I take a quick shower and get dressed."
+  },
+  {
+   "start": 15.12,
+   "end": 19.41,
+   "speaker": "A",
+   "text": "I have toast and orange juice for breakfast."
+  },
+  {
+   "start": 20.21,
+   "end": 24.58,
+   "speaker": "A",
+   "text": "This morning I couldn't find my keys anywhere."
+  },
+  {
+   "start": 25.38,
+   "end": 29.11,
+   "speaker": "A",
+   "text": "They were in my jacket pocket all the time."
+  },
+  {
+   "start": 29.91,
+   "end": 34.39,
+   "speaker": "A",
+   "text": "I ran to the bus stop, but the bus was late."
+  },
+  {
+   "start": 35.19,
+   "end": 41.36,
+   "speaker": "A",
+   "text": "In the end, I arrived at work at nine o'clock, just in time."
+  },
+  {
+   "start": 42.16,
+   "end": 48.07,
+   "speaker": "A",
+   "text": "My boss smiled and said, \"Good morning, Kevin. You look tired.\""
+  },
+  {
+   "start": 48.87,
+   "end": 52.94,
+   "speaker": "A",
+   "text": "I told her about my keys, and she laughed."
+  },
+  {
+   "start": 53.74,
+   "end": 59.42,
+   "speaker": "A",
+   "text": "Tonight I'm going to put my keys on the table by the door."
+  },
+  {
+   "start": 60.22,
+   "end": 64.72,
+   "speaker": "A",
+   "text": "Then tomorrow morning will be easy. I hope!"
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "type": "dictation",
+   "prompt": "Sentence 1: write what you hear.",
+   "points": 2,
+   "explanation": "Listen for \"six thirty\" and \"every morning\".",
+   "data": {
+    "start": 0.44999999999999996,
+    "end": 5.24
+   },
+   "answer": {
+    "text": "My alarm rings at six thirty every morning."
+   }
+  },
+  {
+   "type": "dictation",
+   "prompt": "Sentence 2: write what you hear.",
+   "points": 2,
+   "explanation": "\"Take a quick shower\" and \"get dressed\" are common phrases for morning routines.",
+   "data": {
+    "start": 10.67,
+    "end": 14.52
+   },
+   "answer": {
+    "text": "Then I take a quick shower and get dressed."
+   }
+  },
+  {
+   "type": "dictation",
+   "prompt": "Sentence 3: write what you hear.",
+   "points": 2,
+   "explanation": "\"Couldn't\" is the past of \"can't\". \"Anywhere\" is one word.",
+   "data": {
+    "start": 20.060000000000002,
+    "end": 24.779999999999998
+   },
+   "answer": {
+    "text": "This morning I couldn't find my keys anywhere."
+   }
+  },
+  {
+   "type": "dictation",
+   "prompt": "Sentence 4: write what you hear.",
+   "points": 2,
+   "explanation": "Two parts joined by \"but\": he ran, but the bus was late.",
+   "data": {
+    "start": 29.76,
+    "end": 34.59
+   },
+   "answer": {
+    "text": "I ran to the bus stop, but the bus was late."
+   }
+  },
+  {
+   "type": "dictation",
+   "prompt": "Sentence 5: write what you hear.",
+   "points": 2,
+   "explanation": "\"In the end\" means finally. \"Just in time\" means not late, but nearly.",
+   "data": {
+    "start": 35.04,
+    "end": 41.56
+   },
+   "answer": {
+    "text": "In the end, I arrived at work at nine o'clock, just in time."
+   }
+  },
+  {
+   "type": "dictation",
+   "prompt": "Sentence 6: write what you hear.",
+   "points": 2,
+   "explanation": "\"Going to\" talks about a plan. \"By the door\" means next to the door.",
+   "data": {
+    "start": 53.59,
+    "end": 59.620000000000005
+   },
+   "answer": {
+    "text": "Tonight I'm going to put my keys on the table by the door."
+   }
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "Where were Kevin's keys?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "On the kitchen table"
+     },
+     {
+      "id": "b",
+      "text": "In his jacket pocket"
+     },
+     {
+      "id": "c",
+      "text": "In his bag"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"They were in my jacket pocket all the time.\""
+  }
+ ],
+ "vocab": [
+  {
+   "word": "alarm",
+   "pos": "noun",
+   "definition": "a clock or phone sound that wakes you up",
+   "uzbek": "budilnik",
+   "example": "My alarm rings at six thirty.",
+   "ipa": "/əˈlɑːrm/",
+   "collocations": [
+    "set an alarm",
+    "the alarm rings"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "get dressed",
+   "pos": "phrase",
+   "definition": "to put your clothes on",
+   "uzbek": "kiyinmoq",
+   "example": "I take a shower and get dressed.",
+   "ipa": "/ɡet drest/",
+   "collocations": [
+    "get dressed quickly"
+   ],
+   "cefr": "A1",
+   "approved": true
+  },
+  {
+   "word": "anywhere",
+   "pos": "adverb",
+   "definition": "in any place (used in negative sentences and questions)",
+   "uzbek": "hech qayerda / biror joyda",
+   "example": "I couldn't find my keys anywhere.",
+   "ipa": "/ˈeniwer/",
+   "collocations": [
+    "can't find it anywhere"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "in the end",
+   "pos": "phrase",
+   "definition": "finally, after a lot of things happened",
+   "uzbek": "oxir-oqibat",
+   "example": "In the end, I arrived at nine.",
+   "ipa": "/ɪn ði end/",
+   "collocations": [],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "just in time",
+   "pos": "phrase",
+   "definition": "at the last possible moment, not late",
+   "uzbek": "aynan vaqtida, ulgurib",
+   "example": "I arrived just in time.",
+   "ipa": "/dʒʌst ɪn taɪm/",
+   "collocations": [
+    "arrive just in time"
+   ],
+   "cefr": "B1",
+   "approved": true
+  }
+ ]
+}

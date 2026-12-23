@@ -22,3 +22,5 @@ export interface Preferences {
   show_uz_explanations: boolean;
   share_with_teacher: boolean;
 }
+
+export const ROLE_LABEL: Record<Role, string> = { student: "Student", teacher: "Teacher", admin: "Admin" };

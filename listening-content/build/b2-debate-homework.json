@@ -1,0 +1,733 @@
+{
+ "slug": "b2-debate-homework",
+ "title": "Debate: Should Schools Stop Giving Homework?",
+ "summary": "A teacher and a parent who disagree debate homework on a student radio show. Follow their arguments, examples and the points where they find common ground.",
+ "level": "B2",
+ "content_type": "debate",
+ "accent": "british",
+ "categories": [
+  "debates",
+  "education",
+  "british-english"
+ ],
+ "pre_listening": {
+  "intro": "This is a long listening. Take notes on each speaker's main arguments and examples.",
+  "warmup": [
+   "How much homework did you get at school? Was it useful?",
+   "Who should decide how much homework students get?"
+  ],
+  "prediction": [
+   "List two arguments for homework and two against it before you listen."
+  ],
+  "tips": [
+   "Write each speaker's name at the top of a column and note their arguments underneath.",
+   "Listen for signals of disagreement: \"I'd question that\", \"That's not quite true\"."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Whose arguments were stronger, Ruth's or Daniel's? Why?",
+   "What would a fair homework policy look like at your university?"
+  ],
+  "speaking": [
+   "Hold a mini-debate in groups of three: one presenter and two speakers. Use phrases like \"I'd question that\" and \"That's a fair point, but...\""
+  ],
+  "writing": "IELTS-style task (250 words): Some people think schools should stop giving homework. To what extent do you agree or disagree?",
+  "critical": [
+   "Ruth says homework \"ends up measuring the home, not the child\". What does she mean? Is it true?",
+   "Which claims in the debate are opinions and which are based on evidence?"
+  ]
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 1,
+  "exam_allow_pause": false
+ },
+ "difficulty": 4,
+ "duration_band": "medium",
+ "duration_sec": 311,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Hannah",
+   "role": "Presenter",
+   "accent": "british"
+  },
+  {
+   "id": "B",
+   "name": "Mr Okafor",
+   "role": "Secondary school teacher",
+   "accent": "british"
+  },
+  {
+   "id": "C",
+   "name": "Ruth",
+   "role": "Parent and nurse",
+   "accent": "british"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/b2-debate-homework.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 19.12,
+   "speaker": "A"
+  },
+  {
+   "start": 19.77,
+   "end": 21.67,
+   "speaker": "B"
+  },
+  {
+   "start": 22.32,
+   "end": 23.55,
+   "speaker": "C"
+  },
+  {
+   "start": 24.2,
+   "end": 27.4,
+   "speaker": "A"
+  },
+  {
+   "start": 28.05,
+   "end": 45.91,
+   "speaker": "C"
+  },
+  {
+   "start": 46.31,
+   "end": 59.86,
+   "speaker": "C"
+  },
+  {
+   "start": 60.51,
+   "end": 64.67,
+   "speaker": "A"
+  },
+  {
+   "start": 65.32,
+   "end": 80.97,
+   "speaker": "B"
+  },
+  {
+   "start": 81.37,
+   "end": 108.06,
+   "speaker": "B"
+  },
+  {
+   "start": 108.71,
+   "end": 110.89,
+   "speaker": "A"
+  },
+  {
+   "start": 111.54,
+   "end": 136.39,
+   "speaker": "C"
+  },
+  {
+   "start": 137.04,
+   "end": 160.04,
+   "speaker": "B"
+  },
+  {
+   "start": 160.69,
+   "end": 169.99,
+   "speaker": "C"
+  },
+  {
+   "start": 170.64,
+   "end": 174.27,
+   "speaker": "A"
+  },
+  {
+   "start": 174.92,
+   "end": 200.75,
+   "speaker": "B"
+  },
+  {
+   "start": 201.4,
+   "end": 216.83,
+   "speaker": "C"
+  },
+  {
+   "start": 217.48,
+   "end": 221.61,
+   "speaker": "A"
+  },
+  {
+   "start": 222.26,
+   "end": 230.61,
+   "speaker": "C"
+  },
+  {
+   "start": 231.26,
+   "end": 236.5,
+   "speaker": "A"
+  },
+  {
+   "start": 237.15,
+   "end": 265.14,
+   "speaker": "B"
+  },
+  {
+   "start": 265.79,
+   "end": 281.6,
+   "speaker": "C"
+  },
+  {
+   "start": 282.25,
+   "end": 285.9,
+   "speaker": "A"
+  },
+  {
+   "start": 286.55,
+   "end": 293.35,
+   "speaker": "C"
+  },
+  {
+   "start": 294.0,
+   "end": 295.14,
+   "speaker": "A"
+  },
+  {
+   "start": 295.79,
+   "end": 302.97,
+   "speaker": "B"
+  },
+  {
+   "start": 303.62,
+   "end": 309.81,
+   "speaker": "A"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 19.12,
+   "speaker": "A",
+   "text": "Good evening and welcome to The Big Question on Campus Radio. Tonight we're asking: should schools stop giving homework? With me are Daniel Okafor, who teaches history at a secondary school, and Ruth Allen, a nurse and mother of three, who has been campaigning for a homework-free primary school in her town. Welcome to you both."
+  },
+  {
+   "start": 19.77,
+   "end": 21.67,
+   "speaker": "B",
+   "text": "Thank you for having me."
+  },
+  {
+   "start": 22.32,
+   "end": 23.55,
+   "speaker": "C",
+   "text": "Thanks, Hannah."
+  },
+  {
+   "start": 24.2,
+   "end": 27.4,
+   "speaker": "A",
+   "text": "Ruth, let's start with you. Why do you want homework gone?"
+  },
+  {
+   "start": 28.05,
+   "end": 45.91,
+   "speaker": "C",
+   "text": "Well, I'm not against learning at home. I'm against compulsory tasks that eat into the only free time children have. My youngest is seven. She's at school from half past eight until three, and then she gets a worksheet that takes forty minutes, sometimes longer, and usually ends in tears. Hers and mine."
+  },
+  {
+   "start": 46.31,
+   "end": 59.86,
+   "speaker": "C",
+   "text": "And when I looked into it, I found that for young children, the evidence that homework improves results is weak. The link is much clearer for older students. So we're taking away play, sleep and family time for very little benefit."
+  },
+  {
+   "start": 60.51,
+   "end": 64.67,
+   "speaker": "A",
+   "text": "Daniel, you work with older students. Do you agree with that distinction?"
+  },
+  {
+   "start": 65.32,
+   "end": 80.97,
+   "speaker": "B",
+   "text": "Partly, yes. I'd accept that a seven-year-old doesn't need daily worksheets. But I'd question the idea that we should simply remove homework. For my students, who are fourteen to eighteen, homework does three jobs that class time can't."
+  },
+  {
+   "start": 81.37,
+   "end": 108.06,
+   "speaker": "B",
+   "text": "First, practice. In a fifty-minute lesson I can explain how to analyse a historical source, but students only really learn it by doing it alone, and struggling a bit. Second, independence. At university nobody will stand next to them saying, now read chapter four. They need to learn to organise their own time. And third, it tells me who has understood. If half the class gets the homework wrong, I know I have to teach it again."
+  },
+  {
+   "start": 108.71,
+   "end": 110.89,
+   "speaker": "A",
+   "text": "Ruth, does that convince you?"
+  },
+  {
+   "start": 111.54,
+   "end": 136.39,
+   "speaker": "C",
+   "text": "For teenagers, some of it, yes. But there's a fairness problem nobody likes to talk about. Homework assumes every child goes home to a quiet room, a computer and a parent who can help. Mine do, mostly, because I can arrange my shifts. But many of the families in our area can't. Parents work evenings, children share a bedroom with two siblings, the internet is unreliable. So homework ends up measuring the home, not the child."
+  },
+  {
+   "start": 137.04,
+   "end": 160.04,
+   "speaker": "B",
+   "text": "That's a fair point, and I see it every week. But I'd say the answer isn't to abolish homework. It's to organise it differently. At my school we run a homework club in the library until five o'clock, with computers and a teacher on duty. Students who don't have space at home can do it there. Attendance has grown every year since we started it."
+  },
+  {
+   "start": 160.69,
+   "end": 169.99,
+   "speaker": "C",
+   "text": "That's a great idea, and I wish more schools did it. But it only works if the school has the money and the staff. Most primary schools near us couldn't afford it."
+  },
+  {
+   "start": 170.64,
+   "end": 174.27,
+   "speaker": "A",
+   "text": "Let's talk about quantity. Daniel, how much is too much?"
+  },
+  {
+   "start": 174.92,
+   "end": 200.75,
+   "speaker": "B",
+   "text": "Honestly, I think the amount matters less than the quality. A lot of homework is pointless. Copying notes, colouring in a map, finishing a worksheet just to fill time. Students can tell when a task is busywork, and they stop taking it seriously. In my department we've cut the number of tasks by about a third, but every task now has a clear purpose, and the quality of what comes back has actually improved."
+  },
+  {
+   "start": 201.4,
+   "end": 216.83,
+   "speaker": "C",
+   "text": "I'd agree completely with that. If my daughter came home with one interesting question, like, find out how your grandparents travelled to school, I wouldn't complain at all. That's the kind of task that gets families talking. It's the endless worksheets I object to."
+  },
+  {
+   "start": 217.48,
+   "end": 221.61,
+   "speaker": "A",
+   "text": "So you're not as far apart as the title of this programme suggests."
+  },
+  {
+   "start": 222.26,
+   "end": 230.61,
+   "speaker": "C",
+   "text": "On secondary school, maybe not. On primary school, I'm still firmly against compulsory homework. Reading together, yes. Worksheets, no."
+  },
+  {
+   "start": 231.26,
+   "end": 236.5,
+   "speaker": "A",
+   "text": "There's also the question of stress. Daniel, do you see students under too much pressure?"
+  },
+  {
+   "start": 237.15,
+   "end": 265.14,
+   "speaker": "B",
+   "text": "Absolutely, especially in exam years. But I'd be careful about blaming homework alone. When I talk to students who are exhausted, the reasons are usually a mix: part-time jobs, phones in bed at one in the morning, pressure from social media, and yes, sometimes five teachers setting big projects in the same week. That last one is our fault, and it's easy to fix. We now use a shared calendar so that no class gets more than two major deadlines in a week."
+  },
+  {
+   "start": 265.79,
+   "end": 281.6,
+   "speaker": "C",
+   "text": "Which is sensible. Although I'd add that sleep is not a small issue. As a nurse, I see what happens to teenagers who regularly sleep five or six hours. Their concentration, their mood, even how often they get ill. If homework pushes bedtime later, that matters."
+  },
+  {
+   "start": 282.25,
+   "end": 285.9,
+   "speaker": "A",
+   "text": "We're almost out of time. One sentence each. Ruth?"
+  },
+  {
+   "start": 286.55,
+   "end": 293.35,
+   "speaker": "C",
+   "text": "Let young children be children: read with them, play with them, and save formal homework for when the research shows it works."
+  },
+  {
+   "start": 294.0,
+   "end": 295.14,
+   "speaker": "A",
+   "text": "Daniel?"
+  },
+  {
+   "start": 295.79,
+   "end": 302.97,
+   "speaker": "B",
+   "text": "Keep homework for older students, but make every task worth doing, and give every child a place to do it."
+  },
+  {
+   "start": 303.62,
+   "end": 309.81,
+   "speaker": "A",
+   "text": "Ruth Allen and Daniel Okafor, thank you both. And listeners, tell us what you think on our website."
+  }
+ ],
+ "sections": [
+  {
+   "title": "Introduction",
+   "start": 0.6,
+   "end": 27.4
+  },
+  {
+   "title": "Ruth's opening argument",
+   "start": 27.4,
+   "end": 64.67
+  },
+  {
+   "title": "Daniel's opening argument",
+   "start": 64.67,
+   "end": 110.89
+  },
+  {
+   "title": "Fairness",
+   "start": 110.89,
+   "end": 169.99
+  },
+  {
+   "title": "Quality and quantity",
+   "start": 169.99,
+   "end": 230.61
+  },
+  {
+   "title": "Wellbeing",
+   "start": 230.61,
+   "end": 281.6
+  },
+  {
+   "title": "Closing statements",
+   "start": 281.6,
+   "end": 310.61
+  }
+ ],
+ "questions": [
+  {
+   "type": "multiple_matching",
+   "prompt": "Which speaker or speakers make each point? Choose ONE OR MORE speakers for each statement.",
+   "data": {
+    "multi": true,
+    "items": [
+     {
+      "id": "1",
+      "text": "Homework helps students become independent learners."
+     },
+     {
+      "id": "2",
+      "text": "Homework can be unfair to children from busy or crowded homes."
+     },
+     {
+      "id": "3",
+      "text": "A task should have a clear purpose to be worth doing."
+     },
+     {
+      "id": "4",
+      "text": "Lack of sleep seriously affects young people."
+     },
+     {
+      "id": "5",
+      "text": "Teachers should coordinate deadlines."
+     }
+    ],
+    "options": [
+     {
+      "id": "R",
+      "text": "Ruth"
+     },
+     {
+      "id": "D",
+      "text": "Daniel"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "D"
+     ],
+     "2": [
+      "D",
+      "R"
+     ],
+     "3": [
+      "D",
+      "R"
+     ],
+     "4": [
+      "R"
+     ],
+     "5": [
+      "D"
+     ]
+    }
+   },
+   "explanation": "1: Daniel's second job of homework is independence. 2: Ruth raises fairness and Daniel calls it \"a fair point, and I see it every week\". 3: Daniel criticises busywork and Ruth agrees \"completely\". 4: Ruth speaks as a nurse about sleep. 5: Daniel describes the shared calendar."
+  },
+  {
+   "type": "matching_headings",
+   "prompt": "Choose the best heading for each part of the debate. There are two extra headings.",
+   "data": {
+    "items": [
+     {
+      "id": "fairness",
+      "text": "Part: Fairness"
+     },
+     {
+      "id": "quality",
+      "text": "Part: Quality and quantity"
+     },
+     {
+      "id": "wellbeing",
+      "text": "Part: Wellbeing"
+     }
+    ],
+    "options": [
+     {
+      "id": "a",
+      "text": "A school solution to an unequal situation"
+     },
+     {
+      "id": "b",
+      "text": "Fewer but more meaningful tasks"
+     },
+     {
+      "id": "c",
+      "text": "Several causes of tiredness, not just one"
+     },
+     {
+      "id": "d",
+      "text": "Why parents should help with homework"
+     },
+     {
+      "id": "e",
+      "text": "Homework in other countries"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "fairness": [
+      "a"
+     ],
+     "quality": [
+      "b"
+     ],
+     "wellbeing": [
+      "c"
+     ]
+    }
+   },
+   "explanation": "Fairness: Ruth describes unequal homes and Daniel describes the homework club. Quality: his department cut tasks by a third and gave each a purpose. Wellbeing: Daniel lists jobs, phones, social media and deadlines. Nobody argues parents should help more, and other countries are not discussed."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "According to Ruth, what does the research show?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Homework has no effect at any age."
+     },
+     {
+      "id": "b",
+      "text": "The benefits of homework are clearer for older students than for young children."
+     },
+     {
+      "id": "c",
+      "text": "Children who do homework sleep less."
+     },
+     {
+      "id": "d",
+      "text": "Reading at home is more useful than worksheets for teenagers."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"For young children, the evidence that homework improves results is weak. The link is much clearer for older students.\" She doesn't say there is no effect at any age."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "What happened after Daniel's department reduced the number of tasks?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Students complained that they had too little practice."
+     },
+     {
+      "id": "b",
+      "text": "The quality of students' homework got better."
+     },
+     {
+      "id": "c",
+      "text": "Exam results improved by a third."
+     },
+     {
+      "id": "d",
+      "text": "More students joined the homework club."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"The quality of what comes back has actually improved.\" \"A third\" is the reduction in tasks, not a change in results. The club's attendance growth is a separate point."
+  },
+  {
+   "type": "sentence_completion",
+   "prompt": "Complete the sentences. Write NO MORE THAN THREE WORDS.",
+   "data": {
+    "max_words": 3,
+    "text": "Daniel's school keeps the homework club open in the [[1]] until five o'clock.\nNo class should get more than [[2]] in one week.\nFor primary school children, Ruth supports [[3]] but not worksheets."
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "library",
+      "the library"
+     ],
+     "2": [
+      "two major deadlines",
+      "2 major deadlines",
+      "two deadlines",
+      "2 deadlines"
+     ],
+     "3": [
+      "reading together",
+      "reading"
+     ]
+    }
+   },
+   "explanation": "\"A homework club in the library until five o'clock\" / \"no class gets more than two major deadlines in a week\" / \"Reading together, yes. Worksheets, no.\""
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Do the statements agree with the debate? True, False or Not Given.",
+   "data": {
+    "mode": "tfng",
+    "statements": [
+     {
+      "id": "1",
+      "text": "By the end, Ruth accepts some homework for secondary school students."
+     },
+     {
+      "id": "2",
+      "text": "Daniel thinks homework is the main cause of student stress."
+     },
+     {
+      "id": "3",
+      "text": "Ruth's campaign has already changed the policy of her local school."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "T"
+     ],
+     "2": [
+      "F"
+     ],
+     "3": [
+      "NG"
+     ]
+    }
+   },
+   "explanation": "1: \"On secondary school, maybe not\" far apart, and \"save formal homework for when the research shows it works\". 2: Daniel says \"I'd be careful about blaming homework alone\". 3: We only know she has been campaigning, not whether it worked."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "compulsory",
+   "pos": "adjective",
+   "definition": "that must be done because of a rule",
+   "uzbek": "majburiy",
+   "example": "I'm against compulsory tasks for young children.",
+   "ipa": "/kəmˈpʌlsəri/",
+   "collocations": [
+    "compulsory education",
+    "compulsory for all"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "abolish",
+   "pos": "verb",
+   "definition": "to officially end a law, system or practice",
+   "uzbek": "bekor qilmoq",
+   "example": "The answer isn't to abolish homework.",
+   "ipa": "/əˈbɒlɪʃ/",
+   "collocations": [
+    "abolish a law",
+    "abolish a tax"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "busywork",
+   "pos": "noun",
+   "definition": "work that keeps someone busy but has little real value",
+   "uzbek": "befoyda, vaqt o'tkazish uchun ish",
+   "example": "Students can tell when a task is busywork.",
+   "ipa": "/ˈbɪziwɜːk/",
+   "collocations": [],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "distinction",
+   "pos": "noun",
+   "definition": "a clear difference between two similar things",
+   "uzbek": "farq, ajratish",
+   "example": "Do you agree with that distinction?",
+   "ipa": "/dɪˈstɪŋkʃn/",
+   "collocations": [
+    "make a distinction",
+    "a clear distinction"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "common ground",
+   "pos": "noun",
+   "definition": "opinions or interests that two people who disagree still share",
+   "uzbek": "umumiy nuqta",
+   "example": "The speakers found some common ground.",
+   "ipa": "",
+   "collocations": [
+    "find common ground"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "eat into",
+   "pos": "phrasal verb",
+   "definition": "to use up part of something, especially time or money",
+   "uzbek": "(vaqtni) yeb qo'ymoq, kamaytirmoq",
+   "example": "Tasks that eat into children's free time.",
+   "ipa": "",
+   "collocations": [
+    "eat into your savings",
+    "eat into free time"
+   ],
+   "cefr": "C1",
+   "approved": true
+  }
+ ]
+}

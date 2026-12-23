@@ -1,0 +1,97 @@
+{
+ "slug": "b1-city-beekeeper",
+ "title": "The Beekeeper on the Roof",
+ "summary": "A radio presenter interviews Daniel, who keeps bees on the roof of a city office building. How did he start, and what problems does he face?",
+ "level": "B1", "content_type": "interview", "accent": "mixed", "difficulty": 3, "featured": true,
+ "categories": ["interviews", "nature-environment", "international-accents"],
+ "speakers": [
+  {"id": "A", "name": "Clare", "role": "Radio presenter", "voice": "bf_alice", "accent": "british"},
+  {"id": "B", "name": "Daniel", "role": "Beekeeper", "voice": "am_adam", "accent": "american"}
+ ],
+ "settings": {"transcript": "after", "exam_max_plays": 2, "exam_allow_pause": false},
+ "pre_listening": {
+  "intro": "You will hear an interview from a local radio programme about people with unusual hobbies.",
+  "warmup": ["Are you afraid of bees? Why or why not?", "Why are bees important for people?"],
+  "prediction": ["Why might someone keep bees in a city? Guess two reasons.", "What problems could a city beekeeper have?"]
+ },
+ "lines": [
+  {"s": "A", "t": "Welcome back to Weekend Voices. My guest today has a very unusual hobby. Daniel Ortiz keeps bees, not in the countryside, but on the roof of an office building in the city centre. Daniel, welcome."},
+  {"s": "B", "t": "Thanks, Clare. It's great to be here."},
+  {"s": "A", "t": "So, how did this start? Were you always interested in bees?"},
+  {"s": "B", "t": "Honestly, no. When I was a kid, I was terrified of them. If a bee came near me, I ran away screaming. My sister still laughs about it."},
+  {"s": "A", "t": "So what changed?"},
+  {"s": "B", "t": "About four years ago, I moved here from Texas for a job in software. I was working long hours and feeling stressed. A friend from work invited me to a beekeeping class at the weekend, just for fun. I almost didn't go, to be honest. But in the class, I watched the bees working together, and it was strangely calming. I forgot about my emails for three hours."},
+  {"s": "A", "t": "And then you decided to get your own bees."},
+  {"s": "B", "t": "Not immediately. First I did a six-week course. Then I asked my company if I could put two hives on the roof. I expected them to say no. But my manager loved the idea. She said it would be good for the company's image."},
+  {"s": "A", "t": "Isn't it dangerous to have bees near so many people?"},
+  {"s": "B", "t": "People worry about that, but the hives are on the roof, eight floors up. The bees fly up and away to find flowers. In four years, nobody in the building has been stung. Well, except me. I get stung maybe twice a month."},
+  {"s": "A", "t": "Twice a month! Doesn't that hurt?"},
+  {"s": "B", "t": "It does. But you get used to it. It's part of the job."},
+  {"s": "A", "t": "But where do city bees find flowers? There aren't many fields here."},
+  {"s": "B", "t": "That's the surprising part. Cities actually have lots of flowers. There are parks, gardens, trees along the streets, flowers on balconies. And because farmers in the countryside often use chemicals on their crops, city bees are sometimes healthier than country bees."},
+  {"s": "A", "t": "Really? That's not what I expected."},
+  {"s": "B", "t": "Most people don't expect it. But city honey has a really interesting taste, because the bees visit so many different kinds of plants."},
+  {"s": "A", "t": "What's the hardest part of keeping bees up there?"},
+  {"s": "B", "t": "The wind. On the roof it can be really strong, so I had to build a wooden wall to protect the hives. And carrying equipment up the stairs is hard work, because the lift doesn't go to the roof."},
+  {"s": "A", "t": "And what happens to the honey?"},
+  {"s": "B", "t": "Last year we got about forty kilos. I don't sell it. We give small jars to visitors and clients, and the staff café uses it in their cakes."},
+  {"s": "A", "t": "What would you say to listeners who want to try beekeeping?"},
+  {"s": "B", "t": "Take a proper course first. Bees are animals, not decorations, and they need care, especially in winter. And find a mentor, someone experienced you can call when something goes wrong. Because something always goes wrong."},
+  {"s": "A", "t": "Daniel Ortiz, thank you very much."},
+  {"s": "B", "t": "Thank you, Clare."}
+ ],
+ "questions": [
+  {"type": "ordering", "prompt": "Put the events in Daniel's story in the correct order.",
+   "data": {"events": [
+     {"id": "a", "text": "He moved to a new city for a software job."},
+     {"id": "b", "text": "He went to a weekend beekeeping class."},
+     {"id": "c", "text": "He did a six-week course."},
+     {"id": "d", "text": "He asked his company about putting hives on the roof."},
+     {"id": "e", "text": "He built a wooden wall to protect the hives."}]},
+   "answer": {"order": ["a", "b", "c", "d", "e"]},
+   "explanation": "He moved from Texas, a friend invited him to a class, then he did a six-week course, then he asked his company. The wall was needed later because of the wind on the roof."},
+  {"type": "speaker_attitude", "prompt": "How did these people feel? Choose the best word for each.",
+   "data": {"items": [
+     {"id": "1", "text": "Daniel, when he was a child, about bees"},
+     {"id": "2", "text": "Daniel, during his first beekeeping class"},
+     {"id": "3", "text": "Daniel's manager, about the hives on the roof"},
+     {"id": "4", "text": "Clare, when she hears that city bees can be healthier"}],
+    "options": [{"id": "fear", "text": "frightened"}, {"id": "calm", "text": "relaxed"}, {"id": "enthusiasm", "text": "enthusiastic"}, {"id": "surprise", "text": "surprised"}, {"id": "criticism", "text": "critical"}]},
+   "answer": {"items": {"1": ["fear"], "2": ["calm"], "3": ["enthusiasm"], "4": ["surprise"]}},
+   "explanation": "As a child he was \"terrified\". The class was \"strangely calming\". His manager \"loved the idea\". Clare says \"That's not what I expected\", which shows surprise. Nobody is critical."},
+  {"type": "sentence_completion", "prompt": "Complete the sentences. Write NO MORE THAN TWO WORDS or A NUMBER.",
+   "data": {"max_words": 2, "text": "Daniel originally comes from [[1]].\nThe hives are [[2]] floors above the street.\nDaniel is stung about [[3]] a month.\nLast year the bees produced about [[4]] kilos of honey."},
+   "answer": {"items": {"1": ["Texas"], "2": ["8", "eight"], "3": ["twice", "two times", "2 times"], "4": ["40", "forty"]}},
+   "explanation": "\"I moved here from Texas\" / \"eight floors up\" / \"twice a month\" / \"about forty kilos\"."},
+  {"type": "true_false_not_given", "prompt": "Do these statements agree with the interview? Choose True, False or Not Given.",
+   "data": {"mode": "tfng", "statements": [
+     {"id": "1", "text": "Some people in the office building have been stung by Daniel's bees."},
+     {"id": "2", "text": "Bees in the countryside can be harmed by chemicals used on farms."},
+     {"id": "3", "text": "Daniel's sister also keeps bees."},
+     {"id": "4", "text": "The lift does not go up to the roof."}]},
+   "answer": {"items": {"1": ["F"], "2": ["T"], "3": ["NG"], "4": ["T"]}},
+   "explanation": "1: \"nobody in the building has been stung\", except Daniel himself. 2: farmers \"use chemicals on their crops\". 3: we only know his sister laughs about his childhood fear. 4: \"the lift doesn't go to the roof\"."},
+  {"type": "multiple_choice", "prompt": "What does Daniel do with the honey?",
+   "data": {"options": [{"id": "a", "text": "He sells it at a market."}, {"id": "b", "text": "He gives it to visitors and the staff café."}, {"id": "c", "text": "He sends it to his family in Texas."}]},
+   "answer": {"items": {"q": ["b"]}},
+   "explanation": "\"I don't sell it. We give small jars to visitors and clients, and the staff café uses it in their cakes.\""},
+  {"type": "multiple_choice", "prompt": "What is Daniel's main advice for new beekeepers?",
+   "data": {"options": [{"id": "a", "text": "Start with only one hive."}, {"id": "b", "text": "Get training and find an experienced person to help."}, {"id": "c", "text": "Keep bees on a roof, not in a garden."}]},
+   "answer": {"items": {"q": ["b"]}},
+   "explanation": "He says \"Take a proper course first\" and \"find a mentor, someone experienced\". He never talks about the number of hives or says roofs are better."}
+ ],
+ "vocab": [
+  {"word": "terrified", "pos": "adjective", "definition": "very frightened", "uzbek": "juda qo'rqqan, dahshatga tushgan", "example": "As a kid, I was terrified of bees.", "ipa": "/ˈterəfaɪd/", "collocations": ["terrified of something"], "cefr": "B1", "approved": true},
+  {"word": "hive", "pos": "noun", "definition": "a box or place where bees live", "uzbek": "asalari uyasi (qutisi)", "example": "He has two hives on the roof.", "ipa": "/haɪv/", "collocations": ["a bee hive", "keep hives"], "cefr": "B2", "approved": true},
+  {"word": "sting", "pos": "verb", "definition": "(of a bee) to hurt someone with the sharp part of its body", "uzbek": "chaqmoq (ari)", "example": "I get stung about twice a month.", "ipa": "/stɪŋ/", "collocations": ["get stung", "a bee sting"], "cefr": "B1", "approved": true},
+  {"word": "get used to", "pos": "phrase", "definition": "to become familiar with something so it is no longer strange or difficult", "uzbek": "ko'nikmoq", "example": "It hurts, but you get used to it.", "ipa": "/ɡet juːst tə/", "collocations": ["get used to something", "get used to doing"], "cefr": "B1", "approved": true},
+  {"word": "crops", "pos": "noun", "definition": "plants that farmers grow for food", "uzbek": "ekinlar", "example": "Farmers use chemicals on their crops.", "ipa": "/krɒps/", "collocations": ["grow crops", "crop failure"], "cefr": "B1", "approved": true},
+  {"word": "mentor", "pos": "noun", "definition": "an experienced person who advises and helps someone with less experience", "uzbek": "ustoz, maslahatchi", "example": "Find a mentor you can call.", "ipa": "/ˈmentɔːr/", "collocations": ["find a mentor", "act as a mentor"], "cefr": "B2", "approved": true}
+ ],
+ "post_listening": {
+  "discussion": ["Would you like to keep bees? Why or why not?", "What can a city do to help bees and other insects?"],
+  "speaking": ["Interview a partner about an unusual hobby. Ask: How did you start? What is difficult? What advice would you give?"],
+  "writing": "Write a short paragraph (80–100 words) about a hobby that helps you relax.",
+  "critical": ["Daniel says city bees are \"sometimes\" healthier. Why do you think he uses the word \"sometimes\"?"]
+ }
+}

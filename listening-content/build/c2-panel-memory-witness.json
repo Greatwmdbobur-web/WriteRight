@@ -1,0 +1,879 @@
+{
+ "slug": "c2-panel-memory-witness",
+ "title": "Expert Panel: Can We Trust What Witnesses Remember?",
+ "summary": "A memory researcher and a criminal defence lawyer discuss how memory is reconstructed, why confident witnesses can be wrong, and what courts and police should change. Extended listening with nuanced, carefully qualified arguments.",
+ "level": "C2",
+ "content_type": "interview",
+ "accent": "mixed",
+ "categories": [
+  "psychology",
+  "interviews",
+  "debates",
+  "international-accents"
+ ],
+ "pre_listening": {
+  "intro": "This is an extended panel discussion recorded for a public lecture series. The speakers agree on many facts but differ in emphasis. Listen for hedging, concession and subtle disagreement.",
+  "warmup": [
+   "How accurate do you think your memory of a day five years ago is?",
+   "Should a court trust a witness who is completely certain?"
+  ],
+  "prediction": [
+   "What might make a witness remember something wrongly?"
+  ],
+  "tips": [
+   "Hedges such as \"tends to\", \"in certain conditions\" and \"I'd be wary of\" are part of the meaning.",
+   "Notice when a speaker concedes a point before disagreeing: \"That's true as far as it goes, but...\"."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Has this discussion changed how you think about your own memories?",
+   "Should juries be told about memory research before they hear witnesses? What are the risks?"
+  ],
+  "speaking": [
+   "Summarise the debate about confidence in under 90 seconds, showing where the speakers agree and where their emphasis differs."
+  ],
+  "writing": "Write an essay (300 words): \"Eyewitness evidence should never be enough on its own to convict someone.\" Discuss.",
+  "critical": [
+   "Identify three hedging expressions used by Rahman. Why might a scientist speak this way in public?",
+   "Brennan is a defence lawyer. How might his role influence his emphasis? Does that make his argument weaker?"
+  ]
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 1,
+  "exam_allow_pause": false
+ },
+ "difficulty": 5,
+ "duration_band": "long",
+ "duration_sec": 461,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Tom Hale",
+   "role": "Moderator",
+   "accent": "british"
+  },
+  {
+   "id": "B",
+   "name": "Prof. Aisha Rahman",
+   "role": "Cognitive psychologist",
+   "accent": "british"
+  },
+  {
+   "id": "C",
+   "name": "Michael Brennan",
+   "role": "Criminal defence lawyer",
+   "accent": "american"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/c2-panel-memory-witness.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 24.05,
+   "speaker": "A"
+  },
+  {
+   "start": 24.6,
+   "end": 42.47,
+   "speaker": "B"
+  },
+  {
+   "start": 42.77,
+   "end": 70.48,
+   "speaker": "B"
+  },
+  {
+   "start": 71.03,
+   "end": 74.31,
+   "speaker": "A"
+  },
+  {
+   "start": 74.86,
+   "end": 94.9,
+   "speaker": "B"
+  },
+  {
+   "start": 95.45,
+   "end": 97.88,
+   "speaker": "A"
+  },
+  {
+   "start": 98.43,
+   "end": 119.27,
+   "speaker": "C"
+  },
+  {
+   "start": 119.57,
+   "end": 133.69,
+   "speaker": "C"
+  },
+  {
+   "start": 134.24,
+   "end": 164.27,
+   "speaker": "B"
+  },
+  {
+   "start": 164.82,
+   "end": 172.16,
+   "speaker": "A"
+  },
+  {
+   "start": 172.71,
+   "end": 194.77,
+   "speaker": "B"
+  },
+  {
+   "start": 195.32,
+   "end": 205.86,
+   "speaker": "A"
+  },
+  {
+   "start": 206.41,
+   "end": 227.08,
+   "speaker": "C"
+  },
+  {
+   "start": 227.63,
+   "end": 262.4,
+   "speaker": "B"
+  },
+  {
+   "start": 262.95,
+   "end": 281.62,
+   "speaker": "C"
+  },
+  {
+   "start": 282.17,
+   "end": 293.49,
+   "speaker": "B"
+  },
+  {
+   "start": 294.04,
+   "end": 302.17,
+   "speaker": "A"
+  },
+  {
+   "start": 302.72,
+   "end": 324.85,
+   "speaker": "B"
+  },
+  {
+   "start": 325.15,
+   "end": 338.8,
+   "speaker": "B"
+  },
+  {
+   "start": 339.35,
+   "end": 373.95,
+   "speaker": "C"
+  },
+  {
+   "start": 374.5,
+   "end": 383.95,
+   "speaker": "A"
+  },
+  {
+   "start": 384.5,
+   "end": 403.93,
+   "speaker": "C"
+  },
+  {
+   "start": 404.48,
+   "end": 421.74,
+   "speaker": "B"
+  },
+  {
+   "start": 422.29,
+   "end": 426.56,
+   "speaker": "A"
+  },
+  {
+   "start": 427.11,
+   "end": 440.27,
+   "speaker": "C"
+  },
+  {
+   "start": 440.82,
+   "end": 441.5,
+   "speaker": "A"
+  },
+  {
+   "start": 442.05,
+   "end": 454.85,
+   "speaker": "B"
+  },
+  {
+   "start": 455.4,
+   "end": 459.77,
+   "speaker": "A"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 24.05,
+   "speaker": "A",
+   "text": "Good evening, and welcome to the final session in our series on science and justice. Tonight's question is deceptively simple: can we trust what witnesses remember? I'm joined by Professor Aisha Rahman, who researches human memory, and Michael Brennan, a criminal defence lawyer with twenty years in the courtroom. Aisha, perhaps you could begin with the most common misconception."
+  },
+  {
+   "start": 24.6,
+   "end": 42.47,
+   "speaker": "B",
+   "text": "Certainly. The misconception, which I think most of us hold intuitively, is that memory works like a video recording. Something happens, the brain stores a copy, and later we press play. If the recording is fuzzy, it's because the original was poorly lit, so to speak. That model is attractive, but it's fundamentally misleading."
+  },
+  {
+   "start": 42.77,
+   "end": 70.48,
+   "speaker": "B",
+   "text": "What decades of research suggest is that remembering is an act of reconstruction. We store fragments: a few sensory details, the gist of what happened, how we felt. When we recall the event, we rebuild it, filling the gaps with what we know about the world, what we expected to see, and, crucially, with information we've encountered since. And each time we reconstruct a memory, the reconstruction itself can be stored. So the memory can drift, quite gradually, without the person being aware of any change."
+  },
+  {
+   "start": 71.03,
+   "end": 74.31,
+   "speaker": "A",
+   "text": "Without being aware of it. That's the unsettling part."
+  },
+  {
+   "start": 74.86,
+   "end": 94.9,
+   "speaker": "B",
+   "text": "It is, and I want to be careful here, because the opposite exaggeration is just as unhelpful. This doesn't mean memory is generally worthless. For the gist of personally significant events, memory is often remarkably good. The problems tend to arise with specific details, with faces of strangers, and when the conditions of encoding or retrieval are poor."
+  },
+  {
+   "start": 95.45,
+   "end": 97.88,
+   "speaker": "A",
+   "text": "Michael, how does this play out in practice?"
+  },
+  {
+   "start": 98.43,
+   "end": 119.27,
+   "speaker": "C",
+   "text": "Well, from my side of the courtroom, the reconstruction Aisha describes rarely happens in a vacuum. Between the crime and the trial there may be a gap of a year or more. During that time, a witness has talked to police officers, possibly to other witnesses, to family, maybe seen the defendant's photograph in the local paper. Every one of those conversations is an opportunity for new information to slip into the memory."
+  },
+  {
+   "start": 119.57,
+   "end": 133.69,
+   "speaker": "C",
+   "text": "And here's what makes my job difficult. By the time the witness stands in front of a jury, they're usually not lying. They are sincerely describing what they now remember. The problem is that what they now remember may be a blend of what they saw and what they've since heard."
+  },
+  {
+   "start": 134.24,
+   "end": 164.27,
+   "speaker": "B",
+   "text": "There's a classic study that illustrates this rather neatly. In the nineteen seventies, Elizabeth Loftus and John Palmer showed people a film of a car accident and then asked how fast the cars were going when they hit each other. For some participants, the verb was changed to smashed. Those who heard smashed gave higher estimates of speed. And a week later, they were more likely to say they'd seen broken glass, although there was no broken glass in the film. A single word in a question had altered what people reported seeing."
+  },
+  {
+   "start": 164.82,
+   "end": 172.16,
+   "speaker": "A",
+   "text": "Though one might object that a laboratory film isn't a real crime. The stakes are different, the emotions are different."
+  },
+  {
+   "start": 172.71,
+   "end": 194.77,
+   "speaker": "B",
+   "text": "That's a fair objection, and it's one researchers take seriously. Laboratory studies have obvious limits; nobody's life depends on the outcome. But the broad pattern, that post-event information can be absorbed into memory, has been found in many settings, including studies of real witnesses. I'd put it this way: the lab tells us what can happen and why; real cases tell us that it does happen, though not how often."
+  },
+  {
+   "start": 195.32,
+   "end": 205.86,
+   "speaker": "A",
+   "text": "Let's turn to confidence, which juries seem to find enormously persuasive. Michael, a witness who says I will never forget that face. How much weight should that carry?"
+  },
+  {
+   "start": 206.41,
+   "end": 227.08,
+   "speaker": "C",
+   "text": "In my experience, a great deal more than it deserves. I've seen cases where the witness, at the first identification, said something like, I think it might be number four, but I'm not sure. Eighteen months later, in court, the same witness says, I'm absolutely certain. Nothing new happened in between, except, of course, that the witness was told they'd picked the suspect, they'd been through months of preparation, and their certainty had quietly hardened."
+  },
+  {
+   "start": 227.63,
+   "end": 262.4,
+   "speaker": "B",
+   "text": "I'd agree with Michael about confidence at trial. Confidence expressed in court, long after the event, tells us very little about accuracy, because it's been shaped by everything that happened in between. But I want to add a qualification that is sometimes lost in public debate. More recent research suggests that the confidence a witness expresses at the very first identification, provided the procedure was fair, is actually quite informative. A witness who immediately and confidently picks someone from a properly conducted line-up is considerably more likely to be correct than one who hesitates."
+  },
+  {
+   "start": 262.95,
+   "end": 281.62,
+   "speaker": "C",
+   "text": "I accept the research. My concern is with the word provided. Provided the procedure was fair. In practice, I often have no record of what the witness said at that moment, or how long they took, or what the officer said to them. And without that record, the initial confidence, the part that's informative, is simply lost, replaced by the polished certainty of the trial."
+  },
+  {
+   "start": 282.17,
+   "end": 293.49,
+   "speaker": "B",
+   "text": "Which is precisely the argument for recording it. We're not really disagreeing about the science. We're agreeing that the value of confidence depends almost entirely on when and how it was measured."
+  },
+  {
+   "start": 294.04,
+   "end": 302.17,
+   "speaker": "A",
+   "text": "So let's talk about reforms. If you could change three things about how police and courts handle eyewitness evidence, what would they be?"
+  },
+  {
+   "start": 302.72,
+   "end": 324.85,
+   "speaker": "B",
+   "text": "My first would be double-blind line-ups. The officer who conducts the identification should not know which person is the suspect. That isn't an accusation of dishonesty; it's simply that people give unconscious cues, a slight pause, a glance, a change in tone, and witnesses are very sensitive to them. Medicine learned this lesson long ago with drug trials. The person administering the treatment shouldn't know who's getting the real drug."
+  },
+  {
+   "start": 325.15,
+   "end": 338.8,
+   "speaker": "B",
+   "text": "Second, record the witness's confidence, in their own words, immediately, before any feedback is given. And third, never tell a witness whether they picked the suspect. Even a well-meant good, that's our guy, can inflate confidence dramatically."
+  },
+  {
+   "start": 339.35,
+   "end": 373.95,
+   "speaker": "C",
+   "text": "I'd endorse all three. I'd add one from the legal side. Judges should give juries clear guidance about memory, not generic warnings, but explanations of the specific factors that matter in the case at hand. Was the witness under stress? Was a weapon visible? Research suggests that when a weapon is present, attention tends to focus on the weapon rather than the face. Was the suspect of a different ethnic background from the witness? Identifications across ethnic lines tend, on average, to be less accurate. Jurors aren't told these things, and they rely on common sense, which, as Aisha has explained, is often precisely wrong about memory."
+  },
+  {
+   "start": 374.5,
+   "end": 383.95,
+   "speaker": "A",
+   "text": "Some critics would say this approach risks making juries too sceptical, that guilty people could go free because every witness is treated as unreliable."
+  },
+  {
+   "start": 384.5,
+   "end": 403.93,
+   "speaker": "C",
+   "text": "That's a legitimate worry, and I'd be dishonest if I pretended there was no trade-off. But I'd frame it differently. The aim isn't to make jurors distrust witnesses. It's to help them distinguish between strong and weak identifications. A fair, quickly made, confident first identification under good viewing conditions is strong evidence, and a well-informed jury should give it weight."
+  },
+  {
+   "start": 404.48,
+   "end": 421.74,
+   "speaker": "B",
+   "text": "And I think that's the crucial shift. For a long time the debate was framed as memory is reliable versus memory is unreliable. The more productive question is: under what conditions is this particular memory likely to be reliable, and did we collect it in a way that preserves that reliability?"
+  },
+  {
+   "start": 422.29,
+   "end": 426.56,
+   "speaker": "A",
+   "text": "We're nearly out of time. A final thought from each of you. Michael?"
+  },
+  {
+   "start": 427.11,
+   "end": 440.27,
+   "speaker": "C",
+   "text": "Memory evidence is like physical evidence in one important way: it can be contaminated, and once it's contaminated, you can't fully clean it. So the most important moment isn't the trial. It's the first few hours and days after the event."
+  },
+  {
+   "start": 440.82,
+   "end": 441.5,
+   "speaker": "A",
+   "text": "Aisha?"
+  },
+  {
+   "start": 442.05,
+   "end": 454.85,
+   "speaker": "B",
+   "text": "I'd simply say that understanding the limits of memory isn't a reason for despair. It's a reason for humility, and for designing procedures that respect how memory actually works, rather than how we'd like it to work."
+  },
+  {
+   "start": 455.4,
+   "end": 459.77,
+   "speaker": "A",
+   "text": "Professor Aisha Rahman and Michael Brennan, thank you both very much."
+  }
+ ],
+ "sections": [
+  {
+   "title": "Part 1: Memory as reconstruction",
+   "start": 0.6,
+   "end": 94.9
+  },
+  {
+   "title": "Part 2: How memories are contaminated",
+   "start": 94.9,
+   "end": 194.77
+  },
+  {
+   "title": "Part 3: Confidence",
+   "start": 194.77,
+   "end": 293.49
+  },
+  {
+   "title": "Part 4: Reforms",
+   "start": 293.49,
+   "end": 421.74
+  },
+  {
+   "title": "Part 5: Closing thoughts",
+   "start": 421.74,
+   "end": 460.57
+  }
+ ],
+ "questions": [
+  {
+   "type": "multiple_choice",
+   "prompt": "What is Professor Rahman's main point about the \"video recording\" model of memory?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "It is accurate for important events but not for everyday ones."
+     },
+     {
+      "id": "b",
+      "text": "It wrongly suggests that recall simply replays a stored copy."
+     },
+     {
+      "id": "c",
+      "text": "It explains why memories become fuzzy in poor light."
+     },
+     {
+      "id": "d",
+      "text": "It was replaced because laboratory studies disproved it completely."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "She calls the model \"fundamentally misleading\" because remembering is \"an act of reconstruction\", not pressing play. Option a distorts her later qualification about gist; c uses her metaphor but not her point."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "Why does Rahman warn against \"the opposite exaggeration\"?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Because people might conclude that memory is generally useless."
+     },
+     {
+      "id": "b",
+      "text": "Because video recordings are also unreliable."
+     },
+     {
+      "id": "c",
+      "text": "Because lawyers exaggerate the problems of memory in court."
+     },
+     {
+      "id": "d",
+      "text": "Because the research on reconstruction is still disputed."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "a"
+     ]
+    }
+   },
+   "explanation": "\"This doesn't mean memory is generally worthless. For the gist of personally significant events, memory is often remarkably good.\""
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Do the statements reflect the speakers' views? True, False or Not Given.",
+   "data": {
+    "mode": "tfng",
+    "statements": [
+     {
+      "id": "1",
+      "text": "Brennan believes most witnesses who give inaccurate evidence are deliberately lying."
+     },
+     {
+      "id": "2",
+      "text": "In the Loftus and Palmer study, the film did not contain broken glass."
+     },
+     {
+      "id": "3",
+      "text": "Rahman thinks laboratory studies show how often memory errors occur in real cases."
+     },
+     {
+      "id": "4",
+      "text": "Brennan has personally seen a witness become more certain over time."
+     },
+     {
+      "id": "5",
+      "text": "The speakers agree that double-blind line-ups have been adopted by most police forces."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "F"
+     ],
+     "2": [
+      "T"
+     ],
+     "3": [
+      "F"
+     ],
+     "4": [
+      "T"
+     ],
+     "5": [
+      "NG"
+     ]
+    }
+   },
+   "explanation": "1: \"they're usually not lying\". 2: \"there was no broken glass in the film\". 3: \"real cases tell us that it does happen, though not how often\" – the lab cannot show frequency. 4: his example of \"I think it might be number four\" becoming \"absolutely certain\". 5: adoption by police forces is never discussed."
+  },
+  {
+   "type": "matching_speakers",
+   "prompt": "Which speaker expresses each view? Choose Rahman (R), Brennan (B), or both (RB).",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "Confidence at trial is a poor guide to accuracy."
+     },
+     {
+      "id": "2",
+      "text": "A witness's first, fair identification made with confidence is relatively informative."
+     },
+     {
+      "id": "3",
+      "text": "The lack of records from the first identification is a practical obstacle."
+     },
+     {
+      "id": "4",
+      "text": "Judges should explain specific risk factors to juries."
+     },
+     {
+      "id": "5",
+      "text": "Better procedures involve accepting a trade-off."
+     }
+    ],
+    "options": [
+     {
+      "id": "R",
+      "text": "Rahman"
+     },
+     {
+      "id": "B",
+      "text": "Brennan"
+     },
+     {
+      "id": "RB",
+      "text": "Both"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "RB"
+     ],
+     "2": [
+      "R"
+     ],
+     "3": [
+      "B"
+     ],
+     "4": [
+      "B"
+     ],
+     "5": [
+      "B"
+     ]
+    }
+   },
+   "explanation": "1: Brennan says confidence gets more weight \"than it deserves\" and Rahman agrees \"about confidence at trial\". 2: Rahman introduces the newer research; Brennan \"accepts\" it but his focus is the procedural problem. 3: Brennan: \"I often have no record\". 4: Brennan's legal reform. 5: Brennan: \"I'd be dishonest if I pretended there was no trade-off\"."
+  },
+  {
+   "type": "note_completion",
+   "prompt": "Complete the notes on the reforms. Write NO MORE THAN TWO WORDS.",
+   "data": {
+    "title": "Proposed reforms",
+    "max_words": 2,
+    "text": "1. [[1]] line-ups – officer must not know who the suspect is (cf. drug trials in medicine)\n2. Record witness confidence immediately, before any [[2]]\n3. Never tell witness whether they chose the [[3]]\n4. Judges: explain specific factors, e.g. stress, presence of a [[4]], identifications across ethnic lines"
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "double-blind",
+      "double blind"
+     ],
+     "2": [
+      "feedback"
+     ],
+     "3": [
+      "suspect"
+     ],
+     "4": [
+      "weapon"
+     ]
+    }
+   },
+   "explanation": "Rahman: \"double-blind line-ups\", record confidence \"before any feedback is given\", \"never tell a witness whether they picked the suspect\". Brennan: \"when a weapon is present, attention tends to focus on the weapon\"."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "Why does Rahman compare line-ups to drug trials?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "To show that police officers are often dishonest."
+     },
+     {
+      "id": "b",
+      "text": "To illustrate how unintentional signals can bias results."
+     },
+     {
+      "id": "c",
+      "text": "To argue that witnesses should be tested like patients."
+     },
+     {
+      "id": "d",
+      "text": "To suggest that medicine has more reliable evidence than law."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"That isn't an accusation of dishonesty; it's simply that people give unconscious cues.\" In drug trials, the person giving the treatment shouldn't know who gets the real drug, for the same reason."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "What is the \"crucial shift\" Rahman describes near the end?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "From trusting witnesses to relying only on physical evidence."
+     },
+     {
+      "id": "b",
+      "text": "From asking whether memory is reliable in general to asking when a particular memory is likely to be reliable."
+     },
+     {
+      "id": "c",
+      "text": "From laboratory research to studies of real courtrooms."
+     },
+     {
+      "id": "d",
+      "text": "From jury trials to decisions made by expert judges."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"The more productive question is: under what conditions is this particular memory likely to be reliable...?\""
+  },
+  {
+   "type": "speaker_attitude",
+   "prompt": "Identify the function or attitude of each remark.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "The moderator: \"Though one might object that a laboratory film isn't a real crime.\""
+     },
+     {
+      "id": "2",
+      "text": "Brennan: \"My concern is with the word provided.\""
+     },
+     {
+      "id": "3",
+      "text": "Rahman: \"We're not really disagreeing about the science.\""
+     },
+     {
+      "id": "4",
+      "text": "Brennan on critics' fear of over-sceptical juries: \"That's a legitimate worry.\""
+     }
+    ],
+    "options": [
+     {
+      "id": "challenge",
+      "text": "raising a possible objection"
+     },
+     {
+      "id": "reservation",
+      "text": "accepting a claim but with a reservation"
+     },
+     {
+      "id": "reconcile",
+      "text": "finding agreement between positions"
+     },
+     {
+      "id": "concession",
+      "text": "conceding a point before reframing it"
+     },
+     {
+      "id": "dismissal",
+      "text": "rejecting a view completely"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "challenge"
+     ],
+     "2": [
+      "reservation"
+     ],
+     "3": [
+      "reconcile"
+     ],
+     "4": [
+      "concession"
+     ]
+    }
+   },
+   "explanation": "1: the moderator plays devil's advocate. 2: \"I accept the research. My concern is...\". 3: Rahman shows they agree that confidence depends on how it was measured. 4: Brennan concedes the worry, then says \"I'd frame it differently\". Nobody dismisses a view completely."
+  },
+  {
+   "type": "summary_completion",
+   "prompt": "Complete the summary of the closing thoughts. Write ONE WORD from the discussion in each gap.",
+   "data": {
+    "max_words": 1,
+    "text": "Brennan compares memory to physical evidence because both can be [[1]], and the damage cannot be fully undone. For this reason, he believes the most important period is not the trial but the first hours and days after the event. Rahman argues that knowing memory's limits should lead to [[2]] rather than despair, and to procedures that reflect how memory really works."
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "contaminated"
+     ],
+     "2": [
+      "humility"
+     ]
+    }
+   },
+   "explanation": "\"It can be contaminated, and once it's contaminated, you can't fully clean it.\" / \"It's a reason for humility.\""
+  }
+ ],
+ "vocab": [
+  {
+   "word": "reconstruction",
+   "pos": "noun",
+   "definition": "the process of building something again from parts or pieces of information",
+   "uzbek": "qayta tiklash, qayta qurish",
+   "example": "Remembering is an act of reconstruction.",
+   "ipa": "/ˌriːkənˈstrʌkʃn/",
+   "collocations": [
+    "an act of reconstruction",
+    "reconstruction of events"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "misconception",
+   "pos": "noun",
+   "definition": "a belief that is wrong because it is based on a misunderstanding",
+   "uzbek": "noto'g'ri tasavvur",
+   "example": "The most common misconception is that memory is like a video.",
+   "ipa": "/ˌmɪskənˈsepʃn/",
+   "collocations": [
+    "a common misconception",
+    "popular misconception"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "contaminate",
+   "pos": "verb",
+   "definition": "to make something less pure or less reliable by adding something harmful",
+   "uzbek": "ifloslantirmoq, buzmoq",
+   "example": "Memory evidence can be contaminated.",
+   "ipa": "/kənˈtæmɪneɪt/",
+   "collocations": [
+    "contaminated evidence",
+    "contaminate a sample"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "inflate",
+   "pos": "verb",
+   "definition": "to make something larger or higher than it should be",
+   "uzbek": "sun'iy oshirmoq, bo'rttirmoq",
+   "example": "Feedback can inflate a witness's confidence.",
+   "ipa": "/ɪnˈfleɪt/",
+   "collocations": [
+    "inflate prices",
+    "inflated confidence"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "trade-off",
+   "pos": "noun",
+   "definition": "a balance between two things you want but cannot fully have at the same time",
+   "uzbek": "murosa, bir narsani boshqasi uchun qurbon qilish",
+   "example": "There is a trade-off between caution and convicting the guilty.",
+   "ipa": "/ˈtreɪd ɒf/",
+   "collocations": [
+    "a trade-off between X and Y",
+    "make a trade-off"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "humility",
+   "pos": "noun",
+   "definition": "the quality of not thinking you are better or more certain than you are",
+   "uzbek": "kamtarlik",
+   "example": "Understanding memory's limits is a reason for humility.",
+   "ipa": "/hjuːˈmɪləti/",
+   "collocations": [
+    "intellectual humility",
+    "show humility"
+   ],
+   "cefr": "C2",
+   "approved": true
+  },
+  {
+   "word": "deceptively simple",
+   "pos": "phrase",
+   "definition": "seeming simple but actually complicated",
+   "uzbek": "aldamchi darajada oddiy",
+   "example": "Tonight's question is deceptively simple.",
+   "ipa": "",
+   "collocations": [],
+   "cefr": "C2",
+   "approved": true
+  },
+  {
+   "word": "in a vacuum",
+   "pos": "idiom",
+   "definition": "separately from other events or influences",
+   "uzbek": "boshqa ta'sirlardan ajralgan holda",
+   "example": "Reconstruction rarely happens in a vacuum.",
+   "ipa": "",
+   "collocations": [
+    "exist in a vacuum"
+   ],
+   "cefr": "C2",
+   "approved": true
+  }
+ ]
+}

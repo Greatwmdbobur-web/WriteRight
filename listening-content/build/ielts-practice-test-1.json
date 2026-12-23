@@ -1,0 +1,1657 @@
+{
+ "slug": "ielts-practice-test-1",
+ "title": "IELTS-Style Listening Practice Test 1 (40 questions)",
+ "summary": "A full four-section practice test in the style of IELTS Listening: a phone call, a talk, a student discussion and a lecture. 40 questions with an estimated band score. Not official IELTS material.",
+ "level": "B2",
+ "content_type": "exam",
+ "accent": "mixed",
+ "categories": [
+  "ielts",
+  "british-english",
+  "education"
+ ],
+ "pre_listening": {
+  "intro": "In the real test you hear each section once. Read the questions before each section starts: the recording gives you a short pause to do this.",
+  "tips": [
+   "Watch the word limit: in Section 4, write ONE word or a number.",
+   "Spelling counts. Names are spelt out in Section 1.",
+   "Speakers often mention a wrong answer first and then correct it."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Which section was hardest for you, and why?",
+   "Which distractors (wrong answers mentioned first) caught you?"
+  ],
+  "writing": "Choose one topic from the test (food waste, salt, or volunteering) and write 150 words giving your opinion."
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 1,
+  "exam_allow_pause": false,
+  "time_limit_sec": 2400
+ },
+ "difficulty": 4,
+ "duration_band": "extended",
+ "duration_sec": 1001,
+ "featured": true,
+ "exam": "ielts",
+ "speakers": [
+  {
+   "id": "N",
+   "name": "Narrator",
+   "role": "Test instructions",
+   "accent": "british"
+  },
+  {
+   "id": "H",
+   "name": "Helen",
+   "role": "Sports centre receptionist",
+   "accent": "british"
+  },
+  {
+   "id": "T",
+   "name": "Tom Okafor",
+   "role": "Caller",
+   "accent": "british"
+  },
+  {
+   "id": "R",
+   "name": "Richard",
+   "role": "Volunteer coordinator",
+   "accent": "british"
+  },
+  {
+   "id": "D",
+   "name": "Dr Shah",
+   "role": "Tutor",
+   "accent": "british"
+  },
+  {
+   "id": "M",
+   "name": "Maya",
+   "role": "Student",
+   "accent": "american"
+  },
+  {
+   "id": "B",
+   "name": "Ben",
+   "role": "Student",
+   "accent": "american"
+  },
+  {
+   "id": "P",
+   "name": "Professor Grant",
+   "role": "Lecturer",
+   "accent": "british"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/ielts-practice-test-1.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 17.26,
+   "speaker": "N"
+  },
+  {
+   "start": 37.91,
+   "end": 42.9,
+   "speaker": "H"
+  },
+  {
+   "start": 43.55,
+   "end": 51.83,
+   "speaker": "T"
+  },
+  {
+   "start": 52.48,
+   "end": 60.48,
+   "speaker": "H"
+  },
+  {
+   "start": 61.13,
+   "end": 62.47,
+   "speaker": "T"
+  },
+  {
+   "start": 63.12,
+   "end": 65.43,
+   "speaker": "H"
+  },
+  {
+   "start": 66.08,
+   "end": 69.75,
+   "speaker": "T"
+  },
+  {
+   "start": 70.4,
+   "end": 73.62,
+   "speaker": "H"
+  },
+  {
+   "start": 74.27,
+   "end": 77.36,
+   "speaker": "T"
+  },
+  {
+   "start": 78.01,
+   "end": 79.89,
+   "speaker": "H"
+  },
+  {
+   "start": 80.54,
+   "end": 89.22,
+   "speaker": "T"
+  },
+  {
+   "start": 89.87,
+   "end": 94.61,
+   "speaker": "H"
+  },
+  {
+   "start": 95.26,
+   "end": 97.61,
+   "speaker": "T"
+  },
+  {
+   "start": 98.26,
+   "end": 102.99,
+   "speaker": "H"
+  },
+  {
+   "start": 103.64,
+   "end": 108.68,
+   "speaker": "T"
+  },
+  {
+   "start": 109.33,
+   "end": 114.04,
+   "speaker": "H"
+  },
+  {
+   "start": 114.69,
+   "end": 115.74,
+   "speaker": "T"
+  },
+  {
+   "start": 116.39,
+   "end": 136.03,
+   "speaker": "H"
+  },
+  {
+   "start": 136.68,
+   "end": 146.5,
+   "speaker": "T"
+  },
+  {
+   "start": 147.15,
+   "end": 154.66,
+   "speaker": "H"
+  },
+  {
+   "start": 155.31,
+   "end": 158.34,
+   "speaker": "T"
+  },
+  {
+   "start": 158.99,
+   "end": 163.04,
+   "speaker": "H"
+  },
+  {
+   "start": 163.69,
+   "end": 169.49,
+   "speaker": "T"
+  },
+  {
+   "start": 170.14,
+   "end": 176.14,
+   "speaker": "H"
+  },
+  {
+   "start": 176.79,
+   "end": 185.81,
+   "speaker": "T"
+  },
+  {
+   "start": 186.46,
+   "end": 191.62,
+   "speaker": "H"
+  },
+  {
+   "start": 192.27,
+   "end": 194.53,
+   "speaker": "T"
+  },
+  {
+   "start": 195.18,
+   "end": 204.91,
+   "speaker": "H"
+  },
+  {
+   "start": 205.56,
+   "end": 211.56,
+   "speaker": "T"
+  },
+  {
+   "start": 212.21,
+   "end": 224.26,
+   "speaker": "H"
+  },
+  {
+   "start": 224.91,
+   "end": 228.9,
+   "speaker": "T"
+  },
+  {
+   "start": 229.55,
+   "end": 231.98,
+   "speaker": "H"
+  },
+  {
+   "start": 232.63,
+   "end": 237.58,
+   "speaker": "N"
+  },
+  {
+   "start": 267.98,
+   "end": 276.15,
+   "speaker": "N"
+  },
+  {
+   "start": 296.8,
+   "end": 309.47,
+   "speaker": "R"
+  },
+  {
+   "start": 309.87,
+   "end": 333.98,
+   "speaker": "R"
+  },
+  {
+   "start": 334.38,
+   "end": 359.15,
+   "speaker": "R"
+  },
+  {
+   "start": 359.55,
+   "end": 381.22,
+   "speaker": "R"
+  },
+  {
+   "start": 381.62,
+   "end": 400.14,
+   "speaker": "R"
+  },
+  {
+   "start": 400.54,
+   "end": 414.75,
+   "speaker": "R"
+  },
+  {
+   "start": 415.15,
+   "end": 429.74,
+   "speaker": "R"
+  },
+  {
+   "start": 430.14,
+   "end": 444.5,
+   "speaker": "R"
+  },
+  {
+   "start": 444.9,
+   "end": 463.44,
+   "speaker": "R"
+  },
+  {
+   "start": 463.84,
+   "end": 478.6,
+   "speaker": "R"
+  },
+  {
+   "start": 479.0,
+   "end": 491.46,
+   "speaker": "R"
+  },
+  {
+   "start": 491.86,
+   "end": 495.8,
+   "speaker": "R"
+  },
+  {
+   "start": 496.45,
+   "end": 501.36,
+   "speaker": "N"
+  },
+  {
+   "start": 531.76,
+   "end": 541.96,
+   "speaker": "N"
+  },
+  {
+   "start": 562.61,
+   "end": 569.05,
+   "speaker": "D"
+  },
+  {
+   "start": 569.7,
+   "end": 572.92,
+   "speaker": "M"
+  },
+  {
+   "start": 573.57,
+   "end": 579.33,
+   "speaker": "D"
+  },
+  {
+   "start": 579.98,
+   "end": 592.83,
+   "speaker": "B"
+  },
+  {
+   "start": 593.48,
+   "end": 597.1,
+   "speaker": "D"
+  },
+  {
+   "start": 597.75,
+   "end": 615.22,
+   "speaker": "M"
+  },
+  {
+   "start": 615.87,
+   "end": 619.05,
+   "speaker": "D"
+  },
+  {
+   "start": 619.7,
+   "end": 631.97,
+   "speaker": "B"
+  },
+  {
+   "start": 632.62,
+   "end": 643.54,
+   "speaker": "D"
+  },
+  {
+   "start": 644.19,
+   "end": 645.66,
+   "speaker": "M"
+  },
+  {
+   "start": 646.31,
+   "end": 662.08,
+   "speaker": "D"
+  },
+  {
+   "start": 662.73,
+   "end": 667.7,
+   "speaker": "B"
+  },
+  {
+   "start": 668.35,
+   "end": 679.55,
+   "speaker": "D"
+  },
+  {
+   "start": 680.2,
+   "end": 682.99,
+   "speaker": "M"
+  },
+  {
+   "start": 683.64,
+   "end": 688.51,
+   "speaker": "D"
+  },
+  {
+   "start": 689.16,
+   "end": 696.88,
+   "speaker": "B"
+  },
+  {
+   "start": 697.53,
+   "end": 712.68,
+   "speaker": "M"
+  },
+  {
+   "start": 713.33,
+   "end": 725.34,
+   "speaker": "D"
+  },
+  {
+   "start": 725.99,
+   "end": 728.59,
+   "speaker": "B"
+  },
+  {
+   "start": 729.24,
+   "end": 744.77,
+   "speaker": "D"
+  },
+  {
+   "start": 745.42,
+   "end": 748.39,
+   "speaker": "M"
+  },
+  {
+   "start": 749.04,
+   "end": 753.99,
+   "speaker": "N"
+  },
+  {
+   "start": 784.39,
+   "end": 791.26,
+   "speaker": "N"
+  },
+  {
+   "start": 811.91,
+   "end": 820.59,
+   "speaker": "P"
+  },
+  {
+   "start": 820.99,
+   "end": 840.47,
+   "speaker": "P"
+  },
+  {
+   "start": 840.87,
+   "end": 856.89,
+   "speaker": "P"
+  },
+  {
+   "start": 857.29,
+   "end": 872.63,
+   "speaker": "P"
+  },
+  {
+   "start": 873.03,
+   "end": 896.11,
+   "speaker": "P"
+  },
+  {
+   "start": 896.51,
+   "end": 918.23,
+   "speaker": "P"
+  },
+  {
+   "start": 918.63,
+   "end": 930.7,
+   "speaker": "P"
+  },
+  {
+   "start": 931.1,
+   "end": 954.5,
+   "speaker": "P"
+  },
+  {
+   "start": 954.9,
+   "end": 958.94,
+   "speaker": "P"
+  },
+  {
+   "start": 961.59,
+   "end": 966.49,
+   "speaker": "N"
+  },
+  {
+   "start": 996.89,
+   "end": 999.77,
+   "speaker": "N"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 17.26,
+   "speaker": "N",
+   "text": "Practice test one. This is an IELTS-style listening practice test written for Listening Academy. It is not official IELTS material. There are four sections and forty questions. Section one. You will hear a man phoning a sports centre to become a member. First, look at questions one to ten."
+  },
+  {
+   "start": 37.91,
+   "end": 42.9,
+   "speaker": "H",
+   "text": "Good morning, Riverside Community Sports Centre, Helen speaking. How can I help?"
+  },
+  {
+   "start": 43.55,
+   "end": 51.83,
+   "speaker": "T",
+   "text": "Oh, hello. I'd like to become a member, please. I've just moved to the area, and a friend told me you have good facilities."
+  },
+  {
+   "start": 52.48,
+   "end": 60.48,
+   "speaker": "H",
+   "text": "That's lovely to hear. I can take your details over the phone now, and then you just come in to finish the registration. Is that all right?"
+  },
+  {
+   "start": 61.13,
+   "end": 62.47,
+   "speaker": "T",
+   "text": "Yes, perfect."
+  },
+  {
+   "start": 63.12,
+   "end": 65.43,
+   "speaker": "H",
+   "text": "Great. Could I have your full name, please?"
+  },
+  {
+   "start": 66.08,
+   "end": 69.75,
+   "speaker": "T",
+   "text": "It's Tom Okafor. That's O, K, A, F, O, R."
+  },
+  {
+   "start": 70.4,
+   "end": 73.62,
+   "speaker": "H",
+   "text": "O, K, A, F, O, R. Thank you, Tom. And your date of birth?"
+  },
+  {
+   "start": 74.27,
+   "end": 77.36,
+   "speaker": "T",
+   "text": "The fourteenth of March, nineteen ninety-eight."
+  },
+  {
+   "start": 78.01,
+   "end": 79.89,
+   "speaker": "H",
+   "text": "Lovely. And what's your address?"
+  },
+  {
+   "start": 80.54,
+   "end": 89.22,
+   "speaker": "T",
+   "text": "Twenty-seven Wexley Road. That's W, E, X, L, E, Y. I'm still learning to spell it myself, to be honest."
+  },
+  {
+   "start": 89.87,
+   "end": 94.61,
+   "speaker": "H",
+   "text": "Wexley Road, I know it. It's just behind the library, isn't it? And the postcode?"
+  },
+  {
+   "start": 95.26,
+   "end": 97.61,
+   "speaker": "T",
+   "text": "B R six, nine T Q."
+  },
+  {
+   "start": 98.26,
+   "end": 102.99,
+   "speaker": "H",
+   "text": "B R six, nine T Q. And a phone number in case we need to contact you?"
+  },
+  {
+   "start": 103.64,
+   "end": 108.68,
+   "speaker": "T",
+   "text": "My mobile is oh seven nine four five, three one eight, two six six."
+  },
+  {
+   "start": 109.33,
+   "end": 114.04,
+   "speaker": "H",
+   "text": "Let me read that back: oh seven nine four five, three one eight, two six six."
+  },
+  {
+   "start": 114.69,
+   "end": 115.74,
+   "speaker": "T",
+   "text": "That's right."
+  },
+  {
+   "start": 116.39,
+   "end": 136.03,
+   "speaker": "H",
+   "text": "Now, we have three kinds of membership. The standard membership costs thirty-six pounds a month and lets you use everything at any time. Then there's the off-peak membership. That's for people who come during the day on weekdays, before five o'clock, and at any time at weekends. And we have a student membership, but you'd need a student card for that."
+  },
+  {
+   "start": 136.68,
+   "end": 146.5,
+   "speaker": "T",
+   "text": "I'm not a student any more, unfortunately. I work from home most days, so I could come in the afternoons. The off-peak one sounds right for me."
+  },
+  {
+   "start": 147.15,
+   "end": 154.66,
+   "speaker": "H",
+   "text": "Good choice. The off-peak membership is twenty-four pounds a month. Normally it's twenty-eight, but we have a special offer this autumn."
+  },
+  {
+   "start": 155.31,
+   "end": 158.34,
+   "speaker": "T",
+   "text": "Twenty-four pounds. That's very reasonable."
+  },
+  {
+   "start": 158.99,
+   "end": 163.04,
+   "speaker": "H",
+   "text": "Are you interested in any of our classes? They're included in the price."
+  },
+  {
+   "start": 163.69,
+   "end": 169.49,
+   "speaker": "T",
+   "text": "I was thinking about swimming lessons, actually. I can swim, but not very well."
+  },
+  {
+   "start": 170.14,
+   "end": 176.14,
+   "speaker": "H",
+   "text": "I'm afraid the adult swimming lessons are full until January. I can put you on the waiting list, though."
+  },
+  {
+   "start": 176.79,
+   "end": 185.81,
+   "speaker": "T",
+   "text": "Yes, please do. And in the meantime, is there a yoga class in the afternoons? My back gets stiff from sitting at a desk all day."
+  },
+  {
+   "start": 186.46,
+   "end": 191.62,
+   "speaker": "H",
+   "text": "There is. It's on Tuesdays and Thursdays at two o'clock. I'll put you down for yoga."
+  },
+  {
+   "start": 192.27,
+   "end": 194.53,
+   "speaker": "T",
+   "text": "Wonderful. When can I start?"
+  },
+  {
+   "start": 195.18,
+   "end": 204.91,
+   "speaker": "H",
+   "text": "Your membership can start on the first of October, which is a Wednesday, or on the third, which is a Friday. The first is a bit soon, because you need to come in before then."
+  },
+  {
+   "start": 205.56,
+   "end": 211.56,
+   "speaker": "T",
+   "text": "Let's say the third of October, then. I'll come in on Thursday afternoon to finish everything."
+  },
+  {
+   "start": 212.21,
+   "end": 224.26,
+   "speaker": "H",
+   "text": "Perfect. When you come in, you don't need to bring a photo, because we take the picture for your membership card here. But please bring a utility bill, for example a gas or electricity bill, so we can check your address."
+  },
+  {
+   "start": 224.91,
+   "end": 228.9,
+   "speaker": "T",
+   "text": "A utility bill. No problem. Thank you so much, Helen."
+  },
+  {
+   "start": 229.55,
+   "end": 231.98,
+   "speaker": "H",
+   "text": "You're welcome, Tom. See you on Thursday."
+  },
+  {
+   "start": 232.63,
+   "end": 237.58,
+   "speaker": "N",
+   "text": "That is the end of section one. You now have half a minute to check your answers."
+  },
+  {
+   "start": 267.98,
+   "end": 276.15,
+   "speaker": "N",
+   "text": "Section two. You will hear a man talking to new volunteers at a nature reserve. First, look at questions eleven to twenty."
+  },
+  {
+   "start": 296.8,
+   "end": 309.47,
+   "speaker": "R",
+   "text": "Good morning, everyone, and welcome to Hollow Hill Nature Reserve. My name is Richard, and I'm the volunteer coordinator. Thank you all for giving up your Saturday to be here."
+  },
+  {
+   "start": 309.87,
+   "end": 333.98,
+   "speaker": "R",
+   "text": "Let me start with a little history. When people see the lake and the woods today, they often assume this was always countryside, perhaps an old royal forest. In fact, the land around us was farmland, but this site itself was a quarry. For about a hundred years, stone was dug out of the hill, and the hole that was left behind slowly filled with rainwater. That's how we got our lake."
+  },
+  {
+   "start": 334.38,
+   "end": 359.15,
+   "speaker": "R",
+   "text": "Now, what will you be doing today? Many people expect to plant trees on their first day, but the planting season doesn't begin until November. And our bird count happens only twice a year, with experts from the county bird society. So today, most of you will be repairing the paths, which were badly damaged by last winter's storms. It's hard work, but it makes a big difference to our visitors."
+  },
+  {
+   "start": 359.55,
+   "end": 381.22,
+   "speaker": "R",
+   "text": "A quick word about wildlife. If you come across an injured animal, please don't try to pick it up. Even small animals can bite when they're frightened. You also don't need to phone the warden, who is often out on the reserve. Just take a photo, note where you found it, and tell the staff at the visitor centre. They will know what to do."
+  },
+  {
+   "start": 381.62,
+   "end": 400.14,
+   "speaker": "R",
+   "text": "You may notice that the east trail is closed at the moment. It isn't because of flooding, although it does get muddy, and there are no repairs going on there. It's closed every spring because rare birds nest in the reed beds beside it, and they're easily disturbed by people walking past."
+  },
+  {
+   "start": 400.54,
+   "end": 414.75,
+   "speaker": "R",
+   "text": "Right, let me show you around on the map. We're standing in the car park now. The first building you'll see is the visitor centre. That's where we keep the first-aid kit, so if anyone cuts a finger, that's the place to go."
+  },
+  {
+   "start": 415.15,
+   "end": 429.74,
+   "speaker": "R",
+   "text": "Down by the water is the boathouse. We don't actually have any boats these days. Instead, the boathouse is where we store all the tools, so please collect your gloves, spades and wheelbarrows from there each morning."
+  },
+  {
+   "start": 430.14,
+   "end": 444.5,
+   "speaker": "R",
+   "text": "On the north side of the lake, there's the bird hide. It's a small wooden building with long, narrow windows. Even if you're not interested in birds, it's worth a visit, because it has the best view of the whole lake."
+  },
+  {
+   "start": 444.9,
+   "end": 463.44,
+   "speaker": "R",
+   "text": "Behind the bird hide, you'll find the old lime kiln, which is a stone oven where limestone was once burned. It's a fascinating building, but the floor is uneven and the walls are fragile, so you must never go in there on your own. Always take another volunteer with you."
+  },
+  {
+   "start": 463.84,
+   "end": 478.6,
+   "speaker": "R",
+   "text": "Between the kiln and the visitor centre is the orchard, with about forty apple trees. On Saturdays, we all have lunch together in the orchard. The soup and sandwiches are provided, so you don't need to bring anything."
+  },
+  {
+   "start": 479.0,
+   "end": 491.46,
+   "speaker": "R",
+   "text": "And finally, the picnic meadow, near the main gate. We've just finished a new wooden path across it, so the meadow is now accessible for wheelchairs and pushchairs, which we're very proud of."
+  },
+  {
+   "start": 491.86,
+   "end": 495.8,
+   "speaker": "R",
+   "text": "Okay, any questions before we head to the boathouse?"
+  },
+  {
+   "start": 496.45,
+   "end": 501.36,
+   "speaker": "N",
+   "text": "That is the end of section two. You now have half a minute to check your answers."
+  },
+  {
+   "start": 531.76,
+   "end": 541.96,
+   "speaker": "N",
+   "text": "Section three. You will hear two students, Maya and Ben, discussing their research project with their tutor, Dr Shah. First, look at questions twenty-one to thirty."
+  },
+  {
+   "start": 562.61,
+   "end": 569.05,
+   "speaker": "D",
+   "text": "Come in, both of you. So, how's the project on food waste in the university canteen going?"
+  },
+  {
+   "start": 569.7,
+   "end": 572.92,
+   "speaker": "M",
+   "text": "Really well, thanks. We've collected all our data now."
+  },
+  {
+   "start": 573.57,
+   "end": 579.33,
+   "speaker": "D",
+   "text": "Good. Remind me, why did you choose this topic? I know it wasn't on my list of suggestions."
+  },
+  {
+   "start": 579.98,
+   "end": 592.83,
+   "speaker": "B",
+   "text": "No, it wasn't. And it wasn't for the sustainability competition either, although we might enter it now. It was really because we kept seeing the bins in the canteen completely full after lunch. It just seemed like such a waste."
+  },
+  {
+   "start": 593.48,
+   "end": 597.1,
+   "speaker": "D",
+   "text": "A very good reason. How did you actually measure the waste?"
+  },
+  {
+   "start": 597.75,
+   "end": 615.22,
+   "speaker": "M",
+   "text": "We thought about taking photographs of the trays, but it was hard to judge amounts from a picture. And a survey would only tell us what students say they throw away, not what they really throw away. So in the end, we weighed what was left on each plate, with permission from the canteen manager."
+  },
+  {
+   "start": 615.87,
+   "end": 619.05,
+   "speaker": "D",
+   "text": "That's much more reliable. And what did you find?"
+  },
+  {
+   "start": 619.7,
+   "end": 631.97,
+   "speaker": "B",
+   "text": "That was the surprising part. We both expected bread to be the biggest problem, because the canteen gives everyone two rolls. But bread came third. The most wasted food by weight was salad, and rice was second."
+  },
+  {
+   "start": 632.62,
+   "end": 643.54,
+   "speaker": "D",
+   "text": "Interesting. Salad is often taken because people feel they should eat it, and then they don't. Now, I have one concern about your method. When exactly did you collect the data?"
+  },
+  {
+   "start": 644.19,
+   "end": 645.66,
+   "speaker": "M",
+   "text": "In the second week of May."
+  },
+  {
+   "start": 646.31,
+   "end": 662.08,
+   "speaker": "D",
+   "text": "That's exam week, isn't it? Your sample is a decent size, over four hundred meals, and you clearly had permission. But students eat very differently during exams. Many skip meals, or grab something quick. So your results may not represent a normal week."
+  },
+  {
+   "start": 662.73,
+   "end": 667.7,
+   "speaker": "B",
+   "text": "We hadn't thought about that. So should we interview the kitchen staff next? We were planning to."
+  },
+  {
+   "start": 668.35,
+   "end": 679.55,
+   "speaker": "D",
+   "text": "The interviews are a good idea, but before you do them, I'd repeat the weighing in an ordinary teaching week. Then you can compare the two weeks. That will make your conclusions much stronger."
+  },
+  {
+   "start": 680.2,
+   "end": 682.99,
+   "speaker": "M",
+   "text": "Okay, that makes sense. We'll do that first."
+  },
+  {
+   "start": 683.64,
+   "end": 688.51,
+   "speaker": "D",
+   "text": "Now, your recommendations. What changes would you suggest to the canteen?"
+  },
+  {
+   "start": 689.16,
+   "end": 696.88,
+   "speaker": "B",
+   "text": "My main idea is smaller plates. Research shows that people take less food when the plate is smaller, and they don't feel they've eaten less."
+  },
+  {
+   "start": 697.53,
+   "end": 712.68,
+   "speaker": "M",
+   "text": "And I'd like the canteen to let students choose their portion size, small, medium or large, instead of giving everyone the same amount. I also think they should remove the trays. Without a tray, you can only carry what you really want."
+  },
+  {
+   "start": 713.33,
+   "end": 725.34,
+   "speaker": "D",
+   "text": "Those are sensible. I'd add one more thing: put the waste figures on the screen by the entrance, so students can see how much food is thrown away each day. People respond well to real numbers."
+  },
+  {
+   "start": 725.99,
+   "end": 728.59,
+   "speaker": "B",
+   "text": "What about giving leftovers to a food bank?"
+  },
+  {
+   "start": 729.24,
+   "end": 744.77,
+   "speaker": "D",
+   "text": "It's a kind idea, Ben, but the hygiene rules make it very difficult for food that has already been served, so I wouldn't include it. What I would do, if you have time, is compare your results with another university. That would show whether your canteen is typical."
+  },
+  {
+   "start": 745.42,
+   "end": 748.39,
+   "speaker": "M",
+   "text": "Great. Thank you, Dr Shah. That's really helpful."
+  },
+  {
+   "start": 749.04,
+   "end": 753.99,
+   "speaker": "N",
+   "text": "That is the end of section three. You now have half a minute to check your answers."
+  },
+  {
+   "start": 784.39,
+   "end": 791.26,
+   "speaker": "N",
+   "text": "Section four. You will hear part of a lecture about salt. First, look at questions thirty-one to forty."
+  },
+  {
+   "start": 811.91,
+   "end": 820.59,
+   "speaker": "P",
+   "text": "Good afternoon. Today's topic is one of the most ordinary substances in your kitchen, and one of the most important in human history: salt."
+  },
+  {
+   "start": 820.99,
+   "end": 840.47,
+   "speaker": "P",
+   "text": "Long before refrigerators existed, people faced a simple problem: how do you stop food from going bad? The answer, for thousands of years, was salt. Salt draws water out of food, and without water, the bacteria that spoil food cannot grow. It was used above all to preserve meat, which allowed people to store food through the winter and to carry it on long journeys."
+  },
+  {
+   "start": 840.87,
+   "end": 856.89,
+   "speaker": "P",
+   "text": "Salt was so valuable that it shaped language. You may have heard that the English word salary comes from the Latin word for salt, and that Roman soldiers were paid in salt. Historians disagree about the second part of that story, but the link between the two words is generally accepted."
+  },
+  {
+   "start": 857.29,
+   "end": 872.63,
+   "speaker": "P",
+   "text": "Salt also created some of the world's great trade routes. In West Africa, for example, caravans of camels crossed the Sahara carrying blocks of salt from the desert to the cities in the south. There, salt was so scarce that it was traded for gold, sometimes weight for weight."
+  },
+  {
+   "start": 873.03,
+   "end": 896.11,
+   "speaker": "P",
+   "text": "So where does salt come from? There are two main sources. The first is the sea. Sea salt is produced by the evaporation of seawater: water is left in shallow pools, the sun and wind remove the water, and the salt crystals remain. The second source is rock salt, which formed when ancient seas dried up millions of years ago. Rock salt is removed from underground mines, some of which are enormous. One mine in Poland even has a chapel carved out of salt."
+  },
+  {
+   "start": 896.51,
+   "end": 918.23,
+   "speaker": "P",
+   "text": "Let's turn to the human body. We cannot live without salt. The sodium in salt helps to control the amount of water in our bodies, and it is essential for our nerves and our muscles to work properly. However, most of us eat far too much of it. The World Health Organization recommends that adults eat less than five grams a day, which is about one teaspoon. Average intake in many countries is nearly double that."
+  },
+  {
+   "start": 918.63,
+   "end": 930.7,
+   "speaker": "P",
+   "text": "Interestingly, most of that salt doesn't come from the salt shaker on the table. It comes from processed food, such as bread, cheese, sauces and ready meals, where it is added for flavour and to make food last longer."
+  },
+  {
+   "start": 931.1,
+   "end": 954.5,
+   "speaker": "P",
+   "text": "Finally, salt has important uses outside the kitchen. In cold countries, millions of tonnes are spread on roads in winter, because salt lowers the temperature at which water freezes. But this has a cost. When salt washes off the roads, it can enter rivers and fields, and too much salt in the soil harms crops, because plants struggle to take up water. So the same property that made salt so useful for preserving food can also damage the land that grows it."
+  },
+  {
+   "start": 954.9,
+   "end": 958.94,
+   "speaker": "P",
+   "text": "In the next lecture, we'll look at another everyday substance: sugar."
+  },
+  {
+   "start": 961.59,
+   "end": 966.49,
+   "speaker": "N",
+   "text": "That is the end of section four. You now have half a minute to check your answers."
+  },
+  {
+   "start": 996.89,
+   "end": 999.77,
+   "speaker": "N",
+   "text": "That is the end of the practice test."
+  }
+ ],
+ "sections": [
+  {
+   "title": "Section 1: Joining a sports centre",
+   "start": 0.6,
+   "end": 267.58
+  },
+  {
+   "title": "Section 2: Volunteering at a nature reserve",
+   "start": 267.58,
+   "end": 531.36
+  },
+  {
+   "title": "Section 3: A student research project",
+   "start": 531.36,
+   "end": 783.99
+  },
+  {
+   "title": "Section 4: A lecture on salt",
+   "start": 783.99,
+   "end": 1000.57
+  }
+ ],
+ "questions": [
+  {
+   "section": 1,
+   "type": "note_completion",
+   "prompt": "Section 1, Questions 1–10. Complete the form. Write ONE WORD AND/OR A NUMBER for each answer.",
+   "data": {
+    "title": "Riverside Community Sports Centre – New member",
+    "max_words": 2,
+    "text": "Name: Tom [[1]]\nDate of birth: 14th [[2]] 1998\nAddress: 27 [[3]] Road\nPostcode: BR6 [[4]]\nMobile: [[5]]\nType of membership: [[6]]\nCost: £[[7]] per month\nClass: [[8]] (Tuesdays and Thursdays)\nStart date: [[9]]\nBring: a [[10]] bill"
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "Okafor"
+     ],
+     "2": [
+      "March"
+     ],
+     "3": [
+      "Wexley"
+     ],
+     "4": [
+      "9TQ",
+      "9 TQ"
+     ],
+     "5": [
+      "07945318266",
+      "07945 318 266",
+      "07945 318266",
+      "0794 5318 266"
+     ],
+     "6": [
+      "off-peak",
+      "off peak",
+      "offpeak"
+     ],
+     "7": [
+      "24",
+      "twenty-four",
+      "twenty four"
+     ],
+     "8": [
+      "yoga"
+     ],
+     "9": [
+      "3 October",
+      "3rd October",
+      "October 3",
+      "October 3rd",
+      "the third of October",
+      "third of October",
+      "3/10",
+      "03/10"
+     ],
+     "10": [
+      "utility"
+     ]
+    }
+   },
+   "explanation": "1: spelt O-K-A-F-O-R. 2: \"The fourteenth of March\". 3: W-E-X-L-E-Y. 4: \"B R six, nine T Q\". 5: \"oh seven nine four five, three one eight, two six six\". 6: he chooses the off-peak membership (not standard or student). 7: £24 because of the autumn offer (normally £28; standard is £36). 8: swimming lessons are full, so he takes yoga. 9: he chooses the third of October, not the first. 10: \"bring a utility bill\"; a photo is not needed."
+  },
+  {
+   "section": 2,
+   "type": "multiple_choice",
+   "prompt": "Section 2, Questions 11–14. Choose the correct letter. 11: What was the nature reserve site before?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "a farm"
+     },
+     {
+      "id": "b",
+      "text": "a quarry"
+     },
+     {
+      "id": "c",
+      "text": "a royal forest"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"This site itself was a quarry.\" The land around it was farmland, and people wrongly assume it was a royal forest."
+  },
+  {
+   "section": 2,
+   "type": "multiple_choice",
+   "prompt": "12: What will most volunteers do today?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "plant trees"
+     },
+     {
+      "id": "b",
+      "text": "count birds"
+     },
+     {
+      "id": "c",
+      "text": "repair paths"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "c"
+     ]
+    }
+   },
+   "explanation": "Planting starts in November and the bird count is done by experts, so \"most of you will be repairing the paths\"."
+  },
+  {
+   "section": 2,
+   "type": "multiple_choice",
+   "prompt": "13: What should volunteers do if they find an injured animal?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "pick it up carefully"
+     },
+     {
+      "id": "b",
+      "text": "phone the warden"
+     },
+     {
+      "id": "c",
+      "text": "tell the staff at the visitor centre"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "c"
+     ]
+    }
+   },
+   "explanation": "\"Don't try to pick it up... You also don't need to phone the warden... take a photo... and tell the staff at the visitor centre.\""
+  },
+  {
+   "section": 2,
+   "type": "multiple_choice",
+   "prompt": "14: Why is the east trail closed in spring?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "because of flooding"
+     },
+     {
+      "id": "b",
+      "text": "because birds are nesting"
+     },
+     {
+      "id": "c",
+      "text": "because of repair work"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"It's closed every spring because rare birds nest in the reed beds beside it.\" It is muddy, but not flooded, and there are no repairs."
+  },
+  {
+   "section": 2,
+   "type": "matching_information",
+   "prompt": "Section 2, Questions 15–20. Which place on the reserve matches each description? Choose from A–G. There is one extra place.",
+   "data": {
+    "items": [
+     {
+      "id": "15",
+      "text": "15: where volunteers collect tools"
+     },
+     {
+      "id": "16",
+      "text": "16: has the best view of the lake"
+     },
+     {
+      "id": "17",
+      "text": "17: where lunch is provided on Saturdays"
+     },
+     {
+      "id": "18",
+      "text": "18: where the first-aid kit is kept"
+     },
+     {
+      "id": "19",
+      "text": "19: volunteers must not go in alone"
+     },
+     {
+      "id": "20",
+      "text": "20: is now accessible for wheelchairs"
+     }
+    ],
+    "options": [
+     {
+      "id": "A",
+      "text": "A  Visitor centre"
+     },
+     {
+      "id": "B",
+      "text": "B  Boathouse"
+     },
+     {
+      "id": "C",
+      "text": "C  Old lime kiln"
+     },
+     {
+      "id": "D",
+      "text": "D  Bird hide"
+     },
+     {
+      "id": "E",
+      "text": "E  Orchard"
+     },
+     {
+      "id": "F",
+      "text": "F  Car park"
+     },
+     {
+      "id": "G",
+      "text": "G  Picnic meadow"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "15": [
+      "B"
+     ],
+     "16": [
+      "D"
+     ],
+     "17": [
+      "E"
+     ],
+     "18": [
+      "A"
+     ],
+     "19": [
+      "C"
+     ],
+     "20": [
+      "G"
+     ]
+    }
+   },
+   "explanation": "15: tools are stored in the boathouse. 16: the bird hide \"has the best view of the whole lake\". 17: lunch together in the orchard. 18: the first-aid kit is in the visitor centre. 19: \"never go in there on your own\" (the lime kiln). 20: the new path makes the picnic meadow accessible for wheelchairs. The car park is not used."
+  },
+  {
+   "section": 3,
+   "type": "multiple_choice",
+   "prompt": "Section 3, Questions 21–25. Choose the correct letter. 21: Why did Maya and Ben choose their topic?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Their tutor suggested it."
+     },
+     {
+      "id": "b",
+      "text": "They noticed full bins in the canteen."
+     },
+     {
+      "id": "c",
+      "text": "They wanted to enter a competition."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"It was really because we kept seeing the bins in the canteen completely full after lunch.\" It was not on the tutor's list or for the competition."
+  },
+  {
+   "section": 3,
+   "type": "multiple_choice",
+   "prompt": "22: How did they measure food waste?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "by photographing trays"
+     },
+     {
+      "id": "b",
+      "text": "by asking students in a survey"
+     },
+     {
+      "id": "c",
+      "text": "by weighing leftover food"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "c"
+     ]
+    }
+   },
+   "explanation": "Photos and a survey were rejected: \"we weighed what was left on each plate\"."
+  },
+  {
+   "section": 3,
+   "type": "multiple_choice",
+   "prompt": "23: Which food was wasted most?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "bread"
+     },
+     {
+      "id": "b",
+      "text": "rice"
+     },
+     {
+      "id": "c",
+      "text": "salad"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "c"
+     ]
+    }
+   },
+   "explanation": "\"The most wasted food by weight was salad, and rice was second.\" Bread came third."
+  },
+  {
+   "section": 3,
+   "type": "multiple_choice",
+   "prompt": "24: What problem does Dr Shah find with their method?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "The sample was too small."
+     },
+     {
+      "id": "b",
+      "text": "The data was collected during exam week."
+     },
+     {
+      "id": "c",
+      "text": "They did not have permission."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "Dr Shah says the sample size is decent and they had permission, but \"That's exam week... your results may not represent a normal week.\""
+  },
+  {
+   "section": 3,
+   "type": "multiple_choice",
+   "prompt": "25: What will the students do next?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "interview the kitchen staff"
+     },
+     {
+      "id": "b",
+      "text": "collect data in a normal week"
+     },
+     {
+      "id": "c",
+      "text": "enter the sustainability competition"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"Before you do them, I'd repeat the weighing in an ordinary teaching week.\" Maya: \"We'll do that first.\""
+  },
+  {
+   "section": 3,
+   "type": "matching_speakers",
+   "prompt": "Section 3, Questions 26–30. Who suggests each idea? Choose Maya (M), Ben (B) or Dr Shah (S).",
+   "data": {
+    "items": [
+     {
+      "id": "26",
+      "text": "26: using smaller plates"
+     },
+     {
+      "id": "27",
+      "text": "27: letting students choose their portion size"
+     },
+     {
+      "id": "28",
+      "text": "28: showing waste figures on a screen"
+     },
+     {
+      "id": "29",
+      "text": "29: removing trays from the canteen"
+     },
+     {
+      "id": "30",
+      "text": "30: comparing results with another university"
+     }
+    ],
+    "options": [
+     {
+      "id": "M",
+      "text": "Maya"
+     },
+     {
+      "id": "B",
+      "text": "Ben"
+     },
+     {
+      "id": "S",
+      "text": "Dr Shah"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "26": [
+      "B"
+     ],
+     "27": [
+      "M"
+     ],
+     "28": [
+      "S"
+     ],
+     "29": [
+      "M"
+     ],
+     "30": [
+      "S"
+     ]
+    }
+   },
+   "explanation": "26: Ben, \"My main idea is smaller plates.\" 27 and 29: Maya suggests choosing portion sizes and removing trays. 28 and 30: Dr Shah suggests the screen with waste figures and comparing with another university. Ben's food bank idea is rejected."
+  },
+  {
+   "section": 4,
+   "type": "note_completion",
+   "prompt": "Section 4, Questions 31–40. Complete the notes. Write ONE WORD OR A NUMBER for each answer.",
+   "data": {
+    "title": "Salt: history and science",
+    "max_words": 1,
+    "text": "Before refrigerators, salt was used above all to preserve [[31]].\nThe English word [[32]] probably comes from the Latin for salt.\nIn West Africa, salt was traded for [[33]].\nSea salt: made by the [[34]] of seawater in shallow pools.\nRock salt: taken from underground [[35]].\nThe body needs sodium for nerves and [[36]].\nAdults should eat less than [[37]] grams a day.\nMost salt we eat comes from [[38]] food.\nIn winter, salt is spread on [[39]].\nToo much salt in soil harms [[40]]."
+   },
+   "answer": {
+    "items": {
+     "31": [
+      "meat"
+     ],
+     "32": [
+      "salary"
+     ],
+     "33": [
+      "gold"
+     ],
+     "34": [
+      "evaporation"
+     ],
+     "35": [
+      "mines"
+     ],
+     "36": [
+      "muscles"
+     ],
+     "37": [
+      "5",
+      "five"
+     ],
+     "38": [
+      "processed"
+     ],
+     "39": [
+      "roads"
+     ],
+     "40": [
+      "crops"
+     ]
+    }
+   },
+   "explanation": "31: \"used above all to preserve meat\". 32: \"the English word salary\". 33: \"traded for gold\". 34: \"produced by the evaporation of seawater\". 35: \"removed from underground mines\". 36: \"our nerves and our muscles\". 37: \"less than five grams a day\". 38: \"from processed food\". 39: \"spread on roads in winter\". 40: \"too much salt in the soil harms crops\"."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "off-peak",
+   "pos": "adjective",
+   "definition": "at a time when fewer people use a service, so it is often cheaper",
+   "uzbek": "gavjum bo'lmagan vaqtdagi",
+   "example": "The off-peak membership is cheaper.",
+   "ipa": "/ˌɒf ˈpiːk/",
+   "collocations": [
+    "off-peak hours",
+    "off-peak travel"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "utility bill",
+   "pos": "noun",
+   "definition": "a bill for gas, electricity or water",
+   "uzbek": "kommunal to'lov kvitansiyasi",
+   "example": "Please bring a utility bill to check your address.",
+   "ipa": "/juːˈtɪləti bɪl/",
+   "collocations": [
+    "pay a utility bill",
+    "a recent utility bill"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "quarry",
+   "pos": "noun",
+   "definition": "a place where stone is dug out of the ground",
+   "uzbek": "tosh karyeri",
+   "example": "The lake formed in an old quarry.",
+   "ipa": "/ˈkwɒri/",
+   "collocations": [
+    "a stone quarry",
+    "a disused quarry"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "fragile",
+   "pos": "adjective",
+   "definition": "easily broken or damaged",
+   "uzbek": "mo'rt, nozik",
+   "example": "The walls of the kiln are fragile.",
+   "ipa": "/ˈfrædʒaɪl/",
+   "collocations": [
+    "fragile walls",
+    "a fragile environment"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "sample",
+   "pos": "noun",
+   "definition": "a group chosen from a larger group to study",
+   "uzbek": "tanlanma",
+   "example": "Your sample is a decent size.",
+   "ipa": "/ˈsɑːmpl/",
+   "collocations": [
+    "a large sample",
+    "sample size"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "preserve",
+   "pos": "verb",
+   "definition": "to stop food from going bad",
+   "uzbek": "saqlab qo'ymoq (buzilishdan)",
+   "example": "Salt was used to preserve meat.",
+   "ipa": "/prɪˈzɜːv/",
+   "collocations": [
+    "preserve food",
+    "well preserved"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "scarce",
+   "pos": "adjective",
+   "definition": "not easy to find; there is not enough of it",
+   "uzbek": "kam, taqchil",
+   "example": "Salt was so scarce that it was traded for gold.",
+   "ipa": "/skeəs/",
+   "collocations": [
+    "scarce resources",
+    "water is scarce"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "evaporation",
+   "pos": "noun",
+   "definition": "the process of a liquid changing into gas",
+   "uzbek": "bug'lanish",
+   "example": "Sea salt is made by evaporation.",
+   "ipa": "/ɪˌvæpəˈreɪʃn/",
+   "collocations": [
+    "rapid evaporation",
+    "evaporation of water"
+   ],
+   "cefr": "C1",
+   "approved": true
+  }
+ ]
+}

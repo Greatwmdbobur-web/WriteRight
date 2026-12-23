@@ -18,3 +18,8 @@ export async function requireRole(roles: Role[], next: string) {
   if (!roles.includes(ctx.profile.role)) redirect("/dashboard?error=forbidden");
   return ctx;
 }
+
+/** Listening Academy pages need only a signed-in member with a profile. */
+export async function requireReady(next = "/listening") {
+  return requireUser(next);
+}

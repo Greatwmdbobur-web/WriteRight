@@ -1,0 +1,466 @@
+{
+ "slug": "b1-the-wrong-train",
+ "title": "The Wrong Train",
+ "summary": "Priya falls asleep on a train and wakes up in the wrong city. A short story about a bad day that turns into a good one.",
+ "level": "B1",
+ "content_type": "story",
+ "accent": "british",
+ "categories": [
+  "short-stories",
+  "travel",
+  "british-english"
+ ],
+ "pre_listening": {
+  "intro": "Listen to a short story. It has a problem, a surprise and a happy ending.",
+  "warmup": [
+   "Have you ever taken the wrong bus or train?",
+   "What do you do if you are lost in a new place?"
+  ],
+  "prediction": [
+   "Look at the title. What do you think happens in the story?"
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Was Priya lucky, or did she handle the problem well?",
+   "What would you do in her situation?"
+  ],
+  "speaking": [
+   "Tell a partner about a time when a plan went wrong. How did it end?"
+  ],
+  "writing": "Write the story from the receptionist's point of view (100 words).",
+  "critical": [
+   "Why do you think Mr Grant asked his last question?"
+  ]
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 3,
+ "duration_band": "short",
+ "duration_sec": 105,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Narrator",
+   "role": "Storyteller",
+   "accent": "british"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/b1-the-wrong-train.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 6.74,
+   "speaker": "A"
+  },
+  {
+   "start": 7.24,
+   "end": 13.71,
+   "speaker": "A"
+  },
+  {
+   "start": 14.21,
+   "end": 21.1,
+   "speaker": "A"
+  },
+  {
+   "start": 21.6,
+   "end": 25.46,
+   "speaker": "A"
+  },
+  {
+   "start": 27.16,
+   "end": 35.03,
+   "speaker": "A"
+  },
+  {
+   "start": 35.53,
+   "end": 46.84,
+   "speaker": "A"
+  },
+  {
+   "start": 47.34,
+   "end": 54.91,
+   "speaker": "A"
+  },
+  {
+   "start": 55.41,
+   "end": 58.89,
+   "speaker": "A"
+  },
+  {
+   "start": 60.39,
+   "end": 68.11,
+   "speaker": "A"
+  },
+  {
+   "start": 68.61,
+   "end": 78.49,
+   "speaker": "A"
+  },
+  {
+   "start": 78.99,
+   "end": 82.79,
+   "speaker": "A"
+  },
+  {
+   "start": 84.29,
+   "end": 92.61,
+   "speaker": "A"
+  },
+  {
+   "start": 93.11,
+   "end": 99.34,
+   "speaker": "A"
+  },
+  {
+   "start": 99.84,
+   "end": 104.38,
+   "speaker": "A"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 6.74,
+   "speaker": "A",
+   "text": "Priya had an important job interview in Manchester at eleven o'clock on Tuesday morning."
+  },
+  {
+   "start": 7.24,
+   "end": 13.71,
+   "speaker": "A",
+   "text": "She caught the seven o'clock train from London, found a quiet seat by the window, and opened her notes."
+  },
+  {
+   "start": 14.21,
+   "end": 21.1,
+   "speaker": "A",
+   "text": "She had studied until midnight the night before, and the gentle movement of the train made her eyes heavy."
+  },
+  {
+   "start": 21.6,
+   "end": 25.46,
+   "speaker": "A",
+   "text": "\"I'll just close my eyes for five minutes,\" she thought."
+  },
+  {
+   "start": 27.16,
+   "end": 35.03,
+   "speaker": "A",
+   "text": "When she woke up, the train was standing at a station she didn't recognise. The sign on the platform said: Liverpool."
+  },
+  {
+   "start": 35.53,
+   "end": 46.84,
+   "speaker": "A",
+   "text": "Priya jumped up. At Crewe, the train had split into two parts, and she had been sitting in the part that went to Liverpool. Nobody had told her, or perhaps she had slept through the announcement."
+  },
+  {
+   "start": 47.34,
+   "end": 54.91,
+   "speaker": "A",
+   "text": "It was ten fifteen. Her interview started in forty-five minutes, and Manchester was more than an hour away."
+  },
+  {
+   "start": 55.41,
+   "end": 58.89,
+   "speaker": "A",
+   "text": "She felt sick. She had wanted this job for two years."
+  },
+  {
+   "start": 60.39,
+   "end": 68.11,
+   "speaker": "A",
+   "text": "With shaking hands, she phoned the company and explained what had happened. She expected the receptionist to be annoyed."
+  },
+  {
+   "start": 68.61,
+   "end": 78.49,
+   "speaker": "A",
+   "text": "Instead, the receptionist laughed. \"Don't worry,\" she said. \"Mr Grant is working from our Liverpool office today. Can you get to Water Street by eleven?\""
+  },
+  {
+   "start": 78.99,
+   "end": 82.79,
+   "speaker": "A",
+   "text": "Water Street was a ten-minute walk from the station."
+  },
+  {
+   "start": 84.29,
+   "end": 92.61,
+   "speaker": "A",
+   "text": "At the end of the interview, Mr Grant smiled and asked one last question. \"Tell me, Priya, what do you do when a plan goes wrong?\""
+  },
+  {
+   "start": 93.11,
+   "end": 99.34,
+   "speaker": "A",
+   "text": "Priya thought about her morning and smiled back. \"I make a phone call, and I hope for the best.\""
+  },
+  {
+   "start": 99.84,
+   "end": 104.38,
+   "speaker": "A",
+   "text": "A week later, she got the job. Her new office? It was in Liverpool."
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "type": "ordering",
+   "prompt": "Put these events in the order they happened.",
+   "data": {
+    "events": [
+     {
+      "id": "a",
+      "text": "Priya studied late at night."
+     },
+     {
+      "id": "b",
+      "text": "She fell asleep on the train."
+     },
+     {
+      "id": "c",
+      "text": "The train split into two parts."
+     },
+     {
+      "id": "d",
+      "text": "She phoned the company."
+     },
+     {
+      "id": "e",
+      "text": "She walked to Water Street."
+     },
+     {
+      "id": "f",
+      "text": "She was offered the job."
+     }
+    ]
+   },
+   "answer": {
+    "order": [
+     "a",
+     "b",
+     "c",
+     "d",
+     "e",
+     "f"
+    ]
+   },
+   "explanation": "She studied until midnight, slept on the train, the train split at Crewe while she was asleep, she woke in Liverpool and phoned, walked to Water Street for the interview, and got the job a week later."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "Why did Priya end up in Liverpool?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "She got on the wrong train in London."
+     },
+     {
+      "id": "b",
+      "text": "Her part of the train went to a different city."
+     },
+     {
+      "id": "c",
+      "text": "The train to Manchester was cancelled."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"At Crewe, the train had split into two parts, and she had been sitting in the part that went to Liverpool.\" Option a is tempting because of the title, but she caught the correct train."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "How did the receptionist react to Priya's phone call?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "She was angry and cancelled the interview."
+     },
+     {
+      "id": "b",
+      "text": "She laughed and offered a simple solution."
+     },
+     {
+      "id": "c",
+      "text": "She asked Priya to come another day."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"Instead, the receptionist laughed\" and told her Mr Grant was in the Liverpool office. Priya expected her to be annoyed, but she wasn't."
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "True, False or Not Given?",
+   "data": {
+    "mode": "tfng",
+    "statements": [
+     {
+      "id": "1",
+      "text": "Priya's interview was at eleven o'clock."
+     },
+     {
+      "id": "2",
+      "text": "Priya had been to Liverpool before."
+     },
+     {
+      "id": "3",
+      "text": "Water Street was far from the station."
+     },
+     {
+      "id": "4",
+      "text": "Priya's new job is in Manchester."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "T"
+     ],
+     "2": [
+      "NG"
+     ],
+     "3": [
+      "F"
+     ],
+     "4": [
+      "F"
+     ]
+    }
+   },
+   "explanation": "1: \"at eleven o'clock\". 2: the story never says. 3: it was \"a ten-minute walk\". 4: \"Her new office? It was in Liverpool.\""
+  },
+  {
+   "type": "short_answer",
+   "prompt": "Answer in NO MORE THAN THREE WORDS.",
+   "data": {
+    "max_words": 3,
+    "items": [
+     {
+      "id": "1",
+      "text": "Where did the train split into two parts?"
+     },
+     {
+      "id": "2",
+      "text": "How long had Priya wanted this job?"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "Crewe",
+      "at Crewe",
+      "in Crewe"
+     ],
+     "2": [
+      "two years",
+      "2 years",
+      "for two years",
+      "for 2 years"
+     ]
+    }
+   },
+   "explanation": "\"At Crewe, the train had split\" / \"She had wanted this job for two years.\""
+  }
+ ],
+ "vocab": [
+  {
+   "word": "recognise",
+   "pos": "verb",
+   "definition": "to know someone or something because you have seen or heard them before",
+   "uzbek": "tanimoq",
+   "example": "She didn't recognise the station.",
+   "ipa": "/ˈrekəɡnaɪz/",
+   "collocations": [
+    "recognise a face",
+    "hardly recognise"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "split",
+   "pos": "verb",
+   "definition": "to divide into two or more parts",
+   "uzbek": "bo'linmoq, ajralmoq",
+   "example": "The train split into two parts.",
+   "ipa": "/splɪt/",
+   "collocations": [
+    "split into",
+    "split in half"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "announcement",
+   "pos": "noun",
+   "definition": "something said publicly to give people information",
+   "uzbek": "e'lon",
+   "example": "She slept through the announcement.",
+   "ipa": "/əˈnaʊnsmənt/",
+   "collocations": [
+    "make an announcement",
+    "a station announcement"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "annoyed",
+   "pos": "adjective",
+   "definition": "a little angry",
+   "uzbek": "jahli chiqqan, norozi",
+   "example": "She expected the receptionist to be annoyed.",
+   "ipa": "/əˈnɔɪd/",
+   "collocations": [
+    "annoyed with someone",
+    "get annoyed"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "hope for the best",
+   "pos": "idiom",
+   "definition": "to hope that things will end well when you cannot control them",
+   "uzbek": "yaxshilikka umid qilmoq",
+   "example": "I make a phone call, and I hope for the best.",
+   "ipa": "",
+   "collocations": [],
+   "cefr": "B2",
+   "approved": true
+  }
+ ]
+}

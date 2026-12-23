@@ -80,6 +80,7 @@ export default function AppShell({ name, role, tasks, disclaimer, children }: {
             <Item key={x.task} href={`/learn?task=${x.task}`} active={learnTask === x.task || false}>{x.label}</Item>
           ))}
         </Group>
+        <Item href="/listening" active={is("/listening")}>🎧 {t("listening")}</Item>
         <Group title={t("account")} icon={GearIcon} defaultOpen={is("/teacher") || is("/admin") || is("/settings")}>
           <Item href="/dashboard#class" active={false}>{t("class")}</Item>
           {(role === "teacher" || role === "admin") && <Item href="/teacher" active={is("/teacher")}>{t("teacher")}</Item>}

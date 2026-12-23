@@ -1,0 +1,414 @@
+{
+ "slug": "a1-my-family-photo",
+ "title": "My Family Photo",
+ "summary": "Maria shows a photo of her family and talks about each person. Listen for names, ages and jobs.",
+ "level": "A1",
+ "content_type": "monologue",
+ "accent": "american",
+ "categories": [
+  "everyday-english",
+  "american-english"
+ ],
+ "pre_listening": {
+  "intro": "Maria is a student. She talks about a photo of her family.",
+  "warmup": [
+   "How many people are in your family?",
+   "Who is the oldest person in your family?"
+  ],
+  "prediction": [
+   "What words do we use for family members? Make a list: mother, brother..."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Who do you live with?",
+   "What does each person in your family do?"
+  ],
+  "speaking": [
+   "Show a photo of your family (or draw one) and describe three people to a partner."
+  ],
+  "writing": "Write 5 sentences about your family. Say their names, ages and jobs."
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 1,
+ "duration_band": "short",
+ "duration_sec": 85,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Maria",
+   "role": "Student",
+   "accent": "american"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/a1-my-family-photo.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 6.53,
+   "speaker": "A"
+  },
+  {
+   "start": 7.53,
+   "end": 14.19,
+   "speaker": "A"
+  },
+  {
+   "start": 15.19,
+   "end": 22.33,
+   "speaker": "A"
+  },
+  {
+   "start": 23.33,
+   "end": 29.22,
+   "speaker": "A"
+  },
+  {
+   "start": 30.22,
+   "end": 37.43,
+   "speaker": "A"
+  },
+  {
+   "start": 38.43,
+   "end": 44.49,
+   "speaker": "A"
+  },
+  {
+   "start": 45.49,
+   "end": 48.63,
+   "speaker": "A"
+  },
+  {
+   "start": 49.63,
+   "end": 54.75,
+   "speaker": "A"
+  },
+  {
+   "start": 55.75,
+   "end": 62.51,
+   "speaker": "A"
+  },
+  {
+   "start": 63.51,
+   "end": 70.55,
+   "speaker": "A"
+  },
+  {
+   "start": 71.55,
+   "end": 78.18,
+   "speaker": "A"
+  },
+  {
+   "start": 79.18,
+   "end": 84.45,
+   "speaker": "A"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 6.53,
+   "speaker": "A",
+   "text": "Hi! My name is Maria, and this is a photo of my family."
+  },
+  {
+   "start": 7.53,
+   "end": 14.19,
+   "speaker": "A",
+   "text": "It's my grandmother's birthday in this photo. She is seventy-five years old."
+  },
+  {
+   "start": 15.19,
+   "end": 22.33,
+   "speaker": "A",
+   "text": "My grandmother lives with us. She likes cooking, and she makes very good soup."
+  },
+  {
+   "start": 23.33,
+   "end": 29.22,
+   "speaker": "A",
+   "text": "This is my father. His name is David. He's a bus driver."
+  },
+  {
+   "start": 30.22,
+   "end": 37.43,
+   "speaker": "A",
+   "text": "He gets up very early, at five o'clock, and he works every day except Sunday."
+  },
+  {
+   "start": 38.43,
+   "end": 44.49,
+   "speaker": "A",
+   "text": "And this is my mother, Linda. She's a nurse at the city hospital."
+  },
+  {
+   "start": 45.49,
+   "end": 48.63,
+   "speaker": "A",
+   "text": "She's wearing a blue dress in the photo."
+  },
+  {
+   "start": 49.63,
+   "end": 54.75,
+   "speaker": "A",
+   "text": "These are my brothers. Sam is twelve, and Ben is eight."
+  },
+  {
+   "start": 55.75,
+   "end": 62.51,
+   "speaker": "A",
+   "text": "Sam loves football. Ben doesn't like sport. He likes drawing pictures."
+  },
+  {
+   "start": 63.51,
+   "end": 70.55,
+   "speaker": "A",
+   "text": "And the small dog? That's Lucky. He's three years old, and he's very friendly."
+  },
+  {
+   "start": 71.55,
+   "end": 78.18,
+   "speaker": "A",
+   "text": "I'm nineteen. I'm a student at the university, and I study music."
+  },
+  {
+   "start": 79.18,
+   "end": 84.45,
+   "speaker": "A",
+   "text": "I love my family. We have dinner together every evening."
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "type": "matching_information",
+   "prompt": "Match each person with the correct information. You can use each answer once.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "David"
+     },
+     {
+      "id": "2",
+      "text": "Linda"
+     },
+     {
+      "id": "3",
+      "text": "Sam"
+     },
+     {
+      "id": "4",
+      "text": "Ben"
+     },
+     {
+      "id": "5",
+      "text": "Maria"
+     }
+    ],
+    "options": [
+     {
+      "id": "a",
+      "text": "is a nurse"
+     },
+     {
+      "id": "b",
+      "text": "studies music"
+     },
+     {
+      "id": "c",
+      "text": "likes drawing"
+     },
+     {
+      "id": "d",
+      "text": "drives a bus"
+     },
+     {
+      "id": "e",
+      "text": "loves football"
+     },
+     {
+      "id": "f",
+      "text": "makes soup"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "d"
+     ],
+     "2": [
+      "a"
+     ],
+     "3": [
+      "e"
+     ],
+     "4": [
+      "c"
+     ],
+     "5": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "David is a bus driver, Linda is a nurse, Sam loves football, Ben likes drawing, and Maria studies music. Option f (makes soup) is the grandmother, who is not in the list."
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Are these sentences true or false?",
+   "data": {
+    "mode": "tf",
+    "statements": [
+     {
+      "id": "1",
+      "text": "The grandmother lives with Maria's family."
+     },
+     {
+      "id": "2",
+      "text": "David works on Sundays."
+     },
+     {
+      "id": "3",
+      "text": "The dog is three years old."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "T"
+     ],
+     "2": [
+      "F"
+     ],
+     "3": [
+      "T"
+     ]
+    }
+   },
+   "explanation": "\"My grandmother lives with us.\" David works \"every day except Sunday\". Lucky is \"three years old\"."
+  },
+  {
+   "type": "short_answer",
+   "prompt": "Answer the questions. Write ONE WORD or A NUMBER.",
+   "data": {
+    "max_words": 1,
+    "items": [
+     {
+      "id": "1",
+      "text": "How old is the grandmother?"
+     },
+     {
+      "id": "2",
+      "text": "What colour is Linda's dress?"
+     },
+     {
+      "id": "3",
+      "text": "What is the dog's name?"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "75",
+      "seventy-five",
+      "seventy five"
+     ],
+     "2": [
+      "blue"
+     ],
+     "3": [
+      "Lucky"
+     ]
+    }
+   },
+   "explanation": "Grandmother: seventy-five. Linda wears a blue dress. The dog is called Lucky."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "grandmother",
+   "pos": "noun",
+   "definition": "the mother of your mother or father",
+   "uzbek": "buvi",
+   "example": "My grandmother lives with us.",
+   "ipa": "/ˈɡrænmʌðər/",
+   "collocations": [
+    "my grandmother's birthday"
+   ],
+   "cefr": "A1",
+   "approved": true
+  },
+  {
+   "word": "nurse",
+   "pos": "noun",
+   "definition": "a person who looks after sick people in a hospital",
+   "uzbek": "hamshira",
+   "example": "She's a nurse at the city hospital.",
+   "ipa": "/nɜːrs/",
+   "collocations": [
+    "work as a nurse",
+    "a hospital nurse"
+   ],
+   "cefr": "A1",
+   "approved": true
+  },
+  {
+   "word": "except",
+   "pos": "preposition",
+   "definition": "but not",
+   "uzbek": "…dan tashqari",
+   "example": "He works every day except Sunday.",
+   "ipa": "/ɪkˈsept/",
+   "collocations": [
+    "every day except",
+    "except for"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "friendly",
+   "pos": "adjective",
+   "definition": "kind and nice to other people or animals",
+   "uzbek": "do'stona, mehribon",
+   "example": "The dog is very friendly.",
+   "ipa": "/ˈfrendli/",
+   "collocations": [
+    "very friendly",
+    "friendly people"
+   ],
+   "cefr": "A1",
+   "approved": true
+  },
+  {
+   "word": "together",
+   "pos": "adverb",
+   "definition": "with each other",
+   "uzbek": "birga",
+   "example": "We have dinner together every evening.",
+   "ipa": "/təˈɡeðər/",
+   "collocations": [
+    "eat together",
+    "live together"
+   ],
+   "cefr": "A1",
+   "approved": true
+  }
+ ]
+}

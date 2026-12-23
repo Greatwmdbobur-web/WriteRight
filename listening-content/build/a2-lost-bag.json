@@ -1,0 +1,557 @@
+{
+ "slug": "a2-lost-bag",
+ "title": "The Lost Bag",
+ "summary": "James phones the lost property office at a train station. Complete the form with his details.",
+ "level": "A2",
+ "content_type": "conversation",
+ "accent": "british",
+ "categories": [
+  "travel",
+  "everyday-english",
+  "conversations",
+  "british-english"
+ ],
+ "pre_listening": {
+  "intro": "James left his bag on a train. He calls the lost property office. The officer asks questions and fills in a form.",
+  "warmup": [
+   "Have you ever lost something on a bus or train?",
+   "What do you usually carry in your bag?"
+  ],
+  "prediction": [
+   "What questions will the officer ask? Think of three."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "What would you do if you lost your phone on a bus?",
+   "Is it easy to get lost things back in your city?"
+  ],
+  "speaking": [
+   "Role-play: Student A lost a bag, Student B works at the lost property office. Fill in the form together."
+  ],
+  "writing": "Write a short notice (40–50 words) about something you lost. Describe it and give a phone number."
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 2,
+ "duration_band": "short",
+ "duration_sec": 129,
+ "featured": true,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Officer",
+   "role": "Lost property office",
+   "accent": "british"
+  },
+  {
+   "id": "B",
+   "name": "James",
+   "role": "Traveller",
+   "accent": "british"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/a2-lost-bag.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 6.45,
+   "speaker": "A"
+  },
+  {
+   "start": 7.5,
+   "end": 12.02,
+   "speaker": "B"
+  },
+  {
+   "start": 13.07,
+   "end": 17.89,
+   "speaker": "A"
+  },
+  {
+   "start": 18.94,
+   "end": 21.63,
+   "speaker": "B"
+  },
+  {
+   "start": 22.68,
+   "end": 25.22,
+   "speaker": "A"
+  },
+  {
+   "start": 26.27,
+   "end": 30.4,
+   "speaker": "B"
+  },
+  {
+   "start": 31.45,
+   "end": 34.4,
+   "speaker": "A"
+  },
+  {
+   "start": 35.45,
+   "end": 41.96,
+   "speaker": "B"
+  },
+  {
+   "start": 43.01,
+   "end": 45.74,
+   "speaker": "A"
+  },
+  {
+   "start": 46.79,
+   "end": 50.14,
+   "speaker": "B"
+  },
+  {
+   "start": 51.19,
+   "end": 53.64,
+   "speaker": "A"
+  },
+  {
+   "start": 54.69,
+   "end": 61.07,
+   "speaker": "B"
+  },
+  {
+   "start": 62.12,
+   "end": 64.4,
+   "speaker": "A"
+  },
+  {
+   "start": 65.45,
+   "end": 71.47,
+   "speaker": "B"
+  },
+  {
+   "start": 72.52,
+   "end": 75.12,
+   "speaker": "A"
+  },
+  {
+   "start": 76.17,
+   "end": 80.14,
+   "speaker": "B"
+  },
+  {
+   "start": 81.19,
+   "end": 84.3,
+   "speaker": "A"
+  },
+  {
+   "start": 85.35,
+   "end": 91.56,
+   "speaker": "B"
+  },
+  {
+   "start": 92.61,
+   "end": 98.86,
+   "speaker": "A"
+  },
+  {
+   "start": 99.91,
+   "end": 101.28,
+   "speaker": "B"
+  },
+  {
+   "start": 102.33,
+   "end": 111.86,
+   "speaker": "A"
+  },
+  {
+   "start": 112.91,
+   "end": 116.18,
+   "speaker": "B"
+  },
+  {
+   "start": 117.23,
+   "end": 124.56,
+   "speaker": "A"
+  },
+  {
+   "start": 125.61,
+   "end": 128.17,
+   "speaker": "B"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 6.45,
+   "speaker": "A",
+   "text": "Hello, Kingsbridge Station, lost property office. How can I help you?"
+  },
+  {
+   "start": 7.5,
+   "end": 12.02,
+   "speaker": "B",
+   "text": "Hi. I think I left my bag on a train this morning."
+  },
+  {
+   "start": 13.07,
+   "end": 17.89,
+   "speaker": "A",
+   "text": "OK, let's fill in a form. Can I have your name, please?"
+  },
+  {
+   "start": 18.94,
+   "end": 21.63,
+   "speaker": "B",
+   "text": "Yes, it's James Holloway."
+  },
+  {
+   "start": 22.68,
+   "end": 25.22,
+   "speaker": "A",
+   "text": "How do you spell your surname?"
+  },
+  {
+   "start": 26.27,
+   "end": 30.4,
+   "speaker": "B",
+   "text": "H, O, double L, O, W, A, Y."
+  },
+  {
+   "start": 31.45,
+   "end": 34.4,
+   "speaker": "A",
+   "text": "Thank you. And which train were you on?"
+  },
+  {
+   "start": 35.45,
+   "end": 41.96,
+   "speaker": "B",
+   "text": "The eight fifteen from Oxford. It arrived here at about nine thirty."
+  },
+  {
+   "start": 43.01,
+   "end": 45.74,
+   "speaker": "A",
+   "text": "Do you remember where you were sitting?"
+  },
+  {
+   "start": 46.79,
+   "end": 50.14,
+   "speaker": "B",
+   "text": "Yes, in coach C. Near the door."
+  },
+  {
+   "start": 51.19,
+   "end": 53.64,
+   "speaker": "A",
+   "text": "Can you describe the bag?"
+  },
+  {
+   "start": 54.69,
+   "end": 61.07,
+   "speaker": "B",
+   "text": "It's a black backpack. Quite small. It has a red stripe on the front."
+  },
+  {
+   "start": 62.12,
+   "end": 64.4,
+   "speaker": "A",
+   "text": "And what's inside it?"
+  },
+  {
+   "start": 65.45,
+   "end": 71.47,
+   "speaker": "B",
+   "text": "My laptop, a book, and an umbrella. Oh, and my sunglasses."
+  },
+  {
+   "start": 72.52,
+   "end": 75.12,
+   "speaker": "A",
+   "text": "Was your wallet in the bag?"
+  },
+  {
+   "start": 76.17,
+   "end": 80.14,
+   "speaker": "B",
+   "text": "No, luckily my wallet is in my pocket."
+  },
+  {
+   "start": 81.19,
+   "end": 84.3,
+   "speaker": "A",
+   "text": "Good. What's the best phone number for you?"
+  },
+  {
+   "start": 85.35,
+   "end": 91.56,
+   "speaker": "B",
+   "text": "It's oh seven seven one two, four eight six, three nine five."
+  },
+  {
+   "start": 92.61,
+   "end": 98.86,
+   "speaker": "A",
+   "text": "Let me check. Oh seven seven one two, four eight six, three nine five."
+  },
+  {
+   "start": 99.91,
+   "end": 101.28,
+   "speaker": "B",
+   "text": "That's right."
+  },
+  {
+   "start": 102.33,
+   "end": 111.86,
+   "speaker": "A",
+   "text": "OK, Mr Holloway. The cleaners check every train in the evening. If we find your bag, we'll call you tomorrow morning."
+  },
+  {
+   "start": 112.91,
+   "end": 116.18,
+   "speaker": "B",
+   "text": "Thank you. When is the office open?"
+  },
+  {
+   "start": 117.23,
+   "end": 124.56,
+   "speaker": "A",
+   "text": "From seven in the morning to eight in the evening, Monday to Saturday. We're closed on Sundays."
+  },
+  {
+   "start": 125.61,
+   "end": 128.17,
+   "speaker": "B",
+   "text": "Great. Thanks for your help."
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "type": "note_completion",
+   "prompt": "Complete the lost property form. Write ONE WORD or A NUMBER for each answer.",
+   "data": {
+    "title": "Kingsbridge Station – Lost Property Form",
+    "max_words": 2,
+    "text": "Surname: [[1]]\nTrain: 8:15 from [[2]]\nSeat: coach [[3]], near the door\nBag: small black [[4]] with a red stripe\nPhone: [[5]]"
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "Holloway"
+     ],
+     "2": [
+      "Oxford"
+     ],
+     "3": [
+      "C"
+     ],
+     "4": [
+      "backpack",
+      "back pack",
+      "rucksack"
+     ],
+     "5": [
+      "07712486395",
+      "07712 486 395",
+      "07712 486395",
+      "0771 2486 395"
+     ]
+    }
+   },
+   "explanation": "James spells H-O-L-L-O-W-A-Y. The train is from Oxford, he sat in coach C, the bag is a black backpack, and the phone number is 07712 486 395."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "Which things are in the bag? Choose THREE.",
+   "data": {
+    "multi": true,
+    "pick": 3,
+    "options": [
+     {
+      "id": "a",
+      "text": "a laptop"
+     },
+     {
+      "id": "b",
+      "text": "a wallet"
+     },
+     {
+      "id": "c",
+      "text": "a book"
+     },
+     {
+      "id": "d",
+      "text": "a phone"
+     },
+     {
+      "id": "e",
+      "text": "an umbrella"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "a",
+      "c",
+      "e"
+     ]
+    }
+   },
+   "explanation": "He says \"My laptop, a book, and an umbrella\" (and sunglasses). The wallet is in his pocket. He doesn't mention a phone in the bag."
+  },
+  {
+   "type": "number_recognition",
+   "prompt": "Listen for times. Write the time as a number, for example 6:45.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "The train arrived at about"
+     },
+     {
+      "id": "2",
+      "text": "The office opens at"
+     },
+     {
+      "id": "3",
+      "text": "The office closes at"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "9:30",
+      "9.30",
+      "09:30",
+      "nine thirty"
+     ],
+     "2": [
+      "7",
+      "7:00",
+      "7.00",
+      "07:00",
+      "7am",
+      "7 am",
+      "seven"
+     ],
+     "3": [
+      "8",
+      "8:00",
+      "8.00",
+      "20:00",
+      "8pm",
+      "8 pm",
+      "eight"
+     ]
+    }
+   },
+   "explanation": "The train arrived \"at about nine thirty\". The office is open \"from seven in the morning to eight in the evening\"."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "When will the office call James if they find the bag?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "This evening"
+     },
+     {
+      "id": "b",
+      "text": "Tomorrow morning"
+     },
+     {
+      "id": "c",
+      "text": "On Sunday"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "The cleaners check the trains in the evening, and the officer says \"we'll call you tomorrow morning\". The office is closed on Sundays."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "lost property",
+   "pos": "noun",
+   "definition": "things that people leave or lose in a public place; also the office that keeps them",
+   "uzbek": "yo'qolgan buyumlar (bo'limi)",
+   "example": "I called the lost property office.",
+   "ipa": "/lɒst ˈprɒpəti/",
+   "collocations": [
+    "lost property office"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "describe",
+   "pos": "verb",
+   "definition": "to say what something or someone is like",
+   "uzbek": "tasvirlamoq",
+   "example": "Can you describe the bag?",
+   "ipa": "/dɪˈskraɪb/",
+   "collocations": [
+    "describe a person",
+    "describe something in detail"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "backpack",
+   "pos": "noun",
+   "definition": "a bag that you carry on your back",
+   "uzbek": "ryukzak",
+   "example": "It's a small black backpack.",
+   "ipa": "/ˈbækpæk/",
+   "collocations": [
+    "carry a backpack"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "luckily",
+   "pos": "adverb",
+   "definition": "used to say that something good happened by chance",
+   "uzbek": "xayriyatki",
+   "example": "Luckily, my wallet is in my pocket.",
+   "ipa": "/ˈlʌkɪli/",
+   "collocations": [
+    "luckily for me"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "coach",
+   "pos": "noun",
+   "definition": "one of the parts of a train where passengers sit (also called a carriage)",
+   "uzbek": "vagon",
+   "example": "I was in coach C.",
+   "ipa": "/kəʊtʃ/",
+   "collocations": [
+    "coach C",
+    "train coach"
+   ],
+   "cefr": "B1",
+   "approved": true
+  }
+ ]
+}
