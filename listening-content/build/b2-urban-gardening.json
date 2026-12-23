@@ -1,0 +1,728 @@
+{
+ "slug": "b2-urban-gardening",
+ "title": "From Car Park to Community Garden",
+ "summary": "A radio interview with the founder of a community garden built on an empty city car park: how it started, what went wrong, and what it gives local people.",
+ "level": "B2",
+ "content_type": "interview",
+ "accent": "british",
+ "categories": [
+  "nature-environment",
+  "interviews",
+  "british-english"
+ ],
+ "pre_listening": {
+  "intro": "You will hear a local radio interview with Tom Whitlock, who started a community garden on an old car park in his city.",
+  "warmup": [
+   "Are there gardens or green spaces near where you live? Who uses them?",
+   "Can people grow food in a big city? What problems might they have?"
+  ],
+  "prediction": [
+   "What difficulties do you think Tom had when he started the garden?"
+  ],
+  "tips": [
+   "The interview tells the story mostly in time order. Note the steps: the idea, the permission, the building, the first mistakes."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Would a community garden work in your town or city? Where could it be?",
+   "Tom says the community side surprised him most. Why do you think people valued it so much?"
+  ],
+  "speaking": [
+   "Imagine you are asking your local authority (hokimiyat) for land for a garden. Give three reasons in a short speech."
+  ],
+  "writing": "Write a short email (130–160 words) to your local council asking for permission to turn an empty space into a garden.",
+  "critical": [
+   "Tom believes \"being useful\" protects the garden. Is popularity really enough to stop a council from building on land?"
+  ]
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 3,
+ "duration_band": "medium",
+ "duration_sec": 229,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "C",
+   "name": "Claire",
+   "role": "Radio presenter",
+   "accent": "british"
+  },
+  {
+   "id": "T",
+   "name": "Tom Whitlock",
+   "role": "Founder of a community garden",
+   "accent": "british"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/b2-urban-gardening.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 9.09,
+   "speaker": "C"
+  },
+  {
+   "start": 9.49,
+   "end": 19.52,
+   "speaker": "C"
+  },
+  {
+   "start": 20.17,
+   "end": 24.92,
+   "speaker": "T"
+  },
+  {
+   "start": 25.57,
+   "end": 27.15,
+   "speaker": "C"
+  },
+  {
+   "start": 27.8,
+   "end": 36.51,
+   "speaker": "T"
+  },
+  {
+   "start": 36.91,
+   "end": 44.86,
+   "speaker": "T"
+  },
+  {
+   "start": 45.26,
+   "end": 52.01,
+   "speaker": "T"
+  },
+  {
+   "start": 52.66,
+   "end": 55.98,
+   "speaker": "C"
+  },
+  {
+   "start": 56.63,
+   "end": 65.96,
+   "speaker": "T"
+  },
+  {
+   "start": 66.36,
+   "end": 70.47,
+   "speaker": "T"
+  },
+  {
+   "start": 70.87,
+   "end": 78.32,
+   "speaker": "T"
+  },
+  {
+   "start": 78.72,
+   "end": 83.6,
+   "speaker": "T"
+  },
+  {
+   "start": 84.25,
+   "end": 86.15,
+   "speaker": "C"
+  },
+  {
+   "start": 86.8,
+   "end": 92.71,
+   "speaker": "T"
+  },
+  {
+   "start": 93.11,
+   "end": 102.82,
+   "speaker": "T"
+  },
+  {
+   "start": 103.22,
+   "end": 112.14,
+   "speaker": "T"
+  },
+  {
+   "start": 112.79,
+   "end": 114.05,
+   "speaker": "C"
+  },
+  {
+   "start": 114.7,
+   "end": 121.29,
+   "speaker": "T"
+  },
+  {
+   "start": 121.69,
+   "end": 131.27,
+   "speaker": "T"
+  },
+  {
+   "start": 131.92,
+   "end": 134.09,
+   "speaker": "C"
+  },
+  {
+   "start": 134.74,
+   "end": 142.68,
+   "speaker": "T"
+  },
+  {
+   "start": 143.08,
+   "end": 149.78,
+   "speaker": "T"
+  },
+  {
+   "start": 150.18,
+   "end": 162.23,
+   "speaker": "T"
+  },
+  {
+   "start": 162.88,
+   "end": 166.04,
+   "speaker": "C"
+  },
+  {
+   "start": 166.69,
+   "end": 171.15,
+   "speaker": "T"
+  },
+  {
+   "start": 171.55,
+   "end": 178.82,
+   "speaker": "T"
+  },
+  {
+   "start": 179.22,
+   "end": 190.55,
+   "speaker": "T"
+  },
+  {
+   "start": 191.2,
+   "end": 193.23,
+   "speaker": "C"
+  },
+  {
+   "start": 193.88,
+   "end": 205.57,
+   "speaker": "T"
+  },
+  {
+   "start": 205.97,
+   "end": 213.56,
+   "speaker": "T"
+  },
+  {
+   "start": 214.21,
+   "end": 215.68,
+   "speaker": "C"
+  },
+  {
+   "start": 216.33,
+   "end": 226.3,
+   "speaker": "T"
+  },
+  {
+   "start": 226.95,
+   "end": 228.59,
+   "speaker": "C"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 9.09,
+   "speaker": "C",
+   "text": "Good afternoon and welcome to City Matters. Five years ago, the empty car park behind Canal Street was full of broken glass and weeds."
+  },
+  {
+   "start": 9.49,
+   "end": 19.52,
+   "speaker": "C",
+   "text": "Today it's home to more than forty vegetable beds, a small orchard and, I'm told, two very noisy chickens. The man behind it is Tom Whitlock. Tom, welcome."
+  },
+  {
+   "start": 20.17,
+   "end": 24.92,
+   "speaker": "T",
+   "text": "Thanks, Claire. And the chickens are quieter than people say. Mostly."
+  },
+  {
+   "start": 25.57,
+   "end": 27.15,
+   "speaker": "C",
+   "text": "How did it all start?"
+  },
+  {
+   "start": 27.8,
+   "end": 36.51,
+   "speaker": "T",
+   "text": "Completely by accident, really. I'd just moved into a flat with no garden, and I was growing tomatoes on my balcony."
+  },
+  {
+   "start": 36.91,
+   "end": 44.86,
+   "speaker": "T",
+   "text": "My neighbour downstairs, an older lady called Mrs Patel, used to watch me struggling with these sad little plants."
+  },
+  {
+   "start": 45.26,
+   "end": 52.01,
+   "speaker": "T",
+   "text": "And one day she said, you know, there's a whole car park going to waste over there. That was the spark."
+  },
+  {
+   "start": 52.66,
+   "end": 55.98,
+   "speaker": "C",
+   "text": "But you can't just walk onto an empty car park and start digging."
+  },
+  {
+   "start": 56.63,
+   "end": 65.96,
+   "speaker": "T",
+   "text": "No, and believe me, I wanted to. The first thing we did was find out who owned the land. It turned out to belong to the city council."
+  },
+  {
+   "start": 66.36,
+   "end": 70.47,
+   "speaker": "T",
+   "text": "So I wrote to them, and I heard nothing for about four months."
+  },
+  {
+   "start": 70.87,
+   "end": 78.32,
+   "speaker": "T",
+   "text": "In the end, we collected signatures from local residents, about three hundred of them, and that got their attention."
+  },
+  {
+   "start": 78.72,
+   "end": 83.6,
+   "speaker": "T",
+   "text": "They gave us a lease, which means we can use the land, but we don't own it."
+  },
+  {
+   "start": 84.25,
+   "end": 86.15,
+   "speaker": "C",
+   "text": "And then the hard work began."
+  },
+  {
+   "start": 86.8,
+   "end": 92.71,
+   "speaker": "T",
+   "text": "Then the hard work began. The ground was concrete, so we couldn't plant directly into it."
+  },
+  {
+   "start": 93.11,
+   "end": 102.82,
+   "speaker": "T",
+   "text": "We built raised beds out of old wooden pallets that a local builders' merchant gave us for free, and we filled them with soil and compost."
+  },
+  {
+   "start": 103.22,
+   "end": 112.14,
+   "speaker": "T",
+   "text": "The first summer was, honestly, a bit of a disaster. We planted far too much, far too close together, and half of it died."
+  },
+  {
+   "start": 112.79,
+   "end": 114.05,
+   "speaker": "C",
+   "text": "What went wrong?"
+  },
+  {
+   "start": 114.7,
+   "end": 121.29,
+   "speaker": "T",
+   "text": "Enthusiasm, mainly. Everyone wanted to grow everything. The second year we got smarter."
+  },
+  {
+   "start": 121.69,
+   "end": 131.27,
+   "speaker": "T",
+   "text": "We made a proper planting plan, and we asked a retired farmer from the area to give us monthly workshops. That made an enormous difference."
+  },
+  {
+   "start": 131.92,
+   "end": 134.09,
+   "speaker": "C",
+   "text": "Who actually uses the garden now?"
+  },
+  {
+   "start": 134.74,
+   "end": 142.68,
+   "speaker": "T",
+   "text": "That's the bit I'm proudest of. When we started, I assumed it would be young professionals like me who wanted fresh herbs."
+  },
+  {
+   "start": 143.08,
+   "end": 149.78,
+   "speaker": "T",
+   "text": "But the most regular gardeners are actually retired people and families from the flats nearby."
+  },
+  {
+   "start": 150.18,
+   "end": 162.23,
+   "speaker": "T",
+   "text": "Many of them grew up in the countryside, in Pakistan, Poland, Nigeria, and they know far more about growing food than I do. I'm usually the one asking questions."
+  },
+  {
+   "start": 162.88,
+   "end": 166.04,
+   "speaker": "C",
+   "text": "Is it mainly about food, or more about the community?"
+  },
+  {
+   "start": 166.69,
+   "end": 171.15,
+   "speaker": "T",
+   "text": "Both, but if I'm honest, the community side surprised me most."
+  },
+  {
+   "start": 171.55,
+   "end": 178.82,
+   "speaker": "T",
+   "text": "We grow enough for members to take vegetables home, and anything extra goes to a food bank on Fridays."
+  },
+  {
+   "start": 179.22,
+   "end": 190.55,
+   "speaker": "T",
+   "text": "But people tell me what they value most is just having somewhere to talk. One man told me it was the first place in the city where he'd learned his neighbours' names."
+  },
+  {
+   "start": 191.2,
+   "end": 193.23,
+   "speaker": "C",
+   "text": "That's lovely. Are there problems?"
+  },
+  {
+   "start": 193.88,
+   "end": 205.57,
+   "speaker": "T",
+   "text": "Of course. Water is the big one. We collect rainwater from the roof of the garage next door, but in a dry August it isn't enough, and we have to pay for tap water."
+  },
+  {
+   "start": 205.97,
+   "end": 213.56,
+   "speaker": "T",
+   "text": "And because we only have a lease, the council could, in theory, take the land back if they decided to build on it."
+  },
+  {
+   "start": 214.21,
+   "end": 215.68,
+   "speaker": "C",
+   "text": "Does that worry you?"
+  },
+  {
+   "start": 216.33,
+   "end": 226.3,
+   "speaker": "T",
+   "text": "It keeps me awake sometimes. But I think the best protection is simply being useful. If enough people love a place, it's much harder to bulldoze it."
+  },
+  {
+   "start": 226.95,
+   "end": 228.59,
+   "speaker": "C",
+   "text": "Tom Whitlock, thank you."
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "type": "note_completion",
+   "prompt": "Complete the notes. Write NO MORE THAN TWO WORDS OR A NUMBER for each answer.",
+   "data": {
+    "title": "Canal Street Community Garden",
+    "max_words": 2,
+    "text": "Site before the garden: an empty [[1]]\nOwner of the land: the city [[2]]\nSignatures collected: about [[3]]\nRaised beds made from old wooden [[4]]\nWorkshops given by a retired [[5]]\nExtra vegetables go to a [[6]] on Fridays\nRainwater collected from the roof of a [[7]]"
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "car park",
+      "parking lot"
+     ],
+     "2": [
+      "council"
+     ],
+     "3": [
+      "three hundred",
+      "300"
+     ],
+     "4": [
+      "pallets"
+     ],
+     "5": [
+      "farmer"
+     ],
+     "6": [
+      "food bank"
+     ],
+     "7": [
+      "garage"
+     ]
+    }
+   },
+   "explanation": "\"the empty car park behind Canal Street\"; \"It turned out to belong to the city council\"; \"about three hundred of them\"; \"raised beds out of old wooden pallets\"; \"a retired farmer from the area to give us monthly workshops\"; \"anything extra goes to a food bank on Fridays\"; \"rainwater from the roof of the garage next door\". Four months was how long Tom waited, not a number of signatures."
+  },
+  {
+   "type": "ordering",
+   "prompt": "Put these events in the order they happened.",
+   "data": {
+    "events": [
+     {
+      "id": "a",
+      "text": "Tom wrote to the owners of the land."
+     },
+     {
+      "id": "b",
+      "text": "Half of the plants died because they were too crowded."
+     },
+     {
+      "id": "c",
+      "text": "Local residents signed a petition."
+     },
+     {
+      "id": "d",
+      "text": "A neighbour pointed out the unused car park."
+     },
+     {
+      "id": "e",
+      "text": "Monthly workshops with an expert began."
+     }
+    ]
+   },
+   "answer": {
+    "order": [
+     "d",
+     "a",
+     "c",
+     "b",
+     "e"
+    ]
+   },
+   "explanation": "Mrs Patel mentioned the car park (\"That was the spark\"), then Tom wrote to the council, heard nothing, and \"In the end, we collected signatures\". After building the beds, \"The first summer was a bit of a disaster\". \"The second year\" they started the workshops."
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "True, False or Not Given?",
+   "data": {
+    "statements": [
+     {
+      "id": "1",
+      "text": "The council replied quickly to Tom's first letter."
+     },
+     {
+      "id": "2",
+      "text": "The gardeners now own the land."
+     },
+     {
+      "id": "3",
+      "text": "The builders' merchant sold the pallets at a low price."
+     },
+     {
+      "id": "4",
+      "text": "Tom expected the garden to attract mainly young professionals."
+     },
+     {
+      "id": "5",
+      "text": "Mrs Patel became one of the garden's regular members."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "F"
+     ],
+     "2": [
+      "F"
+     ],
+     "3": [
+      "F"
+     ],
+     "4": [
+      "T"
+     ],
+     "5": [
+      "NG"
+     ]
+    }
+   },
+   "explanation": "1: \"I heard nothing for about four months.\" 2: \"we can use the land, but we don't own it.\" 3: the merchant \"gave us\" the pallets \"for free\". 4: \"I assumed it would be young professionals like me\". 5: Mrs Patel gave the idea, but Tom never says whether she joins the garden."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "According to Tom, what do members value most about the garden?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "the free vegetables they can take home"
+     },
+     {
+      "id": "b",
+      "text": "the chance to learn from an expert farmer"
+     },
+     {
+      "id": "c",
+      "text": "having a place to meet and talk to neighbours"
+     },
+     {
+      "id": "d",
+      "text": "being able to help the local food bank"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "c"
+     ]
+    }
+   },
+   "explanation": "\"people tell me what they value most is just having somewhere to talk.\" Vegetables and the food bank are mentioned, but with \"But\" Tom contrasts them with what people value most. The farmer's workshops helped the garden but are not what members value most."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "How does Tom feel about the future of the garden?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "He is sure the council will never take the land back."
+     },
+     {
+      "id": "b",
+      "text": "He is sometimes worried, but thinks popularity is the best protection."
+     },
+     {
+      "id": "c",
+      "text": "He plans to buy the land from the council."
+     },
+     {
+      "id": "d",
+      "text": "He thinks the water problem will force the garden to close."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"It keeps me awake sometimes. But I think the best protection is simply being useful. If enough people love a place, it's much harder to bulldoze it.\" He says the council \"could, in theory, take the land back\", so a is wrong. Water is a problem, but he does not say it will close the garden."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "lease",
+   "pos": "noun",
+   "ipa": "/liːs/",
+   "definition": "a legal agreement that lets you use land or a building for a period of time",
+   "uzbek": "ijara shartnomasi",
+   "example": "They gave us a lease, which means we can use the land, but we don't own it.",
+   "collocations": [
+    "sign a lease",
+    "a ten-year lease"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "raised bed",
+   "pos": "noun",
+   "ipa": "/ˌreɪzd ˈbed/",
+   "definition": "a box filled with soil, higher than the ground, for growing plants",
+   "uzbek": "ko'tarilgan (yashik) egat",
+   "example": "We built raised beds out of old wooden pallets.",
+   "collocations": [
+    "build a raised bed",
+    "fill a raised bed"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "compost",
+   "pos": "noun",
+   "ipa": "/ˈkɒmpɒst/",
+   "definition": "a mixture of old plants and food waste used to make soil better",
+   "uzbek": "kompost, chirindi o'g'it",
+   "example": "We filled them with soil and compost.",
+   "collocations": [
+    "make compost",
+    "garden compost"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "enthusiasm",
+   "pos": "noun",
+   "ipa": "/ɪnˈθjuːziæzəm/",
+   "definition": "a strong feeling of interest and excitement",
+   "uzbek": "ishtiyoq, g'ayrat",
+   "example": "What went wrong? Enthusiasm, mainly.",
+   "collocations": [
+    "full of enthusiasm",
+    "lack of enthusiasm"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "spark",
+   "pos": "noun",
+   "ipa": "/spɑːk/",
+   "definition": "a small thing that starts something bigger, such as an idea",
+   "uzbek": "uchqun, turtki",
+   "example": "That was the spark.",
+   "collocations": [
+    "the spark for an idea",
+    "provide the spark"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "food bank",
+   "pos": "noun",
+   "ipa": "/ˈfuːd bæŋk/",
+   "definition": "a place that gives free food to people who need it",
+   "uzbek": "muhtojlarga bepul oziq-ovqat beruvchi joy",
+   "example": "Anything extra goes to a food bank on Fridays.",
+   "collocations": [
+    "donate to a food bank",
+    "a local food bank"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "bulldoze",
+   "pos": "verb",
+   "ipa": "/ˈbʊldəʊz/",
+   "definition": "to destroy a place with a large machine, usually to build something new",
+   "uzbek": "buldozer bilan buzib tashlamoq",
+   "example": "If enough people love a place, it's much harder to bulldoze it.",
+   "collocations": [
+    "bulldoze a building",
+    "be bulldozed to make way for"
+   ],
+   "cefr": "C1",
+   "approved": true
+  }
+ ]
+}

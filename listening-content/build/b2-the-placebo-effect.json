@@ -1,0 +1,673 @@
+{
+ "slug": "b2-the-placebo-effect",
+ "title": "The Placebo Effect",
+ "summary": "A podcast host talks to a pain researcher about why sugar pills can make people feel better, what the placebo effect cannot do, and why it matters for testing new medicines.",
+ "level": "B2",
+ "content_type": "podcast",
+ "accent": "american",
+ "categories": [
+  "science-technology",
+  "podcasts",
+  "health-lifestyle"
+ ],
+ "pre_listening": {
+  "intro": "You will hear an episode of a science podcast. The host interviews a researcher about the placebo effect. Notice how carefully she talks about the evidence.",
+  "warmup": [
+   "Have you ever felt better after taking a medicine almost immediately, before it could really work?",
+   "Why do you think new medicines are tested on large groups of people?"
+  ],
+  "prediction": [
+   "Do you think a placebo can cure a serious illness? Decide before you listen, then check."
+  ],
+  "tips": [
+   "Scientists often use careful words like \"seems\", \"some experiments suggest\" and \"fairly well supported\". These tell you how strong the evidence is."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Is it ethical for a doctor to give a patient a placebo without telling them? Why or why not?",
+   "Maya says \"care matters\". Have you ever felt better simply because a doctor or teacher listened to you?"
+  ],
+  "speaking": [
+   "Explain the difference between the placebo effect and the nocebo effect to a partner, with an example of each."
+  ],
+  "writing": "Write a short paragraph (120-150 words) explaining to a younger student why new medicines are tested against placebos.",
+  "critical": [
+   "Maya uses phrases like \"some experiments suggest\" and \"seems\". Why is careful language important when we talk about medical research?"
+  ]
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 4,
+ "duration_band": "medium",
+ "duration_sec": 249,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "B",
+   "name": "Ben Carter",
+   "role": "Podcast host",
+   "accent": "american"
+  },
+  {
+   "id": "M",
+   "name": "Doctor Maya Brennan",
+   "role": "Pain researcher",
+   "accent": "american"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/b2-the-placebo-effect.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 15.81,
+   "speaker": "B"
+  },
+  {
+   "start": 16.21,
+   "end": 22.67,
+   "speaker": "B"
+  },
+  {
+   "start": 23.32,
+   "end": 35.12,
+   "speaker": "M"
+  },
+  {
+   "start": 35.52,
+   "end": 43.16,
+   "speaker": "M"
+  },
+  {
+   "start": 43.81,
+   "end": 45.49,
+   "speaker": "B"
+  },
+  {
+   "start": 46.14,
+   "end": 61.53,
+   "speaker": "M"
+  },
+  {
+   "start": 61.93,
+   "end": 66.92,
+   "speaker": "M"
+  },
+  {
+   "start": 67.57,
+   "end": 69.47,
+   "speaker": "B"
+  },
+  {
+   "start": 70.12,
+   "end": 82.55,
+   "speaker": "M"
+  },
+  {
+   "start": 82.95,
+   "end": 95.65,
+   "speaker": "M"
+  },
+  {
+   "start": 96.3,
+   "end": 102.01,
+   "speaker": "B"
+  },
+  {
+   "start": 102.66,
+   "end": 113.01,
+   "speaker": "M"
+  },
+  {
+   "start": 113.41,
+   "end": 123.31,
+   "speaker": "M"
+  },
+  {
+   "start": 123.71,
+   "end": 134.31,
+   "speaker": "M"
+  },
+  {
+   "start": 134.96,
+   "end": 139.27,
+   "speaker": "B"
+  },
+  {
+   "start": 139.92,
+   "end": 154.6,
+   "speaker": "M"
+  },
+  {
+   "start": 155.25,
+   "end": 163.68,
+   "speaker": "B"
+  },
+  {
+   "start": 164.33,
+   "end": 176.23,
+   "speaker": "M"
+  },
+  {
+   "start": 176.63,
+   "end": 191.69,
+   "speaker": "M"
+  },
+  {
+   "start": 192.34,
+   "end": 196.57,
+   "speaker": "B"
+  },
+  {
+   "start": 197.22,
+   "end": 212.79,
+   "speaker": "M"
+  },
+  {
+   "start": 213.44,
+   "end": 217.02,
+   "speaker": "B"
+  },
+  {
+   "start": 217.67,
+   "end": 233.76,
+   "speaker": "M"
+  },
+  {
+   "start": 234.16,
+   "end": 238.42,
+   "speaker": "M"
+  },
+  {
+   "start": 239.07,
+   "end": 245.18,
+   "speaker": "B"
+  },
+  {
+   "start": 245.83,
+   "end": 248.0,
+   "speaker": "M"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 15.81,
+   "speaker": "B",
+   "text": "Welcome to Curious Body, the show about the strange ways our bodies and minds work together. I'm Ben Carter, and my guest today is Doctor Maya Brennan, who studies pain and how people respond to treatment."
+  },
+  {
+   "start": 16.21,
+   "end": 22.67,
+   "speaker": "B",
+   "text": "Maya, today we're talking about the placebo effect. Let's start simple. What is a placebo?"
+  },
+  {
+   "start": 23.32,
+   "end": 35.12,
+   "speaker": "M",
+   "text": "A placebo is a treatment that has no active ingredient. The classic example is a sugar pill. It looks exactly like a real tablet, but there's nothing in it that should affect the body."
+  },
+  {
+   "start": 35.52,
+   "end": 43.16,
+   "speaker": "M",
+   "text": "And the placebo effect is when people feel better anyway, simply because they've received what they believe is a treatment."
+  },
+  {
+   "start": 43.81,
+   "end": 45.49,
+   "speaker": "B",
+   "text": "So it's all in their head?"
+  },
+  {
+   "start": 46.14,
+   "end": 61.53,
+   "speaker": "M",
+   "text": "That's the phrase everyone uses, and I'd push back on it a little. Yes, it starts with the mind, with expectations. But the changes can be real. When people expect pain relief, the brain seems to release its own natural painkillers."
+  },
+  {
+   "start": 61.93,
+   "end": 66.92,
+   "speaker": "M",
+   "text": "So people aren't imagining that they feel better, or at least not only imagining it."
+  },
+  {
+   "start": 67.57,
+   "end": 69.47,
+   "speaker": "B",
+   "text": "Does it work for everything?"
+  },
+  {
+   "start": 70.12,
+   "end": 82.55,
+   "speaker": "M",
+   "text": "No, and that's really important. The placebo effect seems strongest for symptoms that people experience and report themselves. Pain, nausea, tiredness, sometimes anxiety."
+  },
+  {
+   "start": 82.95,
+   "end": 95.65,
+   "speaker": "M",
+   "text": "It's much weaker, or absent, for things you can measure objectively. A sugar pill won't shrink a tumour or cure an infection. So nobody should hear this and decide to throw away their medicine."
+  },
+  {
+   "start": 96.3,
+   "end": 102.01,
+   "speaker": "B",
+   "text": "Good warning. Now, I've read that the details of the pill can matter. Is that true?"
+  },
+  {
+   "start": 102.66,
+   "end": 113.01,
+   "speaker": "M",
+   "text": "Some experiments suggest so, yes. In a few studies, people seemed to respond more strongly to two pills than to one, or to an injection than to a tablet."
+  },
+  {
+   "start": 113.41,
+   "end": 123.31,
+   "speaker": "M",
+   "text": "There's also research where people who were told a pill was expensive reported more relief than people who were told it was cheap. Exactly the same pill."
+  },
+  {
+   "start": 123.71,
+   "end": 134.31,
+   "speaker": "M",
+   "text": "We should be careful, because some of these studies were small. But the general idea, that the whole experience of treatment affects how we feel, is fairly well supported."
+  },
+  {
+   "start": 134.96,
+   "end": 139.27,
+   "speaker": "B",
+   "text": "That's a little worrying, honestly. It means we're easy to fool."
+  },
+  {
+   "start": 139.92,
+   "end": 154.6,
+   "speaker": "M",
+   "text": "Or it means care matters. Another finding is that the doctor's manner makes a difference. A warm, confident doctor who listens properly seems to get better results than a rushed, cold one, even with the same treatment."
+  },
+  {
+   "start": 155.25,
+   "end": 163.68,
+   "speaker": "B",
+   "text": "Here's what really surprised me when I was preparing. Apparently a placebo can work even when people know it's a placebo?"
+  },
+  {
+   "start": 164.33,
+   "end": 176.23,
+   "speaker": "M",
+   "text": "Yes, these are called open-label placebos. Patients are told honestly, this pill contains no medicine, but placebos have helped some people, and we'd like you to take it twice a day."
+  },
+  {
+   "start": 176.63,
+   "end": 191.69,
+   "speaker": "M",
+   "text": "And in some small trials, for example with long-term back pain, people still reported improvement. Nobody fully understands why. One theory is that the ritual of taking a pill every day triggers a kind of learned response."
+  },
+  {
+   "start": 192.34,
+   "end": 196.57,
+   "speaker": "B",
+   "text": "Wow. And there's a dark side too, right? The nocebo effect."
+  },
+  {
+   "start": 197.22,
+   "end": 212.79,
+   "speaker": "M",
+   "text": "Right. Nocebo is the opposite. If people expect side effects, they're more likely to report them. In some trials, people taking the sugar pill complain of headaches or tiredness, just because they read the list of possible side effects."
+  },
+  {
+   "start": 213.44,
+   "end": 217.02,
+   "speaker": "B",
+   "text": "So why does all this matter for medicine in general?"
+  },
+  {
+   "start": 217.67,
+   "end": 233.76,
+   "speaker": "M",
+   "text": "Because it's the reason we test new drugs against placebos. In a good trial, one group gets the real drug and another gets a placebo, and ideally neither the patients nor the doctors know who's getting which. That's called a double-blind trial."
+  },
+  {
+   "start": 234.16,
+   "end": 238.42,
+   "speaker": "M",
+   "text": "If the new drug can't do better than the sugar pill, it isn't really working."
+  },
+  {
+   "start": 239.07,
+   "end": 245.18,
+   "speaker": "B",
+   "text": "Maya Brennan, thank you. I'm going to think very differently about my next headache tablet."
+  },
+  {
+   "start": 245.83,
+   "end": 248.0,
+   "speaker": "M",
+   "text": "Just don't stop taking the real ones."
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "type": "note_completion",
+   "prompt": "Complete the notes. Write NO MORE THAN TWO WORDS for each answer.",
+   "data": {
+    "title": "The placebo effect",
+    "max_words": 2,
+    "text": "Placebo: a treatment with no active [[1]]\nStrongest for symptoms such as pain, [[2]] and tiredness\nPossible body response: the brain releases natural [[3]]\nOpen-label placebos: some small trials with long-term [[4]] pain\nNocebo: people who expect side [[5]] are more likely to report them\nTesting method: a [[6]] trial, where neither patients nor doctors know who gets the drug"
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "ingredient"
+     ],
+     "2": [
+      "nausea"
+     ],
+     "3": [
+      "painkillers",
+      "pain killers"
+     ],
+     "4": [
+      "back"
+     ],
+     "5": [
+      "effects"
+     ],
+     "6": [
+      "double-blind",
+      "double blind"
+     ]
+    }
+   },
+   "explanation": "1: \"a treatment that has no active ingredient\". 2: \"Pain, nausea, tiredness, sometimes anxiety.\" 3: \"the brain seems to release its own natural painkillers\". 4: \"for example with long-term back pain\". 5: \"If people expect side effects, they're more likely to report them.\" 6: \"That's called a double-blind trial.\""
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Do the statements agree with what Maya says? Choose True, False or Not Given.",
+   "data": {
+    "statements": [
+     {
+      "id": "1",
+      "text": "Maya fully accepts the description \"it's all in their head\"."
+     },
+     {
+      "id": "2",
+      "text": "A placebo can sometimes cure an infection."
+     },
+     {
+      "id": "3",
+      "text": "Some research suggests that what people are told about a pill's price affects how much relief they report."
+     },
+     {
+      "id": "4",
+      "text": "Maya thinks all the studies about pill details are large and reliable."
+     },
+     {
+      "id": "5",
+      "text": "Open-label placebos are now widely prescribed by family doctors."
+     },
+     {
+      "id": "6",
+      "text": "In an ideal trial, the doctors do not know which patients receive the real drug."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "F"
+     ],
+     "2": [
+      "F"
+     ],
+     "3": [
+      "T"
+     ],
+     "4": [
+      "F"
+     ],
+     "5": [
+      "NG"
+     ],
+     "6": [
+      "T"
+     ]
+    }
+   },
+   "explanation": "1: \"I'd push back on it a little... the changes can be real.\" 2: \"A sugar pill won't shrink a tumour or cure an infection.\" 3: \"people who were told a pill was expensive reported more relief than people who were told it was cheap.\" 4: \"We should be careful, because some of these studies were small.\" 5: She only mentions \"some small trials\"; she says nothing about how often doctors prescribe them. 6: \"ideally neither the patients nor the doctors know who's getting which.\""
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "Why does Maya mention the doctor's manner?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "to show that the whole experience of care can influence how patients feel"
+     },
+     {
+      "id": "b",
+      "text": "to criticise doctors who give patients placebos"
+     },
+     {
+      "id": "c",
+      "text": "to explain why injections seem to work better than tablets"
+     },
+     {
+      "id": "d",
+      "text": "to advise listeners to change their doctor"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "a"
+     ]
+    }
+   },
+   "explanation": "Ben says the findings mean \"we're easy to fool\", and Maya answers \"Or it means care matters\": a warm doctor \"seems to get better results than a rushed, cold one, even with the same treatment.\" Injections are mentioned earlier, but not as part of this point, and she gives no advice to change doctors."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "What warning does Maya give listeners more than once?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Placebos can be dangerous for people with anxiety."
+     },
+     {
+      "id": "b",
+      "text": "People should not stop taking real medicine because of the placebo effect."
+     },
+     {
+      "id": "c",
+      "text": "Reading about side effects is always harmful."
+     },
+     {
+      "id": "d",
+      "text": "Open-label placebos only work for back pain."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"nobody should hear this and decide to throw away their medicine\" and, at the end, \"Just don't stop taking the real ones.\" She says expecting side effects can make people report them, but not that reading about them is \"always\" harmful. Back pain is only one example."
+  },
+  {
+   "type": "speaker_attitude",
+   "prompt": "Choose the word that best describes each attitude.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "Ben, on the research about expensive and cheap pills"
+     },
+     {
+      "id": "2",
+      "text": "Ben, on placebos that work when people know they are placebos"
+     },
+     {
+      "id": "3",
+      "text": "Maya, on the studies about the number and type of pills"
+     }
+    ],
+    "options": [
+     {
+      "id": "concern",
+      "text": "concern"
+     },
+     {
+      "id": "surprise",
+      "text": "surprise"
+     },
+     {
+      "id": "caution",
+      "text": "caution"
+     },
+     {
+      "id": "enthusiasm",
+      "text": "enthusiasm"
+     },
+     {
+      "id": "disbelief",
+      "text": "complete disbelief"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "concern"
+     ],
+     "2": [
+      "surprise"
+     ],
+     "3": [
+      "caution"
+     ]
+    }
+   },
+   "explanation": "1: \"That's a little worrying, honestly. It means we're easy to fool.\" 2: \"Here's what really surprised me\" and \"Wow.\" He is surprised but asks for an explanation, so it is not complete disbelief. 3: \"We should be careful, because some of these studies were small.\""
+  }
+ ],
+ "vocab": [
+  {
+   "word": "ingredient",
+   "pos": "noun",
+   "ipa": "/ɪnˈɡriːdiənt/",
+   "definition": "one of the substances that something is made from",
+   "uzbek": "tarkibiy qism, ingredient",
+   "example": "A placebo is a treatment that has no active ingredient.",
+   "collocations": [
+    "active ingredient",
+    "main ingredient"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "push back",
+   "pos": "phrasal verb",
+   "ipa": "/pʊʃ ˈbæk/",
+   "definition": "to disagree with or resist an idea",
+   "uzbek": "e'tiroz bildirmoq, qarshi chiqmoq",
+   "example": "I'd push back on it a little.",
+   "collocations": [
+    "push back on an idea",
+    "push back against"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "nausea",
+   "pos": "noun",
+   "ipa": "/ˈnɔːziə/",
+   "definition": "the feeling that you are going to be sick",
+   "uzbek": "ko'ngil aynishi",
+   "example": "The effect seems strongest for pain, nausea and tiredness.",
+   "collocations": [
+    "feel nausea",
+    "cause nausea"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "objectively",
+   "pos": "adverb",
+   "ipa": "/əbˈdʒektɪvli/",
+   "definition": "in a way based on facts that can be measured, not on feelings",
+   "uzbek": "xolisona, ob'ektiv tarzda",
+   "example": "It's much weaker for things you can measure objectively.",
+   "collocations": [
+    "measure objectively",
+    "judge objectively"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "side effect",
+   "pos": "noun",
+   "ipa": "/ˈsaɪd ɪˌfekt/",
+   "definition": "an extra, usually bad, effect of a medicine",
+   "uzbek": "nojo'ya ta'sir",
+   "example": "If people expect side effects, they're more likely to report them.",
+   "collocations": [
+    "possible side effects",
+    "serious side effects"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "trigger",
+   "pos": "verb",
+   "ipa": "/ˈtrɪɡə(r)/",
+   "definition": "to make something start to happen",
+   "uzbek": "qo'zg'atmoq, keltirib chiqarmoq",
+   "example": "The ritual of taking a pill triggers a kind of learned response.",
+   "collocations": [
+    "trigger a response",
+    "trigger a reaction"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "ritual",
+   "pos": "noun",
+   "ipa": "/ˈrɪtʃuəl/",
+   "definition": "something you do regularly, always in the same way",
+   "uzbek": "odat tusiga kirgan amal, marosim",
+   "example": "The ritual of taking a pill every day may help.",
+   "collocations": [
+    "a daily ritual",
+    "a morning ritual"
+   ],
+   "cefr": "B2",
+   "approved": true
+  }
+ ]
+}

@@ -1,0 +1,786 @@
+{
+ "slug": "b2-the-gig-economy-podcast",
+ "title": "Freedom or Security? The Gig Economy",
+ "summary": "Two podcast hosts, one of whom used to deliver groceries through an app, weigh the freedom of gig work against the security of an ordinary job.",
+ "level": "B2",
+ "content_type": "podcast",
+ "accent": "american",
+ "categories": [
+  "business-english",
+  "podcasts",
+  "american-english"
+ ],
+ "pre_listening": {
+  "intro": "You will hear two hosts of a podcast about work. Marcus once worked for a delivery app; Dana has doubts about the gig economy.",
+  "warmup": [
+   "Do you know anyone who works through an app, for example as a driver or courier?",
+   "Which is more important to you in a job: flexible hours or a stable income?"
+  ],
+  "prediction": [
+   "What do you think Marcus liked most about app work, and what problems did he have?"
+  ],
+  "tips": [
+   "Listen for the moments when one host partly agrees and partly disagrees, for example \"That's fair\" or \"I'd push back on one thing\"."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Would you prefer a job with flexible hours or one with sick pay and a pension? Why?",
+   "Is gig work common in Uzbekistan? Which apps or services use it?"
+  ],
+  "speaking": [
+   "Explain to a partner the \"middle category\" idea and say whether you think it is fair to both workers and companies."
+  ],
+  "writing": "Write an opinion paragraph (150–180 words): \"Gig work gives young people more freedom than a traditional job.\" Do you agree?",
+  "critical": [
+   "Marcus says a more expensive delivery may cost \"what it really costs\". Who pays the hidden costs of cheap deliveries now?"
+  ]
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 3,
+ "duration_band": "medium",
+ "duration_sec": 253,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Dana",
+   "role": "Podcast host",
+   "accent": "american"
+  },
+  {
+   "id": "B",
+   "name": "Marcus",
+   "role": "Podcast host, former delivery rider",
+   "accent": "american"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/b2-the-gig-economy-podcast.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 6.15,
+   "speaker": "A"
+  },
+  {
+   "start": 6.8,
+   "end": 18.96,
+   "speaker": "B"
+  },
+  {
+   "start": 19.36,
+   "end": 24.46,
+   "speaker": "B"
+  },
+  {
+   "start": 25.11,
+   "end": 27.69,
+   "speaker": "A"
+  },
+  {
+   "start": 28.34,
+   "end": 37.28,
+   "speaker": "B"
+  },
+  {
+   "start": 37.93,
+   "end": 41.87,
+   "speaker": "A"
+  },
+  {
+   "start": 42.52,
+   "end": 52.53,
+   "speaker": "B"
+  },
+  {
+   "start": 52.93,
+   "end": 63.1,
+   "speaker": "B"
+  },
+  {
+   "start": 63.75,
+   "end": 72.52,
+   "speaker": "A"
+  },
+  {
+   "start": 73.17,
+   "end": 74.37,
+   "speaker": "B"
+  },
+  {
+   "start": 75.02,
+   "end": 81.39,
+   "speaker": "A"
+  },
+  {
+   "start": 81.79,
+   "end": 89.33,
+   "speaker": "A"
+  },
+  {
+   "start": 89.98,
+   "end": 96.5,
+   "speaker": "B"
+  },
+  {
+   "start": 96.9,
+   "end": 105.97,
+   "speaker": "B"
+  },
+  {
+   "start": 106.37,
+   "end": 110.27,
+   "speaker": "B"
+  },
+  {
+   "start": 110.92,
+   "end": 112.52,
+   "speaker": "A"
+  },
+  {
+   "start": 113.17,
+   "end": 116.54,
+   "speaker": "B"
+  },
+  {
+   "start": 117.19,
+   "end": 127.39,
+   "speaker": "A"
+  },
+  {
+   "start": 127.79,
+   "end": 132.17,
+   "speaker": "A"
+  },
+  {
+   "start": 132.82,
+   "end": 140.77,
+   "speaker": "B"
+  },
+  {
+   "start": 141.17,
+   "end": 151.31,
+   "speaker": "B"
+  },
+  {
+   "start": 151.96,
+   "end": 157.57,
+   "speaker": "A"
+  },
+  {
+   "start": 158.22,
+   "end": 165.0,
+   "speaker": "B"
+  },
+  {
+   "start": 165.4,
+   "end": 173.38,
+   "speaker": "B"
+  },
+  {
+   "start": 173.78,
+   "end": 180.86,
+   "speaker": "B"
+  },
+  {
+   "start": 181.51,
+   "end": 186.4,
+   "speaker": "A"
+  },
+  {
+   "start": 186.8,
+   "end": 196.01,
+   "speaker": "A"
+  },
+  {
+   "start": 196.66,
+   "end": 204.51,
+   "speaker": "B"
+  },
+  {
+   "start": 205.16,
+   "end": 207.55,
+   "speaker": "A"
+  },
+  {
+   "start": 207.95,
+   "end": 214.69,
+   "speaker": "A"
+  },
+  {
+   "start": 215.09,
+   "end": 222.13,
+   "speaker": "A"
+  },
+  {
+   "start": 222.78,
+   "end": 226.07,
+   "speaker": "B"
+  },
+  {
+   "start": 226.72,
+   "end": 233.4,
+   "speaker": "A"
+  },
+  {
+   "start": 234.05,
+   "end": 242.62,
+   "speaker": "B"
+  },
+  {
+   "start": 243.27,
+   "end": 250.38,
+   "speaker": "A"
+  },
+  {
+   "start": 251.03,
+   "end": 252.54,
+   "speaker": "B"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 6.15,
+   "speaker": "A",
+   "text": "Welcome back to Work in Progress, the podcast about how work is changing. I'm Dana."
+  },
+  {
+   "start": 6.8,
+   "end": 18.96,
+   "speaker": "B",
+   "text": "And I'm Marcus. Today we're talking about the gig economy, which, for anyone who hasn't heard the term, means short-term, flexible jobs, usually found through an app."
+  },
+  {
+   "start": 19.36,
+   "end": 24.46,
+   "speaker": "B",
+   "text": "Food delivery, ride sharing, small design jobs, that sort of thing."
+  },
+  {
+   "start": 25.11,
+   "end": 27.69,
+   "speaker": "A",
+   "text": "And Marcus, you've actually done this, right?"
+  },
+  {
+   "start": 28.34,
+   "end": 37.28,
+   "speaker": "B",
+   "text": "I have. For about a year after college I delivered groceries by bike, through an app. So I'm not just theorizing here."
+  },
+  {
+   "start": 37.93,
+   "end": 41.87,
+   "speaker": "A",
+   "text": "So let's start with the obvious question. What did you like about it?"
+  },
+  {
+   "start": 42.52,
+   "end": 52.53,
+   "speaker": "B",
+   "text": "Honestly? The freedom. Nobody told me when to start. If I wanted to take a Tuesday off to visit my grandmother, I just didn't log in."
+  },
+  {
+   "start": 52.93,
+   "end": 63.1,
+   "speaker": "B",
+   "text": "No asking permission, no awkward conversation with a manager. For someone who'd just spent four years with a timetable, that felt amazing."
+  },
+  {
+   "start": 63.75,
+   "end": 72.52,
+   "speaker": "A",
+   "text": "OK, but here's where I get a bit uneasy. That freedom sounds great on paper. But is it really freedom if you can't afford to use it?"
+  },
+  {
+   "start": 73.17,
+   "end": 74.37,
+   "speaker": "B",
+   "text": "What do you mean?"
+  },
+  {
+   "start": 75.02,
+   "end": 81.39,
+   "speaker": "A",
+   "text": "Well, you could take Tuesday off. But if Tuesday's your best-paid day, taking it off costs you real money."
+  },
+  {
+   "start": 81.79,
+   "end": 89.33,
+   "speaker": "A",
+   "text": "So in practice, a lot of gig workers feel they can't say no. The app doesn't force them to work, but their rent does."
+  },
+  {
+   "start": 89.98,
+   "end": 96.5,
+   "speaker": "B",
+   "text": "That's fair. And to be honest, it changed over the year. At the beginning I picked my hours."
+  },
+  {
+   "start": 96.9,
+   "end": 105.97,
+   "speaker": "B",
+   "text": "By the end, I noticed I was planning my whole week around the times when the app paid a bonus. Friday nights, rainy evenings."
+  },
+  {
+   "start": 106.37,
+   "end": 110.27,
+   "speaker": "B",
+   "text": "I'd look out of the window, see rain, and think, great, money."
+  },
+  {
+   "start": 110.92,
+   "end": 112.52,
+   "speaker": "A",
+   "text": "That's a bit sad, Marcus."
+  },
+  {
+   "start": 113.17,
+   "end": 116.54,
+   "speaker": "B",
+   "text": "It is a bit sad, now I say it out loud."
+  },
+  {
+   "start": 117.19,
+   "end": 127.39,
+   "speaker": "A",
+   "text": "The other big issue is security. In a traditional job, depending on the country, you usually get things like paid vacation, sick pay, maybe a pension."
+  },
+  {
+   "start": 127.79,
+   "end": 132.17,
+   "speaker": "A",
+   "text": "Most gig workers are treated as self-employed, so they get none of that."
+  },
+  {
+   "start": 132.82,
+   "end": 140.77,
+   "speaker": "B",
+   "text": "Yeah, that was the part that really hit me. I fell off my bike in the winter, nothing serious, a sprained wrist."
+  },
+  {
+   "start": 141.17,
+   "end": 151.31,
+   "speaker": "B",
+   "text": "But I couldn't ride for three weeks, and that meant three weeks with no income at all. In an ordinary job, I'd have been paid while I recovered."
+  },
+  {
+   "start": 151.96,
+   "end": 157.57,
+   "speaker": "A",
+   "text": "And that's exactly the trade-off. Flexibility on one side, a safety net on the other."
+  },
+  {
+   "start": 158.22,
+   "end": 165.0,
+   "speaker": "B",
+   "text": "Although I'd push back on one thing. Not everybody needs a safety net from the gig job itself."
+  },
+  {
+   "start": 165.4,
+   "end": 173.38,
+   "speaker": "B",
+   "text": "My roommate does design work through a freelance platform, and for her it's extra money on top of a full-time job."
+  },
+  {
+   "start": 173.78,
+   "end": 180.86,
+   "speaker": "B",
+   "text": "She's got her sick pay and her pension from her main employer. For her, the gig work is pure bonus."
+  },
+  {
+   "start": 181.51,
+   "end": 186.4,
+   "speaker": "A",
+   "text": "That's a really important point, actually. The gig economy isn't one thing."
+  },
+  {
+   "start": 186.8,
+   "end": 196.01,
+   "speaker": "A",
+   "text": "For some people it's a side hustle, a bit of extra cash. For others it's their only income, and that's where the problems are much more serious."
+  },
+  {
+   "start": 196.66,
+   "end": 204.51,
+   "speaker": "B",
+   "text": "So what's the answer? Because I don't think banning the apps would help anyone. People clearly want the flexibility."
+  },
+  {
+   "start": 205.16,
+   "end": 207.55,
+   "speaker": "A",
+   "text": "I agree, banning them would be a mistake."
+  },
+  {
+   "start": 207.95,
+   "end": 214.69,
+   "speaker": "A",
+   "text": "Some countries have been experimenting with a sort of middle category, somewhere between employee and self-employed."
+  },
+  {
+   "start": 215.09,
+   "end": 222.13,
+   "speaker": "A",
+   "text": "Workers keep their flexibility, but they get some basic protections, like insurance if they're injured at work."
+  },
+  {
+   "start": 222.78,
+   "end": 226.07,
+   "speaker": "B",
+   "text": "I'd have liked that. Even just the insurance."
+  },
+  {
+   "start": 226.72,
+   "end": 233.4,
+   "speaker": "A",
+   "text": "Of course, the companies argue that extra costs would mean fewer jobs or higher prices for customers."
+  },
+  {
+   "start": 234.05,
+   "end": 242.62,
+   "speaker": "B",
+   "text": "Which might be true. But then maybe a delivery that costs a little more is just a delivery that costs what it really costs."
+  },
+  {
+   "start": 243.27,
+   "end": 250.38,
+   "speaker": "A",
+   "text": "Ooh, I like that. That's a good place to stop. So, listeners, would you swap security for freedom? Let us know."
+  },
+  {
+   "start": 251.03,
+   "end": 252.54,
+   "speaker": "B",
+   "text": "See you next week."
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "type": "matching_speakers",
+   "prompt": "Who expresses each idea? Choose Dana (D), Marcus (M) or both (B).",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "Many gig workers feel unable to turn down work."
+     },
+     {
+      "id": "2",
+      "text": "My working week was gradually shaped by the app's bonuses."
+     },
+     {
+      "id": "3",
+      "text": "Gig work plays very different roles in different people's lives."
+     },
+     {
+      "id": "4",
+      "text": "Banning gig apps would not solve the problem."
+     },
+     {
+      "id": "5",
+      "text": "A higher price for a delivery might simply be a fair price."
+     }
+    ],
+    "options": [
+     {
+      "id": "D",
+      "text": "Dana"
+     },
+     {
+      "id": "M",
+      "text": "Marcus"
+     },
+     {
+      "id": "B",
+      "text": "Both"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "D"
+     ],
+     "2": [
+      "M"
+     ],
+     "3": [
+      "B"
+     ],
+     "4": [
+      "B"
+     ],
+     "5": [
+      "M"
+     ]
+    }
+   },
+   "explanation": "1: Dana: \"a lot of gig workers feel they can't say no\". 2: Marcus: \"I was planning my whole week around the times when the app paid a bonus.\" 3: Marcus gives the example of his roommate, and Dana agrees: \"The gig economy isn't one thing.\" 4: Marcus: \"I don't think banning the apps would help anyone\"; Dana: \"banning them would be a mistake\". 5: Marcus: \"maybe a delivery that costs a little more is just a delivery that costs what it really costs.\" Dana only reports the companies' view about higher prices."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "What does Dana mean when she says \"The app doesn't force them to work, but their rent does\"?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Gig workers usually pay more rent than other workers."
+     },
+     {
+      "id": "b",
+      "text": "Money worries limit how freely gig workers can choose their hours."
+     },
+     {
+      "id": "c",
+      "text": "Apps punish workers who refuse jobs."
+     },
+     {
+      "id": "d",
+      "text": "Gig workers should look for cheaper places to live."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "Dana asks \"is it really freedom if you can't afford to use it?\" Rent is an example of financial pressure. She says the app \"doesn't force them\", so c is wrong; she says nothing about how much rent they pay (a) or where they should live (d)."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "Why does Marcus mention his roommate?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "To show that freelance design pays better than delivery work."
+     },
+     {
+      "id": "b",
+      "text": "To show that the lack of protection matters less when gig work is only extra income."
+     },
+     {
+      "id": "c",
+      "text": "To argue that every gig worker should also have a full-time job."
+     },
+     {
+      "id": "d",
+      "text": "To complain that she earns more than he did."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "Her gig work is \"extra money on top of a full-time job\" and she gets sick pay and a pension from her main employer, so \"for her, the gig work is pure bonus.\" He never compares pay (a, d) or says everyone should have a second job (c)."
+  },
+  {
+   "type": "sentence_completion",
+   "prompt": "Complete the sentences. Write NO MORE THAN TWO WORDS for each answer.",
+   "data": {
+    "max_words": 2,
+    "text": "After college, Marcus delivered [[1]] by bike.\nAfter his accident, Marcus could not work for [[2]].\nMost gig workers are treated as [[3]], so they get no sick pay.\nSome countries are testing a [[4]] between employee and self-employed.\nOne basic protection Dana mentions is [[5]] for workers who get injured."
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "groceries"
+     ],
+     "2": [
+      "three weeks",
+      "3 weeks"
+     ],
+     "3": [
+      "self-employed",
+      "self employed"
+     ],
+     "4": [
+      "middle category"
+     ],
+     "5": [
+      "insurance"
+     ]
+    }
+   },
+   "explanation": "\"I delivered groceries by bike\"; \"I couldn't ride for three weeks\"; \"Most gig workers are treated as self-employed\"; \"a sort of middle category, somewhere between employee and self-employed\"; \"like insurance if they're injured at work\". A sprained wrist was the injury, not the protection."
+  },
+  {
+   "type": "speaker_attitude",
+   "prompt": "Choose the attitude that best describes each moment.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "Dana: \"That freedom sounds great on paper.\""
+     },
+     {
+      "id": "2",
+      "text": "Marcus: \"It is a bit sad, now I say it out loud.\""
+     },
+     {
+      "id": "3",
+      "text": "Dana's reaction to Marcus's final point: \"Ooh, I like that.\""
+     }
+    ],
+    "options": [
+     {
+      "id": "scepticism",
+      "text": "scepticism"
+     },
+     {
+      "id": "embarrassment",
+      "text": "slight embarrassment"
+     },
+     {
+      "id": "approval",
+      "text": "approval"
+     },
+     {
+      "id": "anger",
+      "text": "anger"
+     },
+     {
+      "id": "indifference",
+      "text": "indifference"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "scepticism"
+     ],
+     "2": [
+      "embarrassment"
+     ],
+     "3": [
+      "approval"
+     ]
+    }
+   },
+   "explanation": "1: \"on paper\" means in theory but maybe not in reality, and she says she feels \"a bit uneasy\", so she is sceptical. 2: Marcus realises his excitement about rain sounds sad and admits it, so he is slightly embarrassed. 3: \"I like that\" shows approval. Nobody sounds angry or uninterested."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "gig economy",
+   "pos": "noun phrase",
+   "ipa": "/ˈɡɪɡ ɪˌkɒnəmi/",
+   "definition": "a way of working based on short, flexible jobs, often found through apps",
+   "uzbek": "vaqtinchalik (ilova orqali) ishlar iqtisodiyoti",
+   "example": "Today we're talking about the gig economy.",
+   "collocations": [
+    "work in the gig economy",
+    "the rise of the gig economy"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "self-employed",
+   "pos": "adjective",
+   "ipa": "/ˌself ɪmˈplɔɪd/",
+   "definition": "working for yourself, not for an employer",
+   "uzbek": "o'zini o'zi band qilgan, mustaqil ishlovchi",
+   "example": "Most gig workers are treated as self-employed.",
+   "collocations": [
+    "be self-employed",
+    "self-employed workers"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "trade-off",
+   "pos": "noun",
+   "ipa": "/ˈtreɪd ɒf/",
+   "definition": "a situation where you accept losing one good thing to get another",
+   "uzbek": "murosa, birini boshqasi evaziga qurbon qilish",
+   "example": "That's exactly the trade-off: flexibility on one side, a safety net on the other.",
+   "collocations": [
+    "a trade-off between",
+    "make a trade-off"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "safety net",
+   "pos": "noun",
+   "ipa": "/ˈseɪfti net/",
+   "definition": "something that protects you if things go wrong, especially money or support",
+   "uzbek": "himoya, ehtiyot kafolati",
+   "example": "Not everybody needs a safety net from the gig job itself.",
+   "collocations": [
+    "a financial safety net",
+    "provide a safety net"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "side hustle",
+   "pos": "noun",
+   "ipa": "/ˈsaɪd ˌhʌsl/",
+   "definition": "an extra job you do to earn money in addition to your main job (informal)",
+   "uzbek": "qo'shimcha daromad manbai, yon ish",
+   "example": "For some people it's a side hustle, a bit of extra cash.",
+   "collocations": [
+    "start a side hustle",
+    "a profitable side hustle"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "push back",
+   "pos": "phrasal verb",
+   "ipa": "/pʊʃ ˈbæk/",
+   "definition": "to disagree with or resist an idea",
+   "uzbek": "e'tiroz bildirmoq, qarshi chiqmoq",
+   "example": "I'd push back on one thing.",
+   "collocations": [
+    "push back on an idea",
+    "push back against"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "on paper",
+   "pos": "phrase",
+   "ipa": "/ɒn ˈpeɪpə/",
+   "definition": "in theory, but perhaps not in reality",
+   "uzbek": "qog'ozda, nazariy jihatdan",
+   "example": "That freedom sounds great on paper.",
+   "collocations": [
+    "looks good on paper",
+    "sounds great on paper"
+   ],
+   "cefr": "B2",
+   "approved": true
+  }
+ ]
+}

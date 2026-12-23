@@ -1,0 +1,548 @@
+{
+ "slug": "b2-the-art-of-listening",
+ "title": "The Art of Listening",
+ "summary": "A communication coach explains the difference between hearing and listening, three habits that stop us listening well, and four simple techniques for active listening.",
+ "level": "B2",
+ "content_type": "monologue",
+ "accent": "american",
+ "categories": [
+  "psychology",
+  "everyday-english",
+  "american-english"
+ ],
+ "pre_listening": {
+  "intro": "You will hear a short talk by a communication coach. She explains what active listening is and how to do it better.",
+  "warmup": [
+   "Who is the best listener you know? What do they do that makes you feel listened to?",
+   "Do you ever plan what you will say while another person is still talking?"
+  ],
+  "prediction": [
+   "The speaker describes three bad listening habits. What do you think they might be?"
+  ],
+  "tips": [
+   "The speaker uses signposts like \"The first\", \"Second\", \"Third\" and \"And fourth\". Use them to organise your notes."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Which of the three bad habits do you notice most in yourself? Give an example.",
+   "Why do you think silence feels uncomfortable for many people in conversation?"
+  ],
+  "speaking": [
+   "In pairs, one student talks for one minute about a small problem. The other practises reflecting back and asking one open question."
+  ],
+  "writing": "Try the speaker's challenge for three days. Then write a short reflection (120-150 words) about what you noticed.",
+  "critical": [
+   "The speaker says \"Some studies suggest\" about phones on the table. Why might it be hard to prove an effect like this?"
+  ]
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 3,
+ "duration_band": "short",
+ "duration_sec": 207,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "R",
+   "name": "Rosa Delgado",
+   "role": "Communication coach",
+   "accent": "american"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/b2-the-art-of-listening.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 15.77,
+   "speaker": "R"
+  },
+  {
+   "start": 16.17,
+   "end": 22.7,
+   "speaker": "R"
+  },
+  {
+   "start": 23.1,
+   "end": 38.43,
+   "speaker": "R"
+  },
+  {
+   "start": 38.83,
+   "end": 54.13,
+   "speaker": "R"
+  },
+  {
+   "start": 54.53,
+   "end": 67.42,
+   "speaker": "R"
+  },
+  {
+   "start": 67.82,
+   "end": 74.26,
+   "speaker": "R"
+  },
+  {
+   "start": 74.66,
+   "end": 89.83,
+   "speaker": "R"
+  },
+  {
+   "start": 90.23,
+   "end": 101.45,
+   "speaker": "R"
+  },
+  {
+   "start": 101.85,
+   "end": 109.29,
+   "speaker": "R"
+  },
+  {
+   "start": 109.69,
+   "end": 125.22,
+   "speaker": "R"
+  },
+  {
+   "start": 125.62,
+   "end": 136.82,
+   "speaker": "R"
+  },
+  {
+   "start": 137.22,
+   "end": 152.54,
+   "speaker": "R"
+  },
+  {
+   "start": 152.94,
+   "end": 170.22,
+   "speaker": "R"
+  },
+  {
+   "start": 170.62,
+   "end": 183.7,
+   "speaker": "R"
+  },
+  {
+   "start": 184.1,
+   "end": 190.93,
+   "speaker": "R"
+  },
+  {
+   "start": 191.33,
+   "end": 206.15,
+   "speaker": "R"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 15.77,
+   "speaker": "R",
+   "text": "Hi everyone. I want to start with a small experiment. Think about the last conversation you had today. Now, can you remember exactly what the other person said? Not the general topic, but their actual words, and how they felt?"
+  },
+  {
+   "start": 16.17,
+   "end": 22.7,
+   "speaker": "R",
+   "text": "If you're struggling, don't worry. You're completely normal. Most of us are much better at hearing than at listening."
+  },
+  {
+   "start": 23.1,
+   "end": 38.43,
+   "speaker": "R",
+   "text": "Hearing is automatic. Sound reaches your ears and that's it. Listening is active. It means paying attention not only to the words, but to the feelings and the meaning behind them. And it's a skill, which means it can be learned."
+  },
+  {
+   "start": 38.83,
+   "end": 54.13,
+   "speaker": "R",
+   "text": "Let me first describe three habits that get in the way. The first is rehearsing. While the other person is still talking, we're already preparing what we're going to say next. So we catch maybe half of what they say, and we wait for a gap to jump in."
+  },
+  {
+   "start": 54.53,
+   "end": 67.42,
+   "speaker": "R",
+   "text": "The second habit is fixing. Someone tells us about a problem, and we immediately offer a solution. It feels helpful. But often the person doesn't want advice yet. They want to feel understood first."
+  },
+  {
+   "start": 67.82,
+   "end": 74.26,
+   "speaker": "R",
+   "text": "If you jump to solutions too quickly, the message they hear is, I'd like this conversation to be over."
+  },
+  {
+   "start": 74.66,
+   "end": 89.83,
+   "speaker": "R",
+   "text": "The third habit is what I call topping the story. Your friend says, I had an awful journey, the train was forty minutes late. And you say, Forty minutes? Last week mine was two hours late. Suddenly the conversation is about you."
+  },
+  {
+   "start": 90.23,
+   "end": 101.45,
+   "speaker": "R",
+   "text": "So what can we do instead? Here are four techniques. First, give your full attention. That sounds obvious, but it means putting your phone away, not just face down on the table."
+  },
+  {
+   "start": 101.85,
+   "end": 109.29,
+   "speaker": "R",
+   "text": "Some studies suggest that even a phone lying on the table can make a conversation feel less close. So put it in your bag."
+  },
+  {
+   "start": 109.69,
+   "end": 125.22,
+   "speaker": "R",
+   "text": "Second, reflect back what you've heard. You might say, So it sounds like you're frustrated because nobody told you about the change. This does two things. It shows the person you were listening, and it gives them a chance to correct you if you've misunderstood."
+  },
+  {
+   "start": 125.62,
+   "end": 136.82,
+   "speaker": "R",
+   "text": "Third, ask open questions. Instead of, Was it bad? which invites a yes or no, try, What was that like for you? Open questions invite people to say more."
+  },
+  {
+   "start": 137.22,
+   "end": 152.54,
+   "speaker": "R",
+   "text": "And fourth, and this is the one people find hardest, get comfortable with silence. When someone pauses, don't rush to fill the gap. Often the most important thing a person says comes after a pause, when they've had a moment to find the words."
+  },
+  {
+   "start": 152.94,
+   "end": 170.22,
+   "speaker": "R",
+   "text": "I'll tell you why I care about this. A few years ago, a colleague of mine, a quiet man called Tobias, came into my office and said he was thinking about leaving the company. My first instinct was to fix it. I started talking about a pay rise, a new project."
+  },
+  {
+   "start": 170.62,
+   "end": 183.7,
+   "speaker": "R",
+   "text": "Then I stopped myself. I just asked, What's going on? And I waited. After a long silence, he told me his father was seriously ill, and he was exhausted from travelling to see him every weekend."
+  },
+  {
+   "start": 184.1,
+   "end": 190.93,
+   "speaker": "R",
+   "text": "He didn't need a new project. He needed flexible hours. If I'd kept talking, I would never have found that out."
+  },
+  {
+   "start": 191.33,
+   "end": 206.15,
+   "speaker": "R",
+   "text": "So, here's my challenge for you this week. In one conversation every day, try not to rehearse, not to fix, and not to top the story. Just listen. You may be surprised by what people tell you when they feel truly heard."
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "type": "ordering",
+   "prompt": "Put the four listening techniques in the order the speaker presents them.",
+   "data": {
+    "events": [
+     {
+      "id": "a",
+      "text": "Reflect back what you have heard."
+     },
+     {
+      "id": "b",
+      "text": "Get comfortable with silence."
+     },
+     {
+      "id": "c",
+      "text": "Give your full attention."
+     },
+     {
+      "id": "d",
+      "text": "Ask open questions."
+     }
+    ]
+   },
+   "answer": {
+    "order": [
+     "c",
+     "a",
+     "d",
+     "b"
+    ]
+   },
+   "explanation": "\"First, give your full attention.\" \"Second, reflect back what you've heard.\" \"Third, ask open questions.\" \"And fourth... get comfortable with silence.\""
+  },
+  {
+   "type": "matching_information",
+   "prompt": "Which bad habit does each example show? You can use a letter more than once.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "You tell a friend about your bad day, and they say their day was even worse."
+     },
+     {
+      "id": "2",
+      "text": "While a classmate explains an idea, you are planning your own point."
+     },
+     {
+      "id": "3",
+      "text": "A friend mentions a problem, and you immediately tell them what to do."
+     },
+     {
+      "id": "4",
+      "text": "You are waiting for a pause so that you can start speaking."
+     },
+     {
+      "id": "5",
+      "text": "The other person feels that you want the conversation to end."
+     }
+    ],
+    "options": [
+     {
+      "id": "a",
+      "text": "rehearsing"
+     },
+     {
+      "id": "b",
+      "text": "fixing"
+     },
+     {
+      "id": "c",
+      "text": "topping the story"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "c"
+     ],
+     "2": [
+      "a"
+     ],
+     "3": [
+      "b"
+     ],
+     "4": [
+      "a"
+     ],
+     "5": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "Rehearsing: \"we're already preparing what we're going to say next... we wait for a gap to jump in\" (2, 4). Fixing: \"we immediately offer a solution\", and if you do it too quickly \"the message they hear is, I'd like this conversation to be over\" (3, 5). Topping the story: \"Last week mine was two hours late. Suddenly the conversation is about you\" (1)."
+  },
+  {
+   "type": "gap_fill",
+   "prompt": "Complete the sentences. Write ONE WORD for each answer.",
+   "data": {
+    "max_words": 1,
+    "text": "Hearing is automatic, but listening is [[1]].\nEven a phone lying on the table may make a conversation feel less [[2]].\nOpen questions invite people to say [[3]].\nTobias did not need a new project; he needed flexible [[4]]."
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "active"
+     ],
+     "2": [
+      "close"
+     ],
+     "3": [
+      "more"
+     ],
+     "4": [
+      "hours"
+     ]
+    }
+   },
+   "explanation": "1: \"Hearing is automatic... Listening is active.\" 2: \"even a phone lying on the table can make a conversation feel less close.\" 3: \"Open questions invite people to say more.\" 4: \"He didn't need a new project. He needed flexible hours.\""
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Do the statements agree with the talk? Choose True, False or Not Given.",
+   "data": {
+    "statements": [
+     {
+      "id": "1",
+      "text": "According to the speaker, most people are better at listening than at hearing."
+     },
+     {
+      "id": "2",
+      "text": "People who share a problem always want advice immediately."
+     },
+     {
+      "id": "3",
+      "text": "Reflecting back gives the other person a chance to correct a misunderstanding."
+     },
+     {
+      "id": "4",
+      "text": "The speaker's first reaction to Tobias was to offer solutions."
+     },
+     {
+      "id": "5",
+      "text": "Tobias left the company soon after the conversation."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "F"
+     ],
+     "2": [
+      "F"
+     ],
+     "3": [
+      "T"
+     ],
+     "4": [
+      "T"
+     ],
+     "5": [
+      "NG"
+     ]
+    }
+   },
+   "explanation": "1: \"Most of us are much better at hearing than at listening\", the opposite. 2: \"often the person doesn't want advice yet. They want to feel understood first.\" 3: \"it gives them a chance to correct you if you've misunderstood.\" 4: \"My first instinct was to fix it. I started talking about a pay rise, a new project.\" 5: We learn that he needed flexible hours, but not whether he stayed or left."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "What is the main purpose of the story about Tobias?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "to show that attention and silence can reveal what a person really needs"
+     },
+     {
+      "id": "b",
+      "text": "to explain how to ask a manager for a pay rise"
+     },
+     {
+      "id": "c",
+      "text": "to warn that quiet colleagues often hide their problems"
+     },
+     {
+      "id": "d",
+      "text": "to prove that flexible hours make employees work harder"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "a"
+     ]
+    }
+   },
+   "explanation": "She stopped fixing, asked \"What's going on?\" and \"waited\", and only \"After a long silence\" did he explain. \"If I'd kept talking, I would never have found that out.\" A pay rise is mentioned as the wrong solution, and she says nothing about productivity."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "rehearse",
+   "pos": "verb",
+   "ipa": "/rɪˈhɜːs/",
+   "definition": "to practise or prepare what you are going to say or do",
+   "uzbek": "oldindan tayyorlamoq, mashq qilmoq",
+   "example": "While the other person is talking, we rehearse what we'll say next.",
+   "collocations": [
+    "rehearse a speech",
+    "rehearse an answer"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "get in the way",
+   "pos": "phrase",
+   "ipa": "/ɡet ɪn ðə ˈweɪ/",
+   "definition": "to stop something from happening or make it difficult",
+   "uzbek": "xalaqit bermoq, to'sqinlik qilmoq",
+   "example": "Three habits get in the way of good listening.",
+   "collocations": [
+    "get in the way of",
+    "let something get in the way"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "reflect back",
+   "pos": "phrasal verb",
+   "ipa": "/rɪˈflekt ˈbæk/",
+   "definition": "to repeat what someone said in your own words to show you understood",
+   "uzbek": "eshitganini o'z so'zlari bilan qaytarib aytmoq",
+   "example": "Reflect back what you've heard.",
+   "collocations": [
+    "reflect back feelings",
+    "reflect back what someone says"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "frustrated",
+   "pos": "adjective",
+   "ipa": "/frʌˈstreɪtɪd/",
+   "definition": "annoyed because you cannot do or change something",
+   "uzbek": "asabiylashgan, hafsalasi pir bo'lgan",
+   "example": "It sounds like you're frustrated because nobody told you about the change.",
+   "collocations": [
+    "feel frustrated",
+    "frustrated with"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "instinct",
+   "pos": "noun",
+   "ipa": "/ˈɪnstɪŋkt/",
+   "definition": "a natural reaction you have without thinking",
+   "uzbek": "instinkt, beixtiyor tuyg'u",
+   "example": "My first instinct was to fix it.",
+   "collocations": [
+    "first instinct",
+    "follow your instinct"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "flexible",
+   "pos": "adjective",
+   "ipa": "/ˈfleksəbl/",
+   "definition": "able to change easily to suit different situations",
+   "uzbek": "moslashuvchan",
+   "example": "He needed flexible hours.",
+   "collocations": [
+    "flexible hours",
+    "flexible working"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "misunderstand",
+   "pos": "verb",
+   "ipa": "/ˌmɪsʌndəˈstænd/",
+   "definition": "to understand something wrongly",
+   "uzbek": "noto'g'ri tushunmoq",
+   "example": "It gives them a chance to correct you if you've misunderstood.",
+   "collocations": [
+    "completely misunderstand",
+    "misunderstand the question"
+   ],
+   "cefr": "B1",
+   "approved": true
+  }
+ ]
+}

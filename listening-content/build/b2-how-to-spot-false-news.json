@@ -1,0 +1,708 @@
+{
+ "slug": "b2-how-to-spot-false-news",
+ "title": "How to Spot False News",
+ "summary": "A university librarian explains four simple habits for checking whether a story, a website or a photo can be trusted.",
+ "level": "B2",
+ "content_type": "monologue",
+ "accent": "american",
+ "categories": [
+  "education",
+  "news",
+  "american-english"
+ ],
+ "pre_listening": {
+  "intro": "You will hear a librarian giving a short talk to first-year university students about checking information online.",
+  "warmup": [
+   "Have you ever shared a story online and later found out it was false?",
+   "How do you usually decide whether a website is reliable?"
+  ],
+  "prediction": [
+   "The librarian gives four habits. Guess one or two of them before you listen."
+  ],
+  "tips": [
+   "Listen for signposts like \"The first habit\", \"The second habit\" and \"Now, one warning\". They show the structure of the talk."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Which of the four habits do you already use? Which one is new for you?",
+   "Why do you think false stories spread faster than corrections?"
+  ],
+  "speaking": [
+   "Find a recent post or headline you are not sure about. Explain to a partner how you would check it using two of Rosa's habits."
+  ],
+  "writing": "Write a short guide (150–180 words) for first-year students called \"Before you share: three questions to ask\".",
+  "critical": [
+   "Rosa says being too suspicious is \"just as dangerous\" as believing everything. Do you agree? Why?"
+  ]
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 3,
+ "duration_band": "medium",
+ "duration_sec": 215,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "R",
+   "name": "Rosa Delgado",
+   "role": "University librarian",
+   "accent": "american"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/b2-how-to-spot-false-news.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 11.61,
+   "speaker": "R"
+  },
+  {
+   "start": 12.01,
+   "end": 18.49,
+   "speaker": "R"
+  },
+  {
+   "start": 18.89,
+   "end": 27.19,
+   "speaker": "R"
+  },
+  {
+   "start": 27.59,
+   "end": 31.71,
+   "speaker": "R"
+  },
+  {
+   "start": 32.11,
+   "end": 41.52,
+   "speaker": "R"
+  },
+  {
+   "start": 41.92,
+   "end": 50.43,
+   "speaker": "R"
+  },
+  {
+   "start": 50.83,
+   "end": 57.63,
+   "speaker": "R"
+  },
+  {
+   "start": 58.03,
+   "end": 63.37,
+   "speaker": "R"
+  },
+  {
+   "start": 63.77,
+   "end": 67.76,
+   "speaker": "R"
+  },
+  {
+   "start": 68.16,
+   "end": 76.93,
+   "speaker": "R"
+  },
+  {
+   "start": 77.33,
+   "end": 80.08,
+   "speaker": "R"
+  },
+  {
+   "start": 80.48,
+   "end": 85.77,
+   "speaker": "R"
+  },
+  {
+   "start": 86.17,
+   "end": 91.84,
+   "speaker": "R"
+  },
+  {
+   "start": 92.24,
+   "end": 98.75,
+   "speaker": "R"
+  },
+  {
+   "start": 99.15,
+   "end": 106.38,
+   "speaker": "R"
+  },
+  {
+   "start": 106.78,
+   "end": 113.39,
+   "speaker": "R"
+  },
+  {
+   "start": 113.79,
+   "end": 119.23,
+   "speaker": "R"
+  },
+  {
+   "start": 119.63,
+   "end": 128.64,
+   "speaker": "R"
+  },
+  {
+   "start": 129.04,
+   "end": 140.75,
+   "speaker": "R"
+  },
+  {
+   "start": 141.15,
+   "end": 145.8,
+   "speaker": "R"
+  },
+  {
+   "start": 146.2,
+   "end": 152.88,
+   "speaker": "R"
+  },
+  {
+   "start": 153.28,
+   "end": 158.87,
+   "speaker": "R"
+  },
+  {
+   "start": 159.27,
+   "end": 167.1,
+   "speaker": "R"
+  },
+  {
+   "start": 167.5,
+   "end": 174.22,
+   "speaker": "R"
+  },
+  {
+   "start": 174.62,
+   "end": 178.71,
+   "speaker": "R"
+  },
+  {
+   "start": 179.11,
+   "end": 189.35,
+   "speaker": "R"
+  },
+  {
+   "start": 189.75,
+   "end": 194.57,
+   "speaker": "R"
+  },
+  {
+   "start": 194.97,
+   "end": 204.4,
+   "speaker": "R"
+  },
+  {
+   "start": 204.8,
+   "end": 214.68,
+   "speaker": "R"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 11.61,
+   "speaker": "R",
+   "text": "Good morning, everyone, and welcome to the library's first information skills session of the year. I'm Rosa Delgado, and I'm one of the librarians here."
+  },
+  {
+   "start": 12.01,
+   "end": 18.49,
+   "speaker": "R",
+   "text": "Now, I know what some of you are thinking. Fake news, I've heard it all before, I'm not going to fall for it."
+  },
+  {
+   "start": 18.89,
+   "end": 27.19,
+   "speaker": "R",
+   "text": "And I want to start by being honest with you. I've worked with information for nearly twenty years, and I've been fooled. More than once."
+  },
+  {
+   "start": 27.59,
+   "end": 31.71,
+   "speaker": "R",
+   "text": "So this isn't about clever people and silly people. It's about habits."
+  },
+  {
+   "start": 32.11,
+   "end": 41.52,
+   "speaker": "R",
+   "text": "Let me start with a story. Last spring, a post went around on social media claiming that our city's water supply had been contaminated."
+  },
+  {
+   "start": 41.92,
+   "end": 50.43,
+   "speaker": "R",
+   "text": "It said nobody should drink tap water for a week. It had a logo that looked official, a scary photo, and thousands of shares."
+  },
+  {
+   "start": 50.83,
+   "end": 57.63,
+   "speaker": "R",
+   "text": "Within a few hours, the stores near campus had sold out of bottled water. And it was completely false."
+  },
+  {
+   "start": 58.03,
+   "end": 63.37,
+   "speaker": "R",
+   "text": "The logo was copied, and the photo was from a different country, taken years earlier."
+  },
+  {
+   "start": 63.77,
+   "end": 67.76,
+   "speaker": "R",
+   "text": "So how do we protect ourselves? I'm going to give you four habits."
+  },
+  {
+   "start": 68.16,
+   "end": 76.93,
+   "speaker": "R",
+   "text": "The first habit is simply to pause. False stories are often designed to make you feel something strong, usually anger or fear."
+  },
+  {
+   "start": 77.33,
+   "end": 80.08,
+   "speaker": "R",
+   "text": "Strong feelings make us share before we think."
+  },
+  {
+   "start": 80.48,
+   "end": 85.77,
+   "speaker": "R",
+   "text": "So if a post makes your heart beat faster, that's exactly the moment to slow down."
+  },
+  {
+   "start": 86.17,
+   "end": 91.84,
+   "speaker": "R",
+   "text": "The second habit is to check who's behind the information. And here's the important part."
+  },
+  {
+   "start": 92.24,
+   "end": 98.75,
+   "speaker": "R",
+   "text": "Don't just stay on the website and read its About page, because anyone can write nice things about themselves."
+  },
+  {
+   "start": 99.15,
+   "end": 106.38,
+   "speaker": "R",
+   "text": "Instead, open a new tab and search for the name of the organization. Find out what other people say about it."
+  },
+  {
+   "start": 106.78,
+   "end": 113.39,
+   "speaker": "R",
+   "text": "Professional fact-checkers do this all the time. They leave the page quickly to learn about it from the outside."
+  },
+  {
+   "start": 113.79,
+   "end": 119.23,
+   "speaker": "R",
+   "text": "It feels strange at first, but it's much faster than reading the whole article carefully."
+  },
+  {
+   "start": 119.63,
+   "end": 128.64,
+   "speaker": "R",
+   "text": "The third habit is to look for the original source. A lot of stories say things like, scientists have discovered, or a new study shows."
+  },
+  {
+   "start": 129.04,
+   "end": 140.75,
+   "speaker": "R",
+   "text": "Which scientists? Which study? If a news story describes research, try to find the research itself, or at least a report from a reliable organization that links to it."
+  },
+  {
+   "start": 141.15,
+   "end": 145.8,
+   "speaker": "R",
+   "text": "You'll often find that the original says something far more careful than the headline."
+  },
+  {
+   "start": 146.2,
+   "end": 152.88,
+   "speaker": "R",
+   "text": "The fourth habit is about images. Pictures feel like proof, but they're easy to take out of context."
+  },
+  {
+   "start": 153.28,
+   "end": 158.87,
+   "speaker": "R",
+   "text": "A real photo of a flood ten years ago can be presented as a flood happening today."
+  },
+  {
+   "start": 159.27,
+   "end": 167.1,
+   "speaker": "R",
+   "text": "Most search engines let you do a reverse image search, where you upload a picture and see where else it's appeared online."
+  },
+  {
+   "start": 167.5,
+   "end": 174.22,
+   "speaker": "R",
+   "text": "That's how the water story was exposed. Someone found the same photo in an article from years before."
+  },
+  {
+   "start": 174.62,
+   "end": 178.71,
+   "speaker": "R",
+   "text": "Now, one warning. Being careful doesn't mean believing nothing."
+  },
+  {
+   "start": 179.11,
+   "end": 189.35,
+   "speaker": "R",
+   "text": "Some people get so suspicious that they decide every source is lying. And that's just as dangerous, because then they believe whatever feels right to them."
+  },
+  {
+   "start": 189.75,
+   "end": 194.57,
+   "speaker": "R",
+   "text": "The goal isn't to doubt everything. It's to trust the right things for good reasons."
+  },
+  {
+   "start": 194.97,
+   "end": 204.4,
+   "speaker": "R",
+   "text": "Before you leave, please pick up one of our bookmarks at the door. It has the four habits on one side and the library's opening hours on the other."
+  },
+  {
+   "start": 204.8,
+   "end": 214.68,
+   "speaker": "R",
+   "text": "And if you're ever unsure about a source for an essay, come and find us at the help desk. Honestly, checking sources is our favorite part of the job."
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "type": "matching_headings",
+   "prompt": "Match each habit to the best heading. There are two extra headings.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "The first habit"
+     },
+     {
+      "id": "2",
+      "text": "The second habit"
+     },
+     {
+      "id": "3",
+      "text": "The third habit"
+     },
+     {
+      "id": "4",
+      "text": "The fourth habit"
+     }
+    ],
+    "options": [
+     {
+      "id": "a",
+      "text": "Notice your emotional reaction"
+     },
+     {
+      "id": "b",
+      "text": "Investigate the publisher from outside its own site"
+     },
+     {
+      "id": "c",
+      "text": "Trace claims back to where they started"
+     },
+     {
+      "id": "d",
+      "text": "Check whether a picture has been used before"
+     },
+     {
+      "id": "e",
+      "text": "Read every article slowly from start to finish"
+     },
+     {
+      "id": "f",
+      "text": "Trust only websites with an official logo"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "a"
+     ],
+     "2": [
+      "b"
+     ],
+     "3": [
+      "c"
+     ],
+     "4": [
+      "d"
+     ]
+    }
+   },
+   "explanation": "1: \"if a post makes your heart beat faster, that's exactly the moment to slow down.\" 2: \"open a new tab and search for the name of the organization\". 3: \"look for the original source\". 4: \"a reverse image search\". Heading e is the opposite of her advice (leaving the page is \"much faster than reading the whole article carefully\"), and the fake post had an official-looking logo, so f is wrong."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "Why does Rosa say that she has been fooled herself?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "To show that the problem is about habits, not intelligence."
+     },
+     {
+      "id": "b",
+      "text": "To explain why she became a librarian."
+     },
+     {
+      "id": "c",
+      "text": "To warn students that librarians cannot always help them."
+     },
+     {
+      "id": "d",
+      "text": "To make a joke before the serious part of the talk."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "a"
+     ]
+    }
+   },
+   "explanation": "Right after this she says: \"So this isn't about clever people and silly people. It's about habits.\" At the end she invites students to the help desk, so c is wrong."
+  },
+  {
+   "type": "gap_fill",
+   "prompt": "Complete the sentences. Write NO MORE THAN TWO WORDS for each answer.",
+   "data": {
+    "max_words": 2,
+    "text": "The false post had a copied [[1]].\nStores near campus sold out of [[2]].\nFalse stories often try to make people feel anger or [[3]].\nFact-checkers open a new [[4]] to learn about a website.\nTo check a photo, you can use a reverse [[5]]."
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "logo"
+     ],
+     "2": [
+      "bottled water"
+     ],
+     "3": [
+      "fear"
+     ],
+     "4": [
+      "tab"
+     ],
+     "5": [
+      "image search"
+     ]
+    }
+   },
+   "explanation": "\"The logo was copied\"; \"sold out of bottled water\"; \"usually anger or fear\"; \"open a new tab and search for the name of the organization\"; \"a reverse image search\". The photo was not copied from the same city: it \"was from a different country\"."
+  },
+  {
+   "type": "short_answer",
+   "prompt": "Answer the questions. Write NO MORE THAN THREE WORDS for each answer.",
+   "data": {
+    "max_words": 3,
+    "items": [
+     {
+      "id": "1",
+      "text": "How long has Rosa worked with information?"
+     },
+     {
+      "id": "2",
+      "text": "What is printed on the back of the bookmark?"
+     },
+     {
+      "id": "3",
+      "text": "Where can students find a librarian if they are unsure about a source?"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "nearly twenty years",
+      "twenty years",
+      "nearly 20 years",
+      "20 years",
+      "almost twenty years",
+      "almost 20 years"
+     ],
+     "2": [
+      "opening hours",
+      "the opening hours",
+      "library opening hours",
+      "the library's opening hours"
+     ],
+     "3": [
+      "help desk",
+      "the help desk",
+      "at the help desk"
+     ]
+    }
+   },
+   "explanation": "\"I've worked with information for nearly twenty years\"; the bookmark has \"the four habits on one side and the library's opening hours on the other\"; \"come and find us at the help desk\"."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "What is Rosa's warning near the end of the talk?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Most online sources should not be trusted."
+     },
+     {
+      "id": "b",
+      "text": "Being too suspicious can also lead people to believe the wrong things."
+     },
+     {
+      "id": "c",
+      "text": "Reverse image searches are not always accurate."
+     },
+     {
+      "id": "d",
+      "text": "Students should avoid using news stories in their essays."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"Being careful doesn't mean believing nothing... that's just as dangerous, because then they believe whatever feels right to them.\" Option a is exactly the attitude she warns against."
+  },
+  {
+   "type": "dictation",
+   "prompt": "Sentence 1: write what you hear.",
+   "points": 2,
+   "explanation": "\"So if a post makes your heart beat faster, that's exactly the moment to slow down.\" Note the contraction that's and the phrasal verb slow down.",
+   "data": {
+    "start": 80.33,
+    "end": 85.97
+   },
+   "answer": {
+    "text": "So if a post makes your heart beat faster, that's exactly the moment to slow down."
+   }
+  }
+ ],
+ "vocab": [
+  {
+   "word": "fall for",
+   "pos": "phrasal verb",
+   "ipa": "/ˈfɔːl fɔː/",
+   "definition": "to be tricked into believing something that is not true",
+   "uzbek": "aldanib qolmoq, ishonib qolmoq",
+   "example": "I'm not going to fall for it.",
+   "collocations": [
+    "fall for a trick",
+    "fall for a lie"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "contaminated",
+   "pos": "adjective",
+   "ipa": "/kənˈtæmɪneɪtɪd/",
+   "definition": "made dirty or dangerous by something harmful",
+   "uzbek": "ifloslangan, zaharlangan",
+   "example": "A post claimed that the city's water supply had been contaminated.",
+   "collocations": [
+    "contaminated water",
+    "contaminated food"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "fact-checker",
+   "pos": "noun",
+   "ipa": "/ˈfækt ˌtʃekə/",
+   "definition": "a person whose job is to check whether information is true",
+   "uzbek": "faktlarni tekshiruvchi mutaxassis",
+   "example": "Professional fact-checkers do this all the time.",
+   "collocations": [
+    "professional fact-checker",
+    "independent fact-checker"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "source",
+   "pos": "noun",
+   "ipa": "/sɔːs/",
+   "definition": "the place, person or document that information comes from",
+   "uzbek": "manba",
+   "example": "The third habit is to look for the original source.",
+   "collocations": [
+    "original source",
+    "reliable source"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "out of context",
+   "pos": "phrase",
+   "ipa": "/aʊt əv ˈkɒntekst/",
+   "definition": "separated from the situation that explains its real meaning",
+   "uzbek": "kontekstdan uzib olingan",
+   "example": "Pictures are easy to take out of context.",
+   "collocations": [
+    "take something out of context",
+    "quoted out of context"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "expose",
+   "pos": "verb",
+   "ipa": "/ɪkˈspəʊz/",
+   "definition": "to show the truth about something that was hidden or false",
+   "uzbek": "fosh qilmoq",
+   "example": "That's how the water story was exposed.",
+   "collocations": [
+    "expose a lie",
+    "expose the truth"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "suspicious",
+   "pos": "adjective",
+   "ipa": "/səˈspɪʃəs/",
+   "definition": "not trusting someone or something",
+   "uzbek": "shubhali, gumonsirovchi",
+   "example": "Some people get so suspicious that they decide every source is lying.",
+   "collocations": [
+    "be suspicious of",
+    "deeply suspicious"
+   ],
+   "cefr": "B2",
+   "approved": true
+  }
+ ]
+}

@@ -1,0 +1,599 @@
+{
+ "slug": "b2-overtourism-news-feature",
+ "title": "Too Many Tourists? A Town Says Stop",
+ "summary": "A radio news feature about a fictional historic hill town that now limits visitors to four thousand a day. A deputy mayor, a café owner and a tourist give their views.",
+ "level": "B2",
+ "content_type": "news",
+ "accent": "mixed",
+ "categories": [
+  "travel",
+  "news",
+  "international-accents"
+ ],
+ "pre_listening": {
+  "intro": "You will hear a radio news feature about Castelvarro, an invented historic town in southern Europe. The town has started to limit the number of tourists each day. The town and people are fictional, but the problem is real in many places.",
+  "warmup": [
+   "Have you ever visited a place that was too crowded with tourists? How did it feel?",
+   "Is tourism good for a town like Samarkand or Khiva? What problems can it cause?"
+  ],
+  "prediction": [
+   "Who might be unhappy about a limit on tourists? Who might be pleased?"
+  ],
+  "tips": [
+   "News features give several points of view. For each speaker, note whether they are for or against the new rule, and why."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Whose view do you understand most: Paolo's, Sofia's or Greg's? Why?",
+   "Should famous places in Uzbekistan, such as the old town of Khiva, ever limit visitor numbers? What could they do instead?"
+  ],
+  "speaking": [
+   "Role-play a town meeting: one student is the deputy mayor, one is a café owner, one is a hotel owner. Agree on one change to the ticket system."
+  ],
+  "writing": "Write a letter to the editor (150-180 words) for or against limiting tourist numbers in a historic town.",
+  "critical": [
+   "Sofia's evidence comes from one month in one café. Is that enough to judge the new rule? What other information would help?"
+  ]
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 3,
+ "duration_band": "medium",
+ "duration_sec": 240,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Presenter",
+   "role": "News presenter",
+   "accent": "american"
+  },
+  {
+   "id": "M",
+   "name": "Mark Ellison",
+   "role": "Reporter",
+   "accent": "american"
+  },
+  {
+   "id": "P",
+   "name": "Paolo Venti",
+   "role": "Deputy mayor of Castelvarro",
+   "accent": "british"
+  },
+  {
+   "id": "S",
+   "name": "Sofia Marchetti",
+   "role": "Café owner",
+   "accent": "british"
+  },
+  {
+   "id": "G",
+   "name": "Greg",
+   "role": "Tourist from Canada",
+   "accent": "american"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/b2-overtourism-news-feature.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 22.49,
+   "speaker": "A"
+  },
+  {
+   "start": 22.89,
+   "end": 37.35,
+   "speaker": "A"
+  },
+  {
+   "start": 38.0,
+   "end": 58.87,
+   "speaker": "M"
+  },
+  {
+   "start": 59.27,
+   "end": 65.58,
+   "speaker": "M"
+  },
+  {
+   "start": 65.98,
+   "end": 88.17,
+   "speaker": "M"
+  },
+  {
+   "start": 88.82,
+   "end": 100.91,
+   "speaker": "P"
+  },
+  {
+   "start": 101.31,
+   "end": 116.35,
+   "speaker": "P"
+  },
+  {
+   "start": 117.0,
+   "end": 126.01,
+   "speaker": "M"
+  },
+  {
+   "start": 126.66,
+   "end": 137.26,
+   "speaker": "S"
+  },
+  {
+   "start": 137.66,
+   "end": 152.59,
+   "speaker": "S"
+  },
+  {
+   "start": 153.24,
+   "end": 171.01,
+   "speaker": "M"
+  },
+  {
+   "start": 171.41,
+   "end": 179.46,
+   "speaker": "M"
+  },
+  {
+   "start": 180.11,
+   "end": 192.59,
+   "speaker": "G"
+  },
+  {
+   "start": 192.99,
+   "end": 202.88,
+   "speaker": "G"
+  },
+  {
+   "start": 203.53,
+   "end": 218.89,
+   "speaker": "M"
+  },
+  {
+   "start": 219.29,
+   "end": 239.67,
+   "speaker": "M"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 22.49,
+   "speaker": "A",
+   "text": "Now, a story from southern Europe that may be a sign of things to come. The historic hill town of Castelvarro has become one of the first places in its region to limit the number of tourists who can enter each day."
+  },
+  {
+   "start": 22.89,
+   "end": 37.35,
+   "speaker": "A",
+   "text": "Supporters say it's the only way to save the town. Critics say it turns a living community into a museum. Mark Ellison reports."
+  },
+  {
+   "start": 38.0,
+   "end": 58.87,
+   "speaker": "M",
+   "text": "It's nine in the morning, and already a queue is forming at the old stone gate of Castelvarro. Until this year, visitors could simply walk in. Now, since the first of June, they need a ticket booked online for a specific time slot, and there's a daily limit of four thousand visitors."
+  },
+  {
+   "start": 59.27,
+   "end": 65.58,
+   "speaker": "M",
+   "text": "Each ticket costs five euros. Residents, and people who work in the town, enter free."
+  },
+  {
+   "start": 65.98,
+   "end": 88.17,
+   "speaker": "M",
+   "text": "To understand why, you need to picture Castelvarro on a summer afternoon a few years ago. The town has around six thousand residents, but on its busiest days, up to fifteen thousand visitors were squeezing through streets built for donkeys and carts. Deputy mayor Paolo Venti says something had to change."
+  },
+  {
+   "start": 88.82,
+   "end": 100.91,
+   "speaker": "P",
+   "text": "People think we did this to make money. We didn't. The fee covers the cost of the booking system and the extra cleaning, nothing more. The real problem was that residents were leaving."
+  },
+  {
+   "start": 101.31,
+   "end": 116.35,
+   "speaker": "P",
+   "text": "Families couldn't walk to the bakery without fighting through crowds. Apartments were turned into holiday rentals, and young people couldn't afford to stay. A town without residents is not a town anymore. It's a film set."
+  },
+  {
+   "start": 117.0,
+   "end": 126.01,
+   "speaker": "M",
+   "text": "Not everyone is convinced. Sofia Marchetti runs a small café near the main square, a business her grandmother started."
+  },
+  {
+   "start": 126.66,
+   "end": 137.26,
+   "speaker": "S",
+   "text": "I understand the idea, really, I do. The crowds were exhausting. But my income depends on visitors, and in the first month I served noticeably fewer customers."
+  },
+  {
+   "start": 137.66,
+   "end": 152.59,
+   "speaker": "S",
+   "text": "The big tour groups still come, because they book months ahead. It's the independent travellers, the ones who wander in and stay for lunch, who seem to have disappeared. So I worry the rule protects the town's image but hurts the people it's supposed to help."
+  },
+  {
+   "start": 153.24,
+   "end": 171.01,
+   "speaker": "M",
+   "text": "The deputy mayor admits that the first weeks have been difficult, and says the council will review the system in the autumn. One idea is to give more tickets to visitors who stay overnight in the town, since they tend to spend more in local shops and restaurants."
+  },
+  {
+   "start": 171.41,
+   "end": 179.46,
+   "speaker": "M",
+   "text": "And what about the visitors themselves? Greg, a retired teacher from Canada, had booked his slot the night before."
+  },
+  {
+   "start": 180.11,
+   "end": 192.59,
+   "speaker": "G",
+   "text": "Honestly, I was annoyed at first. I've travelled a long way, and having to pick a time felt a bit like going to a theme park. But once I got inside, I changed my mind. It's calm."
+  },
+  {
+   "start": 192.99,
+   "end": 202.88,
+   "speaker": "G",
+   "text": "I could actually hear the church bells and look at the buildings without someone's selfie stick in my face. I'd happily pay more than five euros for that."
+  },
+  {
+   "start": 203.53,
+   "end": 218.89,
+   "speaker": "M",
+   "text": "Tourism experts say Castelvarro's experiment will be watched closely. Other popular destinations face similar pressures, and some have tried different approaches, from charging day trippers to limiting cruise ships."
+  },
+  {
+   "start": 219.29,
+   "end": 239.67,
+   "speaker": "M",
+   "text": "But there's no simple formula. Limit visitors too much, and local businesses suffer. Do nothing, and the very thing that attracts visitors may be lost. For now, Castelvarro is betting that fewer, slower visitors are better than crowds. This is Mark Ellison in Castelvarro."
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "type": "number_recognition",
+   "prompt": "Write the numbers or dates you hear. You can use figures.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "date the new system started"
+     },
+     {
+      "id": "2",
+      "text": "daily limit on visitors"
+     },
+     {
+      "id": "3",
+      "text": "price of a ticket (euros)"
+     },
+     {
+      "id": "4",
+      "text": "approximate number of residents"
+     },
+     {
+      "id": "5",
+      "text": "visitors on the busiest days in the past"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "1 June",
+      "the first of June",
+      "first of June",
+      "June 1",
+      "1st June",
+      "June 1st"
+     ],
+     "2": [
+      "4,000",
+      "4000",
+      "4 000",
+      "four thousand"
+     ],
+     "3": [
+      "5",
+      "€5",
+      "5 euros",
+      "five euros",
+      "five"
+     ],
+     "4": [
+      "6,000",
+      "6000",
+      "6 000",
+      "six thousand"
+     ],
+     "5": [
+      "15,000",
+      "15000",
+      "15 000",
+      "fifteen thousand"
+     ]
+    }
+   },
+   "explanation": "1: \"since the first of June\". 2: \"a daily limit of four thousand visitors\". 3: \"Each ticket costs five euros.\" 4: \"The town has around six thousand residents\". 5: \"up to fifteen thousand visitors were squeezing through streets\"."
+  },
+  {
+   "type": "matching_information",
+   "prompt": "Which speaker says each thing? You can use a letter more than once.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "The ticket money is not meant to make a profit."
+     },
+     {
+      "id": "2",
+      "text": "Visitors who arrive without fixed plans have become less common."
+     },
+     {
+      "id": "3",
+      "text": "A negative first impression changed after the visit began."
+     },
+     {
+      "id": "4",
+      "text": "Losing local people was the main reason for the new rule."
+     },
+     {
+      "id": "5",
+      "text": "The rule may harm the very people it was meant to protect."
+     },
+     {
+      "id": "6",
+      "text": "The peaceful atmosphere is worth paying extra for."
+     }
+    ],
+    "options": [
+     {
+      "id": "a",
+      "text": "Paolo Venti, the deputy mayor"
+     },
+     {
+      "id": "b",
+      "text": "Sofia Marchetti, the café owner"
+     },
+     {
+      "id": "c",
+      "text": "Greg, the tourist"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "a"
+     ],
+     "2": [
+      "b"
+     ],
+     "3": [
+      "c"
+     ],
+     "4": [
+      "a"
+     ],
+     "5": [
+      "b"
+     ],
+     "6": [
+      "c"
+     ]
+    }
+   },
+   "explanation": "1: Paolo: \"The fee covers the cost of the booking system and the extra cleaning, nothing more.\" 2: Sofia: \"the independent travellers, the ones who wander in and stay for lunch, who seem to have disappeared.\" 3: Greg: \"I was annoyed at first... But once I got inside, I changed my mind.\" 4: Paolo: \"The real problem was that residents were leaving.\" 5: Sofia: \"the rule protects the town's image but hurts the people it's supposed to help.\" 6: Greg: \"I'd happily pay more than five euros for that.\""
+  },
+  {
+   "type": "sentence_completion",
+   "prompt": "Complete the sentences. Write NO MORE THAN TWO WORDS for each answer.",
+   "data": {
+    "max_words": 2,
+    "text": "Visitors must book a ticket online for a specific [[1]].\nSofia's café was started by her [[2]].\nThe council will review the system in the [[3]].\nOne idea is to give more tickets to visitors who stay [[4]] in the town."
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "time slot",
+      "slot"
+     ],
+     "2": [
+      "grandmother",
+      "grandma"
+     ],
+     "3": [
+      "autumn",
+      "fall"
+     ],
+     "4": [
+      "overnight"
+     ]
+    }
+   },
+   "explanation": "1: \"a ticket booked online for a specific time slot\". 2: \"a business her grandmother started\". 3: \"the council will review the system in the autumn\". 4: \"give more tickets to visitors who stay overnight in the town\"."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "What does Paolo mean when he says a town without residents is \"a film set\"?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "It may look real, but there is no real community life in it."
+     },
+     {
+      "id": "b",
+      "text": "Castelvarro is often used for making films."
+     },
+     {
+      "id": "c",
+      "text": "Tourists only come to take photographs."
+     },
+     {
+      "id": "d",
+      "text": "Many of the old buildings have been rebuilt."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "a"
+     ]
+    }
+   },
+   "explanation": "He has just said \"A town without residents is not a town anymore.\" A film set looks like a real street, but nobody lives there. No films are mentioned, and photographs (Greg's \"selfie stick\") come later from a different speaker."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "What is the reporter's conclusion?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "The limit has clearly been a success."
+     },
+     {
+      "id": "b",
+      "text": "There is no easy solution, because both too many and too few visitors cause problems."
+     },
+     {
+      "id": "c",
+      "text": "Other towns should copy Castelvarro immediately."
+     },
+     {
+      "id": "d",
+      "text": "Limiting cruise ships works better than selling tickets."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"But there's no simple formula. Limit visitors too much, and local businesses suffer. Do nothing, and the very thing that attracts visitors may be lost.\" He says the experiment \"will be watched closely\", not that others should copy it now. Cruise ships are only one example of other approaches."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "resident",
+   "pos": "noun",
+   "ipa": "/ˈrezɪdənt/",
+   "definition": "a person who lives in a particular place",
+   "uzbek": "doimiy yashovchi, aholi",
+   "example": "The town has around six thousand residents.",
+   "collocations": [
+    "local residents",
+    "residents enter free"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "time slot",
+   "pos": "noun",
+   "ipa": "/ˈtaɪm slɒt/",
+   "definition": "a fixed period of time when something is planned to happen",
+   "uzbek": "belgilangan vaqt oralig'i",
+   "example": "Visitors need a ticket for a specific time slot.",
+   "collocations": [
+    "book a time slot",
+    "a free time slot"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "squeeze through",
+   "pos": "phrasal verb",
+   "ipa": "/skwiːz ˈθruː/",
+   "definition": "to move with difficulty through a narrow or crowded space",
+   "uzbek": "siqilib o'tmoq",
+   "example": "Visitors were squeezing through streets built for donkeys and carts.",
+   "collocations": [
+    "squeeze through a crowd",
+    "squeeze through a gap"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "holiday rental",
+   "pos": "noun",
+   "ipa": "/ˈhɒlədeɪ ˌrentl/",
+   "definition": "a house or flat that is rented to tourists for short stays",
+   "uzbek": "sayyohlarga qisqa muddatga ijaraga beriladigan uy",
+   "example": "Apartments were turned into holiday rentals.",
+   "collocations": [
+    "a holiday rental",
+    "short-term holiday rentals"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "wander",
+   "pos": "verb",
+   "ipa": "/ˈwɒndə(r)/",
+   "definition": "to walk around slowly without a fixed plan",
+   "uzbek": "sayr qilib yurmoq, maqsadsiz aylanib yurmoq",
+   "example": "The independent travellers wander in and stay for lunch.",
+   "collocations": [
+    "wander around",
+    "wander in"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "day tripper",
+   "pos": "noun",
+   "ipa": "/ˈdeɪ ˌtrɪpə(r)/",
+   "definition": "a person who visits a place for one day and does not stay the night",
+   "uzbek": "bir kunlik sayyoh",
+   "example": "Some places have tried charging day trippers.",
+   "collocations": [
+    "attract day trippers",
+    "charge day trippers"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "formula",
+   "pos": "noun",
+   "ipa": "/ˈfɔːmjələ/",
+   "definition": "a fixed method for solving a problem or getting a result",
+   "uzbek": "yechim yo'li, tayyor usul",
+   "example": "There's no simple formula.",
+   "collocations": [
+    "a simple formula",
+    "a winning formula"
+   ],
+   "cefr": "B2",
+   "approved": true
+  }
+ ]
+}

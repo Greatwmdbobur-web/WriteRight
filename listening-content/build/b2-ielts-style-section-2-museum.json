@@ -1,0 +1,756 @@
+{
+ "slug": "b2-ielts-style-section-2-museum",
+ "title": "IELTS-style Practice: Section 2, A Museum Reopens",
+ "summary": "IELTS-style Listening Section 2 practice: a museum manager explains what has changed before the museum reopens. Ten exam-style questions plus extra number practice. Not official IELTS material.",
+ "level": "B2",
+ "content_type": "exam",
+ "accent": "british",
+ "categories": [
+  "ielts",
+  "british-english",
+  "culture-traditions"
+ ],
+ "pre_listening": {
+  "intro": "This is practice in the style of IELTS Listening Section 2: one speaker giving information about a public place. In the real test you hear the recording only once.",
+  "warmup": [
+   "What do you expect to find in a local history museum?",
+   "What information do visitors usually want before they visit a museum?"
+  ],
+  "prediction": [
+   "Read questions 11 to 15. Which options sound like typical distractors?"
+  ],
+  "tips": [
+   "In Section 2, the speaker often mentions two or three options but rejects some of them: \"we did think about that, but in the end\".",
+   "For the matching task, read the list of features first. Some features are mentioned but not linked to any area."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Which of the museum's changes do you think will attract the most visitors? Why?",
+   "Should museums charge for entry? What about special exhibitions?"
+  ],
+  "speaking": [
+   "IELTS Speaking Part 2 practice: Describe a museum or historical place you have visited. Say where it is, what you saw there and how you felt about it."
+  ],
+  "writing": "Write a short notice (120–150 words) for the museum's website explaining the main changes visitors will find when it reopens.",
+  "critical": [
+   "The manager removed touch screens because children \"learned nothing\". Is technology in museums helpful or a distraction?"
+  ]
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 1,
+  "exam_allow_pause": false
+ },
+ "difficulty": 3,
+ "duration_band": "medium",
+ "duration_sec": 244,
+ "featured": false,
+ "exam": "ielts",
+ "speakers": [
+  {
+   "id": "N",
+   "name": "Narrator",
+   "role": "Test instructions",
+   "accent": "british"
+  },
+  {
+   "id": "J",
+   "name": "Joanna Pike",
+   "role": "Visitor services manager",
+   "accent": "british"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/b2-ielts-style-section-2-museum.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 7.7,
+   "speaker": "N"
+  },
+  {
+   "start": 8.1,
+   "end": 18.28,
+   "speaker": "N"
+  },
+  {
+   "start": 23.93,
+   "end": 31.4,
+   "speaker": "J"
+  },
+  {
+   "start": 31.8,
+   "end": 38.96,
+   "speaker": "J"
+  },
+  {
+   "start": 39.36,
+   "end": 48.77,
+   "speaker": "J"
+  },
+  {
+   "start": 49.17,
+   "end": 57.81,
+   "speaker": "J"
+  },
+  {
+   "start": 58.21,
+   "end": 68.43,
+   "speaker": "J"
+  },
+  {
+   "start": 68.83,
+   "end": 74.55,
+   "speaker": "J"
+  },
+  {
+   "start": 74.95,
+   "end": 83.97,
+   "speaker": "J"
+  },
+  {
+   "start": 84.37,
+   "end": 95.19,
+   "speaker": "J"
+  },
+  {
+   "start": 95.59,
+   "end": 101.16,
+   "speaker": "J"
+  },
+  {
+   "start": 101.56,
+   "end": 108.9,
+   "speaker": "J"
+  },
+  {
+   "start": 109.3,
+   "end": 113.95,
+   "speaker": "J"
+  },
+  {
+   "start": 114.35,
+   "end": 122.24,
+   "speaker": "J"
+  },
+  {
+   "start": 122.64,
+   "end": 131.47,
+   "speaker": "J"
+  },
+  {
+   "start": 131.87,
+   "end": 141.88,
+   "speaker": "J"
+  },
+  {
+   "start": 142.53,
+   "end": 148.61,
+   "speaker": "N"
+  },
+  {
+   "start": 154.26,
+   "end": 165.82,
+   "speaker": "J"
+  },
+  {
+   "start": 166.22,
+   "end": 174.67,
+   "speaker": "J"
+  },
+  {
+   "start": 175.07,
+   "end": 184.16,
+   "speaker": "J"
+  },
+  {
+   "start": 184.56,
+   "end": 194.62,
+   "speaker": "J"
+  },
+  {
+   "start": 195.02,
+   "end": 204.33,
+   "speaker": "J"
+  },
+  {
+   "start": 204.73,
+   "end": 215.18,
+   "speaker": "J"
+  },
+  {
+   "start": 215.58,
+   "end": 221.72,
+   "speaker": "J"
+  },
+  {
+   "start": 222.12,
+   "end": 231.47,
+   "speaker": "J"
+  },
+  {
+   "start": 231.87,
+   "end": 239.91,
+   "speaker": "J"
+  },
+  {
+   "start": 240.56,
+   "end": 243.25,
+   "speaker": "N"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 7.7,
+   "speaker": "N",
+   "text": "Section 2. This is IELTS-style practice written for Listening Academy. It is not official IELTS material."
+  },
+  {
+   "start": 8.1,
+   "end": 18.28,
+   "speaker": "N",
+   "text": "You will hear the manager of a museum talking to a group of volunteers about the museum's reopening. First, you have some time to look at questions eleven to fifteen."
+  },
+  {
+   "start": 23.93,
+   "end": 31.4,
+   "speaker": "J",
+   "text": "Good evening, everyone, and thank you for coming. I'm Joanna Pike, the visitor services manager here at the Kingsford Museum."
+  },
+  {
+   "start": 31.8,
+   "end": 38.96,
+   "speaker": "J",
+   "text": "As you know, we've been closed for almost two years, and we reopen to the public in three weeks. Let me explain what's changed."
+  },
+  {
+   "start": 39.36,
+   "end": 48.77,
+   "speaker": "J",
+   "text": "First, a quick reminder of why we closed. A lot of people in town believe it was because of money problems, but in fact our funding was never in danger."
+  },
+  {
+   "start": 49.17,
+   "end": 57.81,
+   "speaker": "J",
+   "text": "The real reason was the roof. It had been leaking for years, and one winter, water came through into the storeroom where some of our oldest documents were kept."
+  },
+  {
+   "start": 58.21,
+   "end": 68.43,
+   "speaker": "J",
+   "text": "Fortunately, nothing was lost, but we couldn't take that risk again. While the roof was being replaced, we also put in new heating, simply because the walls were already open."
+  },
+  {
+   "start": 68.83,
+   "end": 74.55,
+   "speaker": "J",
+   "text": "Now, entry charges. General entry to the museum stays free, exactly as before."
+  },
+  {
+   "start": 74.95,
+   "end": 83.97,
+   "speaker": "J",
+   "text": "What is new is that the temporary exhibition gallery will now have a charge. Adult tickets are six pounds fifty, and anyone under sixteen goes in free."
+  },
+  {
+   "start": 84.37,
+   "end": 95.19,
+   "speaker": "J",
+   "text": "Opening hours. We're open Tuesday to Sunday, ten until five. Before we closed, we used to stay open late on Tuesday evenings, but to be honest, hardly anyone came."
+  },
+  {
+   "start": 95.59,
+   "end": 101.16,
+   "speaker": "J",
+   "text": "So from now on, our late opening will be on Thursdays, when we'll stay open until eight."
+  },
+  {
+   "start": 101.56,
+   "end": 108.9,
+   "speaker": "J",
+   "text": "Then the café. Everyone expected us to move it next to the main entrance on the ground floor, and we did think about that."
+  },
+  {
+   "start": 109.3,
+   "end": 113.95,
+   "speaker": "J",
+   "text": "But in the end it's gone up to the top floor, where the windows look out over the river."
+  },
+  {
+   "start": 114.35,
+   "end": 122.24,
+   "speaker": "J",
+   "text": "It still serves sandwiches, soup and cakes, but I'm afraid we can't offer full hot meals, because the kitchen up there is quite small."
+  },
+  {
+   "start": 122.64,
+   "end": 131.47,
+   "speaker": "J",
+   "text": "And finally for this part, bags. The old cloakroom has gone, so visitors with large bags or backpacks should use the lockers beside the main entrance."
+  },
+  {
+   "start": 131.87,
+   "end": 141.88,
+   "speaker": "J",
+   "text": "They take a one-pound coin, which you get back when you open the locker again. Please don't let people leave bags at the reception desk, as staff there can't look after them."
+  },
+  {
+   "start": 142.53,
+   "end": 148.61,
+   "speaker": "N",
+   "text": "Before you hear the rest of the talk, you have some time to look at questions sixteen to twenty."
+  },
+  {
+   "start": 154.26,
+   "end": 165.82,
+   "speaker": "J",
+   "text": "Now let me take you on a quick tour of the main areas. We'll start in the entrance hall. You'll all remember the fishing boat that hangs from the ceiling. It was built in eighteen ninety-two, and it's still there."
+  },
+  {
+   "start": 166.22,
+   "end": 174.67,
+   "speaker": "J",
+   "text": "What's new is a large glass wall at the back of the hall, so visitors can watch our conservation team at work, cleaning and repairing objects."
+  },
+  {
+   "start": 175.07,
+   "end": 184.16,
+   "speaker": "J",
+   "text": "Upstairs on the first floor is the Textile Gallery, with our collection of old clothes and flags. Some people have asked why it feels so dark in there."
+  },
+  {
+   "start": 184.56,
+   "end": 194.62,
+   "speaker": "J",
+   "text": "That's deliberate. Light damages old fabric, so the lighting is kept very low. We did consider adding touch screens, but we decided they would spoil the atmosphere."
+  },
+  {
+   "start": 195.02,
+   "end": 204.33,
+   "speaker": "J",
+   "text": "Next door is the Archaeology Room. There's now a handling table, where visitors can pick up and hold real pieces of Roman pottery found near the town."
+  },
+  {
+   "start": 204.73,
+   "end": 215.18,
+   "speaker": "J",
+   "text": "At the end of the first floor is the Children's Discovery Zone. The old touch screens there have gone, because, frankly, the children just pressed them as fast as possible and learned nothing."
+  },
+  {
+   "start": 215.58,
+   "end": 221.72,
+   "speaker": "J",
+   "text": "Instead, we've built a full-size copy of a Victorian kitchen that children can walk into and explore."
+  },
+  {
+   "start": 222.12,
+   "end": 231.47,
+   "speaker": "J",
+   "text": "Finally, outside, there's the courtyard garden. Now it has a small stage and seating, and on summer evenings we'll be holding free concerts and talks out there."
+  },
+  {
+   "start": 231.87,
+   "end": 239.91,
+   "speaker": "J",
+   "text": "Oh, and audio guides in five languages are available from reception for the whole museum. Right, does anyone have any questions?"
+  },
+  {
+   "start": 240.56,
+   "end": 243.25,
+   "speaker": "N",
+   "text": "That is the end of Section 2."
+  }
+ ],
+ "sections": [
+  {
+   "title": "Questions 11–15",
+   "start": 0.6,
+   "end": 141.88
+  },
+  {
+   "title": "Questions 16–20",
+   "start": 141.88,
+   "end": 244.05
+  }
+ ],
+ "questions": [
+  {
+   "type": "multiple_choice",
+   "prompt": "Question 11. Why did the museum close?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "It did not have enough money."
+     },
+     {
+      "id": "b",
+      "text": "Water was getting into the building."
+     },
+     {
+      "id": "c",
+      "text": "It needed a new heating system."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"The real reason was the roof. It had been leaking for years.\" People \"believe it was because of money problems, but in fact our funding was never in danger\". The heating was replaced only \"because the walls were already open\"."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "Question 12. What change has been made to entry charges?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Visitors now pay for general entry."
+     },
+     {
+      "id": "b",
+      "text": "There is now a charge for the temporary exhibition."
+     },
+     {
+      "id": "c",
+      "text": "Children now pay for all exhibitions."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"General entry to the museum stays free... What is new is that the temporary exhibition gallery will now have a charge.\" \"Anyone under sixteen goes in free\", so c is wrong."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "Question 13. On which day will the museum stay open late?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Tuesday"
+     },
+     {
+      "id": "b",
+      "text": "Thursday"
+     },
+     {
+      "id": "c",
+      "text": "Sunday"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "Late opening used to be on Tuesdays, but \"from now on, our late opening will be on Thursdays\". Sunday is mentioned only as part of the normal week."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "Question 14. What does the speaker say about the café?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "It is now next to the main entrance."
+     },
+     {
+      "id": "b",
+      "text": "It has a view of the river."
+     },
+     {
+      "id": "c",
+      "text": "It now serves full hot meals."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"it's gone up to the top floor, where the windows look out over the river.\" They \"did think about\" the entrance but rejected it, and \"we can't offer full hot meals\"."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "Question 15. What should visitors with large bags do?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "leave them at the reception desk"
+     },
+     {
+      "id": "b",
+      "text": "take them to the cloakroom"
+     },
+     {
+      "id": "c",
+      "text": "put them in a locker"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "c"
+     ]
+    }
+   },
+   "explanation": "\"visitors with large bags or backpacks should use the lockers beside the main entrance.\" \"The old cloakroom has gone\" and \"don't let people leave bags at the reception desk\"."
+  },
+  {
+   "type": "matching_information",
+   "prompt": "Questions 16–20. What new feature does each area of the museum have? Choose FIVE answers from the list, a–g. There are two extra features.",
+   "data": {
+    "items": [
+     {
+      "id": "16",
+      "text": "16: Entrance hall"
+     },
+     {
+      "id": "17",
+      "text": "17: Textile Gallery"
+     },
+     {
+      "id": "18",
+      "text": "18: Archaeology Room"
+     },
+     {
+      "id": "19",
+      "text": "19: Children's Discovery Zone"
+     },
+     {
+      "id": "20",
+      "text": "20: Courtyard garden"
+     }
+    ],
+    "options": [
+     {
+      "id": "a",
+      "text": "touch screens"
+     },
+     {
+      "id": "b",
+      "text": "a full-size reconstructed room"
+     },
+     {
+      "id": "c",
+      "text": "deliberately low lighting"
+     },
+     {
+      "id": "d",
+      "text": "audio guides in several languages"
+     },
+     {
+      "id": "e",
+      "text": "a space for outdoor events"
+     },
+     {
+      "id": "f",
+      "text": "objects that visitors can hold"
+     },
+     {
+      "id": "g",
+      "text": "a view of staff repairing objects"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "16": [
+      "g"
+     ],
+     "17": [
+      "c"
+     ],
+     "18": [
+      "f"
+     ],
+     "19": [
+      "b"
+     ],
+     "20": [
+      "e"
+     ]
+    }
+   },
+   "explanation": "16: \"a large glass wall... so visitors can watch our conservation team at work, cleaning and repairing objects\". 17: \"the lighting is kept very low\" on purpose (\"That's deliberate\"). 18: \"visitors can pick up and hold real pieces of Roman pottery\". 19: \"a full-size copy of a Victorian kitchen that children can walk into\". 20: \"a small stage and seating... free concerts and talks\". Touch screens were rejected for the Textile Gallery and removed from the Children's Zone. Audio guides are for \"the whole museum\", not one area."
+  },
+  {
+   "type": "number_recognition",
+   "prompt": "Extra practice (not part of the exam task). Write the numbers you hear.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "Price of an adult ticket for the temporary exhibition: £"
+     },
+     {
+      "id": "2",
+      "text": "Closing time on the late-opening day (pm):"
+     },
+     {
+      "id": "3",
+      "text": "Year the fishing boat was built:"
+     },
+     {
+      "id": "4",
+      "text": "Number of languages for the audio guides:"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "6.50",
+      "£6.50",
+      "6.5",
+      "six pounds fifty"
+     ],
+     "2": [
+      "8",
+      "8 pm",
+      "8pm",
+      "8:00",
+      "eight",
+      "20:00"
+     ],
+     "3": [
+      "1892",
+      "eighteen ninety-two"
+     ],
+     "4": [
+      "5",
+      "five"
+     ]
+    }
+   },
+   "explanation": "\"Adult tickets are six pounds fifty\"; \"we'll stay open until eight\"; \"built in eighteen ninety-two\"; \"audio guides in five languages\". Five o'clock is the normal closing time, and sixteen is the age limit for free tickets."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "temporary exhibition",
+   "pos": "noun phrase",
+   "ipa": "/ˌtemprəri ˌeksɪˈbɪʃn/",
+   "definition": "a show of objects or art that a museum has for a short time only",
+   "uzbek": "vaqtinchalik ko'rgazma",
+   "example": "The temporary exhibition gallery will now have a charge.",
+   "collocations": [
+    "visit a temporary exhibition",
+    "a temporary exhibition gallery"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "leak",
+   "pos": "verb",
+   "ipa": "/liːk/",
+   "definition": "to let water or gas come through a hole or crack",
+   "uzbek": "oqmoq, chakka o'tkazmoq",
+   "example": "The roof had been leaking for years.",
+   "collocations": [
+    "a leaking roof",
+    "leak water"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "funding",
+   "pos": "noun",
+   "ipa": "/ˈfʌndɪŋ/",
+   "definition": "money given for a particular purpose",
+   "uzbek": "moliyalashtirish, mablag'",
+   "example": "Our funding was never in danger.",
+   "collocations": [
+    "government funding",
+    "secure funding"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "deliberate",
+   "pos": "adjective",
+   "ipa": "/dɪˈlɪbərət/",
+   "definition": "done on purpose, not by accident",
+   "uzbek": "ataylab qilingan, qasddan",
+   "example": "That's deliberate. Light damages old fabric.",
+   "collocations": [
+    "a deliberate decision",
+    "a deliberate choice"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "atmosphere",
+   "pos": "noun",
+   "ipa": "/ˈætməsfɪə/",
+   "definition": "the feeling or mood of a place",
+   "uzbek": "muhit, kayfiyat",
+   "example": "We decided they would spoil the atmosphere.",
+   "collocations": [
+    "spoil the atmosphere",
+    "a relaxed atmosphere"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "conservation",
+   "pos": "noun",
+   "ipa": "/ˌkɒnsəˈveɪʃn/",
+   "definition": "(in a museum) careful cleaning and repair to protect old objects",
+   "uzbek": "restavratsiya, asrab-avaylash",
+   "example": "Visitors can watch our conservation team at work.",
+   "collocations": [
+    "conservation team",
+    "conservation work"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "pottery",
+   "pos": "noun",
+   "ipa": "/ˈpɒtəri/",
+   "definition": "pots and dishes made from baked clay",
+   "uzbek": "sopol buyumlar, kulolchilik mahsulotlari",
+   "example": "Visitors can hold real pieces of Roman pottery.",
+   "collocations": [
+    "pieces of pottery",
+    "ancient pottery"
+   ],
+   "cefr": "B2",
+   "approved": true
+  }
+ ]
+}

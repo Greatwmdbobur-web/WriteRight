@@ -1,0 +1,720 @@
+{
+ "slug": "c1-debate-returning-museum-artefacts",
+ "title": "Debate: Should Museums Return Their Treasures?",
+ "summary": "A museum curator and a heritage lawyer debate whether objects taken in colonial times should go back to their countries of origin, and find more common ground than expected.",
+ "level": "C1",
+ "content_type": "debate",
+ "accent": "mixed",
+ "categories": [
+  "culture-traditions",
+  "debates",
+  "history"
+ ],
+ "pre_listening": {
+  "intro": "You will hear a radio debate about restitution, which means returning cultural objects to the people or countries they were taken from. The speakers and the Halloway Museum are fictional, but the general issue is real and widely discussed.",
+  "warmup": [
+   "Are there objects from Uzbekistan or Central Asia in foreign museums? How do you feel about that?",
+   "Who should decide where an important historical object is kept?"
+  ],
+  "prediction": [
+   "What arguments might a museum curator give for keeping objects? What might a lawyer argue for returning them?"
+  ],
+  "tips": [
+   "In debates, speakers often concede a point before disagreeing: \"I accept that, but\". Listen for what comes after \"but\".",
+   "Notice when a speaker changes or softens an earlier position."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Whose arguments did you find more convincing, Julian's or Amara's? Why?",
+   "Should the burden of proof be on museums or on communities?"
+  ],
+  "speaking": [
+   "Hold a mini-debate in groups of three: a museum director, a community representative and a chair. Use at least two concession phrases such as 'I accept that, but'."
+  ],
+  "writing": "Write a 250-word argumentative essay: 'Objects taken during colonial times should always be returned.' Discuss both sides and give your own view.",
+  "critical": [
+   "Julian says some objects were acquired 'legally under the rules of the time'. Should today's moral standards be used to judge past actions? Where are the limits?"
+  ]
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 4,
+ "duration_band": "medium",
+ "duration_sec": 291,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "H",
+   "name": "Hannah Price",
+   "role": "Debate host",
+   "accent": "british"
+  },
+  {
+   "id": "J",
+   "name": "Doctor Julian Ashby",
+   "role": "Director of collections at a fictional national museum",
+   "accent": "british"
+  },
+  {
+   "id": "A",
+   "name": "Amara Osei",
+   "role": "Heritage lawyer",
+   "accent": "american"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/c1-debate-returning-museum-artefacts.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 20.99,
+   "speaker": "H"
+  },
+  {
+   "start": 21.58,
+   "end": 34.34,
+   "speaker": "J"
+  },
+  {
+   "start": 34.68,
+   "end": 46.74,
+   "speaker": "J"
+  },
+  {
+   "start": 47.08,
+   "end": 58.0,
+   "speaker": "J"
+  },
+  {
+   "start": 58.59,
+   "end": 59.83,
+   "speaker": "H"
+  },
+  {
+   "start": 60.42,
+   "end": 74.62,
+   "speaker": "A"
+  },
+  {
+   "start": 74.96,
+   "end": 85.29,
+   "speaker": "A"
+  },
+  {
+   "start": 85.88,
+   "end": 94.6,
+   "speaker": "J"
+  },
+  {
+   "start": 95.19,
+   "end": 111.94,
+   "speaker": "A"
+  },
+  {
+   "start": 112.53,
+   "end": 119.44,
+   "speaker": "H"
+  },
+  {
+   "start": 120.03,
+   "end": 135.71,
+   "speaker": "J"
+  },
+  {
+   "start": 136.3,
+   "end": 138.65,
+   "speaker": "H"
+  },
+  {
+   "start": 139.24,
+   "end": 157.74,
+   "speaker": "J"
+  },
+  {
+   "start": 158.33,
+   "end": 169.67,
+   "speaker": "A"
+  },
+  {
+   "start": 170.26,
+   "end": 183.21,
+   "speaker": "J"
+  },
+  {
+   "start": 183.8,
+   "end": 188.24,
+   "speaker": "A"
+  },
+  {
+   "start": 188.83,
+   "end": 193.87,
+   "speaker": "H"
+  },
+  {
+   "start": 194.46,
+   "end": 208.94,
+   "speaker": "A"
+  },
+  {
+   "start": 209.53,
+   "end": 217.08,
+   "speaker": "J"
+  },
+  {
+   "start": 217.67,
+   "end": 221.04,
+   "speaker": "A"
+  },
+  {
+   "start": 221.63,
+   "end": 235.76,
+   "speaker": "H"
+  },
+  {
+   "start": 236.35,
+   "end": 246.76,
+   "speaker": "A"
+  },
+  {
+   "start": 247.35,
+   "end": 259.68,
+   "speaker": "J"
+  },
+  {
+   "start": 260.27,
+   "end": 263.23,
+   "speaker": "A"
+  },
+  {
+   "start": 263.82,
+   "end": 266.49,
+   "speaker": "H"
+  },
+  {
+   "start": 267.08,
+   "end": 272.52,
+   "speaker": "J"
+  },
+  {
+   "start": 273.11,
+   "end": 285.78,
+   "speaker": "A"
+  },
+  {
+   "start": 286.37,
+   "end": 289.91,
+   "speaker": "H"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 20.99,
+   "speaker": "H",
+   "text": "Good evening and welcome to The Open Question. Tonight: should museums return objects that were taken from other countries during the colonial era? With me are Doctor Julian Ashby, director of collections at the Halloway Museum, and Amara Osei, a lawyer who represents communities seeking the return of cultural property. Julian, you first."
+  },
+  {
+   "start": 21.58,
+   "end": 34.34,
+   "speaker": "J",
+   "text": "Thank you. Let me say at the outset that I'm not here to defend everything museums have done. Some objects in European collections were clearly looted, and where that's the case, I think the argument for return is very strong."
+  },
+  {
+   "start": 34.68,
+   "end": 46.74,
+   "speaker": "J",
+   "text": "But I'd resist the idea that this should be a general rule. A museum like ours lets millions of people, many of whom will never travel, see the cultures of the world side by side. That has genuine value."
+  },
+  {
+   "start": 47.08,
+   "end": 58.0,
+   "speaker": "J",
+   "text": "And the history of how objects were acquired is often far more complicated than headlines suggest. Some were bought, some were gifts, many were acquired legally under the rules of the time."
+  },
+  {
+   "start": 58.59,
+   "end": 59.83,
+   "speaker": "H",
+   "text": "Amara?"
+  },
+  {
+   "start": 60.42,
+   "end": 74.62,
+   "speaker": "A",
+   "text": "Well, I appreciate Julian's opening, but I want to pick up on that phrase, legally under the rules of the time. Whose rules? In many cases, the laws were written by the colonial powers themselves. Legality isn't the same thing as legitimacy."
+  },
+  {
+   "start": 74.96,
+   "end": 85.29,
+   "speaker": "A",
+   "text": "And when a sale happens under military occupation, I'd question whether we can really call it a sale. Consent given under that kind of pressure isn't meaningful consent."
+  },
+  {
+   "start": 85.88,
+   "end": 94.6,
+   "speaker": "J",
+   "text": "I accept that, up to a point. But it means every case has to be examined individually, which is exactly my argument against a blanket rule."
+  },
+  {
+   "start": 95.19,
+   "end": 111.94,
+   "speaker": "A",
+   "text": "On that, we actually agree. I'm not arguing that every object in every museum should be shipped back tomorrow. What I am arguing is that the burden of proof should shift. At the moment, communities have to prove an object was taken wrongly. I think museums should have to show that it was acquired fairly."
+  },
+  {
+   "start": 112.53,
+   "end": 119.44,
+   "speaker": "H",
+   "text": "Julian, there's also the old argument that objects are safer in large Western museums. Do you still make it?"
+  },
+  {
+   "start": 120.03,
+   "end": 135.71,
+   "speaker": "J",
+   "text": "Honestly, much less than I used to. There was a time when conservation was the standard reply, and I'll admit it often sounded rather patronising. Many countries now have excellent museums and highly trained conservators. So no, I wouldn't lean on that argument today."
+  },
+  {
+   "start": 136.3,
+   "end": 138.65,
+   "speaker": "H",
+   "text": "What about practical obstacles?"
+  },
+  {
+   "start": 139.24,
+   "end": 157.74,
+   "speaker": "J",
+   "text": "There are real legal ones. In some countries, national museums are forbidden by law from giving away objects in their collections. My trustees couldn't simply decide to return something even if they wanted to. What we can do, and what we're increasingly doing, is offer long-term loans, shared ownership and joint research projects."
+  },
+  {
+   "start": 158.33,
+   "end": 169.67,
+   "speaker": "A",
+   "text": "And with respect, Julian, that's where many communities feel insulted. Being offered a loan of your own property is a strange kind of generosity. It assumes the museum is still the rightful owner."
+  },
+  {
+   "start": 170.26,
+   "end": 183.21,
+   "speaker": "J",
+   "text": "I take the point about how it sounds. But a long-term loan can be a first step when the law doesn't allow anything more. I'd rather see an object back in its homeland on loan than sitting in our storeroom while lawyers argue for twenty years."
+  },
+  {
+   "start": 183.8,
+   "end": 188.24,
+   "speaker": "A",
+   "text": "That's fair, as a temporary measure. But then the law should change."
+  },
+  {
+   "start": 188.83,
+   "end": 193.87,
+   "speaker": "H",
+   "text": "Some people suggest high-quality digital copies as a compromise. Amara?"
+  },
+  {
+   "start": 194.46,
+   "end": 208.94,
+   "speaker": "A",
+   "text": "Digital copies are wonderful for research and teaching. But many of these objects aren't just things to look at. Some had ceremonial uses, and some are connected to ancestors. A scan doesn't do that job. You can't hold a ceremony around a file."
+  },
+  {
+   "start": 209.53,
+   "end": 217.08,
+   "speaker": "J",
+   "text": "I'd go further, actually. If digital copies are good enough, then perhaps the museum should keep the copy and return the original."
+  },
+  {
+   "start": 217.67,
+   "end": 221.04,
+   "speaker": "A",
+   "text": "Well, I didn't expect to hear that from you tonight."
+  },
+  {
+   "start": 221.63,
+   "end": 235.76,
+   "speaker": "H",
+   "text": "Let's finish with recent examples. In the last few years, several European institutions have returned objects taken from Benin City by British forces in eighteen ninety-seven. Does that show the system is working?"
+  },
+  {
+   "start": 236.35,
+   "end": 246.76,
+   "speaker": "A",
+   "text": "It shows that change is possible. But it happened after decades of campaigning, and for many other communities, nothing has moved. So I'd call it a beginning, not a solution."
+  },
+  {
+   "start": 247.35,
+   "end": 259.68,
+   "speaker": "J",
+   "text": "I'd broadly agree. What I'd want from my own sector is serious funding for provenance research, finding out exactly where each object came from, and publishing the results openly, even when they're uncomfortable."
+  },
+  {
+   "start": 260.27,
+   "end": 263.23,
+   "speaker": "A",
+   "text": "On that, I'd happily stand next to you."
+  },
+  {
+   "start": 263.82,
+   "end": 266.49,
+   "speaker": "H",
+   "text": "Closing statements, briefly. Julian."
+  },
+  {
+   "start": 267.08,
+   "end": 272.52,
+   "speaker": "J",
+   "text": "Case by case, with honest research, and a willingness to let go where the history demands it."
+  },
+  {
+   "start": 273.11,
+   "end": 285.78,
+   "speaker": "A",
+   "text": "Shift the burden of proof, change the laws that tie museums' hands, and ask the communities themselves what they want. Not every object will go home. But the decision shouldn't be made only by the people who hold them."
+  },
+  {
+   "start": 286.37,
+   "end": 289.91,
+   "speaker": "H",
+   "text": "Julian Ashby and Amara Osei, thank you both."
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "type": "matching_speakers",
+   "prompt": "Who expresses each idea? Choose Julian (J) or Amara (A).",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "A large museum lets people who cannot travel see many cultures together."
+     },
+     {
+      "id": "2",
+      "text": "Something allowed by law may still not be morally right."
+     },
+     {
+      "id": "3",
+      "text": "Museums, not communities, should have to prove how an object was obtained."
+     },
+     {
+      "id": "4",
+      "text": "The argument about objects being safer abroad now seems condescending."
+     },
+     {
+      "id": "5",
+      "text": "Recent returns are only a starting point."
+     },
+     {
+      "id": "6",
+      "text": "A museum could keep a copy and give back the original."
+     }
+    ],
+    "options": [
+     {
+      "id": "J",
+      "text": "Julian"
+     },
+     {
+      "id": "A",
+      "text": "Amara"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "J"
+     ],
+     "2": [
+      "A"
+     ],
+     "3": [
+      "A"
+     ],
+     "4": [
+      "J"
+     ],
+     "5": [
+      "A"
+     ],
+     "6": [
+      "J"
+     ]
+    }
+   },
+   "explanation": "1: Julian: \"lets millions of people, many of whom will never travel, see the cultures of the world side by side\". 2: Amara: \"Legality isn't the same thing as legitimacy.\" 3: Amara: \"museums should have to show that it was acquired fairly\". 4: Julian: \"it often sounded rather patronising\". 5: Amara: \"a beginning, not a solution\"; Julian only \"broadly\" agrees afterwards. 6: Julian: \"perhaps the museum should keep the copy and return the original\"."
+  },
+  {
+   "type": "speaker_attitude",
+   "prompt": "Choose the best description of the speaker's attitude at each moment.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "Julian, when Amara questions the idea of a sale under occupation"
+     },
+     {
+      "id": "2",
+      "text": "Amara, on the offer of long-term loans"
+     },
+     {
+      "id": "3",
+      "text": "Amara, after Julian's comment about digital copies"
+     },
+     {
+      "id": "4",
+      "text": "Amara, on Julian's call for provenance research"
+     }
+    ],
+    "options": [
+     {
+      "id": "partial",
+      "text": "partial agreement"
+     },
+     {
+      "id": "resentment",
+      "text": "sense of injustice"
+     },
+     {
+      "id": "surprise",
+      "text": "surprise"
+     },
+     {
+      "id": "support",
+      "text": "full support"
+     },
+     {
+      "id": "boredom",
+      "text": "boredom"
+     },
+     {
+      "id": "confusion",
+      "text": "confusion"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "partial"
+     ],
+     "2": [
+      "resentment"
+     ],
+     "3": [
+      "surprise"
+     ],
+     "4": [
+      "support"
+     ]
+    }
+   },
+   "explanation": "1: \"I accept that, up to a point.\" 2: communities \"feel insulted... a strange kind of generosity\". 3: \"I didn't expect to hear that from you tonight.\" 4: \"On that, I'd happily stand next to you.\""
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "Why does Julian defend long-term loans?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Because the museum is the rightful owner of the objects."
+     },
+     {
+      "id": "b",
+      "text": "Because loans earn money for the museum."
+     },
+     {
+      "id": "c",
+      "text": "Because they allow an object to go home while the law prevents a full return."
+     },
+     {
+      "id": "d",
+      "text": "Because communities have asked for loans rather than returns."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "c"
+     ]
+    }
+   },
+   "explanation": "\"a long-term loan can be a first step when the law doesn't allow anything more. I'd rather see an object back in its homeland on loan than sitting in our storeroom\". It is Amara who says loans ASSUME the museum is the owner (a); money and community requests are not mentioned."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "Why does Amara say digital copies are not enough?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Their quality is still too poor for research."
+     },
+     {
+      "id": "b",
+      "text": "Some objects have ceremonial and ancestral roles that a copy cannot perform."
+     },
+     {
+      "id": "c",
+      "text": "They are too expensive for small communities."
+     },
+     {
+      "id": "d",
+      "text": "Museums refuse to share them."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"Some had ceremonial uses, and some are connected to ancestors. A scan doesn't do that job.\" She actually says digital copies are \"wonderful for research and teaching\", so a is wrong."
+  },
+  {
+   "type": "gap_fill",
+   "prompt": "Complete the sentences with ONE word from the debate.",
+   "data": {
+    "max_words": 1,
+    "text": "Julian thinks the case for return is very strong when objects were clearly [[1]].\nJulian argues against a [[2]] rule that applies to every object.\nAmara says consent given under military occupation is not [[3]].\nIn some countries, national museums are [[4]] by law from giving objects away.\nThe objects from Benin City were taken in eighteen [[5]]."
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "looted"
+     ],
+     "2": [
+      "blanket",
+      "general"
+     ],
+     "3": [
+      "meaningful"
+     ],
+     "4": [
+      "forbidden"
+     ],
+     "5": [
+      "ninety-seven",
+      "97",
+      "ninety seven"
+     ]
+    }
+   },
+   "explanation": "1: \"Some objects... were clearly looted\". 2: \"my argument against a blanket rule\" (earlier he also says \"a general rule\"). 3: \"isn't meaningful consent\". 4: \"forbidden by law from giving away objects\". 5: \"by British forces in eighteen ninety-seven\"."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "loot",
+   "pos": "verb",
+   "ipa": "/luːt/",
+   "definition": "to steal things, especially during a war or violent event",
+   "uzbek": "talon-taroj qilmoq",
+   "example": "Some objects in European collections were clearly looted.",
+   "collocations": [
+    "looted objects",
+    "loot a city"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "legitimacy",
+   "pos": "noun",
+   "ipa": "/lɪˈdʒɪtɪməsi/",
+   "definition": "the quality of being fair and acceptable, not only legal",
+   "uzbek": "qonuniylik, haqlilik",
+   "example": "Legality isn't the same thing as legitimacy.",
+   "collocations": [
+    "question the legitimacy",
+    "lack legitimacy"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "blanket",
+   "pos": "adjective",
+   "ipa": "/ˈblæŋkɪt/",
+   "definition": "affecting everything or everyone, without exceptions",
+   "uzbek": "umumiy, hammaga birdek tegishli",
+   "example": "Every case has to be examined individually, which is my argument against a blanket rule.",
+   "collocations": [
+    "a blanket ban",
+    "blanket rule"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "burden of proof",
+   "pos": "noun",
+   "ipa": "/ˈbɜːdn əv pruːf/",
+   "definition": "the duty to prove that something is true",
+   "uzbek": "isbotlash majburiyati",
+   "example": "The burden of proof should shift.",
+   "collocations": [
+    "shift the burden of proof",
+    "the burden of proof lies with"
+   ],
+   "cefr": "C2",
+   "approved": true
+  },
+  {
+   "word": "patronising",
+   "pos": "adjective",
+   "ipa": "/ˈpætrənaɪzɪŋ/",
+   "definition": "showing that you think you are better or cleverer than others",
+   "uzbek": "kamsituvchi, o'zini yuqori qo'yuvchi",
+   "example": "It often sounded rather patronising.",
+   "collocations": [
+    "a patronising tone",
+    "patronising attitude"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "provenance",
+   "pos": "noun",
+   "ipa": "/ˈprɒvənəns/",
+   "definition": "the place something comes from and its history of owners",
+   "uzbek": "kelib chiqish tarixi",
+   "example": "We need serious funding for provenance research.",
+   "collocations": [
+    "provenance research",
+    "of unknown provenance"
+   ],
+   "cefr": "C2",
+   "approved": true
+  },
+  {
+   "word": "tie someone's hands",
+   "pos": "idiom",
+   "ipa": "/taɪ ˈsʌmwʌnz hændz/",
+   "definition": "to stop someone from acting freely",
+   "uzbek": "qo'l-oyog'ini bog'lab qo'ymoq",
+   "example": "Change the laws that tie museums' hands.",
+   "collocations": [
+    "my hands are tied",
+    "tie the government's hands"
+   ],
+   "cefr": "C1",
+   "approved": true
+  }
+ ]
+}

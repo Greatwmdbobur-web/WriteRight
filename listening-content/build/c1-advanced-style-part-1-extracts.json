@@ -1,0 +1,803 @@
+{
+ "slug": "c1-advanced-style-part-1-extracts",
+ "title": "C1 Advanced-style practice: Listening Part 1, Three Extracts",
+ "summary": "Practice in the style of C1 Advanced Listening Part 1: three short unrelated extracts with two three-option questions each, plus extra practice. Not official Cambridge material.",
+ "level": "C1",
+ "content_type": "exam",
+ "accent": "mixed",
+ "categories": [
+  "cambridge"
+ ],
+ "pre_listening": {
+  "intro": "This is a practice task in the style of C1 Advanced Listening Part 1. It is not official Cambridge material. You hear three short extracts that are not connected to each other. For each extract there are two questions with three options. In the exam you hear each extract twice.",
+  "warmup": [
+   "Have you ever nearly given up a new hobby? What made you continue or stop?",
+   "Do you prefer short or long explanations when you visit a museum?"
+  ],
+  "prediction": [
+   "Read all six questions before you listen. For each one, underline the key words that tell you what to listen for."
+  ],
+  "tips": [
+   "In Part 1 the questions often test a speaker's feelings, opinions or purpose, not facts.",
+   "Wrong options often use words that you hear. Choose the option that matches the meaning.",
+   "Each extract starts fresh. If you miss a question, move on to the next extract."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Which wrong options nearly caught you? Which word in the recording made them tempting?",
+   "Tom's teacher asks questions instead of showing students what to do. Which kind of teacher do you learn more from?"
+  ],
+  "speaking": [
+   "Talk for one minute about a hobby you nearly gave up. What happened, and why did you continue or stop?"
+  ],
+  "writing": "Write a 220-260 word review of a museum, gallery or historic site you have visited. Comment on how information was presented to visitors and suggest one improvement.",
+  "critical": [
+   "Callum says sound recordings give \"a record of change that numbers alone don't give you\". Why might a recording persuade people more than a statistic?"
+  ]
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 4,
+ "duration_band": "medium",
+ "duration_sec": 265,
+ "featured": false,
+ "exam": "c1_advanced",
+ "speakers": [
+  {
+   "id": "N",
+   "name": "Narrator",
+   "role": "Test instructions",
+   "accent": "british"
+  },
+  {
+   "id": "J",
+   "name": "Jess",
+   "role": "Friend, extract one",
+   "accent": "british"
+  },
+  {
+   "id": "T",
+   "name": "Tom",
+   "role": "Friend taking a pottery course, extract one",
+   "accent": "american"
+  },
+  {
+   "id": "P",
+   "name": "Priya",
+   "role": "Museum exhibitions officer, extract two",
+   "accent": "american"
+  },
+  {
+   "id": "G",
+   "name": "Gareth",
+   "role": "Museum curator, extract two",
+   "accent": "british"
+  },
+  {
+   "id": "S",
+   "name": "Sarah",
+   "role": "Radio presenter, extract three",
+   "accent": "american"
+  },
+  {
+   "id": "C",
+   "name": "Callum Reid",
+   "role": "Wildlife sound recordist, extract three",
+   "accent": "british"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/c1-advanced-style-part-1-extracts.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 11.95,
+   "speaker": "N"
+  },
+  {
+   "start": 15.29,
+   "end": 20.99,
+   "speaker": "N"
+  },
+  {
+   "start": 24.58,
+   "end": 30.38,
+   "speaker": "J"
+  },
+  {
+   "start": 30.97,
+   "end": 41.31,
+   "speaker": "T"
+  },
+  {
+   "start": 41.9,
+   "end": 44.83,
+   "speaker": "J"
+  },
+  {
+   "start": 45.42,
+   "end": 58.99,
+   "speaker": "T"
+  },
+  {
+   "start": 59.58,
+   "end": 65.7,
+   "speaker": "J"
+  },
+  {
+   "start": 66.29,
+   "end": 79.22,
+   "speaker": "T"
+  },
+  {
+   "start": 79.81,
+   "end": 82.43,
+   "speaker": "J"
+  },
+  {
+   "start": 83.02,
+   "end": 85.32,
+   "speaker": "T"
+  },
+  {
+   "start": 88.91,
+   "end": 94.14,
+   "speaker": "N"
+  },
+  {
+   "start": 97.73,
+   "end": 102.4,
+   "speaker": "P"
+  },
+  {
+   "start": 102.99,
+   "end": 109.22,
+   "speaker": "G"
+  },
+  {
+   "start": 109.81,
+   "end": 118.84,
+   "speaker": "P"
+  },
+  {
+   "start": 119.43,
+   "end": 125.06,
+   "speaker": "G"
+  },
+  {
+   "start": 125.65,
+   "end": 139.17,
+   "speaker": "P"
+  },
+  {
+   "start": 139.76,
+   "end": 146.12,
+   "speaker": "G"
+  },
+  {
+   "start": 146.71,
+   "end": 153.2,
+   "speaker": "P"
+  },
+  {
+   "start": 153.79,
+   "end": 162.3,
+   "speaker": "G"
+  },
+  {
+   "start": 165.89,
+   "end": 171.24,
+   "speaker": "N"
+  },
+  {
+   "start": 174.83,
+   "end": 180.19,
+   "speaker": "S"
+  },
+  {
+   "start": 180.78,
+   "end": 190.25,
+   "speaker": "C"
+  },
+  {
+   "start": 190.59,
+   "end": 204.9,
+   "speaker": "C"
+  },
+  {
+   "start": 205.49,
+   "end": 210.44,
+   "speaker": "S"
+  },
+  {
+   "start": 211.03,
+   "end": 223.85,
+   "speaker": "C"
+  },
+  {
+   "start": 224.19,
+   "end": 237.44,
+   "speaker": "C"
+  },
+  {
+   "start": 238.03,
+   "end": 239.53,
+   "speaker": "S"
+  },
+  {
+   "start": 240.12,
+   "end": 256.59,
+   "speaker": "C"
+  },
+  {
+   "start": 259.18,
+   "end": 264.57,
+   "speaker": "N"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 11.95,
+   "speaker": "N",
+   "text": "Part 1. You will hear three different extracts. For questions one to six, choose the answer, A, B or C, which fits best according to what you hear. There are two questions for each extract."
+  },
+  {
+   "start": 15.29,
+   "end": 20.99,
+   "speaker": "N",
+   "text": "Extract One. You hear two friends talking about a pottery course that the man is taking."
+  },
+  {
+   "start": 24.58,
+   "end": 30.38,
+   "speaker": "J",
+   "text": "So are you still going to that pottery class on Wednesdays? I thought you'd have given up by now."
+  },
+  {
+   "start": 30.97,
+   "end": 41.31,
+   "speaker": "T",
+   "text": "Charming. No, I'm still going, though I nearly quit after the third week. Everything I made collapsed on the wheel. I kept thinking everyone else was a natural and I was the only one who couldn't do it."
+  },
+  {
+   "start": 41.9,
+   "end": 44.83,
+   "speaker": "J",
+   "text": "Everyone feels like that at first, surely."
+  },
+  {
+   "start": 45.42,
+   "end": 58.99,
+   "speaker": "T",
+   "text": "That's what I eventually realised. The woman next to me admitted she'd been taking the course for two years and still loses about half her pots. Somehow that made it easier. I stopped expecting each bowl to be perfect and started treating it as practice."
+  },
+  {
+   "start": 59.58,
+   "end": 65.7,
+   "speaker": "J",
+   "text": "And what's the teacher like? Mine, when I did watercolours, just painted beautiful things while we watched."
+  },
+  {
+   "start": 66.29,
+   "end": 79.22,
+   "speaker": "T",
+   "text": "Ours is the opposite, really. She hardly touches the clay herself. She walks round and asks you questions, like where you think the wall got too thin. It drove me mad to begin with. I just wanted her to show me. But I think I've actually learned more that way."
+  },
+  {
+   "start": 79.81,
+   "end": 82.43,
+   "speaker": "J",
+   "text": "So she makes you work it out for yourself."
+  },
+  {
+   "start": 83.02,
+   "end": 85.32,
+   "speaker": "T",
+   "text": "Exactly. Annoying, but effective."
+  },
+  {
+   "start": 88.91,
+   "end": 94.14,
+   "speaker": "N",
+   "text": "Extract Two. You hear two colleagues at a museum discussing a new audio guide."
+  },
+  {
+   "start": 97.73,
+   "end": 102.4,
+   "speaker": "P",
+   "text": "Have you had a chance to look at the visitor survey for the textiles exhibition?"
+  },
+  {
+   "start": 102.99,
+   "end": 109.22,
+   "speaker": "G",
+   "text": "I skimmed it last night. The headline figure is good, isn't it? Most people rated the exhibition highly."
+  },
+  {
+   "start": 109.81,
+   "end": 118.84,
+   "speaker": "P",
+   "text": "On the whole, yes. But I'm more interested in the comments. Quite a few people said the audio guide was too long. Some stops run to four or five minutes."
+  },
+  {
+   "start": 119.43,
+   "end": 125.06,
+   "speaker": "G",
+   "text": "Well, there's a lot to say about each piece. I'd rather people got the full story than a soundbite."
+  },
+  {
+   "start": 125.65,
+   "end": 139.17,
+   "speaker": "P",
+   "text": "I'm not suggesting soundbites. But if people stand in front of a carpet for five minutes with headphones on, they stop looking at the carpet. What if each stop had a short version, and people who want more could press a button for the extended one?"
+  },
+  {
+   "start": 139.76,
+   "end": 146.12,
+   "speaker": "G",
+   "text": "That's not a bad idea, actually. It means recording everything twice, though, and the budget's already stretched."
+  },
+  {
+   "start": 146.71,
+   "end": 153.2,
+   "speaker": "P",
+   "text": "We wouldn't need to re-record. Most of the long tracks could simply be cut down from what we've already got."
+  },
+  {
+   "start": 153.79,
+   "end": 162.3,
+   "speaker": "G",
+   "text": "Fair enough. Let's put it to the director on Monday, then. Although I'd want to try it on a few stops first, rather than change the whole guide at once."
+  },
+  {
+   "start": 165.89,
+   "end": 171.24,
+   "speaker": "N",
+   "text": "Extract Three. You hear part of a radio interview with a wildlife sound recordist."
+  },
+  {
+   "start": 174.83,
+   "end": 180.19,
+   "speaker": "S",
+   "text": "Callum, you've spent twenty years recording the sounds of wildlife. What first drew you to it?"
+  },
+  {
+   "start": 180.78,
+   "end": 190.25,
+   "speaker": "C",
+   "text": "Honestly, it was an accident. I was a photographer, and on one trip to a wetland the light was so bad that I couldn't take a single decent picture."
+  },
+  {
+   "start": 190.59,
+   "end": 204.9,
+   "speaker": "C",
+   "text": "So I sat there in the fog with a cheap recorder I'd brought for interviews, and I just listened. The birds I couldn't see were all around me. I went home with no photographs and about three hours of sound, and I was hooked."
+  },
+  {
+   "start": 205.49,
+   "end": 210.44,
+   "speaker": "S",
+   "text": "People often say the natural world is getting quieter. Is that your experience?"
+  },
+  {
+   "start": 211.03,
+   "end": 223.85,
+   "speaker": "C",
+   "text": "It's more complicated than that. Some places I recorded fifteen years ago are noticeably quieter now, with fewer species calling at dawn. But what's really changed is the background."
+  },
+  {
+   "start": 224.19,
+   "end": 237.44,
+   "speaker": "C",
+   "text": "Even in very remote spots, it's increasingly hard to get an hour without an aircraft or a distant road. So it's not so much that nature has gone silent. It's that our noise has got everywhere."
+  },
+  {
+   "start": 238.03,
+   "end": 239.53,
+   "speaker": "S",
+   "text": "Does that discourage you?"
+  },
+  {
+   "start": 240.12,
+   "end": 256.59,
+   "speaker": "C",
+   "text": "Some days. But recordings are also evidence. If you go back to the same spot year after year, you have a record of change that numbers alone don't give you. People respond to hearing a dawn chorus that used to be there and isn't any more."
+  },
+  {
+   "start": 259.18,
+   "end": 264.57,
+   "speaker": "N",
+   "text": "That is the end of Part 1. In the exam, you would hear each extract twice."
+  }
+ ],
+ "sections": [
+  {
+   "title": "Extract One",
+   "start": 14.95,
+   "end": 88.32
+  },
+  {
+   "title": "Extract Two",
+   "start": 88.32,
+   "end": 165.3
+  },
+  {
+   "title": "Extract Three",
+   "start": 165.3,
+   "end": 265.37
+  }
+ ],
+ "questions": [
+  {
+   "type": "multiple_choice",
+   "prompt": "1. What helped the man to continue with the pottery course?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "a classmate's admission about her own lack of success"
+     },
+     {
+      "id": "b",
+      "text": "his teacher's encouragement after a difficult week"
+     },
+     {
+      "id": "c",
+      "text": "finally making a bowl that he was proud of"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "a"
+     ]
+    }
+   },
+   "explanation": "\"The woman next to me admitted she'd been taking the course for two years and still loses about half her pots. Somehow that made it easier.\" The teacher asks questions rather than encouraging him (b), and he stopped expecting each bowl to be perfect, so c is not mentioned."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "2. How does the man feel about his teacher's approach?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "He thinks it is similar to the woman's watercolour teacher."
+     },
+     {
+      "id": "b",
+      "text": "He found it frustrating at first but now sees its value."
+     },
+     {
+      "id": "c",
+      "text": "He believes it suits experienced students better than beginners."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"It drove me mad to begin with ... But I think I've actually learned more that way.\" and \"Annoying, but effective.\" The watercolour teacher was \"the opposite\" (a). He never compares beginners and experienced students (c)."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "3. What is the woman's main concern about the audio guide?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Visitors have given it low ratings in the survey."
+     },
+     {
+      "id": "b",
+      "text": "It takes visitors' attention away from the objects."
+     },
+     {
+      "id": "c",
+      "text": "It leaves out important information about each piece."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"If people stand in front of a carpet for five minutes with headphones on, they stop looking at the carpet.\" The ratings were good (a): \"Most people rated the exhibition highly.\" Leaving out information (c) is Gareth's worry about soundbites, not hers."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "4. What does the man want to do before changing the whole guide?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "re-record all of the long tracks"
+     },
+     {
+      "id": "b",
+      "text": "try the idea out on a limited number of stops"
+     },
+     {
+      "id": "c",
+      "text": "wait until more money becomes available"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"I'd want to try it on a few stops first, rather than change the whole guide at once.\" Re-recording (a) is rejected by Priya: \"We wouldn't need to re-record.\" The budget is mentioned (c), but he does not suggest waiting for money."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "5. What led Callum to begin recording wildlife?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "poor conditions for photography on one particular trip"
+     },
+     {
+      "id": "b",
+      "text": "a request to record interviews in a wetland"
+     },
+     {
+      "id": "c",
+      "text": "a wish to identify birds he could not photograph"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "a"
+     ]
+    }
+   },
+   "explanation": "\"The light was so bad that I couldn't take a single decent picture. So I sat there in the fog ... and I just listened.\" He had brought the recorder for interviews (b), but he was not there to record them. He never says he wanted to identify birds (c)."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "6. What point does Callum make about the natural world today?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "It has become almost completely silent in many places."
+     },
+     {
+      "id": "b",
+      "text": "Human noise is now hard to avoid even in remote places."
+     },
+     {
+      "id": "c",
+      "text": "Numbers are a better record of change than sound recordings."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"Even in very remote spots, it's increasingly hard to get an hour without an aircraft or a distant road ... our noise has got everywhere.\" He rejects a: \"it's not so much that nature has gone silent.\" He says recordings give \"a record of change that numbers alone don't give you\", the opposite of c."
+  },
+  {
+   "type": "short_answer",
+   "prompt": "Extra practice. Answer the questions. Write NO MORE THAN TWO WORDS or A NUMBER.",
+   "data": {
+    "max_words": 2,
+    "items": [
+     {
+      "id": "1",
+      "text": "On which day of the week is the pottery class?"
+     },
+     {
+      "id": "2",
+      "text": "What kind of exhibition is the audio guide for?"
+     },
+     {
+      "id": "3",
+      "text": "When do Priya and Gareth plan to speak to the director?"
+     },
+     {
+      "id": "4",
+      "text": "How many hours of sound did Callum record on his first trip?"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "Wednesday",
+      "Wednesdays",
+      "on Wednesdays"
+     ],
+     "2": [
+      "textiles",
+      "a textiles exhibition",
+      "textile"
+     ],
+     "3": [
+      "Monday",
+      "on Monday"
+     ],
+     "4": [
+      "three",
+      "3",
+      "about three",
+      "three hours"
+     ]
+    }
+   },
+   "explanation": "1: \"that pottery class on Wednesdays\". 2: \"the visitor survey for the textiles exhibition\". 3: \"Let's put it to the director on Monday.\" 4: \"about three hours of sound\". Do not confuse it with \"twenty years\" or \"fifteen years ago\"."
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Extra practice. Do these statements agree with the extracts? Choose True, False or Not Given.",
+   "data": {
+    "mode": "tfng",
+    "statements": [
+     {
+      "id": "1",
+      "text": "Tom nearly gave up the course after three weeks."
+     },
+     {
+      "id": "2",
+      "text": "Gareth read the visitor survey very carefully."
+     },
+     {
+      "id": "3",
+      "text": "Some audio guide stops last up to five minutes."
+     },
+     {
+      "id": "4",
+      "text": "Callum now works mainly as a photographer again."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "T"
+     ],
+     "2": [
+      "F"
+     ],
+     "3": [
+      "T"
+     ],
+     "4": [
+      "NG"
+     ]
+    }
+   },
+   "explanation": "1: \"I nearly quit after the third week.\" 2: \"I skimmed it last night\": to skim is to read quickly, not carefully. 3: \"Some stops run to four or five minutes.\" 4: he says he was a photographer, but not what he does now apart from recording."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "a natural",
+   "pos": "noun",
+   "ipa": "/ə ˈnætʃrəl/",
+   "definition": "a person who is good at something without having to learn it",
+   "uzbek": "tug'ma iste'dod egasi",
+   "example": "I kept thinking everyone else was a natural.",
+   "collocations": [
+    "a born natural",
+    "be a natural at something"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "skim",
+   "pos": "verb",
+   "ipa": "/skɪm/",
+   "definition": "to read something quickly to get the main idea",
+   "uzbek": "ko'z yugurtirib chiqmoq",
+   "example": "I skimmed it last night.",
+   "collocations": [
+    "skim a report",
+    "skim through"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "soundbite",
+   "pos": "noun",
+   "ipa": "/ˈsaʊndbaɪt/",
+   "definition": "a very short phrase or piece of information that is easy to remember",
+   "uzbek": "qisqa, esda qoladigan ibora",
+   "example": "I'd rather people got the full story than a soundbite.",
+   "collocations": [
+    "a catchy soundbite",
+    "reduce to a soundbite"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "stretched",
+   "pos": "adjective",
+   "ipa": "/stretʃt/",
+   "definition": "having hardly enough money or resources",
+   "uzbek": "tang, yetishmaydigan (byudjet)",
+   "example": "The budget's already stretched.",
+   "collocations": [
+    "a stretched budget",
+    "stretched to the limit"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "hooked",
+   "pos": "adjective",
+   "ipa": "/hʊkt/",
+   "definition": "very interested in something and wanting to continue doing it",
+   "uzbek": "berilib ketgan, mubtalo bo'lgan",
+   "example": "I went home with about three hours of sound, and I was hooked.",
+   "collocations": [
+    "get hooked on",
+    "completely hooked"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "dawn chorus",
+   "pos": "noun",
+   "ipa": "/ˌdɔːn ˈkɔːrəs/",
+   "definition": "the sound of many birds singing early in the morning",
+   "uzbek": "tong sahardagi qushlar sayrashi",
+   "example": "People respond to hearing a dawn chorus that used to be there and isn't any more.",
+   "collocations": [
+    "listen to the dawn chorus",
+    "the spring dawn chorus"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "discourage",
+   "pos": "verb",
+   "ipa": "/dɪsˈkʌrɪdʒ/",
+   "definition": "to make someone feel less confident or less keen to do something",
+   "uzbek": "ruhini tushirmoq",
+   "example": "Does that discourage you?",
+   "collocations": [
+    "easily discouraged",
+    "discourage someone from"
+   ],
+   "cefr": "B2",
+   "approved": true
+  }
+ ]
+}

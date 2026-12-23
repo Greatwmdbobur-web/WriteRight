@@ -1,0 +1,705 @@
+{
+ "slug": "b2-first-style-part-4-mountain-guide",
+ "title": "B2 First-style practice: Listening Part 4, A Mountain Guide",
+ "summary": "Practice in the style of B2 First Listening Part 4: an interview with a mountain guide about his career, difficult decisions and advice for new guides. Seven three-option questions plus extra practice. Not official Cambridge material.",
+ "level": "B2",
+ "content_type": "exam",
+ "accent": "british",
+ "categories": [
+  "cambridge",
+  "british-english"
+ ],
+ "pre_listening": {
+  "intro": "This is a practice task in the style of B2 First Listening Part 4. It is not official Cambridge material. In this part of the exam you hear an interview and answer seven multiple-choice questions with three options each. You hear the recording twice.",
+  "warmup": [
+   "What qualities do you think a good mountain guide needs?",
+   "Would you prefer a holiday walking in the mountains or relaxing by the sea? Why?"
+  ],
+  "prediction": [
+   "Read questions 1 to 7 and underline the key words before you listen."
+  ],
+  "tips": [
+   "The questions follow the order of the interview.",
+   "Wrong options often repeat words from the recording. Choose the option that matches the speaker's meaning.",
+   "Listen to the whole answer: Callum sometimes says what he thought before and then what he thinks now."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Callum says the most important thing he does is \"decide not to do something\". Can you think of other jobs where this is true?",
+   "Do you depend too much on your phone for directions? What would you do if the battery died?"
+  ],
+  "speaking": [
+   "Interview a partner about a job they would like to do in the future. Ask how they would start and what skills it needs."
+  ],
+  "writing": "Write an email (140-160 words) to a friend recommending a walking holiday with a guide, using some ideas from the interview.",
+  "critical": [
+   "Callum says clients who argue about turning back worry him most. Why might this be?"
+  ]
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 3,
+ "duration_band": "short",
+ "duration_sec": 208,
+ "featured": false,
+ "exam": "b2_first",
+ "speakers": [
+  {
+   "id": "N",
+   "name": "Narrator",
+   "role": "Exam instructions",
+   "accent": "british"
+  },
+  {
+   "id": "I",
+   "name": "Interviewer",
+   "role": "Radio presenter",
+   "accent": "british"
+  },
+  {
+   "id": "C",
+   "name": "Callum Rees",
+   "role": "Mountain guide",
+   "accent": "british"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/b2-first-style-part-4-mountain-guide.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 13.25,
+   "speaker": "N"
+  },
+  {
+   "start": 18.9,
+   "end": 26.32,
+   "speaker": "I"
+  },
+  {
+   "start": 26.97,
+   "end": 41.1,
+   "speaker": "C"
+  },
+  {
+   "start": 41.5,
+   "end": 54.13,
+   "speaker": "C"
+  },
+  {
+   "start": 54.78,
+   "end": 58.55,
+   "speaker": "I"
+  },
+  {
+   "start": 59.2,
+   "end": 74.86,
+   "speaker": "C"
+  },
+  {
+   "start": 75.51,
+   "end": 79.56,
+   "speaker": "I"
+  },
+  {
+   "start": 80.21,
+   "end": 88.13,
+   "speaker": "C"
+  },
+  {
+   "start": 88.53,
+   "end": 98.45,
+   "speaker": "C"
+  },
+  {
+   "start": 99.1,
+   "end": 102.0,
+   "speaker": "I"
+  },
+  {
+   "start": 102.65,
+   "end": 114.26,
+   "speaker": "C"
+  },
+  {
+   "start": 114.66,
+   "end": 124.47,
+   "speaker": "C"
+  },
+  {
+   "start": 124.87,
+   "end": 133.21,
+   "speaker": "C"
+  },
+  {
+   "start": 133.86,
+   "end": 136.44,
+   "speaker": "I"
+  },
+  {
+   "start": 137.09,
+   "end": 150.4,
+   "speaker": "C"
+  },
+  {
+   "start": 150.8,
+   "end": 159.83,
+   "speaker": "C"
+  },
+  {
+   "start": 160.48,
+   "end": 163.32,
+   "speaker": "I"
+  },
+  {
+   "start": 163.97,
+   "end": 179.94,
+   "speaker": "C"
+  },
+  {
+   "start": 180.59,
+   "end": 184.37,
+   "speaker": "I"
+  },
+  {
+   "start": 185.02,
+   "end": 198.29,
+   "speaker": "C"
+  },
+  {
+   "start": 198.69,
+   "end": 205.05,
+   "speaker": "C"
+  },
+  {
+   "start": 205.7,
+   "end": 207.62,
+   "speaker": "I"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 13.25,
+   "speaker": "N",
+   "text": "Part 4. You will hear an interview with a mountain guide called Callum Rees, who works in the Scottish Highlands. For questions one to seven, choose the best answer, A, B or C. You now have one minute to look at Part 4."
+  },
+  {
+   "start": 18.9,
+   "end": 26.32,
+   "speaker": "I",
+   "text": "My guest today is Callum Rees, who has worked as a mountain guide for almost twenty years. Callum, how did you get started?"
+  },
+  {
+   "start": 26.97,
+   "end": 41.1,
+   "speaker": "C",
+   "text": "Rather by accident, to be honest. I was studying geography at university, and I took a summer job at an outdoor centre, mainly because it paid better than working in a café. I'd done a bit of hill walking with my family, but nothing serious."
+  },
+  {
+   "start": 41.5,
+   "end": 54.13,
+   "speaker": "C",
+   "text": "What hooked me wasn't the climbing itself, it was watching nervous beginners reach a summit and realise they were capable of far more than they thought. I finished my degree, but I knew by then that I wasn't going to work in an office."
+  },
+  {
+   "start": 54.78,
+   "end": 58.55,
+   "speaker": "I",
+   "text": "People imagine guiding is all about fitness. Is it?"
+  },
+  {
+   "start": 59.2,
+   "end": 74.86,
+   "speaker": "C",
+   "text": "You do need to be fit, obviously, but that's the easy part. Plenty of people are strong enough to walk up a mountain. The real skill is judgement. Reading the weather, reading the group, knowing when to turn back. I'd say the most important thing I do on a typical day is decide not to do something."
+  },
+  {
+   "start": 75.51,
+   "end": 79.56,
+   "speaker": "I",
+   "text": "Turning back must be difficult when clients have paid a lot of money."
+  },
+  {
+   "start": 80.21,
+   "end": 88.13,
+   "speaker": "C",
+   "text": "It can be. Early in my career I found it very hard. I'd have people who'd travelled from abroad specially, and I didn't want to disappoint them."
+  },
+  {
+   "start": 88.53,
+   "end": 98.45,
+   "speaker": "C",
+   "text": "Now I explain at the start of every trip that the summit is optional but coming home isn't. Most clients accept that. The ones who argue are usually the ones who worry me most."
+  },
+  {
+   "start": 99.1,
+   "end": 102.0,
+   "speaker": "I",
+   "text": "Is there a day you particularly remember?"
+  },
+  {
+   "start": 102.65,
+   "end": 114.26,
+   "speaker": "C",
+   "text": "There's one I think about a lot. I had a group of four on a ridge, and the forecast had said the cloud would clear by midday. It didn't. Instead, the wind picked up and visibility dropped to a few metres."
+  },
+  {
+   "start": 114.66,
+   "end": 124.47,
+   "speaker": "C",
+   "text": "Nobody was in danger yet, but I could see one woman was getting very cold and quiet, which is a warning sign. So we went down a different route, slower but more sheltered."
+  },
+  {
+   "start": 124.87,
+   "end": 133.21,
+   "speaker": "C",
+   "text": "We were fine. What stayed with me, though, was that she thanked me afterwards for noticing, because she hadn't wanted to say anything and spoil it for the others."
+  },
+  {
+   "start": 133.86,
+   "end": 136.44,
+   "speaker": "I",
+   "text": "Has technology changed the job?"
+  },
+  {
+   "start": 137.09,
+   "end": 150.4,
+   "speaker": "C",
+   "text": "Enormously. Forecasts are far more accurate than when I started, and GPS means it's harder to get properly lost. But there's a downside. Some walkers rely completely on a phone app and have no idea how to read a paper map."
+  },
+  {
+   "start": 150.8,
+   "end": 159.83,
+   "speaker": "C",
+   "text": "Phones run out of battery, especially in the cold. I always carry a map and compass, and I make sure my clients know the basics before we set off."
+  },
+  {
+   "start": 160.48,
+   "end": 163.32,
+   "speaker": "I",
+   "text": "What do you enjoy most about the job now?"
+  },
+  {
+   "start": 163.97,
+   "end": 179.94,
+   "speaker": "C",
+   "text": "It's changed over the years. When I was younger, it was about reaching difficult summits myself. These days I get more satisfaction from the quieter moments. Sharing a flask of tea on a ledge, pointing out an eagle, or seeing someone who was frightened on day one leading the way on day five."
+  },
+  {
+   "start": 180.59,
+   "end": 184.37,
+   "speaker": "I",
+   "text": "And what advice would you give someone who wants to become a guide?"
+  },
+  {
+   "start": 185.02,
+   "end": 198.29,
+   "speaker": "C",
+   "text": "Don't rush the qualifications. People want to get their certificates as quickly as possible, but what really counts is the number of days you've spent in the mountains in every kind of weather. Go out in the rain, go out in winter, keep a logbook."
+  },
+  {
+   "start": 198.69,
+   "end": 205.05,
+   "speaker": "C",
+   "text": "And spend time helping more experienced guides. You'll learn more from watching their decisions than from any course."
+  },
+  {
+   "start": 205.7,
+   "end": 207.62,
+   "speaker": "I",
+   "text": "Callum Rees, thank you."
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "type": "multiple_choice",
+   "prompt": "1. Why did Callum decide to become a mountain guide?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "He had always wanted to do serious climbing."
+     },
+     {
+      "id": "b",
+      "text": "He loved seeing beginners discover what they were capable of."
+     },
+     {
+      "id": "c",
+      "text": "The work paid better than his other options."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"What hooked me wasn't the climbing itself, it was watching nervous beginners reach a summit and realise they were capable of far more than they thought.\" Option c is a trap: the summer job \"paid better than working in a café\", but that is why he took the summer job, not why he became a guide. He had done only \"a bit of hill walking\", so a is wrong."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "2. According to Callum, the most important skill for a guide is",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "physical strength and fitness."
+     },
+     {
+      "id": "b",
+      "text": "making good decisions about safety."
+     },
+     {
+      "id": "c",
+      "text": "knowing a large number of routes."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"You do need to be fit, obviously, but that's the easy part... The real skill is judgement. Reading the weather, reading the group, knowing when to turn back.\" He never talks about knowing many routes."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "3. How does Callum now deal with clients who want to reach the summit?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "He makes it clear from the beginning that safety comes first."
+     },
+     {
+      "id": "b",
+      "text": "He promises them another attempt later in the trip."
+     },
+     {
+      "id": "c",
+      "text": "He lets the group vote on whether to continue."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "a"
+     ]
+    }
+   },
+   "explanation": "\"Now I explain at the start of every trip that the summit is optional but coming home isn't.\" \"Early in my career\" he found this hard, but that is in the past. There is no mention of another attempt or a vote."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "4. What does Callum remember most about the day on the ridge?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "how wrong the weather forecast was"
+     },
+     {
+      "id": "b",
+      "text": "how quickly the group reached shelter"
+     },
+     {
+      "id": "c",
+      "text": "a client's thanks for noticing she was struggling"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "c"
+     ]
+    }
+   },
+   "explanation": "\"What stayed with me, though, was that she thanked me afterwards for noticing.\" The forecast was wrong, but that is not what stayed with him. The route down was \"slower\", so b is wrong."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "5. What worries Callum about modern technology?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Weather forecasts have become less reliable."
+     },
+     {
+      "id": "b",
+      "text": "Some walkers depend too much on their phones."
+     },
+     {
+      "id": "c",
+      "text": "GPS makes walkers take more risks."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"Some walkers rely completely on a phone app and have no idea how to read a paper map. Phones run out of battery.\" He says forecasts are \"far more accurate\", the opposite of a. He mentions GPS only as a benefit."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "6. What does Callum enjoy most about his job these days?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "reaching difficult summits himself"
+     },
+     {
+      "id": "b",
+      "text": "small shared moments and clients' growing confidence"
+     },
+     {
+      "id": "c",
+      "text": "teaching clients how to use a map"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"These days I get more satisfaction from the quieter moments... seeing someone who was frightened on day one leading the way on day five.\" Reaching difficult summits was what he enjoyed \"When I was younger\". He teaches map basics, but he does not say he enjoys it most."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "7. What advice does Callum give to people who want to become guides?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Get your qualifications as quickly as possible."
+     },
+     {
+      "id": "b",
+      "text": "Spend many days in the mountains in all conditions."
+     },
+     {
+      "id": "c",
+      "text": "Take as many training courses as you can."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"what really counts is the number of days you've spent in the mountains in every kind of weather.\" He says \"Don't rush the qualifications\", the opposite of a, and that you learn more from experienced guides \"than from any course\", so c is wrong."
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Extra practice: True, False or Not Given?",
+   "data": {
+    "statements": [
+     {
+      "id": "1",
+      "text": "Callum studied geography at university."
+     },
+     {
+      "id": "2",
+      "text": "Callum left university before finishing his degree."
+     },
+     {
+      "id": "3",
+      "text": "On the day on the ridge, the cloud cleared by midday, as forecast."
+     },
+     {
+      "id": "4",
+      "text": "Callum has also worked as a guide outside Scotland."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "T"
+     ],
+     "2": [
+      "F"
+     ],
+     "3": [
+      "F"
+     ],
+     "4": [
+      "NG"
+     ]
+    }
+   },
+   "explanation": "1: \"I was studying geography at university.\" 2: \"I finished my degree.\" 3: \"the forecast had said the cloud would clear by midday. It didn't.\" 4: Only the Scottish Highlands are mentioned; we are not told about other countries."
+  },
+  {
+   "type": "short_answer",
+   "prompt": "Extra practice: answer the questions. Write NO MORE THAN THREE WORDS.",
+   "data": {
+    "max_words": 3,
+    "items": [
+     {
+      "id": "1",
+      "text": "What does Callum always carry in case a phone fails?"
+     },
+     {
+      "id": "2",
+      "text": "Which bird might Callum point out to clients?"
+     },
+     {
+      "id": "3",
+      "text": "What does Callum tell future guides to keep a record in?"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "a map and compass",
+      "map and compass",
+      "map and a compass"
+     ],
+     "2": [
+      "an eagle",
+      "eagle",
+      "eagles"
+     ],
+     "3": [
+      "a logbook",
+      "logbook",
+      "log book"
+     ]
+    }
+   },
+   "explanation": "1: \"I always carry a map and compass.\" 2: \"pointing out an eagle\". 3: \"Go out in the rain, go out in winter, keep a logbook.\""
+  }
+ ],
+ "vocab": [
+  {
+   "word": "hooked",
+   "pos": "adjective",
+   "ipa": "/hʊkt/",
+   "definition": "very interested in something and wanting to continue doing it",
+   "uzbek": "qattiq qiziqib qolgan, mahliyo bo'lgan",
+   "example": "What hooked me was watching nervous beginners reach a summit.",
+   "collocations": [
+    "get hooked on",
+    "be hooked"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "summit",
+   "pos": "noun",
+   "ipa": "/ˈsʌmɪt/",
+   "definition": "the highest point of a mountain",
+   "uzbek": "cho'qqi",
+   "example": "The summit is optional but coming home isn't.",
+   "collocations": [
+    "reach the summit",
+    "the summit of a mountain"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "judgement",
+   "pos": "noun",
+   "ipa": "/ˈdʒʌdʒmənt/",
+   "definition": "the ability to make sensible decisions",
+   "uzbek": "to'g'ri qaror chiqara olish qobiliyati",
+   "example": "The real skill is judgement.",
+   "collocations": [
+    "good judgement",
+    "use your judgement"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "visibility",
+   "pos": "noun",
+   "ipa": "/ˌvɪzəˈbɪləti/",
+   "definition": "how far or how clearly you can see, especially because of the weather",
+   "uzbek": "ko'rinish masofasi",
+   "example": "Visibility dropped to a few metres.",
+   "collocations": [
+    "poor visibility",
+    "visibility drops"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "sheltered",
+   "pos": "adjective",
+   "ipa": "/ˈʃeltəd/",
+   "definition": "protected from wind, rain or bad weather",
+   "uzbek": "shamoldan himoyalangan, pana",
+   "example": "We went down a different route, slower but more sheltered.",
+   "collocations": [
+    "a sheltered route",
+    "a sheltered spot"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "rely on",
+   "pos": "phrasal verb",
+   "ipa": "/rɪˈlaɪ ɒn/",
+   "definition": "to depend on someone or something",
+   "uzbek": "tayanmoq, ishonmoq",
+   "example": "Some walkers rely completely on a phone app.",
+   "collocations": [
+    "rely completely on",
+    "rely heavily on"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "logbook",
+   "pos": "noun",
+   "ipa": "/ˈlɒɡbʊk/",
+   "definition": "a book where you write a record of what you have done",
+   "uzbek": "qayd daftari, jurnal",
+   "example": "Go out in the rain, go out in winter, keep a logbook.",
+   "collocations": [
+    "keep a logbook",
+    "a climbing logbook"
+   ],
+   "cefr": "C1",
+   "approved": true
+  }
+ ]
+}

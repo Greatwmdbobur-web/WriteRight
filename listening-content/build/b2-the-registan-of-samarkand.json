@@ -1,0 +1,569 @@
+{
+ "slug": "b2-the-registan-of-samarkand",
+ "title": "The Registan of Samarkand",
+ "summary": "A short documentary about the Registan square in Samarkand and its three madrasas: Ulugh Beg, Sher-Dor and Tilya-Kori, built over more than two centuries.",
+ "level": "B2",
+ "content_type": "documentary",
+ "accent": "british",
+ "categories": [
+  "history",
+  "culture-traditions",
+  "documentaries"
+ ],
+ "pre_listening": {
+  "intro": "You will hear part of a documentary about the Registan, the famous square in Samarkand. The narrator talks to Dilnoza, a historian and guide.",
+  "warmup": [
+   "Have you visited Samarkand or seen pictures of the Registan? What do you remember about it?",
+   "What is a madrasa, and what did students study there in the past?"
+  ],
+  "prediction": [
+   "The three madrasas look similar. Do you think they were built at the same time? Listen and check."
+  ],
+  "tips": [
+   "Dates and centuries help you follow the order of events. Note them down as you listen."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Which of the three madrasas would you most like to show a foreign visitor? Why?",
+   "Do you agree with Dilnoza that restoration is worth it, even if buildings become less original?"
+  ],
+  "speaking": [
+   "Imagine you are a guide on the Registan. Give a one-minute introduction to one madrasa for a group of tourists."
+  ],
+  "writing": "Write a short guidebook entry (120-150 words) about the Registan for international visitors.",
+  "critical": [
+   "Historians \"still discuss\" the meaning of the Sher-Dor animals. Why might the same image have different meanings for different people?"
+  ]
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 3,
+ "duration_band": "medium",
+ "duration_sec": 247,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "N",
+   "name": "Narrator",
+   "role": "Documentary narrator",
+   "accent": "british"
+  },
+  {
+   "id": "D",
+   "name": "Dilnoza",
+   "role": "Historian and guide in Samarkand",
+   "accent": "british"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/b2-the-registan-of-samarkand.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 11.63,
+   "speaker": "N"
+  },
+  {
+   "start": 12.03,
+   "end": 24.19,
+   "speaker": "N"
+  },
+  {
+   "start": 24.59,
+   "end": 44.43,
+   "speaker": "N"
+  },
+  {
+   "start": 45.08,
+   "end": 59.61,
+   "speaker": "D"
+  },
+  {
+   "start": 60.26,
+   "end": 69.17,
+   "speaker": "N"
+  },
+  {
+   "start": 69.82,
+   "end": 84.89,
+   "speaker": "D"
+  },
+  {
+   "start": 85.29,
+   "end": 101.18,
+   "speaker": "D"
+  },
+  {
+   "start": 101.83,
+   "end": 123.01,
+   "speaker": "N"
+  },
+  {
+   "start": 123.66,
+   "end": 134.27,
+   "speaker": "D"
+  },
+  {
+   "start": 134.67,
+   "end": 142.86,
+   "speaker": "D"
+  },
+  {
+   "start": 143.51,
+   "end": 150.7,
+   "speaker": "N"
+  },
+  {
+   "start": 151.35,
+   "end": 167.71,
+   "speaker": "D"
+  },
+  {
+   "start": 168.36,
+   "end": 183.44,
+   "speaker": "N"
+  },
+  {
+   "start": 184.09,
+   "end": 197.02,
+   "speaker": "D"
+  },
+  {
+   "start": 197.67,
+   "end": 215.78,
+   "speaker": "N"
+  },
+  {
+   "start": 216.43,
+   "end": 227.46,
+   "speaker": "D"
+  },
+  {
+   "start": 228.11,
+   "end": 245.8,
+   "speaker": "N"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 11.63,
+   "speaker": "N",
+   "text": "In the heart of Samarkand, one of the oldest cities in Central Asia, there is a square that has stopped travellers in their tracks for centuries. It's called the Registan."
+  },
+  {
+   "start": 12.03,
+   "end": 24.19,
+   "speaker": "N",
+   "text": "The name is usually translated as sandy place, and long before it became famous for its buildings, it was a busy public square, a place for markets, gatherings and royal announcements."
+  },
+  {
+   "start": 24.59,
+   "end": 44.43,
+   "speaker": "N",
+   "text": "Today, three great madrasas, or religious schools, face each other across the square. They were built over more than two centuries, yet together they look almost as if they were designed as one. To understand how, I met Dilnoza, a historian who has been guiding visitors here for many years."
+  },
+  {
+   "start": 45.08,
+   "end": 59.61,
+   "speaker": "D",
+   "text": "People often assume the three buildings went up at the same time. They didn't. The oldest is the one on the western side, the Ulugh Beg Madrasa. It was finished around fourteen twenty, when Ulugh Beg was governing Samarkand."
+  },
+  {
+   "start": 60.26,
+   "end": 69.17,
+   "speaker": "N",
+   "text": "Ulugh Beg was a grandson of Timur, the conqueror known in Europe as Tamerlane. But he's remembered less as a warrior than as a scholar."
+  },
+  {
+   "start": 69.82,
+   "end": 84.89,
+   "speaker": "D",
+   "text": "Exactly. He was a ruler, but his real passion was astronomy and mathematics. He built a famous observatory on a hill outside the city, and his madrasa was one of the leading places of learning in the Islamic world at that time."
+  },
+  {
+   "start": 85.29,
+   "end": 101.18,
+   "speaker": "D",
+   "text": "Students studied not only religion but also astronomy, mathematics and philosophy. When you stand in front of it, look at the tilework on the main entrance. There are star patterns in the design, and many people see that as a reminder of what Ulugh Beg loved."
+  },
+  {
+   "start": 101.83,
+   "end": 123.01,
+   "speaker": "N",
+   "text": "For about two hundred years, the Ulugh Beg Madrasa stood with very different buildings around it. Then, in the seventeenth century, a governor of Samarkand, Yalangtush Bahodur, ordered new buildings for the square. The first was built directly opposite Ulugh Beg's madrasa, and was designed to mirror it."
+  },
+  {
+   "start": 123.66,
+   "end": 134.27,
+   "speaker": "D",
+   "text": "That's the Sher-Dor Madrasa, finished in the sixteen thirties. Sher-Dor means something like having lions, or tigers, and you'll understand why when you see the entrance."
+  },
+  {
+   "start": 134.67,
+   "end": 142.86,
+   "speaker": "D",
+   "text": "High above the arch there are two big striped cats chasing deer, and behind each animal there's a rising sun with a human face."
+  },
+  {
+   "start": 143.51,
+   "end": 150.7,
+   "speaker": "N",
+   "text": "That's surprising, because images of living creatures are very rare in Islamic religious buildings."
+  },
+  {
+   "start": 151.35,
+   "end": 167.71,
+   "speaker": "D",
+   "text": "It is very unusual, and historians still discuss exactly what the builders meant by it. Some see it as a symbol of the ruler's power, others link it to much older Persian traditions. Either way, it's become one of the best-known images in Uzbekistan."
+  },
+  {
+   "start": 168.36,
+   "end": 183.44,
+   "speaker": "N",
+   "text": "The third building closed the square on its northern side. The Tilya-Kori Madrasa was built from the sixteen forties onwards, and it had a double role. It was a school, but it was also the city's main mosque for Friday prayers."
+  },
+  {
+   "start": 184.09,
+   "end": 197.02,
+   "speaker": "D",
+   "text": "And Tilya-Kori means covered with gold, or gilded. Walk inside the mosque and look up. The walls and the ceiling are richly decorated with gold, and it's a very different experience from the blue tiles outside."
+  },
+  {
+   "start": 197.67,
+   "end": 215.78,
+   "speaker": "N",
+   "text": "Over the centuries, the Registan suffered. Earthquakes cracked the walls, and some minarets began to lean. In the twentieth century, engineers and restorers carried out major repairs, straightening a leaning minaret and rebuilding large sections of tilework."
+  },
+  {
+   "start": 216.43,
+   "end": 227.46,
+   "speaker": "D",
+   "text": "Some visitors ask me whether so much restoration makes the buildings less authentic. It's a fair question. But without that work, parts of the square might not be standing today."
+  },
+  {
+   "start": 228.11,
+   "end": 245.8,
+   "speaker": "N",
+   "text": "In two thousand and one, Samarkand was added to UNESCO's World Heritage list. Today, the Registan is no longer a market, but in a way it's still a gathering place, for tourists, for students, and for local families taking photographs in the evening light."
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "type": "ordering",
+   "prompt": "Put these events in the order in which they happened.",
+   "data": {
+    "events": [
+     {
+      "id": "a",
+      "text": "Restorers straighten a leaning minaret."
+     },
+     {
+      "id": "b",
+      "text": "The Sher-Dor Madrasa is finished."
+     },
+     {
+      "id": "c",
+      "text": "Samarkand joins UNESCO's World Heritage list."
+     },
+     {
+      "id": "d",
+      "text": "The Ulugh Beg Madrasa is finished."
+     },
+     {
+      "id": "e",
+      "text": "Work on the Tilya-Kori Madrasa begins."
+     }
+    ]
+   },
+   "answer": {
+    "order": [
+     "d",
+     "b",
+     "e",
+     "a",
+     "c"
+    ]
+   },
+   "explanation": "Ulugh Beg's madrasa \"was finished around fourteen twenty\". Sher-Dor was \"finished in the sixteen thirties\". Tilya-Kori \"was built from the sixteen forties onwards\". The repairs, including \"straightening a leaning minaret\", were \"in the twentieth century\". UNESCO came last: \"In two thousand and one\"."
+  },
+  {
+   "type": "matching_information",
+   "prompt": "Which madrasa does each statement describe? You can use a letter more than once.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "It stands on the western side of the square."
+     },
+     {
+      "id": "2",
+      "text": "Its entrance shows animals and suns with human faces."
+     },
+     {
+      "id": "3",
+      "text": "It also served as the main mosque for Friday prayers."
+     },
+     {
+      "id": "4",
+      "text": "It was designed to mirror an older building opposite it."
+     },
+     {
+      "id": "5",
+      "text": "Gold decoration covers its walls and ceiling inside."
+     },
+     {
+      "id": "6",
+      "text": "Students there studied astronomy and philosophy as well as religion."
+     },
+     {
+      "id": "7",
+      "text": "It stands on the northern side of the square."
+     }
+    ],
+    "options": [
+     {
+      "id": "a",
+      "text": "Ulugh Beg Madrasa"
+     },
+     {
+      "id": "b",
+      "text": "Sher-Dor Madrasa"
+     },
+     {
+      "id": "c",
+      "text": "Tilya-Kori Madrasa"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "a"
+     ],
+     "2": [
+      "b"
+     ],
+     "3": [
+      "c"
+     ],
+     "4": [
+      "b"
+     ],
+     "5": [
+      "c"
+     ],
+     "6": [
+      "a"
+     ],
+     "7": [
+      "c"
+     ]
+    }
+   },
+   "explanation": "1: \"The oldest is the one on the western side, the Ulugh Beg Madrasa.\" 2: Sher-Dor: \"two big striped cats chasing deer... a rising sun with a human face.\" 3: Tilya-Kori \"was also the city's main mosque for Friday prayers.\" 4: Sher-Dor \"was built directly opposite Ulugh Beg's madrasa, and was designed to mirror it.\" 5: Tilya-Kori: \"The walls and the ceiling are richly decorated with gold.\" 6: At Ulugh Beg's madrasa, \"Students studied not only religion but also astronomy, mathematics and philosophy.\" 7: \"The third building closed the square on its northern side. The Tilya-Kori Madrasa\"."
+  },
+  {
+   "type": "gap_fill",
+   "prompt": "Complete the sentences. Write NO MORE THAN TWO WORDS for each answer.",
+   "data": {
+    "max_words": 2,
+    "text": "The name Registan is usually translated as [[1]].\nUlugh Beg built an [[2]] on a hill outside the city.\nThe name Tilya-Kori means covered with gold, or [[3]].\nEarthquakes cracked the walls, and some [[4]] began to lean."
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "sandy place",
+      "a sandy place"
+     ],
+     "2": [
+      "observatory"
+     ],
+     "3": [
+      "gilded"
+     ],
+     "4": [
+      "minarets"
+     ]
+    }
+   },
+   "explanation": "1: \"The name is usually translated as sandy place.\" 2: \"He built a famous observatory on a hill outside the city.\" 3: \"Tilya-Kori means covered with gold, or gilded.\" 4: \"Earthquakes cracked the walls, and some minarets began to lean.\""
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "Why is the decoration on the Sher-Dor Madrasa described as surprising?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Pictures of living creatures are very rare on Islamic religious buildings."
+     },
+     {
+      "id": "b",
+      "text": "It was copied from the Ulugh Beg Madrasa."
+     },
+     {
+      "id": "c",
+      "text": "It was added during the twentieth-century repairs."
+     },
+     {
+      "id": "d",
+      "text": "Historians agree that it has no meaning."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "a"
+     ]
+    }
+   },
+   "explanation": "\"That's surprising, because images of living creatures are very rare in Islamic religious buildings.\" The building mirrors Ulugh Beg's madrasa in shape, but the animals are not copied from it. Historians \"still discuss\" the meaning, so they do not agree it has none."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "What is Dilnoza's view of the twentieth-century restoration?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "It made the buildings look false and should not have happened."
+     },
+     {
+      "id": "b",
+      "text": "Visitors' doubts are understandable, but the work probably saved parts of the square."
+     },
+     {
+      "id": "c",
+      "text": "It was done too late to protect the minarets."
+     },
+     {
+      "id": "d",
+      "text": "Most visitors do not notice it."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"It's a fair question. But without that work, parts of the square might not be standing today.\" She accepts the question is reasonable but defends the work, so a is wrong. She does not say it was too late or that visitors don't notice."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "madrasa",
+   "pos": "noun",
+   "ipa": "/məˈdræsə/",
+   "definition": "a traditional Islamic school or college",
+   "uzbek": "madrasa",
+   "example": "Three great madrasas face each other across the square.",
+   "collocations": [
+    "a historic madrasa",
+    "study at a madrasa"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "scholar",
+   "pos": "noun",
+   "ipa": "/ˈskɒlə(r)/",
+   "definition": "a person who studies a subject in great depth",
+   "uzbek": "olim, alloma",
+   "example": "He's remembered less as a warrior than as a scholar.",
+   "collocations": [
+    "a respected scholar",
+    "a leading scholar"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "observatory",
+   "pos": "noun",
+   "ipa": "/əbˈzɜːvətri/",
+   "definition": "a building with equipment for studying the stars and planets",
+   "uzbek": "rasadxona",
+   "example": "He built a famous observatory on a hill outside the city.",
+   "collocations": [
+    "build an observatory",
+    "an astronomical observatory"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "mirror",
+   "pos": "verb",
+   "ipa": "/ˈmɪrə(r)/",
+   "definition": "to be very similar to something, like a copy facing it",
+   "uzbek": "aks ettirmoq, o'xshatib qurmoq",
+   "example": "The new madrasa was designed to mirror the old one.",
+   "collocations": [
+    "closely mirror",
+    "mirror the design"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "gilded",
+   "pos": "adjective",
+   "ipa": "/ˈɡɪldɪd/",
+   "definition": "covered with a thin layer of gold",
+   "uzbek": "zarhal, oltin bilan qoplangan",
+   "example": "Tilya-Kori means covered with gold, or gilded.",
+   "collocations": [
+    "a gilded ceiling",
+    "gilded decoration"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "restoration",
+   "pos": "noun",
+   "ipa": "/ˌrestəˈreɪʃn/",
+   "definition": "the work of repairing an old building so it looks as it did originally",
+   "uzbek": "ta'mirlash, qayta tiklash",
+   "example": "Does so much restoration make the buildings less authentic?",
+   "collocations": [
+    "major restoration",
+    "restoration work"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "authentic",
+   "pos": "adjective",
+   "ipa": "/ɔːˈθentɪk/",
+   "definition": "real and original, not a copy",
+   "uzbek": "haqiqiy, asl",
+   "example": "Some visitors ask whether the buildings are less authentic.",
+   "collocations": [
+    "authentic buildings",
+    "feel authentic"
+   ],
+   "cefr": "B2",
+   "approved": true
+  }
+ ]
+}

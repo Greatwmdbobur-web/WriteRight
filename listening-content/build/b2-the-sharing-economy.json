@@ -1,0 +1,565 @@
+{
+ "slug": "b2-the-sharing-economy",
+ "title": "The Sharing Economy",
+ "summary": "A short business lecture on sharing platforms: what they are, why they grew so fast, the problems they cause for housing and workers, and where they may be heading.",
+ "level": "B2",
+ "content_type": "monologue",
+ "accent": "american",
+ "categories": [
+  "business-english",
+  "academic-lectures",
+  "american-english"
+ ],
+ "pre_listening": {
+  "intro": "You will hear a short lecture-style talk for first-year business students. The lecturer explains the sharing economy in five parts.",
+  "warmup": [
+   "Have you ever used an app to rent a room, share a car or borrow something from a stranger?",
+   "Is it better to own a car or to pay for a taxi or rented car when you need one?"
+  ],
+  "prediction": [
+   "The lecturer talks about problems caused by sharing platforms. What problems can you guess?"
+  ],
+  "tips": [
+   "Listen to the introduction carefully: the lecturer tells you the plan of the talk. Use it to follow the five parts."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Which sharing platforms are popular in your city? Who benefits from them, and who might lose out?",
+   "Would you rent your room or lend your car to a stranger through an app? Why or why not?"
+  ],
+  "speaking": [
+   "Explain the difference between owning and accessing, using an example from your own life."
+  ],
+  "writing": "Write a paragraph (150-180 words) about one sharing platform: who benefits from it and who might lose out.",
+  "critical": [
+   "The lecturer says the word sharing is \"a bit misleading\". Can you think of other business words that make something sound nicer than it is?"
+  ]
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 3,
+ "duration_band": "short",
+ "duration_sec": 202,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "M",
+   "name": "Marcus Webb",
+   "role": "Business studies lecturer",
+   "accent": "american"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/b2-the-sharing-economy.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 11.59,
+   "speaker": "M"
+  },
+  {
+   "start": 11.99,
+   "end": 21.25,
+   "speaker": "M"
+  },
+  {
+   "start": 21.65,
+   "end": 37.71,
+   "speaker": "M"
+  },
+  {
+   "start": 38.11,
+   "end": 48.05,
+   "speaker": "M"
+  },
+  {
+   "start": 48.45,
+   "end": 62.3,
+   "speaker": "M"
+  },
+  {
+   "start": 62.7,
+   "end": 71.98,
+   "speaker": "M"
+  },
+  {
+   "start": 72.38,
+   "end": 82.98,
+   "speaker": "M"
+  },
+  {
+   "start": 83.38,
+   "end": 97.33,
+   "speaker": "M"
+  },
+  {
+   "start": 97.73,
+   "end": 109.68,
+   "speaker": "M"
+  },
+  {
+   "start": 110.08,
+   "end": 124.86,
+   "speaker": "M"
+  },
+  {
+   "start": 125.26,
+   "end": 140.49,
+   "speaker": "M"
+  },
+  {
+   "start": 140.89,
+   "end": 148.0,
+   "speaker": "M"
+  },
+  {
+   "start": 148.4,
+   "end": 164.61,
+   "speaker": "M"
+  },
+  {
+   "start": 165.01,
+   "end": 174.08,
+   "speaker": "M"
+  },
+  {
+   "start": 174.48,
+   "end": 191.29,
+   "speaker": "M"
+  },
+  {
+   "start": 191.69,
+   "end": 201.33,
+   "speaker": "M"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 11.59,
+   "speaker": "M",
+   "text": "Good morning, everyone. Today I want to talk about something that most of you have probably used without thinking of it as an economic model at all. I'm talking about the sharing economy."
+  },
+  {
+   "start": 11.99,
+   "end": 21.25,
+   "speaker": "M",
+   "text": "I'll start with what it actually is, then look at why it grew so quickly, then at some of the problems it has created, and finally at where it might be heading."
+  },
+  {
+   "start": 21.65,
+   "end": 37.71,
+   "speaker": "M",
+   "text": "So, first, a definition. The sharing economy usually refers to platforms, mostly apps, that let people rent out things they own but don't use all the time. A spare room, a car that sits in the driveway most of the day, a drill that you use twice a year."
+  },
+  {
+   "start": 38.11,
+   "end": 48.05,
+   "speaker": "M",
+   "text": "The key idea is that the platform doesn't own these things. It simply connects the person who has something with the person who needs it, and it takes a fee for each transaction."
+  },
+  {
+   "start": 48.45,
+   "end": 62.3,
+   "speaker": "M",
+   "text": "Now, why did this model take off? I'd point to three things. The first is the smartphone. Before everyone carried a phone with maps and online payment, arranging to borrow a stranger's car was simply too complicated."
+  },
+  {
+   "start": 62.7,
+   "end": 71.98,
+   "speaker": "M",
+   "text": "The second is trust. Rating systems, where both sides review each other after every exchange, made people far more willing to deal with strangers."
+  },
+  {
+   "start": 72.38,
+   "end": 82.98,
+   "speaker": "M",
+   "text": "And the third is money. For owners, it's a way to earn something from things that were just sitting there. For users, it's often cheaper than buying, or than using a traditional business."
+  },
+  {
+   "start": 83.38,
+   "end": 97.33,
+   "speaker": "M",
+   "text": "Let me give you an example. Imagine a woman, let's call her Priya, who lives in a city flat and needs a car perhaps once a month to visit her parents. Owning a car would cost her insurance, parking and repairs, all year round."
+  },
+  {
+   "start": 97.73,
+   "end": 109.68,
+   "speaker": "M",
+   "text": "With a car-sharing app, she pays only for the hours she drives. For her, access is more valuable than ownership. And that shift, from owning to accessing, is really at the heart of the whole movement."
+  },
+  {
+   "start": 110.08,
+   "end": 124.86,
+   "speaker": "M",
+   "text": "But, and it's a big but, the story isn't entirely positive. Let's turn to the problems. In some popular cities, so many flats have been turned into short-term rentals for tourists that there are fewer homes for local people, and rents have gone up."
+  },
+  {
+   "start": 125.26,
+   "end": 140.49,
+   "speaker": "M",
+   "text": "Many cities have responded by limiting how many nights a year a home can be rented out. Then there's the question of workers. People who drive or deliver for these platforms are often treated as independent, so they may not get sick pay or holiday pay."
+  },
+  {
+   "start": 140.89,
+   "end": 148.0,
+   "speaker": "M",
+   "text": "Critics argue that the word sharing is a bit misleading here. Very little is actually being shared. It's being sold."
+  },
+  {
+   "start": 148.4,
+   "end": 164.61,
+   "speaker": "M",
+   "text": "There's also a question of fairness to traditional businesses. A hotel has to follow strict safety rules and pay certain taxes. A private host may not, at least not to the same degree. So hotels, understandably, feel that the competition isn't equal."
+  },
+  {
+   "start": 165.01,
+   "end": 174.08,
+   "speaker": "M",
+   "text": "So where is it heading? My own view is that the sharing economy won't disappear, but it will become more regulated, and probably a bit less exciting."
+  },
+  {
+   "start": 174.48,
+   "end": 191.29,
+   "speaker": "M",
+   "text": "We're also seeing a return to the original, more community-based idea. Tool libraries, for instance, where neighbours borrow equipment for free, or apps that help people give away food they won't eat. These are less about profit and more about using resources sensibly."
+  },
+  {
+   "start": 191.69,
+   "end": 201.33,
+   "speaker": "M",
+   "text": "For next week, I'd like you to choose one sharing platform you know and think about who benefits from it and who might lose out. We'll discuss your examples in the seminar."
+  }
+ ],
+ "sections": [
+  {
+   "title": "Part 1",
+   "start": 21.25,
+   "end": 48.05
+  },
+  {
+   "title": "Part 2",
+   "start": 48.05,
+   "end": 82.98
+  },
+  {
+   "title": "Part 3",
+   "start": 82.98,
+   "end": 109.68
+  },
+  {
+   "title": "Part 4",
+   "start": 109.68,
+   "end": 164.61
+  },
+  {
+   "title": "Part 5",
+   "start": 164.61,
+   "end": 202.13
+  }
+ ],
+ "questions": [
+  {
+   "type": "matching_headings",
+   "prompt": "Choose the best heading for each part of the talk. There are two extra headings.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "Part 1"
+     },
+     {
+      "id": "2",
+      "text": "Part 2"
+     },
+     {
+      "id": "3",
+      "text": "Part 3"
+     },
+     {
+      "id": "4",
+      "text": "Part 4"
+     },
+     {
+      "id": "5",
+      "text": "Part 5"
+     }
+    ],
+    "options": [
+     {
+      "id": "a",
+      "text": "What the sharing economy is"
+     },
+     {
+      "id": "b",
+      "text": "Reasons for rapid growth"
+     },
+     {
+      "id": "c",
+      "text": "One person's choice of access over ownership"
+     },
+     {
+      "id": "d",
+      "text": "Costs for cities, workers and hotels"
+     },
+     {
+      "id": "e",
+      "text": "Likely future directions"
+     },
+     {
+      "id": "f",
+      "text": "How to start your own sharing platform"
+     },
+     {
+      "id": "g",
+      "text": "Renting and borrowing before the internet"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "a"
+     ],
+     "2": [
+      "b"
+     ],
+     "3": [
+      "c"
+     ],
+     "4": [
+      "d"
+     ],
+     "5": [
+      "e"
+     ]
+    }
+   },
+   "explanation": "Part 1: \"So, first, a definition.\" Part 2: \"why did this model take off? I'd point to three things.\" Part 3: the example of Priya, for whom \"access is more valuable than ownership\". Part 4: \"Let's turn to the problems\": housing, workers and hotels. Part 5: \"So where is it heading?\" The talk never explains how to start a platform (f), and it only mentions life \"Before everyone carried a phone\" briefly as a reason for growth, not as a topic (g)."
+  },
+  {
+   "type": "note_completion",
+   "prompt": "Complete the notes. Write ONE WORD for each answer.",
+   "data": {
+    "title": "The sharing economy: lecture notes",
+    "max_words": 1,
+    "text": "Platforms do not own the items; they take a fee for each [[1]]\nReasons for growth: the [[2]], rating systems that build trust, and money\nPriya pays only for the [[3]] she drives\nSome cities limit the number of [[4]] a home can be rented per year\nPlatform workers may not get sick pay or [[5]] pay\nCommunity example: tool [[6]], where neighbours borrow equipment for free"
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "transaction"
+     ],
+     "2": [
+      "smartphone"
+     ],
+     "3": [
+      "hours"
+     ],
+     "4": [
+      "nights"
+     ],
+     "5": [
+      "holiday",
+      "vacation"
+     ],
+     "6": [
+      "libraries"
+     ]
+    }
+   },
+   "explanation": "1: \"it takes a fee for each transaction\". 2: \"The first is the smartphone.\" 3: \"she pays only for the hours she drives\". 4: \"limiting how many nights a year a home can be rented out\". 5: \"they may not get sick pay or holiday pay\". 6: \"Tool libraries, for instance, where neighbours borrow equipment for free\"."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "What do critics mean when they say \"Very little is actually being shared. It's being sold\"?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Most platforms are commercial businesses, not generous exchanges between people."
+     },
+     {
+      "id": "b",
+      "text": "Few people actually use sharing apps."
+     },
+     {
+      "id": "c",
+      "text": "Owners refuse to lend their most expensive possessions."
+     },
+     {
+      "id": "d",
+      "text": "Workers do not share their income with the platforms."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "a"
+     ]
+    }
+   },
+   "explanation": "The critics say \"the word sharing is a bit misleading\": people pay and platforms take a fee, so it is really a market. The lecturer never says few people use the apps, and the other options are not mentioned."
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Do the statements agree with the talk? Choose True, False or Not Given.",
+   "data": {
+    "statements": [
+     {
+      "id": "1",
+      "text": "Sharing platforms usually own the items that people rent."
+     },
+     {
+      "id": "2",
+      "text": "Rating systems made people more willing to deal with strangers."
+     },
+     {
+      "id": "3",
+      "text": "The lecturer has used a car-sharing app himself."
+     },
+     {
+      "id": "4",
+      "text": "The lecturer thinks hotels are wrong to complain about the competition."
+     },
+     {
+      "id": "5",
+      "text": "The lecturer expects the sharing economy to disappear within a few years."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "F"
+     ],
+     "2": [
+      "T"
+     ],
+     "3": [
+      "NG"
+     ],
+     "4": [
+      "F"
+     ],
+     "5": [
+      "F"
+     ]
+    }
+   },
+   "explanation": "1: \"the platform doesn't own these things.\" 2: Rating systems \"made people far more willing to deal with strangers.\" 3: Priya is an imagined example (\"let's call her Priya\"); he never says what he does himself. 4: \"So hotels, understandably, feel that the competition isn't equal\": \"understandably\" shows he sees their point. 5: \"the sharing economy won't disappear, but it will become more regulated.\""
+  }
+ ],
+ "vocab": [
+  {
+   "word": "platform",
+   "pos": "noun",
+   "ipa": "/ˈplætfɔːm/",
+   "definition": "a website or app that connects people so they can buy, sell or exchange things",
+   "uzbek": "platforma",
+   "example": "Platforms let people rent out things they own.",
+   "collocations": [
+    "an online platform",
+    "a sharing platform"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "transaction",
+   "pos": "noun",
+   "ipa": "/trænˈzækʃn/",
+   "definition": "one act of buying, selling or paying",
+   "uzbek": "bitim, to'lov amaliyoti",
+   "example": "The platform takes a fee for each transaction.",
+   "collocations": [
+    "a transaction fee",
+    "complete a transaction"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "take off",
+   "pos": "phrasal verb",
+   "ipa": "/teɪk ˈɒf/",
+   "definition": "to suddenly become successful or popular",
+   "uzbek": "tez rivojlanib ketmoq, ommalashmoq",
+   "example": "Why did this model take off?",
+   "collocations": [
+    "really take off",
+    "take off quickly"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "ownership",
+   "pos": "noun",
+   "ipa": "/ˈəʊnəʃɪp/",
+   "definition": "the fact of owning something",
+   "uzbek": "egalik",
+   "example": "For her, access is more valuable than ownership.",
+   "collocations": [
+    "car ownership",
+    "home ownership"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "misleading",
+   "pos": "adjective",
+   "ipa": "/ˌmɪsˈliːdɪŋ/",
+   "definition": "giving the wrong idea or impression",
+   "uzbek": "chalg'ituvchi, noto'g'ri tasavvur beruvchi",
+   "example": "Critics argue that the word sharing is a bit misleading.",
+   "collocations": [
+    "slightly misleading",
+    "misleading information"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "regulated",
+   "pos": "adjective",
+   "ipa": "/ˈreɡjuleɪtɪd/",
+   "definition": "controlled by official rules",
+   "uzbek": "qonun-qoidalar bilan tartibga solingan",
+   "example": "It will become more regulated.",
+   "collocations": [
+    "heavily regulated",
+    "strictly regulated"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "lose out",
+   "pos": "phrasal verb",
+   "ipa": "/luːz ˈaʊt/",
+   "definition": "to not get an advantage that others get",
+   "uzbek": "yutqazmoq, zarar ko'rmoq",
+   "example": "Think about who benefits and who might lose out.",
+   "collocations": [
+    "lose out on",
+    "lose out to"
+   ],
+   "cefr": "B2",
+   "approved": true
+  }
+ ]
+}
