@@ -1,0 +1,80 @@
+{
+ "slug": "b1-the-wrong-email",
+ "title": "The Wrong Email",
+ "summary": "Rosa writes a joke about her boss's long meetings and sends it to a friend. Or that's what she thinks. A short story about a mistake at work and an unexpected result.",
+ "level": "B1", "content_type": "story", "accent": "american", "difficulty": 3, "featured": false,
+ "categories": ["short-stories", "business-english"],
+ "speakers": [
+  {"id": "N", "name": "Narrator", "role": "Storyteller", "voice": "am_michael", "accent": "american"}
+ ],
+ "settings": {"transcript": "after", "exam_max_plays": 2, "exam_allow_pause": false},
+ "pre_listening": {
+  "intro": "You will hear a short story about Rosa, who works in the office of a travel company.",
+  "warmup": ["Have you ever sent a message to the wrong person? What happened?", "What makes a work meeting good or bad?"],
+  "prediction": ["Rosa sends an email to the wrong person. Who do you think receives it? How does that person react?"]
+ },
+ "lines": [
+  {"s": "N", "t": "Rosa Mendes had worked at Bluehill Travel for two years, and she liked almost everything about her job. Almost everything. The one thing she couldn't stand was the Monday meeting."},
+  {"s": "N", "t": "Every Monday at nine, her manager, Nigel Hart, called the whole team into a small room with no windows. The meetings were supposed to last thirty minutes. They never did. Last week's meeting, about a new printer, had lasted two hours."},
+  {"s": "N", "t": "One Friday afternoon, Rosa received the invitation for the next meeting. The subject was the new printer, part two. She laughed and quickly wrote an email to her friend Nina Harper in the marketing department."},
+  {"s": "N", "t": "Another printer meeting on Monday, she wrote. I'm going to bring a pillow and a sandwich. Wake me up when it's lunchtime."},
+  {"s": "N", "t": "She typed the letter N in the address box, pressed enter and clicked send. Three seconds later, she looked at the screen and her heart stopped. The email hadn't gone to Nina Harper. It had gone to Nigel Hart."},
+  {"s": "N", "t": "Rosa called the tech support team immediately. Could they delete an email that was already sent? Sorry, said the young man on the phone. Once it's gone, it's gone."},
+  {"s": "N", "t": "For a few minutes she thought about pretending it was a joke for Nigel. Then she thought about pretending she was ill on Monday. In the end, she decided the only honest thing to do was to speak to him before he read it."},
+  {"s": "N", "t": "But Nigel was in another meeting until five o'clock. Rosa waited outside the door for an hour, feeling sick. When he finally came out, he was holding his phone, and he looked at her without smiling."},
+  {"s": "N", "t": "I've read it, he said. Rosa started to apologise, but he lifted his hand. Then, to her surprise, he laughed. A pillow is actually a good idea, he said. Do you know, nobody has ever told me that my meetings are too long? What would you change?"},
+  {"s": "N", "t": "So Rosa told him. Send a short plan before the meeting. Finish after thirty minutes, even if not everything is discussed. And maybe have the meeting standing up."},
+  {"s": "N", "t": "The following Monday, the team stood in a circle with coffee in their hands. The meeting took twenty-five minutes. Everyone was amazed. Soon the whole office was calling it Rosa's rule."},
+  {"s": "N", "t": "Rosa still writes funny emails to Nina. But now she checks the address twice before she presses send."}
+ ],
+ "questions": [
+  {"type": "ordering", "prompt": "Put the events of the story in the correct order.",
+   "data": {"events": [
+     {"id": "c", "text": "Rosa phones the tech support team."},
+     {"id": "e", "text": "The team has a much shorter meeting."},
+     {"id": "a", "text": "Rosa gets an invitation to the next meeting."},
+     {"id": "d", "text": "Rosa waits outside a meeting room."},
+     {"id": "b", "text": "Rosa sends the email to the wrong person."}]},
+   "answer": {"order": ["a", "b", "c", "d", "e"]},
+   "explanation": "She \"received the invitation\", wrote the email and sent it to Nigel by mistake, \"called the tech support team immediately\", then \"waited outside the door for an hour\", and \"The following Monday\" the meeting took twenty-five minutes."},
+  {"type": "sentence_completion", "prompt": "Complete the sentences. Write NO MORE THAN TWO WORDS or A NUMBER.",
+   "data": {"max_words": 2, "text": "Rosa has worked at Bluehill Travel for [[1]] years.\nThe Monday meetings were supposed to last [[2]] minutes.\nIn her email, Rosa joked about bringing a pillow and a [[3]].\nNina works in the [[4]] department."},
+   "answer": {"items": {"1": ["two", "2"], "2": ["thirty", "30"], "3": ["sandwich"], "4": ["marketing"]}},
+   "explanation": "\"for two years\" / \"supposed to last thirty minutes\" (two hours is how long last week's meeting lasted) / \"bring a pillow and a sandwich\" / \"Nina Harper in the marketing department\"."},
+  {"type": "true_false_not_given", "prompt": "Do these statements agree with the story? Choose True, False or Not Given.",
+   "data": {"mode": "tfng", "statements": [
+     {"id": "1", "text": "The IT department was able to delete the email."},
+     {"id": "2", "text": "Rosa decided to say she was ill on Monday."},
+     {"id": "3", "text": "Nigel had already read the email when Rosa spoke to him."},
+     {"id": "4", "text": "Nigel bought a new printer after the meeting."},
+     {"id": "5", "text": "Nobody had complained to Nigel about his meetings before."}]},
+   "answer": {"items": {"1": ["F"], "2": ["F"], "3": ["T"], "4": ["NG"], "5": ["T"]}},
+   "explanation": "1: \"Once it's gone, it's gone.\" 2: she only \"thought about pretending she was ill\"; in the end she decided to speak to him. 3: \"I've read it, he said.\" 4: we never hear what happened with the printer. 5: \"nobody has ever told me that my meetings are too long\"."},
+  {"type": "multiple_choice", "prompt": "Why did the email go to Nigel?",
+   "data": {"options": [{"id": "a", "text": "Rosa wanted him to see it."}, {"id": "b", "text": "The computer chose a different name beginning with N."}, {"id": "c", "text": "Nina sent it on to Nigel."}]},
+   "answer": {"items": {"q": ["b"]}},
+   "explanation": "\"She typed the letter N in the address box, pressed enter and clicked send\", and the email \"had gone to Nigel Hart\" instead of Nina Harper. She did not want him to see it, and Nina never received it."},
+  {"type": "multiple_choice", "prompt": "Which of these was NOT one of Rosa's suggestions?",
+   "data": {"options": [{"id": "a", "text": "Send a short plan before the meeting."}, {"id": "b", "text": "Hold the meeting in a room with windows."}, {"id": "c", "text": "Stop after thirty minutes."}, {"id": "d", "text": "Stand during the meeting."}]},
+   "answer": {"items": {"q": ["b"]}},
+   "explanation": "Her ideas were: \"Send a short plan before the meeting. Finish after thirty minutes ... And maybe have the meeting standing up.\" The room with no windows is described at the start, but she does not suggest changing it."},
+  {"type": "multiple_choice", "prompt": "What is the main lesson of the story?",
+   "data": {"options": [{"id": "a", "text": "Never write jokes about your manager."}, {"id": "b", "text": "Being honest about a mistake can lead to something good."}, {"id": "c", "text": "Tech support teams can solve most problems."}]},
+   "answer": {"items": {"q": ["b"]}},
+   "explanation": "Rosa chose \"the only honest thing to do\", and the result was shorter meetings and \"Rosa's rule\". She still writes funny emails to Nina, so a is not the lesson, and tech support could not help."}
+ ],
+ "vocab": [
+  {"word": "can't stand", "pos": "phrase", "definition": "to dislike something very much", "uzbek": "yoqtirmaslik, toqat qila olmaslik", "example": "The one thing she couldn't stand was the Monday meeting.", "ipa": "/kɑːnt stænd/", "collocations": ["can't stand something", "can't stand doing something"], "cefr": "B1", "approved": true},
+  {"word": "be supposed to", "pos": "phrase", "definition": "used to say what should happen, often when it does not", "uzbek": "...ishi kerak edi (mo'ljallangan)", "example": "The meetings were supposed to last thirty minutes.", "ipa": "/bi səˈpəʊzd tə/", "collocations": ["be supposed to start", "be supposed to finish"], "cefr": "B1", "approved": true},
+  {"word": "pretend", "pos": "verb", "definition": "to behave as if something is true when it is not", "uzbek": "o'zini ...dek ko'rsatmoq", "example": "She thought about pretending she was ill.", "ipa": "/prɪˈtend/", "collocations": ["pretend to be", "pretend that"], "cefr": "B1", "approved": true},
+  {"word": "apologise", "pos": "verb", "definition": "to say you are sorry", "uzbek": "kechirim so'ramoq", "example": "Rosa started to apologise.", "ipa": "/əˈpɒlədʒaɪz/", "collocations": ["apologise for something", "apologise to someone"], "cefr": "B1", "approved": true},
+  {"word": "to her surprise", "pos": "phrase", "definition": "in a way that she did not expect", "uzbek": "uni hayron qoldirib", "example": "Then, to her surprise, he laughed.", "ipa": "/tə hə səˈpraɪz/", "collocations": ["to my surprise", "much to her surprise"], "cefr": "B1", "approved": true},
+  {"word": "amazed", "pos": "adjective", "definition": "very surprised", "uzbek": "hayratda qolgan", "example": "Everyone was amazed.", "ipa": "/əˈmeɪzd/", "collocations": ["amazed at something", "absolutely amazed"], "cefr": "B1", "approved": true}
+ ],
+ "post_listening": {
+  "discussion": ["What would you do if you sent a message like Rosa's to the wrong person?", "Do you think Nigel reacted well? Why?"],
+  "speaking": ["Retell the story in your own words to a partner. Try to use: supposed to, couldn't stand, to her surprise."],
+  "writing": "Write the email (60–80 words) that Nigel might send to the team to explain the new meeting rules.",
+  "critical": ["Nigel says nobody had told him his meetings were too long. Why do you think people often don't give honest feedback to their managers?"]
+ }
+}

@@ -1,0 +1,479 @@
+{
+ "slug": "b2-minimalism-podcast",
+ "title": "Living with Less",
+ "summary": "Two podcast hosts talk about minimalism: one gave away most of her things a year ago, the other has doubts. What really changes when you own less?",
+ "level": "B2",
+ "content_type": "podcast",
+ "accent": "british",
+ "difficulty": 3,
+ "featured": false,
+ "categories": [
+  "health-lifestyle",
+  "podcasts",
+  "british-english"
+ ],
+ "speakers": [
+  {
+   "id": "H",
+   "name": "Hannah",
+   "role": "Podcast host",
+   "voice": "bf_emma",
+   "accent": "british"
+  },
+  {
+   "id": "J",
+   "name": "Joe",
+   "role": "Podcast host",
+   "voice": "bm_lewis",
+   "accent": "british"
+  }
+ ],
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "pre_listening": {
+  "intro": "You will hear two hosts of a lifestyle podcast. Hannah tried minimalism for a year. Joe is not so sure it is a good idea.",
+  "warmup": [
+   "How many things in your room do you use every week? How many do you almost never use?",
+   "Do you find it easy or hard to throw things away?"
+  ],
+  "prediction": [
+   "What problems might someone have after giving away half of what they own?"
+  ],
+  "tips": [
+   "Joe and Hannah often agree only partly. Listen for phrases like \"That's a fair criticism\", \"I won't argue with that\" and \"Although\"."
+  ]
+ },
+ "lines": [
+  {
+   "s": "H",
+   "t": "Hello and welcome to Small Changes, the podcast about everyday habits. I'm Hannah."
+  },
+  {
+   "s": "J",
+   "t": "And I'm Joe. Today's topic is minimalism, which, for anyone who hasn't come across it, is basically the idea of owning fewer things and being happier because of it. And Hannah has a confession to make."
+  },
+  {
+   "s": "H",
+   "t": "I do. A year ago I decided to get rid of more than half of what I owned. Clothes, books, kitchen gadgets I never used. I counted, and I went from about ninety items of clothing to around thirty."
+  },
+  {
+   "s": "J",
+   "t": "Thirty. I think I own thirty T-shirts."
+  },
+  {
+   "s": "H",
+   "t": "I know you do, I've seen your wardrobe. Anyway, I want to talk honestly about what changed and what didn't."
+  },
+  {
+   "s": "J",
+   "t": "Go on then. What changed?"
+  },
+  {
+   "s": "H",
+   "t": "The biggest surprise was mornings. I used to stand in front of my wardrobe for ten minutes every day feeling I had nothing to wear, even though it was packed. Now everything I own goes with everything else, so getting dressed takes about two minutes."
+  },
+  {
+   "s": "H",
+   "t": "And my flat is much easier to clean. There's simply less stuff for dust to sit on."
+  },
+  {
+   "s": "J",
+   "t": "OK, but here's my problem with minimalism, and I'll say it bluntly. It can be a bit of a luxury. If you get rid of something and then need it, you just buy it again. That's fine if you have money."
+  },
+  {
+   "s": "J",
+   "t": "If you're on a tight budget, keeping that spare cable or the extra blanket isn't clutter, it's being sensible."
+  },
+  {
+   "s": "H",
+   "t": "That's a fair criticism, and I actually ran into it. I gave away my sewing kit, and two months later I needed to repair a coat. I ended up buying a new kit. It was cheap, but it did make me think."
+  },
+  {
+   "s": "J",
+   "t": "And there's another thing that bothers me. A lot of minimalist content online is, well, quite expensive-looking. White walls, one beautiful chair, a very costly coffee machine."
+  },
+  {
+   "s": "J",
+   "t": "It sometimes feels like it's less about owning less and more about owning the right, pricey things."
+  },
+  {
+   "s": "H",
+   "t": "I won't argue with that. Some of it has become a style rather than a value. But for me, the useful part wasn't the look. It was the question I started asking before buying anything. Do I need this, or do I just want the feeling of buying it?"
+  },
+  {
+   "s": "J",
+   "t": "Hmm. That's a good question. I'm not sure I'd like the answer."
+  },
+  {
+   "s": "H",
+   "t": "And that's where I noticed the real change. I spend less, not because I'm forcing myself, but because I pause. Some months I've saved a fair amount, and I've used it on experiences instead. Concerts, a trip to see my sister."
+  },
+  {
+   "s": "J",
+   "t": "Experiences over things. I've heard that a lot, and to be honest, I suspect it's partly true. My best memories aren't of stuff."
+  },
+  {
+   "s": "J",
+   "t": "Although, I'd point out that I have a guitar I've owned for fifteen years, and it's given me a lot of happiness. Some objects matter."
+  },
+  {
+   "s": "H",
+   "t": "Absolutely. I'd never tell anyone to get rid of things they love. Minimalism, at least the version I like, isn't about owning as little as possible. It's about owning things on purpose."
+  },
+  {
+   "s": "J",
+   "t": "Owning things on purpose. I can live with that. I'm still keeping my T-shirts, though."
+  },
+  {
+   "s": "H",
+   "t": "All thirty of them?"
+  },
+  {
+   "s": "J",
+   "t": "All thirty. Each one has a story. Thanks for listening, everyone."
+  }
+ ],
+ "questions": [
+  {
+   "type": "matching_speakers",
+   "prompt": "Who expresses each idea? Choose Hannah (H) or Joe (J).",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "Getting rid of things is easier for people who can afford to replace them."
+     },
+     {
+      "id": "2",
+      "text": "Some minimalist images online seem to promote expensive products."
+     },
+     {
+      "id": "3",
+      "text": "Owning fewer clothes has made the start of the day quicker."
+     },
+     {
+      "id": "4",
+      "text": "Spending less happened naturally after learning to stop and think."
+     },
+     {
+      "id": "5",
+      "text": "An object you have kept for many years can bring real joy."
+     },
+     {
+      "id": "6",
+      "text": "The point is to choose possessions deliberately, not to own almost nothing."
+     }
+    ],
+    "options": [
+     {
+      "id": "H",
+      "text": "Hannah"
+     },
+     {
+      "id": "J",
+      "text": "Joe"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "J"
+     ],
+     "2": [
+      "J"
+     ],
+     "3": [
+      "H"
+     ],
+     "4": [
+      "H"
+     ],
+     "5": [
+      "J"
+     ],
+     "6": [
+      "H"
+     ]
+    }
+   },
+   "explanation": "1: Joe: \"If you get rid of something and then need it, you just buy it again. That's fine if you have money.\" 2: Joe: \"White walls, one beautiful chair, a very costly coffee machine.\" 3: Hannah: \"getting dressed takes about two minutes.\" 4: Hannah: \"I spend less, not because I'm forcing myself, but because I pause.\" 5: Joe: \"a guitar I've owned for fifteen years, and it's given me a lot of happiness.\" 6: Hannah: \"It's about owning things on purpose.\""
+  },
+  {
+   "type": "summary_completion",
+   "prompt": "Complete the summary with words from the box. There are more words than gaps.",
+   "data": {
+    "max_words": 1,
+    "word_bank": [
+     "ninety",
+     "fifty",
+     "minutes",
+     "hours",
+     "clean",
+     "decorate",
+     "sewing",
+     "cooking",
+     "experiences",
+     "furniture"
+    ],
+    "text": "Hannah reduced her clothes from about [[1]] items to around thirty.\nGetting dressed now takes about two [[2]], and her flat is easier to [[3]].\nAfter giving away her [[4]] kit, she had to buy a new one.\nShe now spends the money she saves on [[5]], such as concerts."
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "ninety"
+     ],
+     "2": [
+      "minutes"
+     ],
+     "3": [
+      "clean"
+     ],
+     "4": [
+      "sewing"
+     ],
+     "5": [
+      "experiences"
+     ]
+    }
+   },
+   "explanation": "1: \"I went from about ninety items of clothing to around thirty.\" 2: \"getting dressed takes about two minutes.\" 3: \"my flat is much easier to clean.\" 4: \"I gave away my sewing kit... I ended up buying a new kit.\" 5: \"I've used it on experiences instead. Concerts, a trip to see my sister.\" She also gave away \"kitchen gadgets\", but the kit she bought again was a sewing kit."
+  },
+  {
+   "type": "speaker_attitude",
+   "prompt": "Choose the word that best describes each attitude.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "Joe, on minimalism as \"a bit of a luxury\""
+     },
+     {
+      "id": "2",
+      "text": "Hannah, on Joe's point about expensive-looking content online"
+     },
+     {
+      "id": "3",
+      "text": "Joe, on the idea of \"experiences over things\""
+     }
+    ],
+    "options": [
+     {
+      "id": "criticism",
+      "text": "criticism"
+     },
+     {
+      "id": "agreement",
+      "text": "agreement"
+     },
+     {
+      "id": "partial",
+      "text": "partial agreement"
+     },
+     {
+      "id": "enthusiasm",
+      "text": "enthusiasm"
+     },
+     {
+      "id": "confusion",
+      "text": "confusion"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "criticism"
+     ],
+     "2": [
+      "agreement"
+     ],
+     "3": [
+      "partial"
+     ]
+    }
+   },
+   "explanation": "1: \"here's my problem with minimalism, and I'll say it bluntly.\" 2: \"I won't argue with that\" means she agrees. 3: \"I suspect it's partly true\", and then \"Although... Some objects matter.\" He accepts only part of the idea, so it is not full agreement or enthusiasm."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "What did Hannah learn from the experience with her coat?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Giving things away can have a cost, as Joe suggests."
+     },
+     {
+      "id": "b",
+      "text": "Minimalism does not work, so she should stop."
+     },
+     {
+      "id": "c",
+      "text": "Sewing kits are surprisingly expensive."
+     },
+     {
+      "id": "d",
+      "text": "She should repair clothes less often."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "a"
+     ]
+    }
+   },
+   "explanation": "She calls Joe's point \"a fair criticism\" and says \"I actually ran into it\": she gave the kit away and had to buy another. The kit \"was cheap\", so c is wrong, and she continues to defend minimalism, so b is wrong."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "What does Joe suggest when he says \"I'm not sure I'd like the answer\"?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "He suspects he sometimes buys things just for the pleasure of buying."
+     },
+     {
+      "id": "b",
+      "text": "He does not understand Hannah's question."
+     },
+     {
+      "id": "c",
+      "text": "He thinks the question is too personal for a podcast."
+     },
+     {
+      "id": "d",
+      "text": "He believes he never buys anything he needs."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "a"
+     ]
+    }
+   },
+   "explanation": "Hannah's question is \"Do I need this, or do I just want the feeling of buying it?\" Joe calls it \"a good question\", so he understands it (not b). Not liking the answer implies the honest answer would often be \"I just want the feeling of buying it\"."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "get rid of",
+   "pos": "phrase",
+   "ipa": "/ɡet ˈrɪd əv/",
+   "definition": "to throw away, sell or give away something you do not want",
+   "uzbek": "qutulmoq, chiqarib tashlamoq",
+   "example": "I decided to get rid of more than half of what I owned.",
+   "collocations": [
+    "get rid of clothes",
+    "get rid of old things"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "confession",
+   "pos": "noun",
+   "ipa": "/kənˈfeʃn/",
+   "definition": "the act of admitting something, often something surprising or embarrassing",
+   "uzbek": "e'tirof, iqror",
+   "example": "Hannah has a confession to make.",
+   "collocations": [
+    "make a confession",
+    "a small confession"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "bluntly",
+   "pos": "adverb",
+   "ipa": "/ˈblʌntli/",
+   "definition": "in a very direct way, without trying to be polite",
+   "uzbek": "ochiqchasiga, to'g'ridan-to'g'ri",
+   "example": "I'll say it bluntly.",
+   "collocations": [
+    "put it bluntly",
+    "speak bluntly"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "tight budget",
+   "pos": "noun phrase",
+   "ipa": "/ˌtaɪt ˈbʌdʒɪt/",
+   "definition": "a situation where you have very little money to spend",
+   "uzbek": "cheklangan mablag', tor byudjet",
+   "example": "If you're on a tight budget, keeping a spare cable is sensible.",
+   "collocations": [
+    "on a tight budget",
+    "work with a tight budget"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "clutter",
+   "pos": "noun",
+   "ipa": "/ˈklʌtə(r)/",
+   "definition": "a lot of things in an untidy state, especially things you do not need",
+   "uzbek": "tartibsiz to'plangan narsalar, keraksiz buyumlar",
+   "example": "Keeping the extra blanket isn't clutter.",
+   "collocations": [
+    "clear the clutter",
+    "full of clutter"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "pricey",
+   "pos": "adjective",
+   "ipa": "/ˈpraɪsi/",
+   "definition": "expensive (informal)",
+   "uzbek": "qimmat",
+   "example": "It's more about owning the right, pricey things.",
+   "collocations": [
+    "a bit pricey",
+    "pricey restaurants"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "on purpose",
+   "pos": "phrase",
+   "ipa": "/ɒn ˈpɜːpəs/",
+   "definition": "deliberately, because you have decided to",
+   "uzbek": "ataylab, ongli ravishda",
+   "example": "Minimalism is about owning things on purpose.",
+   "collocations": [
+    "do something on purpose",
+    "choose on purpose"
+   ],
+   "cefr": "B1",
+   "approved": true
+  }
+ ],
+ "post_listening": {
+  "discussion": [
+   "Do you agree with Joe that minimalism can be a luxury? Why or why not?",
+   "Which object that you own has given you the most happiness? Why?"
+  ],
+  "speaking": [
+   "Tell a partner about three things you could give away and one thing you would never give away."
+  ],
+  "writing": "Write a short blog post (150-180 words): \"One month of buying nothing new\". Describe what you would gain and what might be difficult.",
+  "critical": [
+   "Hannah says some minimalism \"has become a style rather than a value\". What is the difference? Can you think of another trend where this has happened?"
+  ]
+ }
+}

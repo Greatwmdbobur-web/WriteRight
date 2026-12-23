@@ -1,0 +1,442 @@
+{
+ "slug": "a1-my-day",
+ "title": "My Day",
+ "summary": "Jack is a young nurse. He talks about his normal day from morning to night. Listen for times and activities.",
+ "level": "A1",
+ "content_type": "monologue",
+ "accent": "british",
+ "categories": [
+  "everyday-english",
+  "british-english"
+ ],
+ "pre_listening": {
+  "intro": "Jack is a nurse at a big hospital. He tells us about his day.",
+  "warmup": [
+   "What time do you get up?",
+   "What do you do after school or work?"
+  ],
+  "prediction": [
+   "What time does a nurse start work, do you think?"
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Is Jack's day easy or hard? Why?",
+   "What time do you start and finish school or work?"
+  ],
+  "speaking": [
+   "Tell a partner about your normal day. Use times: at seven o'clock, at half past eight..."
+  ],
+  "writing": "Write 6 sentences about your day. Use first, then, at ... o'clock and in the evening."
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 1,
+ "duration_band": "short",
+ "duration_sec": 86,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Jack",
+   "role": "Nurse",
+   "accent": "british"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/a1-my-day.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 5.76,
+   "speaker": "A"
+  },
+  {
+   "start": 6.76,
+   "end": 10.67,
+   "speaker": "A"
+  },
+  {
+   "start": 11.67,
+   "end": 14.5,
+   "speaker": "A"
+  },
+  {
+   "start": 15.5,
+   "end": 18.55,
+   "speaker": "A"
+  },
+  {
+   "start": 19.55,
+   "end": 24.1,
+   "speaker": "A"
+  },
+  {
+   "start": 25.1,
+   "end": 27.85,
+   "speaker": "A"
+  },
+  {
+   "start": 28.85,
+   "end": 32.46,
+   "speaker": "A"
+  },
+  {
+   "start": 33.46,
+   "end": 38.09,
+   "speaker": "A"
+  },
+  {
+   "start": 39.09,
+   "end": 42.18,
+   "speaker": "A"
+  },
+  {
+   "start": 43.18,
+   "end": 47.77,
+   "speaker": "A"
+  },
+  {
+   "start": 48.77,
+   "end": 54.4,
+   "speaker": "A"
+  },
+  {
+   "start": 55.4,
+   "end": 58.79,
+   "speaker": "A"
+  },
+  {
+   "start": 59.79,
+   "end": 64.21,
+   "speaker": "A"
+  },
+  {
+   "start": 65.21,
+   "end": 68.06,
+   "speaker": "A"
+  },
+  {
+   "start": 69.06,
+   "end": 73.29,
+   "speaker": "A"
+  },
+  {
+   "start": 74.29,
+   "end": 79.0,
+   "speaker": "A"
+  },
+  {
+   "start": 80.0,
+   "end": 84.89,
+   "speaker": "A"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 5.76,
+   "speaker": "A",
+   "text": "Hi, I'm Jack. I'm twenty-four, and I'm a nurse."
+  },
+  {
+   "start": 6.76,
+   "end": 10.67,
+   "speaker": "A",
+   "text": "I work at a big hospital in the city."
+  },
+  {
+   "start": 11.67,
+   "end": 14.5,
+   "speaker": "A",
+   "text": "My day starts very early."
+  },
+  {
+   "start": 15.5,
+   "end": 18.55,
+   "speaker": "A",
+   "text": "I get up at half past five."
+  },
+  {
+   "start": 19.55,
+   "end": 24.1,
+   "speaker": "A",
+   "text": "I have a shower, and I drink a cup of coffee."
+  },
+  {
+   "start": 25.1,
+   "end": 27.85,
+   "speaker": "A",
+   "text": "I don't eat breakfast at home."
+  },
+  {
+   "start": 28.85,
+   "end": 32.46,
+   "speaker": "A",
+   "text": "I leave my flat at six o'clock."
+  },
+  {
+   "start": 33.46,
+   "end": 38.09,
+   "speaker": "A",
+   "text": "I go to work by bike. It takes twenty minutes."
+  },
+  {
+   "start": 39.09,
+   "end": 42.18,
+   "speaker": "A",
+   "text": "I start work at half past six."
+  },
+  {
+   "start": 43.18,
+   "end": 47.77,
+   "speaker": "A",
+   "text": "I help the doctors, and I talk to the patients."
+  },
+  {
+   "start": 48.77,
+   "end": 54.4,
+   "speaker": "A",
+   "text": "At ten o'clock, I have breakfast in the hospital café."
+  },
+  {
+   "start": 55.4,
+   "end": 58.79,
+   "speaker": "A",
+   "text": "I usually eat eggs and toast."
+  },
+  {
+   "start": 59.79,
+   "end": 64.21,
+   "speaker": "A",
+   "text": "I finish work at three o'clock in the afternoon."
+  },
+  {
+   "start": 65.21,
+   "end": 68.06,
+   "speaker": "A",
+   "text": "Then I go to the swimming pool."
+  },
+  {
+   "start": 69.06,
+   "end": 73.29,
+   "speaker": "A",
+   "text": "I swim for one hour. I love swimming."
+  },
+  {
+   "start": 74.29,
+   "end": 79.0,
+   "speaker": "A",
+   "text": "In the evening, I cook dinner and watch TV."
+  },
+  {
+   "start": 80.0,
+   "end": 84.89,
+   "speaker": "A",
+   "text": "I go to bed at ten o'clock. I'm always tired!"
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "type": "ordering",
+   "prompt": "Put Jack's day in the correct order.",
+   "data": {
+    "events": [
+     {
+      "id": "a",
+      "text": "He has breakfast in the hospital café."
+     },
+     {
+      "id": "b",
+      "text": "He gets up."
+     },
+     {
+      "id": "c",
+      "text": "He goes swimming."
+     },
+     {
+      "id": "d",
+      "text": "He leaves his flat."
+     },
+     {
+      "id": "e",
+      "text": "He finishes work."
+     }
+    ]
+   },
+   "answer": {
+    "order": [
+     "b",
+     "d",
+     "a",
+     "e",
+     "c"
+    ]
+   },
+   "explanation": "He gets up \"at half past five\", leaves his flat \"at six o'clock\", has breakfast \"at ten o'clock\" in the hospital café, finishes work \"at three o'clock\" and \"Then I go to the swimming pool.\""
+  },
+  {
+   "type": "number_recognition",
+   "prompt": "Write the times as numbers, for example 7:15.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "Jack gets up at"
+     },
+     {
+      "id": "2",
+      "text": "Jack starts work at"
+     },
+     {
+      "id": "3",
+      "text": "Jack goes to bed at"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "5:30",
+      "5.30",
+      "half past five"
+     ],
+     "2": [
+      "6:30",
+      "6.30",
+      "half past six"
+     ],
+     "3": [
+      "10:00",
+      "10",
+      "10.00",
+      "ten o'clock",
+      "ten"
+     ]
+    }
+   },
+   "explanation": "\"I get up at half past five.\" (5:30) / \"I start work at half past six.\" (6:30) / \"I go to bed at ten o'clock.\""
+  },
+  {
+   "type": "summary_completion",
+   "prompt": "Complete the text with words from the box. There are more words than gaps.",
+   "data": {
+    "text": "Jack goes to work by [[1]].\nThe journey takes twenty [[2]].\nAt work, he helps the doctors and talks to the [[3]].\nFor breakfast, he usually eats eggs and [[4]].\nAfter work, he swims for one [[5]].",
+    "max_words": 1,
+    "word_bank": [
+     "bike",
+     "bus",
+     "minutes",
+     "patients",
+     "children",
+     "toast",
+     "bread",
+     "hour"
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "bike"
+     ],
+     "2": [
+      "minutes"
+     ],
+     "3": [
+      "patients"
+     ],
+     "4": [
+      "toast"
+     ],
+     "5": [
+      "hour"
+     ]
+    }
+   },
+   "explanation": "\"I go to work by bike. It takes twenty minutes.\" / \"I help the doctors, and I talk to the patients.\" / \"I usually eat eggs and toast.\" / \"I swim for one hour.\" Bus, bread and children are not in the text."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "nurse",
+   "pos": "noun",
+   "ipa": "/nɜːs/",
+   "definition": "a person who looks after sick people in a hospital",
+   "uzbek": "hamshira",
+   "example": "I'm twenty-four, and I'm a nurse.",
+   "collocations": [
+    "a hospital nurse",
+    "work as a nurse"
+   ],
+   "cefr": "A1",
+   "approved": true
+  },
+  {
+   "word": "get up",
+   "pos": "phrasal verb",
+   "ipa": "/ɡet ʌp/",
+   "definition": "to get out of bed in the morning",
+   "uzbek": "o'rnidan turmoq",
+   "example": "I get up at half past five.",
+   "collocations": [
+    "get up early",
+    "get up at six"
+   ],
+   "cefr": "A1",
+   "approved": true
+  },
+  {
+   "word": "half past",
+   "pos": "phrase",
+   "ipa": "/hɑːf pɑːst/",
+   "definition": "thirty minutes after the hour",
+   "uzbek": "yarim (soat ... yarim)",
+   "example": "I start work at half past six.",
+   "collocations": [
+    "half past five",
+    "half past six"
+   ],
+   "cefr": "A1",
+   "approved": true
+  },
+  {
+   "word": "patient",
+   "pos": "noun",
+   "ipa": "/ˈpeɪʃnt/",
+   "definition": "a person who is ill and gets help from a doctor or nurse",
+   "uzbek": "bemor",
+   "example": "I talk to the patients.",
+   "collocations": [
+    "help a patient",
+    "a new patient"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "tired",
+   "pos": "adjective",
+   "ipa": "/ˈtaɪəd/",
+   "definition": "feeling that you need to rest or sleep",
+   "uzbek": "charchagan",
+   "example": "I go to bed at ten o'clock. I'm always tired!",
+   "collocations": [
+    "very tired",
+    "feel tired"
+   ],
+   "cefr": "A1",
+   "approved": true
+  }
+ ]
+}

@@ -1,0 +1,500 @@
+{
+ "slug": "a1-clothes-shopping",
+ "title": "Buying a Jumper",
+ "summary": "Tom buys a jumper in a clothes shop. Listen for the colour, the size and the prices.",
+ "level": "A1",
+ "content_type": "conversation",
+ "accent": "british",
+ "categories": [
+  "everyday-english",
+  "conversations",
+  "british-english"
+ ],
+ "pre_listening": {
+  "intro": "Tom is in a clothes shop. He wants a warm jumper for the winter.",
+  "warmup": [
+   "What is your favourite colour for clothes?",
+   "Do you like shopping for clothes?"
+  ],
+  "prediction": [
+   "What questions does a shop assistant ask? Think of two."
+  ],
+  "tips": [
+   "Tom tries one size, and then he changes it. Listen to the end."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Where do you buy your clothes?",
+   "Do you try clothes on in the shop or at home?"
+  ],
+  "speaking": [
+   "Role-play with a partner: buy a jacket. Ask about colour, size and price."
+  ],
+  "writing": "Write 4–5 sentences about clothes you bought last time: what, colour, size and price."
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 1,
+ "duration_band": "short",
+ "duration_sec": 87,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Jess",
+   "role": "Shop assistant",
+   "accent": "british"
+  },
+  {
+   "id": "B",
+   "name": "Tom",
+   "role": "Customer",
+   "accent": "british"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/a1-clothes-shopping.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 3.33,
+   "speaker": "A"
+  },
+  {
+   "start": 4.58,
+   "end": 8.63,
+   "speaker": "B"
+  },
+  {
+   "start": 9.88,
+   "end": 14.53,
+   "speaker": "A"
+  },
+  {
+   "start": 15.78,
+   "end": 18.69,
+   "speaker": "B"
+  },
+  {
+   "start": 19.94,
+   "end": 24.84,
+   "speaker": "A"
+  },
+  {
+   "start": 26.09,
+   "end": 28.16,
+   "speaker": "B"
+  },
+  {
+   "start": 29.41,
+   "end": 34.11,
+   "speaker": "A"
+  },
+  {
+   "start": 37.36,
+   "end": 41.49,
+   "speaker": "B"
+  },
+  {
+   "start": 42.74,
+   "end": 46.46,
+   "speaker": "A"
+  },
+  {
+   "start": 47.71,
+   "end": 52.4,
+   "speaker": "B"
+  },
+  {
+   "start": 53.65,
+   "end": 56.59,
+   "speaker": "A"
+  },
+  {
+   "start": 57.84,
+   "end": 62.02,
+   "speaker": "B"
+  },
+  {
+   "start": 63.27,
+   "end": 66.37,
+   "speaker": "A"
+  },
+  {
+   "start": 67.62,
+   "end": 72.65,
+   "speaker": "B"
+  },
+  {
+   "start": 73.9,
+   "end": 77.47,
+   "speaker": "A"
+  },
+  {
+   "start": 78.72,
+   "end": 81.02,
+   "speaker": "B"
+  },
+  {
+   "start": 82.27,
+   "end": 86.32,
+   "speaker": "A"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 3.33,
+   "speaker": "A",
+   "text": "Hello. Can I help you?"
+  },
+  {
+   "start": 4.58,
+   "end": 8.63,
+   "speaker": "B",
+   "text": "Yes, please. I'm looking for a jumper."
+  },
+  {
+   "start": 9.88,
+   "end": 14.53,
+   "speaker": "A",
+   "text": "OK. The jumpers are here. What colour do you like?"
+  },
+  {
+   "start": 15.78,
+   "end": 18.69,
+   "speaker": "B",
+   "text": "Blue, please. Or green."
+  },
+  {
+   "start": 19.94,
+   "end": 24.84,
+   "speaker": "A",
+   "text": "This blue jumper is very nice. What size are you?"
+  },
+  {
+   "start": 26.09,
+   "end": 28.16,
+   "speaker": "B",
+   "text": "Medium, I think."
+  },
+  {
+   "start": 29.41,
+   "end": 34.11,
+   "speaker": "A",
+   "text": "Here's a medium. The changing room is over there."
+  },
+  {
+   "start": 37.36,
+   "end": 41.49,
+   "speaker": "B",
+   "text": "Hmm. It's too small. Do you have a large?"
+  },
+  {
+   "start": 42.74,
+   "end": 46.46,
+   "speaker": "A",
+   "text": "Yes, we do. Here's a large in blue."
+  },
+  {
+   "start": 47.71,
+   "end": 52.4,
+   "speaker": "B",
+   "text": "Thanks. Yes, this one is good. How much is it?"
+  },
+  {
+   "start": 53.65,
+   "end": 56.59,
+   "speaker": "A",
+   "text": "It's twenty-five pounds."
+  },
+  {
+   "start": 57.84,
+   "end": 62.02,
+   "speaker": "B",
+   "text": "That's OK. And how much are these socks?"
+  },
+  {
+   "start": 63.27,
+   "end": 66.37,
+   "speaker": "A",
+   "text": "They're four pounds a pair."
+  },
+  {
+   "start": 67.62,
+   "end": 72.65,
+   "speaker": "B",
+   "text": "I'd like the jumper and one pair of socks, please."
+  },
+  {
+   "start": 73.9,
+   "end": 77.47,
+   "speaker": "A",
+   "text": "That's twenty-nine pounds, please."
+  },
+  {
+   "start": 78.72,
+   "end": 81.02,
+   "speaker": "B",
+   "text": "Can I pay by card?"
+  },
+  {
+   "start": 82.27,
+   "end": 86.32,
+   "speaker": "A",
+   "text": "Yes, of course. Thank you. Have a nice day!"
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "type": "multiple_choice",
+   "prompt": "What colour is the jumper Tom buys?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Green"
+     },
+     {
+      "id": "b",
+      "text": "Blue"
+     },
+     {
+      "id": "c",
+      "text": "Black"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "Tom says \"Blue, please. Or green.\" The assistant gives him a blue jumper, and then \"a large in blue\". He never gets a green one."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "What size does Tom buy?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Small"
+     },
+     {
+      "id": "b",
+      "text": "Medium"
+     },
+     {
+      "id": "c",
+      "text": "Large"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "c"
+     ]
+    }
+   },
+   "explanation": "First he tries a medium, but he says \"It's too small. Do you have a large?\" Then he says \"this one is good\" about the large."
+  },
+  {
+   "type": "number_recognition",
+   "prompt": "Listen for the prices. Write them as numbers, for example £12.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "The jumper costs £"
+     },
+     {
+      "id": "2",
+      "text": "One pair of socks costs £"
+     },
+     {
+      "id": "3",
+      "text": "Tom pays £ ... in total."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "25",
+      "£25",
+      "twenty-five",
+      "twenty five"
+     ],
+     "2": [
+      "4",
+      "£4",
+      "four"
+     ],
+     "3": [
+      "29",
+      "£29",
+      "twenty-nine",
+      "twenty nine"
+     ]
+    }
+   },
+   "explanation": "\"It's twenty-five pounds.\" \"They're four pounds a pair.\" Jumper £25 + socks £4 = \"twenty-nine pounds\"."
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Are these sentences true or false?",
+   "data": {
+    "mode": "tf",
+    "statements": [
+     {
+      "id": "1",
+      "text": "The medium jumper is too big for Tom."
+     },
+     {
+      "id": "2",
+      "text": "Tom buys some socks too."
+     },
+     {
+      "id": "3",
+      "text": "Tom pays in cash."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "F"
+     ],
+     "2": [
+      "T"
+     ],
+     "3": [
+      "F"
+     ]
+    }
+   },
+   "explanation": "1: False. Tom says the medium is \"too small\". 2: He wants \"the jumper and one pair of socks\". 3: False. He asks \"Can I pay by card?\" and the assistant says yes."
+  },
+  {
+   "type": "gap_fill",
+   "prompt": "Complete the sentences with ONE word from the conversation.",
+   "data": {
+    "text": "Tom says, I'm looking for a [[1]].\nThe [[2]] room is over there.",
+    "max_words": 1
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "jumper",
+      "sweater"
+     ],
+     "2": [
+      "changing"
+     ]
+    }
+   },
+   "explanation": "\"I'm looking for a jumper.\" / \"The changing room is over there.\" In American English, a jumper is often called a sweater."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "jumper",
+   "pos": "noun",
+   "ipa": "/ˈdʒʌmpə/",
+   "definition": "a warm piece of clothing for the top of your body, with long arms (American English: sweater)",
+   "uzbek": "sviter, jemper",
+   "example": "I'm looking for a jumper.",
+   "collocations": [
+    "a blue jumper",
+    "a warm jumper"
+   ],
+   "cefr": "A1",
+   "approved": true
+  },
+  {
+   "word": "size",
+   "pos": "noun",
+   "ipa": "/saɪz/",
+   "definition": "how big or small clothes are",
+   "uzbek": "o'lcham",
+   "example": "What size are you?",
+   "collocations": [
+    "what size",
+    "the right size"
+   ],
+   "cefr": "A1",
+   "approved": true
+  },
+  {
+   "word": "changing room",
+   "pos": "noun",
+   "ipa": "/ˈtʃeɪndʒɪŋ ruːm/",
+   "definition": "a small room in a shop where you put on clothes before you buy them",
+   "uzbek": "kiyim kiyib ko'rish xonasi",
+   "example": "The changing room is over there.",
+   "collocations": [
+    "in the changing room"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "too small",
+   "pos": "phrase",
+   "ipa": "/tuː smɔːl/",
+   "definition": "smaller than you need",
+   "uzbek": "juda kichik",
+   "example": "It's too small. Do you have a large?",
+   "collocations": [
+    "too small for me",
+    "too big"
+   ],
+   "cefr": "A1",
+   "approved": true
+  },
+  {
+   "word": "pair",
+   "pos": "noun",
+   "ipa": "/peə/",
+   "definition": "two things of the same kind that we use together",
+   "uzbek": "juft",
+   "example": "I'd like one pair of socks.",
+   "collocations": [
+    "a pair of socks",
+    "a pair of shoes"
+   ],
+   "cefr": "A1",
+   "approved": true
+  },
+  {
+   "word": "pay by card",
+   "pos": "phrase",
+   "ipa": "/peɪ baɪ kɑːd/",
+   "definition": "to pay with a bank card, not with cash",
+   "uzbek": "karta orqali to'lamoq",
+   "example": "Can I pay by card?",
+   "collocations": [
+    "pay by card",
+    "pay in cash"
+   ],
+   "cefr": "A1",
+   "approved": true
+  }
+ ]
+}

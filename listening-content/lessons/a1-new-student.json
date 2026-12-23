@@ -1,0 +1,76 @@
+{
+ "slug": "a1-new-student",
+ "title": "The First Day",
+ "summary": "Two new students meet on their first day at university. Listen for their names, countries, ages and subjects.",
+ "level": "A1", "content_type": "conversation", "accent": "mixed", "difficulty": 1, "featured": false,
+ "categories": ["education", "conversations"],
+ "speakers": [
+  {"id": "C", "name": "Clara", "role": "New student from Brazil", "voice": "bf_alice", "accent": "british"},
+  {"id": "Y", "name": "Yusuf", "role": "New student from Uzbekistan", "voice": "am_liam", "accent": "american"}
+ ],
+ "settings": {"transcript": "after", "exam_max_plays": 2, "exam_allow_pause": false},
+ "pre_listening": {
+  "intro": "Clara and Yusuf are new students at a university. They meet in a classroom on the first day.",
+  "warmup": ["What do you say when you meet a new person?", "What questions do you ask a new classmate?"],
+  "prediction": ["What do you think Clara and Yusuf talk about? Make a list: name, country..."]
+ },
+ "lines": [
+  {"s": "C", "t": "Hi! Is this seat free?"},
+  {"s": "Y", "t": "Yes, it is. Please sit down."},
+  {"s": "C", "t": "Thanks. I'm Clara. I'm new here."},
+  {"s": "Y", "t": "Me too! It's my first day. My name is Yusuf."},
+  {"s": "C", "t": "Nice to meet you, Yusuf. Where are you from?"},
+  {"s": "Y", "t": "I'm from Uzbekistan. From Bukhara. And you?"},
+  {"s": "C", "t": "I'm from Brazil. From a small town near Rio."},
+  {"s": "Y", "t": "Oh, cool. How old are you, Clara?"},
+  {"s": "C", "t": "I'm nineteen. And you?"},
+  {"s": "Y", "t": "I'm twenty. What do you study?"},
+  {"s": "C", "t": "I study art. I love painting. What about you?"},
+  {"s": "Y", "t": "I study computer science. I like computers and maths."},
+  {"s": "C", "t": "Your English is very good!"},
+  {"s": "Y", "t": "Thank you. I speak Uzbek, Russian and English."},
+  {"s": "C", "t": "Wow, three languages! I speak Portuguese and English, and a little Spanish."},
+  {"s": "Y", "t": "What time is our English lesson?"},
+  {"s": "C", "t": "It's at nine o'clock, in room twelve."},
+  {"s": "Y", "t": "Room twelve? I think it's room twenty."},
+  {"s": "C", "t": "Let me look. Oh, you're right. It's room twenty."},
+  {"s": "Y", "t": "OK. Let's go together!"},
+  {"s": "C", "t": "Good idea."}
+ ],
+ "questions": [
+  {"type": "matching_speakers", "prompt": "Who says this about himself or herself? Choose Clara (C) or Yusuf (Y).",
+   "data": {"items": [
+     {"id": "1", "text": "is from Brazil"},
+     {"id": "2", "text": "studies art"},
+     {"id": "3", "text": "speaks three languages"},
+     {"id": "4", "text": "likes maths"},
+     {"id": "5", "text": "speaks a little Spanish"}],
+    "options": [{"id": "C", "text": "Clara"}, {"id": "Y", "text": "Yusuf"}]},
+   "answer": {"items": {"1": ["C"], "2": ["C"], "3": ["Y"], "4": ["Y"], "5": ["C"]}},
+   "explanation": "1: Clara: \"I'm from Brazil.\" 2: Clara: \"I study art.\" 3: Yusuf: \"I speak Uzbek, Russian and English.\" 4: Yusuf: \"I like computers and maths.\" 5: Clara: \"and a little Spanish.\""},
+  {"type": "number_recognition", "prompt": "Listen for the numbers. Write them as numbers.",
+   "data": {"items": [
+     {"id": "1", "text": "Clara's age:"},
+     {"id": "2", "text": "Yusuf's age:"},
+     {"id": "3", "text": "The English lesson starts at ... o'clock."},
+     {"id": "4", "text": "The English lesson is in room"}]},
+   "answer": {"items": {"1": ["19", "nineteen"], "2": ["20", "twenty"], "3": ["9", "9:00", "nine"], "4": ["20", "twenty"]}},
+   "explanation": "\"I'm nineteen.\" / \"I'm twenty.\" / \"It's at nine o'clock\". Clara first says \"room twelve\", but then she looks and says \"you're right. It's room twenty.\""},
+  {"type": "multiple_choice", "prompt": "Which city is Yusuf from?",
+   "data": {"options": [{"id": "a", "text": "Tashkent"}, {"id": "b", "text": "Bukhara"}, {"id": "c", "text": "Samarkand"}]},
+   "answer": {"items": {"q": ["b"]}},
+   "explanation": "\"I'm from Uzbekistan. From Bukhara.\""}
+ ],
+ "vocab": [
+  {"word": "seat", "pos": "noun", "ipa": "/siːt/", "definition": "a place where you can sit", "uzbek": "o'rindiq, joy", "example": "Is this seat free?", "collocations": ["a free seat", "take a seat"], "cefr": "A1", "approved": true},
+  {"word": "free", "pos": "adjective", "ipa": "/friː/", "definition": "not used by another person", "uzbek": "bo'sh", "example": "Is this seat free?", "collocations": ["a free seat", "free time"], "cefr": "A1", "approved": true},
+  {"word": "study", "pos": "verb", "ipa": "/ˈstʌdi/", "definition": "to learn a subject at school or university", "uzbek": "o'qimoq, o'rganmoq", "example": "I study computer science.", "collocations": ["study art", "study at university"], "cefr": "A1", "approved": true},
+  {"word": "language", "pos": "noun", "ipa": "/ˈlæŋɡwɪdʒ/", "definition": "the words people use to speak and write, for example English or Uzbek", "uzbek": "til", "example": "Wow, three languages!", "collocations": ["speak a language", "a foreign language"], "cefr": "A1", "approved": true},
+  {"word": "together", "pos": "adverb", "ipa": "/təˈɡeðə/", "definition": "with another person", "uzbek": "birga", "example": "Let's go together!", "collocations": ["go together", "work together"], "cefr": "A1", "approved": true}
+ ],
+ "post_listening": {
+  "discussion": ["How do you feel on the first day at a new school or university?", "How many languages do you speak?"],
+  "speaking": ["Work with a partner. You are new students. Ask and answer: name, city, age, subject, languages."],
+  "writing": "Write 5 sentences about you for a new classmate: your name, city, age, subject and languages."
+ }
+}

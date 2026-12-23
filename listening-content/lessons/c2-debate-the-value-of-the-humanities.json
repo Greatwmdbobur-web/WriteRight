@@ -1,0 +1,529 @@
+{
+ "slug": "c2-debate-the-value-of-the-humanities",
+ "title": "Debate: What Are the Humanities Worth?",
+ "summary": "A university dean and a policy adviser debate whether public funding for history, literature and philosophy should depend on measurable results. Sharp, polite argument with ironic compliments and real concessions.",
+ "level": "C2",
+ "content_type": "debate",
+ "accent": "mixed",
+ "difficulty": 5,
+ "featured": false,
+ "categories": [
+  "education",
+  "debates"
+ ],
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Grace Mitchell",
+   "role": "Moderator",
+   "voice": "af_heart",
+   "accent": "american"
+  },
+  {
+   "id": "B",
+   "name": "Professor Alan Whitby",
+   "role": "Dean of humanities",
+   "voice": "bm_daniel",
+   "accent": "british"
+  },
+  {
+   "id": "C",
+   "name": "Dana Rourke",
+   "role": "Higher education policy adviser",
+   "voice": "af_nova",
+   "accent": "american"
+  }
+ ],
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "pre_listening": {
+  "intro": "You will hear a formal public debate between two fictional speakers. The motion is: \"Public funding for university humanities should be tied to measurable outcomes.\" Both speakers are polite, so much of the disagreement is carried by irony and careful wording.",
+  "warmup": [
+   "Why do students in your country choose humanities subjects such as history or philology?",
+   "How would you measure whether a university degree was \"worth it\"?"
+  ],
+  "prediction": [
+   "What arguments do you expect each speaker to use?"
+  ],
+  "tips": [
+   "Polite phrases like \"I'd point out, gently\" can hide a sharp point.",
+   "Notice what each speaker concedes before restating their position."
+  ]
+ },
+ "lines": [
+  {
+   "section": "Part 1: Opening positions"
+  },
+  {
+   "s": "A",
+   "t": "Good evening, and welcome to the Education Forum. Tonight's motion is this: public funding for university humanities should be tied to measurable outcomes."
+  },
+  {
+   "s": "A",
+   "t": "Speaking for the motion is Dana Rourke, an adviser on higher education policy. Speaking against it is Professor Alan Whitby, dean of humanities at a large public university. Dana, you go first."
+  },
+  {
+   "s": "C",
+   "t": "Thank you. Let me start by saying what I'm not arguing. I'm not saying history or philosophy are worthless, and I'm not proposing to close a single department. My argument is narrower than that."
+  },
+  {
+   "s": "C",
+   "t": "Public money is finite. Every grant spent on one course is money not spent on a hospital or a primary school. So it seems reasonable to ask every subject, the sciences included, to show what that money achieves."
+  },
+  {
+   "s": "C",
+   "t": "At the moment, the humanities are unusually reluctant to answer that question. And I don't think reluctance is a policy."
+  },
+  {
+   "s": "B",
+   "t": "I'm grateful to Dana for being so reasonable, which makes her considerably harder to argue with. But the word measurable is doing a great deal of quiet work in that motion."
+  },
+  {
+   "s": "B",
+   "t": "In practice, measurable outcomes means graduate earnings, usually five years after graduation. And it's true that on that measure, some humanities degrees look modest. But five years is an odd place to stop the clock."
+  },
+  {
+   "s": "B",
+   "t": "Many of the abilities we teach, constructing an argument, weighing conflicting evidence, writing clearly for a reader who disagrees with you, pay off slowly, often in roles that didn't exist when the student enrolled."
+  },
+  {
+   "section": "Part 2: Proof and value"
+  },
+  {
+   "s": "C",
+   "t": "Every subject claims to teach critical thinking. Engineers say it. Business schools say it. If the humanities teach it better, that should be demonstrable. Show me."
+  },
+  {
+   "s": "B",
+   "t": "That's a fair challenge, and I'll be honest: my colleagues have often been poor at meeting it. We've tended to assume that our value is self-evident, and it isn't, at least not to people outside the building."
+  },
+  {
+   "s": "B",
+   "t": "But there's a problem with demonstrable too. The things that are easiest to measure are rarely the things that matter most. Nobody measures whether a civil servant reads a report sceptically, or whether a doctor listens properly to a patient's story. Yet those are exactly the habits a good humanities education builds."
+  },
+  {
+   "s": "A",
+   "t": "Dana, what about the argument that the humanities have intrinsic value, that understanding our own history or literature is worth something regardless of salaries?"
+  },
+  {
+   "s": "C",
+   "t": "I don't dispute that they have intrinsic value. Music has intrinsic value. Football has intrinsic value. The question for a policy adviser is whether intrinsic value justifies public subsidy on the scale we currently provide, and who decides."
+  },
+  {
+   "s": "C",
+   "t": "Taxpayers include a great many people who never went to university. When we ask a nurse to pay towards someone else's degree in medieval poetry, I think we owe that nurse an explanation."
+  },
+  {
+   "s": "B",
+   "t": "And I'd say we owe that nurse a society in which the people who run the hospital, write the news and draft the laws have learned to read carefully and think historically."
+  },
+  {
+   "s": "B",
+   "t": "I'd also point out, gently, that Dana herself studied history, if I've read her biography correctly."
+  },
+  {
+   "s": "C",
+   "t": "You have, and I'd point out, equally gently, that it was thirty years ago, when a degree cost the student nothing. I'm not attacking my own education. I'm asking whether today's system can afford to give everyone the same one without asking any questions."
+  },
+  {
+   "section": "Part 3: Looking for common ground"
+  },
+  {
+   "s": "A",
+   "t": "Let me push you both towards some common ground. Is there any?"
+  },
+  {
+   "s": "C",
+   "t": "More than the motion suggests. I'd accept that the case for science and engineering has sometimes been oversold. Employers tell us constantly that what they can't find is graduates who communicate well and understand people. That's not an engineering skill."
+  },
+  {
+   "s": "B",
+   "t": "And I'd accept that some humanities courses have become complacent, and that outcomes data, used intelligently, can expose that."
+  },
+  {
+   "s": "B",
+   "t": "My objection is to letting one crude number decide which subjects survive. If you fund only what the market already values, you lose the very capacity to question what the market values."
+  },
+  {
+   "s": "A",
+   "t": "That sounds like the real disagreement."
+  },
+  {
+   "s": "C",
+   "t": "It is. Alan wants scholars to decide what counts as value. I want the public to have a say. And neither of us, I suspect, trusts the other's judges."
+  },
+  {
+   "s": "B",
+   "t": "That may be the most accurate thing anyone has said tonight."
+  },
+  {
+   "s": "A",
+   "t": "On that rare note of agreement, let's take questions from the audience."
+  }
+ ],
+ "questions": [
+  {
+   "type": "multiple_choice",
+   "prompt": "What does Dana make clear at the start of her opening statement?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Her proposal is limited and does not aim to close departments."
+     },
+     {
+      "id": "b",
+      "text": "She believes history and philosophy have little value today."
+     },
+     {
+      "id": "c",
+      "text": "Only the humanities should have to justify their funding."
+     },
+     {
+      "id": "d",
+      "text": "Hospitals and schools should receive the money instead of universities."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "a"
+     ]
+    }
+   },
+   "explanation": "\"I'm not saying history or philosophy are worthless, and I'm not proposing to close a single department. My argument is narrower.\" She asks \"every subject, the sciences included\", so c is wrong. Hospitals are an example of other spending, not a proposal (d)."
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Choose True, False or Not Given.",
+   "data": {
+    "mode": "tfng",
+    "statements": [
+     {
+      "id": "1",
+      "text": "Dana thinks scientific subjects should also have to show what public money achieves."
+     },
+     {
+      "id": "2",
+      "text": "Alan believes earnings five years after graduation fairly reflect the value of a humanities degree."
+     },
+     {
+      "id": "3",
+      "text": "Alan admits that humanities academics have often failed to explain their value."
+     },
+     {
+      "id": "4",
+      "text": "Dana paid fees for her history degree."
+     },
+     {
+      "id": "5",
+      "text": "Most of the audience supported the motion at the end of the debate."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "T"
+     ],
+     "2": [
+      "F"
+     ],
+     "3": [
+      "T"
+     ],
+     "4": [
+      "F"
+     ],
+     "5": [
+      "NG"
+     ]
+    }
+   },
+   "explanation": "1: \"every subject, the sciences included\". 2: \"five years is an odd place to stop the clock\". 3: \"my colleagues have often been poor at meeting it\". 4: \"a degree cost the student nothing\". 5: no vote is reported; the debate ends before audience questions."
+  },
+  {
+   "type": "speaker_attitude",
+   "prompt": "What is the speaker doing in each remark? Choose the best description.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "Alan: \"I'm grateful to Dana for being so reasonable, which makes her considerably harder to argue with.\""
+     },
+     {
+      "id": "2",
+      "text": "Dana: \"And I don't think reluctance is a policy.\""
+     },
+     {
+      "id": "3",
+      "text": "Alan: \"Dana herself studied history, if I've read her biography correctly.\""
+     },
+     {
+      "id": "4",
+      "text": "Dana: \"Neither of us, I suspect, trusts the other's judges.\""
+     }
+    ],
+    "options": [
+     {
+      "id": "compliment",
+      "text": "paying a compliment with a strategic edge"
+     },
+     {
+      "id": "jab",
+      "text": "using an opponent's background to score a point"
+     },
+     {
+      "id": "critique",
+      "text": "summing up a criticism of the other side in a short, pointed phrase"
+     },
+     {
+      "id": "core",
+      "text": "identifying the underlying disagreement"
+     },
+     {
+      "id": "retreat",
+      "text": "withdrawing a claim made earlier"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "compliment"
+     ],
+     "2": [
+      "critique"
+     ],
+     "3": [
+      "jab"
+     ],
+     "4": [
+      "core"
+     ]
+    }
+   },
+   "explanation": "1: the praise is real but tactical: reasonable opponents are \"harder to argue with\". 2: a compact criticism of the humanities' unwillingness to answer. 3: Alan suggests Dana benefited from the kind of degree she questions; she answers \"equally gently\". 4: Alan confirms this is the key point: \"the most accurate thing anyone has said tonight\". Nobody withdraws a claim."
+  },
+  {
+   "type": "summary_completion",
+   "prompt": "Complete the summary. Write ONE WORD from the debate in each gap.",
+   "data": {
+    "max_words": 1,
+    "text": "Alan argues that five years after graduation is an odd point to stop the [[1]], because some skills pay off slowly.\nHe adds that nobody measures whether a doctor [[2]] properly to a patient's story.\nDana accepts that the humanities have intrinsic value, but questions whether this justifies public [[3]] on the current scale.\nAlan admits that some humanities courses have become [[4]]."
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "clock"
+     ],
+     "2": [
+      "listens"
+     ],
+     "3": [
+      "subsidy"
+     ],
+     "4": [
+      "complacent"
+     ]
+    }
+   },
+   "explanation": "\"an odd place to stop the clock\" / \"whether a doctor listens properly to a patient's story\" / \"whether intrinsic value justifies public subsidy\" / \"some humanities courses have become complacent\"."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "What does Dana concede when the moderator asks for common ground?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "That outcomes data should never be used to fund universities."
+     },
+     {
+      "id": "b",
+      "text": "That the case for science and engineering has sometimes been exaggerated."
+     },
+     {
+      "id": "c",
+      "text": "That engineers are poor at communicating."
+     },
+     {
+      "id": "d",
+      "text": "That her own history degree was a mistake."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"I'd accept that the case for science and engineering has sometimes been oversold.\" She says employers want communication skills, but not that engineers are bad at them (c). She says \"I'm not attacking my own education\" (d)."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "What is Alan's main objection by the end of the debate?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Collecting any outcomes data is harmful to universities."
+     },
+     {
+      "id": "b",
+      "text": "A single crude measure should not decide which subjects survive."
+     },
+     {
+      "id": "c",
+      "text": "The public should have no say in university funding."
+     },
+     {
+      "id": "d",
+      "text": "Employers do not understand what graduates need."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"My objection is to letting one crude number decide which subjects survive.\" He accepts that outcomes data \"used intelligently\" can be useful, so a is wrong. Dana says Alan wants scholars to decide, but he never says the public should have no say (c)."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "finite",
+   "pos": "adjective",
+   "ipa": "/ˈfaɪnaɪt/",
+   "definition": "limited; having an end",
+   "uzbek": "cheklangan, chegaralangan",
+   "example": "Public money is finite.",
+   "collocations": [
+    "finite resources",
+    "a finite number"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "reluctant",
+   "pos": "adjective",
+   "ipa": "/rɪˈlʌktənt/",
+   "definition": "not wanting to do something",
+   "uzbek": "istamaydigan, ikkilanuvchi",
+   "example": "The humanities are unusually reluctant to answer that question.",
+   "collocations": [
+    "reluctant to admit",
+    "a reluctant agreement"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "self-evident",
+   "pos": "adjective",
+   "ipa": "/ˌselfˈevɪdənt/",
+   "definition": "so clear that it needs no proof or explanation",
+   "uzbek": "o'z-o'zidan ravshan, isbot talab qilmaydigan",
+   "example": "We've tended to assume that our value is self-evident.",
+   "collocations": [
+    "a self-evident truth",
+    "seem self-evident"
+   ],
+   "cefr": "C2",
+   "approved": true
+  },
+  {
+   "word": "intrinsic",
+   "pos": "adjective",
+   "ipa": "/ɪnˈtrɪnsɪk/",
+   "definition": "belonging to the basic nature of something, not depending on its uses",
+   "uzbek": "ichki, o'ziga xos (tabiatan mavjud)",
+   "example": "The humanities have intrinsic value.",
+   "collocations": [
+    "intrinsic value",
+    "intrinsic motivation"
+   ],
+   "cefr": "C2",
+   "approved": true
+  },
+  {
+   "word": "subsidy",
+   "pos": "noun",
+   "ipa": "/ˈsʌbsədi/",
+   "definition": "money paid by a government to reduce the cost of something",
+   "uzbek": "subsidiya, davlat yordam puli",
+   "example": "Does intrinsic value justify public subsidy on this scale?",
+   "collocations": [
+    "public subsidy",
+    "cut subsidies"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "oversell",
+   "pos": "verb",
+   "ipa": "/ˌəʊvəˈsel/",
+   "definition": "to say that something is better or more important than it really is",
+   "uzbek": "haddan tashqari maqtamoq, bo'rttirmoq",
+   "example": "The case for science and engineering has sometimes been oversold.",
+   "collocations": [
+    "oversell a product",
+    "be oversold"
+   ],
+   "cefr": "C2",
+   "approved": true
+  },
+  {
+   "word": "complacent",
+   "pos": "adjective",
+   "ipa": "/kəmˈpleɪsnt/",
+   "definition": "too satisfied with yourself, so you stop trying to improve",
+   "uzbek": "o'ziga ortiqcha ishongan, beparvo",
+   "example": "Some humanities courses have become complacent.",
+   "collocations": [
+    "become complacent",
+    "complacent attitude"
+   ],
+   "cefr": "C2",
+   "approved": true
+  },
+  {
+   "word": "crude",
+   "pos": "adjective",
+   "ipa": "/kruːd/",
+   "definition": "simple and not exact or detailed",
+   "uzbek": "qo'pol, taxminiy",
+   "example": "One crude number shouldn't decide which subjects survive.",
+   "collocations": [
+    "a crude measure",
+    "crude estimate"
+   ],
+   "cefr": "C1",
+   "approved": true
+  }
+ ],
+ "post_listening": {
+  "discussion": [
+   "Which speaker do you find more persuasive, and which single argument convinced you?",
+   "Should students who study philology or history pay more, less, or the same as students of engineering? Why?"
+  ],
+  "speaking": [
+   "Work in pairs. One person argues for the motion, the other against, for one minute each. Then each must concede one point to the other."
+  ],
+  "writing": "Write a 300-word letter to a newspaper responding to the motion. Include one concession and one counter-argument.",
+  "critical": [
+   "Dana says \"intrinsic value\" also applies to football. Is this a fair comparison? What is the hidden assumption in it?"
+  ]
+ }
+}

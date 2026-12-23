@@ -1,0 +1,81 @@
+{
+ "slug": "b1-sleep-and-screens-podcast",
+ "title": "Phones in Bed: Good Night or Bad Night?",
+ "summary": "On a health podcast, Hannah asks Marcus, who teaches health science, how using a phone in bed can affect sleep and what small changes might help.",
+ "level": "B1", "content_type": "podcast", "accent": "mixed", "difficulty": 3, "featured": false,
+ "categories": ["health-lifestyle", "podcasts"],
+ "speakers": [
+  {"id": "A", "name": "Hannah", "role": "Podcast host", "voice": "bf_emma", "accent": "british"},
+  {"id": "B", "name": "Marcus Reed", "role": "Health science teacher", "voice": "am_michael", "accent": "american"}
+ ],
+ "settings": {"transcript": "after", "exam_max_plays": 2, "exam_allow_pause": false},
+ "pre_listening": {
+  "intro": "You will hear an episode of a podcast about healthy habits. The host talks to a guest about phones and sleep.",
+  "warmup": ["Do you use your phone in bed? What do you usually do on it?", "How many hours do you usually sleep on a school night?"],
+  "prediction": ["What advice do you think the guest will give? Write down two ideas before you listen."],
+  "tips": ["Listen for words like \"probably\" and \"may\". They show the speaker is not completely sure."]
+ },
+ "lines": [
+  {"s": "A", "t": "Hello and welcome to Better Days, the podcast about small changes that make a big difference. I'm Hannah. Today we're talking about something almost everyone does: looking at a phone in bed. My guest is Marcus Reed, who teaches health science and writes about sleep. Hi, Marcus."},
+  {"s": "B", "t": "Hi, Hannah. Thanks for having me."},
+  {"s": "A", "t": "Let me start with a confession. Last night I was scrolling through videos until about half past one. Is that terrible?"},
+  {"s": "B", "t": "Well, you're definitely not alone. In a small survey of my own students, nearly all of them said they use their phone in the last hour before sleep. But I don't want to make anyone feel guilty. The real question is how it affects you."},
+  {"s": "A", "t": "So how does it affect us? People always talk about blue light."},
+  {"s": "B", "t": "Right. The idea is that bright light from a screen tells your brain it's still daytime, so you may feel sleepy later. That's probably part of the story. But scientists are still studying how big that effect is, and it may be smaller than many people think."},
+  {"s": "A", "t": "Really? So what's the bigger problem?"},
+  {"s": "B", "t": "For many people, I'd say it's what we're doing on the phone. If you're reading angry comments or answering work messages, your brain stays busy and alert. And then there's time. Every twenty minutes of scrolling is twenty minutes less sleep."},
+  {"s": "A", "t": "That's so true. I always think, just five more minutes, and suddenly it's an hour later."},
+  {"s": "B", "t": "Exactly. Many apps are designed to keep you watching."},
+  {"s": "A", "t": "So what do you recommend? Should we throw our phones out of the bedroom?"},
+  {"s": "B", "t": "That works for some people, but it isn't realistic for everyone. My first tip is simple. Try to stop using the phone about thirty minutes before you want to sleep. Many experts suggest an hour, but thirty minutes is a good start."},
+  {"s": "A", "t": "And what do I do in those thirty minutes?"},
+  {"s": "B", "t": "Something calm. Read a paper book, or write tomorrow's to-do list so it isn't in your head. My second tip is to charge your phone on the other side of the room. Then, if you want to check it, you have to get up, and most people don't bother."},
+  {"s": "A", "t": "Ha, that's clever. But I use my phone as an alarm."},
+  {"s": "B", "t": "So do lots of people. A cheap alarm clock solves that."},
+  {"s": "A", "t": "Any final advice?"},
+  {"s": "B", "t": "Don't try to change everything in one night. Pick one small habit, keep it for two weeks, and notice how you feel. Some people sleep much better. Others notice only a small difference. Both are fine."},
+  {"s": "A", "t": "Marcus Reed, thank you so much."},
+  {"s": "B", "t": "My pleasure."}
+ ],
+ "questions": [
+  {"type": "multiple_choice", "prompt": "According to Marcus, what is probably the bigger problem for many people?",
+   "data": {"options": [{"id": "a", "text": "the bright light from the screen"}, {"id": "b", "text": "activities on the phone that keep the mind active"}, {"id": "c", "text": "the sound of messages arriving at night"}]},
+   "answer": {"items": {"q": ["b"]}},
+   "explanation": "Marcus says the bigger problem is \"what we're doing on the phone\": angry comments and work messages mean \"your brain stays busy and alert\". He says the light effect \"may be smaller than many people think\", so a is wrong. He never talks about message sounds."},
+  {"type": "true_false_not_given", "prompt": "Do these statements agree with the podcast? Choose True, False or Not Given.",
+   "data": {"mode": "tfng", "statements": [
+     {"id": "1", "text": "Hannah went to sleep late the night before the podcast."},
+     {"id": "2", "text": "Marcus says scientists agree that blue light is the main cause of poor sleep."},
+     {"id": "3", "text": "Marcus's students sleep fewer hours than other young people."},
+     {"id": "4", "text": "Marcus thinks everyone should keep their phone out of the bedroom."}]},
+   "answer": {"items": {"1": ["T"], "2": ["F"], "3": ["NG"], "4": ["F"]}},
+   "explanation": "1: \"Last night I was scrolling through videos until about half past one.\" 2: He says scientists \"are still studying how big that effect is\", so they do not agree it is the main cause. 3: His survey is about phone use in the last hour, not about hours of sleep compared with others. 4: \"it isn't realistic for everyone\"."},
+  {"type": "note_completion", "prompt": "Complete Marcus's tips. Write ONE WORD or A NUMBER for each answer.",
+   "data": {"title": "Better sleep: Marcus's tips", "max_words": 1, "text": "Stop using the phone about [[1]] minutes before sleep.\nDo something calm, for example read a [[2]] book.\nCharge the phone on the other side of the [[3]].\nUse a cheap [[4]] clock instead of the phone.\nKeep one new habit for [[5]] weeks."},
+   "answer": {"items": {"1": ["thirty", "30"], "2": ["paper"], "3": ["room"], "4": ["alarm"], "5": ["two", "2"]}},
+   "explanation": "\"about thirty minutes before you want to sleep\" (he says experts suggest an hour, but his tip is thirty minutes) / \"Read a paper book\" / \"on the other side of the room\" / \"A cheap alarm clock solves that\" / \"keep it for two weeks\"."},
+  {"type": "speaker_attitude", "prompt": "How do the speakers feel? Choose the best word for each. There is one extra word.",
+   "data": {"items": [
+     {"id": "1", "text": "Hannah, about her late-night scrolling"},
+     {"id": "2", "text": "Marcus, about people who use phones in bed"},
+     {"id": "3", "text": "Hannah, about the idea of charging the phone across the room"},
+     {"id": "4", "text": "Marcus, about the blue light idea"}],
+    "options": [{"id": "embarrassed", "text": "a little embarrassed"}, {"id": "understanding", "text": "understanding"}, {"id": "impressed", "text": "impressed"}, {"id": "cautious", "text": "careful, not completely sure"}, {"id": "angry", "text": "angry"}]},
+   "answer": {"items": {"1": ["embarrassed"], "2": ["understanding"], "3": ["impressed"], "4": ["cautious"]}},
+   "explanation": "1: She calls it \"a confession\" and asks \"Is that terrible?\" 2: \"you're definitely not alone\" and \"I don't want to make anyone feel guilty\". 3: \"Ha, that's clever.\" 4: \"That's probably part of the story\" and \"it may be smaller than many people think\". Nobody is angry."}
+ ],
+ "vocab": [
+  {"word": "confession", "pos": "noun", "definition": "telling people about something you did that you feel a little bad about", "uzbek": "tan olish, e'tirof", "example": "Let me start with a confession.", "ipa": "/kənˈfeʃn/", "collocations": ["make a confession", "a small confession"], "cefr": "B2", "approved": true},
+  {"word": "scroll", "pos": "verb", "definition": "to move text or pictures up or down on a screen", "uzbek": "ekranni aylantirmoq (varaqlamoq)", "example": "I was scrolling through videos until half past one.", "ipa": "/skrəʊl/", "collocations": ["scroll through", "scroll down"], "cefr": "B1", "approved": true},
+  {"word": "guilty", "pos": "adjective", "definition": "feeling bad because you think you did something wrong", "uzbek": "aybdor, gunohkor (his-tuyg'u)", "example": "I don't want to make anyone feel guilty.", "ipa": "/ˈɡɪlti/", "collocations": ["feel guilty", "a guilty conscience"], "cefr": "B1", "approved": true},
+  {"word": "alert", "pos": "adjective", "definition": "awake and ready to notice things", "uzbek": "hushyor, sergak", "example": "Your brain stays busy and alert.", "ipa": "/əˈlɜːt/", "collocations": ["stay alert", "mentally alert"], "cefr": "B2", "approved": true},
+  {"word": "realistic", "pos": "adjective", "definition": "possible to do in real life", "uzbek": "real, amalga oshirsa bo'ladigan", "example": "It isn't realistic for everyone.", "ipa": "/ˌrɪəˈlɪstɪk/", "collocations": ["a realistic goal", "be realistic about"], "cefr": "B1", "approved": true},
+  {"word": "bother", "pos": "verb", "definition": "to make the effort to do something", "uzbek": "ovora bo'lmoq, erinmay qilmoq", "example": "You have to get up, and most people don't bother.", "ipa": "/ˈbɒðə/", "collocations": ["don't bother", "bother to do something"], "cefr": "B1", "approved": true}
+ ],
+ "post_listening": {
+  "discussion": ["Which of Marcus's tips would be easiest for you? Which would be hardest?", "Why do you think many apps are designed to keep us watching?"],
+  "speaking": ["Tell a partner about your evening routine. Then suggest one small change for each other."],
+  "writing": "Write a short message (80-100 words) to a friend who sleeps badly. Give two tips from the podcast and explain why they might help.",
+  "critical": ["Marcus uses a survey of his own students. Why might this survey not tell us much about all young people?"]
+ }
+}

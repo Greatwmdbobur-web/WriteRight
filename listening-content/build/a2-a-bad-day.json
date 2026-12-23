@@ -1,0 +1,437 @@
+{
+ "slug": "a2-a-bad-day",
+ "title": "A Really Bad Day",
+ "summary": "Nothing goes right for Oliver on Monday: no alarm, coffee on his shirt, rain and a broken laptop. But the evening has a big surprise.",
+ "level": "A2",
+ "content_type": "story",
+ "accent": "british",
+ "categories": [
+  "short-stories",
+  "everyday-english"
+ ],
+ "pre_listening": {
+  "intro": "Oliver tells the story of a very bad Monday. Listen to find out what went wrong, and how the day ended.",
+  "warmup": [
+   "What usually goes wrong on a bad day?",
+   "What do you do to feel better after a bad day?"
+  ],
+  "prediction": [
+   "The story has a happy ending. What do you think happens?"
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Which part of Oliver's day was the worst, in your opinion?",
+   "Do you like surprise parties? Why or why not?"
+  ],
+  "speaking": [
+   "Tell a partner about a bad day you had. Use first, then, after that and in the end."
+  ],
+  "writing": "Write a short story (60–80 words) called 'A Bad Day with a Happy Ending'. Use the past simple."
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 2,
+ "duration_band": "short",
+ "duration_sec": 114,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Oliver",
+   "role": "Narrator",
+   "accent": "british"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/a2-a-bad-day.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 5.55,
+   "speaker": "A"
+  },
+  {
+   "start": 6.35,
+   "end": 16.08,
+   "speaker": "A"
+  },
+  {
+   "start": 16.88,
+   "end": 23.62,
+   "speaker": "A"
+  },
+  {
+   "start": 24.42,
+   "end": 33.29,
+   "speaker": "A"
+  },
+  {
+   "start": 34.09,
+   "end": 42.71,
+   "speaker": "A"
+  },
+  {
+   "start": 43.51,
+   "end": 54.78,
+   "speaker": "A"
+  },
+  {
+   "start": 55.58,
+   "end": 61.23,
+   "speaker": "A"
+  },
+  {
+   "start": 62.03,
+   "end": 71.42,
+   "speaker": "A"
+  },
+  {
+   "start": 72.22,
+   "end": 79.75,
+   "speaker": "A"
+  },
+  {
+   "start": 80.55,
+   "end": 90.32,
+   "speaker": "A"
+  },
+  {
+   "start": 91.12,
+   "end": 99.18,
+   "speaker": "A"
+  },
+  {
+   "start": 99.98,
+   "end": 108.19,
+   "speaker": "A"
+  },
+  {
+   "start": 108.99,
+   "end": 113.6,
+   "speaker": "A"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 5.55,
+   "speaker": "A",
+   "text": "Last Monday was the worst day of my life. Well, almost."
+  },
+  {
+   "start": 6.35,
+   "end": 16.08,
+   "speaker": "A",
+   "text": "First, my alarm didn't ring. My phone battery was dead. I woke up at ten past eight, and I usually leave the house at eight."
+  },
+  {
+   "start": 16.88,
+   "end": 23.62,
+   "speaker": "A",
+   "text": "I made a quick coffee, but my hands were shaking, and I dropped it on my clean white shirt."
+  },
+  {
+   "start": 24.42,
+   "end": 33.29,
+   "speaker": "A",
+   "text": "So I changed my shirt and ran out of the house. The bus was just leaving. I waved, but the driver didn't stop."
+  },
+  {
+   "start": 34.09,
+   "end": 42.71,
+   "speaker": "A",
+   "text": "Then it started to rain. I didn't have an umbrella, so I walked to work in the rain. When I arrived, I was very wet."
+  },
+  {
+   "start": 43.51,
+   "end": 54.78,
+   "speaker": "A",
+   "text": "At eleven o'clock, I had a big meeting with a new customer. I opened my laptop, and after five minutes, it died. I forgot my charger at home!"
+  },
+  {
+   "start": 55.58,
+   "end": 61.23,
+   "speaker": "A",
+   "text": "My boss looked at me and didn't say anything. That was worse than shouting."
+  },
+  {
+   "start": 62.03,
+   "end": 71.42,
+   "speaker": "A",
+   "text": "At lunchtime, I went to my favourite café, but it was closed for a holiday. So I bought a cold sandwich from a machine."
+  },
+  {
+   "start": 72.22,
+   "end": 79.75,
+   "speaker": "A",
+   "text": "In the evening, I walked home slowly. I felt tired and sad, and I wanted to go to bed early."
+  },
+  {
+   "start": 80.55,
+   "end": 90.32,
+   "speaker": "A",
+   "text": "I opened my front door. The flat was dark and very quiet. I turned on the light, and suddenly ten people shouted, surprise!"
+  },
+  {
+   "start": 91.12,
+   "end": 99.18,
+   "speaker": "A",
+   "text": "All my friends were there, with balloons and a big chocolate cake. It was my birthday, and I forgot about it!"
+  },
+  {
+   "start": 99.98,
+   "end": 108.19,
+   "speaker": "A",
+   "text": "My sister Emily organised the party. She also gave me a present: a new umbrella. We laughed a lot."
+  },
+  {
+   "start": 108.99,
+   "end": 113.6,
+   "speaker": "A",
+   "text": "So, it was a terrible day, but it was a wonderful evening."
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "type": "ordering",
+   "prompt": "Put the events of Oliver's day in the correct order.",
+   "data": {
+    "events": [
+     {
+      "id": "a",
+      "text": "He dropped his coffee."
+     },
+     {
+      "id": "b",
+      "text": "He missed the bus."
+     },
+     {
+      "id": "c",
+      "text": "He walked to work in the rain."
+     },
+     {
+      "id": "d",
+      "text": "His laptop stopped working."
+     },
+     {
+      "id": "e",
+      "text": "He bought a sandwich from a machine."
+     },
+     {
+      "id": "f",
+      "text": "His friends shouted, surprise!"
+     }
+    ]
+   },
+   "answer": {
+    "order": [
+     "a",
+     "b",
+     "c",
+     "d",
+     "e",
+     "f"
+    ]
+   },
+   "explanation": "Coffee on his shirt at home, then \"The bus was just leaving\", then \"I walked to work in the rain\", then the laptop \"died\" in the eleven o'clock meeting, then a sandwich \"from a machine\" at lunchtime, then the party in the evening."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "Why didn't Oliver's alarm ring?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "He forgot to set it."
+     },
+     {
+      "id": "b",
+      "text": "His phone battery was dead."
+     },
+     {
+      "id": "c",
+      "text": "His sister turned it off."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"My alarm didn't ring. My phone battery was dead.\""
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Are these sentences true or false?",
+   "data": {
+    "mode": "tf",
+    "statements": [
+     {
+      "id": "1",
+      "text": "Oliver woke up at ten past eight."
+     },
+     {
+      "id": "2",
+      "text": "The bus driver stopped for Oliver."
+     },
+     {
+      "id": "3",
+      "text": "Oliver's boss shouted at him."
+     },
+     {
+      "id": "4",
+      "text": "Oliver's favourite café was closed."
+     },
+     {
+      "id": "5",
+      "text": "Oliver remembered his birthday all day."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "T"
+     ],
+     "2": [
+      "F"
+     ],
+     "3": [
+      "F"
+     ],
+     "4": [
+      "T"
+     ],
+     "5": [
+      "F"
+     ]
+    }
+   },
+   "explanation": "1: \"I woke up at ten past eight.\" 2: \"I waved, but the driver didn't stop.\" 3: his boss \"didn't say anything\". 4: \"it was closed for a holiday\". 5: \"It was my birthday, and I forgot about it!\""
+  },
+  {
+   "type": "gap_fill",
+   "prompt": "Complete the sentences with ONE word from the story.",
+   "data": {
+    "max_words": 1,
+    "text": "Oliver forgot his laptop [[1]] at home.\nThere were [[2]] people in his flat.\nHis sister Emily gave him a new [[3]]."
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "charger"
+     ],
+     "2": [
+      "ten",
+      "10"
+     ],
+     "3": [
+      "umbrella"
+     ]
+    }
+   },
+   "explanation": "\"I forgot my charger at home!\" / \"suddenly ten people shouted\" / \"She also gave me a present: a new umbrella.\""
+  }
+ ],
+ "vocab": [
+  {
+   "word": "battery",
+   "pos": "noun",
+   "definition": "the part of a phone or other machine that gives it power",
+   "uzbek": "batareya, akkumulyator",
+   "example": "My phone battery was dead.",
+   "ipa": "/ˈbætəri/",
+   "collocations": [
+    "the battery is dead",
+    "charge the battery"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "shake",
+   "pos": "verb",
+   "definition": "to move quickly from side to side or up and down",
+   "uzbek": "titramoq, qaltiramoq",
+   "example": "My hands were shaking.",
+   "ipa": "/ʃeɪk/",
+   "collocations": [
+    "hands shake",
+    "shake with cold"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "wave",
+   "pos": "verb",
+   "definition": "to move your hand to say hello or to ask someone to stop",
+   "uzbek": "qo'l silkitmoq",
+   "example": "I waved, but the driver didn't stop.",
+   "ipa": "/weɪv/",
+   "collocations": [
+    "wave goodbye",
+    "wave at someone"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "charger",
+   "pos": "noun",
+   "definition": "a thing you use to put power into a phone or laptop",
+   "uzbek": "quvvatlagich",
+   "example": "I forgot my charger at home!",
+   "ipa": "/ˈtʃɑːdʒə/",
+   "collocations": [
+    "phone charger",
+    "laptop charger"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "suddenly",
+   "pos": "adverb",
+   "definition": "quickly and when you don't expect it",
+   "uzbek": "birdan, to'satdan",
+   "example": "Suddenly ten people shouted, surprise!",
+   "ipa": "/ˈsʌdənli/",
+   "collocations": [
+    "suddenly stop",
+    "suddenly remember"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "organise",
+   "pos": "verb",
+   "definition": "to plan and prepare an event",
+   "uzbek": "tashkil qilmoq",
+   "example": "My sister Emily organised the party.",
+   "ipa": "/ˈɔːɡənaɪz/",
+   "collocations": [
+    "organise a party",
+    "organise a trip"
+   ],
+   "cefr": "A2",
+   "approved": true
+  }
+ ]
+}

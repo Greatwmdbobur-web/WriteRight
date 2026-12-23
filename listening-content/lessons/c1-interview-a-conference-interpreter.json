@@ -1,0 +1,107 @@
+{
+ "slug": "c1-interview-a-conference-interpreter",
+ "title": "Interview: Life Inside the Interpreter's Booth",
+ "summary": "A conference interpreter who works between English, Russian and Uzbek describes how interpreters are trained, why they work in pairs, the hardest things to interpret, and a stressful moment she will never forget.",
+ "level": "C1", "content_type": "interview", "accent": "mixed", "difficulty": 4, "featured": false,
+ "categories": ["interviews", "psychology"],
+ "speakers": [
+  {"id": "D", "name": "Daniel Brooks", "role": "Radio interviewer", "voice": "am_eric", "accent": "american"},
+  {"id": "N", "name": "Nodira Karimova", "role": "Conference interpreter (English, Russian, Uzbek)", "voice": "bf_emma", "accent": "british"}
+ ],
+ "settings": {"transcript": "after", "exam_max_plays": 2, "exam_allow_pause": false},
+ "pre_listening": {
+  "intro": "This is a radio interview with a conference interpreter. She is a fictional character, but the work she describes is real. Listen for how she explains technical terms and for her opinions about her profession.",
+  "warmup": ["What is the difference between a translator and an interpreter?", "Would you like to interpret at an international conference? What would be the hardest part?"],
+  "prediction": ["The interviewer asks what is hardest to interpret. Predict two things she might mention."],
+  "tips": ["Technical terms (consecutive, simultaneous, shadowing, glossary) are explained right after they are used. Listen for the explanation.", "Notice how she uses humour when describing difficult experiences."]
+ },
+ "lines": [
+  {"s": "D", "t": "My guest today has spent the last fifteen years inside a small glass booth, putting other people's words into other languages as they speak. Nodira Karimova is a conference interpreter working between English, Russian and Uzbek. Nodira, thanks for joining us."},
+  {"s": "N", "t": "It's a pleasure. And it's nice to speak in my own words for a change."},
+  {"s": "D", "t": "Let's start with the basics. What's the difference between an interpreter and a translator?"},
+  {"s": "N", "t": "People mix them up all the time. Translators work with written text. They can take a week over a document, check dictionaries, ask colleagues. Interpreters work with speech, in real time. There's no going back to fix a sentence once it's out."},
+  {"s": "D", "t": "And within interpreting, there are different kinds."},
+  {"s": "N", "t": "The two main ones are consecutive and simultaneous. In consecutive interpreting, the speaker talks for a few minutes and stops, and then I give the whole passage in the other language, usually from notes. In simultaneous interpreting, I'm in a booth with headphones, listening and speaking at the same time, usually just a few seconds behind the speaker."},
+  {"s": "D", "t": "Listening and speaking at the same time. How is that even possible?"},
+  {"s": "N", "t": "Honestly, it isn't natural for anyone. It's a trained skill. When I started, my teacher made us listen to a news broadcast and repeat it in the same language, word for word, a couple of seconds behind. That's called shadowing. Then we did the same while counting backwards from a hundred, to get used to splitting our attention. It sounds like torture, and it was, a bit. But slowly your brain learns to do it."},
+  {"s": "D", "t": "What about the notes for consecutive? Do you use shorthand?"},
+  {"s": "N", "t": "Not shorthand exactly. Each interpreter develops a personal system of symbols. An arrow pointing up might mean increase or growth. A square might mean a country. The key is that you're not writing down words. You're writing down ideas and the links between them. If I tried to write every word, I'd be lost within thirty seconds."},
+  {"s": "D", "t": "I've read that simultaneous interpreters work in pairs. Why is that?"},
+  {"s": "N", "t": "Because the concentration required is extreme. At most conferences, we take turns roughly every half an hour. If you go much longer than that, the quality starts to drop, even if you don't feel tired yet. And the colleague who isn't speaking doesn't rest. They write down numbers and names for you, look up terms, and step in if something goes wrong."},
+  {"s": "D", "t": "What's the hardest thing to interpret?"},
+  {"s": "N", "t": "Numbers, without doubt. A speaker says three point seven billion, compared with two point nine in the previous year, and there's no context to help you guess. That's why my partner writes them down. Jokes are the second hardest. A joke often depends on a play on words that simply doesn't exist in the other language. Sometimes the best you can do is say, the speaker is making a joke, so that the audience at least laughs at the right moment."},
+  {"s": "D", "t": "That's brilliant. And the stress? Is there a moment you'll never forget?"},
+  {"s": "N", "t": "Early in my career, I was interpreting at a trade negotiation in Tashkent. One of the delegates became angry and started speaking very fast, with some very colourful language. I had a split second to decide how faithfully to render it. Our professional code says we should convey the meaning and the tone accurately, without adding anything or softening anything."},
+  {"s": "N", "t": "So I did. I used a calmer voice, but the same words. The room went completely silent, and my hands were shaking afterwards. But the negotiation continued, and later the other side told me they appreciated knowing exactly where they stood."},
+  {"s": "D", "t": "So you're not supposed to be diplomatic?"},
+  {"s": "N", "t": "Diplomacy is the job of the diplomats. My job is to be invisible and accurate. The moment an interpreter starts deciding what people ought to have said, trust breaks down."},
+  {"s": "D", "t": "How much preparation does a conference take?"},
+  {"s": "N", "t": "Far more than people think. If I'm interpreting at a medical conference, I'll spend days reading articles and building a glossary, a list of key terms in all my languages. The day itself is the visible part. The preparation is the iceberg underneath."},
+  {"s": "D", "t": "And has technology changed the job? Remote interpreting, machine translation?"},
+  {"s": "N", "t": "Remote work has grown a lot. I often interpret from home now, through a video platform. It's convenient, but many interpreters find it more tiring, because the sound quality is often poor and you lose the body language of the room. As for machines, they're improving fast, and for routine material they're useful. But I'm not too worried about high-stakes settings yet. When a mistake could affect a contract, a patient or a peace agreement, people still want a human being who is accountable."},
+  {"s": "D", "t": "Nodira Karimova, thank you."}
+ ],
+ "questions": [
+  {"type": "ordering", "prompt": "Put the topics in the order they are discussed in the interview.",
+   "data": {"events": [
+     {"id": "a", "text": "The difference between translating and interpreting"},
+     {"id": "b", "text": "How interpreters learn to listen and speak at the same time"},
+     {"id": "c", "text": "Why interpreters work in pairs"},
+     {"id": "d", "text": "The most difficult things to interpret"},
+     {"id": "e", "text": "A stressful moment at a negotiation"},
+     {"id": "f", "text": "The effects of technology on the profession"}]},
+   "answer": {"order": ["a", "b", "c", "d", "e", "f"]},
+   "explanation": "The interviewer's questions follow this order: interpreter or translator; \"How is that even possible?\" (shadowing); \"Why is that?\" (pairs); \"What's the hardest thing to interpret?\"; \"Is there a moment you'll never forget?\"; \"has technology changed the job?\"."},
+  {"type": "sentence_completion", "prompt": "Complete the sentences. Write NO MORE THAN THREE WORDS for each answer.",
+   "data": {"max_words": 3, "text": "Translators, unlike interpreters, work with [[1]] text.\nIn consecutive interpreting, the interpreter usually speaks from [[2]].\nRepeating speech in the same language a few seconds behind is called [[3]].\nSimultaneous interpreters usually take turns every [[4]].\nBefore a medical conference, Nodira builds a [[5]] of key terms."},
+   "answer": {"items": {"1": ["written"], "2": ["notes"], "3": ["shadowing"], "4": ["half an hour", "half hour", "30 minutes", "thirty minutes"], "5": ["glossary"]}},
+   "explanation": "\"Translators work with written text\"; \"usually from notes\"; \"That's called shadowing\"; \"roughly every half an hour\"; \"building a glossary, a list of key terms\"."},
+  {"type": "multiple_choice", "prompt": "Why does Nodira's booth partner write down numbers?",
+   "data": {"options": [
+     {"id": "a", "text": "Interpreters are not allowed to take notes in the booth."},
+     {"id": "b", "text": "There is usually no context to help the interpreter guess a number."},
+     {"id": "c", "text": "Speakers often say numbers incorrectly."},
+     {"id": "d", "text": "The audience needs a written record of the figures."}]},
+   "answer": {"items": {"q": ["b"]}},
+   "explanation": "\"there's no context to help you guess. That's why my partner writes them down.\" None of the other reasons is mentioned."},
+  {"type": "multiple_choice", "prompt": "When the delegate became angry, what did Nodira do?",
+   "data": {"options": [
+     {"id": "a", "text": "She softened his words to protect the negotiation."},
+     {"id": "b", "text": "She kept his words and meaning but spoke in a calmer voice."},
+     {"id": "c", "text": "She stopped interpreting until he had calmed down."},
+     {"id": "d", "text": "She explained to the other side why he was angry."}]},
+   "answer": {"items": {"q": ["b"]}},
+   "explanation": "\"I used a calmer voice, but the same words.\" Her code says to convey meaning and tone \"without adding anything or softening anything\", so a is wrong."},
+  {"type": "true_false_not_given", "prompt": "Are these statements True, False or Not Given?",
+   "data": {"statements": [
+     {"id": "1", "text": "Experienced interpreters find simultaneous interpreting completely natural."},
+     {"id": "2", "text": "The interpreter who is not speaking uses the time to rest."},
+     {"id": "3", "text": "Nodira prefers working from home to working at the conference venue."},
+     {"id": "4", "text": "Nodira thinks machine translation is useful for routine material."}]},
+   "answer": {"items": {"1": ["F"], "2": ["F"], "3": ["NG"], "4": ["T"]}},
+   "explanation": "1: \"it isn't natural for anyone. It's a trained skill.\" 2: \"the colleague who isn't speaking doesn't rest\". 3: she says remote work is \"convenient\" but many find it \"more tiring\"; she never states her own preference. 4: \"for routine material they're useful\"."},
+  {"type": "speaker_attitude", "prompt": "What is Nodira's attitude in each case?",
+   "data": {"items": [
+     {"id": "1", "text": "Her early training in shadowing"},
+     {"id": "2", "text": "Machines replacing interpreters in high-stakes settings"},
+     {"id": "3", "text": "Interpreters who decide what speakers ought to have said"}],
+    "options": [{"id": "humour", "text": "humorous about something that was difficult"}, {"id": "unconcerned", "text": "not worried, at least for now"}, {"id": "disapproval", "text": "strongly disapproving"}, {"id": "enthusiasm", "text": "excited and enthusiastic"}]},
+   "answer": {"items": {"1": ["humour"], "2": ["unconcerned"], "3": ["disapproval"]}},
+   "explanation": "1: \"It sounds like torture, and it was, a bit.\" 2: \"I'm not too worried about high-stakes settings yet.\" The word \"yet\" shows the feeling may change. 3: \"The moment an interpreter starts deciding what people ought to have said, trust breaks down.\""}
+ ],
+ "vocab": [
+  {"word": "consecutive", "pos": "adjective", "ipa": "/kənˈsekjətɪv/", "definition": "following one after another; in interpreting, speaking after the speaker stops", "uzbek": "ketma-ket (ketma-ket tarjima)", "example": "In consecutive interpreting, the speaker talks for a few minutes and stops.", "collocations": ["consecutive interpreting", "three consecutive days"], "cefr": "C1", "approved": true},
+  {"word": "simultaneous", "pos": "adjective", "ipa": "/ˌsɪmlˈteɪniəs/", "definition": "happening at exactly the same time", "uzbek": "bir vaqtda sodir bo'ladigan (sinxron tarjima)", "example": "In simultaneous interpreting, I'm listening and speaking at the same time.", "collocations": ["simultaneous interpreting", "simultaneous translation"], "cefr": "C1", "approved": true},
+  {"word": "render", "pos": "verb", "ipa": "/ˈrendə/", "definition": "to express something in another language or form", "uzbek": "ifodalamoq, tarjima qilib bermoq", "example": "I had a split second to decide how faithfully to render it.", "collocations": ["render into English", "render faithfully"], "cefr": "C2", "approved": true},
+  {"word": "convey", "pos": "verb", "ipa": "/kənˈveɪ/", "definition": "to communicate an idea, feeling or meaning", "uzbek": "yetkazmoq, ifodalamoq", "example": "We should convey the meaning and the tone accurately.", "collocations": ["convey a message", "convey meaning"], "cefr": "C1", "approved": true},
+  {"word": "glossary", "pos": "noun", "ipa": "/ˈɡlɒsəri/", "definition": "a list of special words with their meanings or translations", "uzbek": "lug'atcha, atamalar ro'yxati", "example": "I spend days building a glossary.", "collocations": ["build a glossary", "a glossary of terms"], "cefr": "C1", "approved": true},
+  {"word": "high-stakes", "pos": "adjective", "ipa": "/ˌhaɪ ˈsteɪks/", "definition": "involving serious results if something goes wrong", "uzbek": "mas'uliyati katta, xavfi yuqori", "example": "I'm not too worried about high-stakes settings yet.", "collocations": ["high-stakes negotiations", "a high-stakes exam"], "cefr": "C1", "approved": true},
+  {"word": "accountable", "pos": "adjective", "ipa": "/əˈkaʊntəbl/", "definition": "responsible for your actions and expected to explain them", "uzbek": "javobgar, hisobdor", "example": "People still want a human being who is accountable.", "collocations": ["hold someone accountable", "accountable to the public"], "cefr": "C1", "approved": true}
+ ],
+ "post_listening": {
+  "discussion": ["Do you agree that an interpreter should never soften rude language? Are there any exceptions?", "Which do you think is harder to interpret between English and Uzbek: numbers, jokes or idioms? Why?"],
+  "speaking": ["Try shadowing: play the first two lines of the interview and repeat them a couple of seconds behind the speaker. Then tell a partner how it felt."],
+  "writing": "Write a 220-word email to a friend who wants to become an interpreter, giving advice based on Nodira's experience.",
+  "critical": ["Nodira believes people will still want a human interpreter in high-stakes settings because a human is accountable. Is accountability the only reason? Could this change in the future?"]
+ }
+}

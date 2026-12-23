@@ -1,0 +1,118 @@
+{
+ "slug": "c1-advanced-style-part-3-architect",
+ "title": "C1 Advanced-style practice: Listening Part 3, An Architect",
+ "summary": "Practice in the style of C1 Advanced Listening Part 3: a radio interview with an architect about his career, an award-winning library and sustainable design. Six four-option questions plus extra practice. Not official Cambridge material.",
+ "level": "C1", "content_type": "exam", "exam": "c1_advanced", "accent": "british", "difficulty": 4, "featured": false,
+ "categories": ["cambridge", "british-english"],
+ "speakers": [
+  {"id": "N", "name": "Narrator", "role": "Test instructions", "voice": "bm_fable", "accent": "british"},
+  {"id": "I", "name": "Rachel Dunn", "role": "Radio presenter", "voice": "bf_lily", "accent": "british"},
+  {"id": "O", "name": "Owen Prescott", "role": "Architect", "voice": "bm_daniel", "accent": "british"}
+ ],
+ "settings": {"transcript": "after", "exam_max_plays": 2, "exam_allow_pause": false},
+ "pre_listening": {
+  "intro": "This is a practice task in the style of C1 Advanced Listening Part 3. It is not official Cambridge material. In this part of the exam you hear an interview and answer multiple-choice questions. You hear the recording twice. Read the six questions before you listen.",
+  "warmup": ["What makes a public building, such as a library, pleasant to spend time in?", "Is it better for the environment to build new buildings or to renovate old ones?"],
+  "prediction": ["Read questions 1 to 6. Underline the key words in each question before you listen."],
+  "tips": ["The wrong options often use words you hear in the recording. Choose the option that matches the speaker's meaning, not just his words.", "Each question follows the order of the interview. If you miss one, move on to the next.", "Listen to the whole answer: speakers often correct or qualify what they first say."]
+ },
+ "lines": [
+  {"s": "N", "t": "Part 3. You will hear an interview in which an architect called Owen Prescott is talking about his work. For questions one to six, choose the answer, A, B, C or D, which fits best according to what you hear. You now have time to look at Part 3."},
+  {"pause": 5},
+  {"s": "I", "t": "My guest today is the architect Owen Prescott, whose library in the town of Harrowfield has just won a national design award. Owen, did you always want to be an architect?"},
+  {"s": "O", "t": "Not at all, which surprises people. As a teenager I was convinced I'd be an engineer, like my father. I liked the certainty of it, the idea that a calculation is either right or wrong. What changed my mind was a summer job on a building site. I spent weeks carrying bricks for a house that, frankly, nobody had thought about properly. The rooms were dark and the stairs were awkward."},
+  {"s": "O", "t": "I remember thinking that every one of those problems had been decided on paper by someone who would never have to live there. That annoyed me enough to apply to architecture school."},
+  {"s": "I", "t": "And how did you find your training?"},
+  {"s": "O", "t": "Exhausting, mostly. Architecture schools have a culture of working through the night, and I bought into it completely at first. I thought the students who slept least must care most. It took me an embarrassingly long time to notice that my best ideas came after a proper night's sleep, not at four in the morning."},
+  {"s": "O", "t": "These days I'm quite strict with my own staff about going home on time. It's not kindness, really. Tired people make expensive mistakes."},
+  {"s": "I", "t": "Let's talk about the Harrowfield library. What was the brief?"},
+  {"s": "O", "t": "On paper, it was a fairly ordinary brief: a library with space for books, computers and a children's area. But when we held meetings with local residents, it became clear that what they really wanted wasn't a library in the traditional sense. The town had lost its cinema, its bank and two cafés in ten years. People wanted somewhere to simply be, without having to buy anything."},
+  {"s": "O", "t": "So the books became almost secondary. We designed a building that's essentially a covered public square, with the bookshelves around the edges."},
+  {"s": "I", "t": "Some critics have said the building looks unfinished. Does that bother you?"},
+  {"s": "O", "t": "It did, for about a day. The concrete is left exposed, and some of the services, the pipes and cables, are visible. That was partly about cost, I won't deny it, but it was also deliberate. I wanted the building to feel robust, like somewhere you couldn't really damage, where teenagers could sprawl on the steps without anyone telling them off."},
+  {"s": "O", "t": "A polished building tells people to behave. I wanted this one to tell them to relax. Whether the critics like it matters far less to me than whether the town uses it, and it does."},
+  {"s": "I", "t": "Sustainability is a big issue in architecture now. Where do you stand?"},
+  {"s": "O", "t": "I think my profession has been rather slow to face an uncomfortable fact, which is that the greenest building is often the one that already exists. We love designing new things. That's what wins awards, if I'm honest. But knocking down a building and putting up a new one, however efficient it is, releases an enormous amount of carbon in the process."},
+  {"s": "O", "t": "So increasingly, my first question to a client is this: do you actually need a new building, or could we transform the one you've got? It's not always a popular question."},
+  {"s": "I", "t": "Finally, what advice would you give to young people thinking of becoming architects?"},
+  {"s": "O", "t": "Learn to listen before you learn to draw. Everyone arrives at university wanting to express themselves, to design something striking that people will photograph. There's nothing wrong with ambition. But the buildings I'm proudest of didn't come from my imagination. They came from paying close attention to how people actually live. If you can do that, the drawing will follow."},
+  {"s": "I", "t": "Owen Prescott, thank you very much."},
+  {"s": "N", "t": "That is the end of Part 3. In the exam, you would now hear the recording again."}
+ ],
+ "questions": [
+  {"type": "multiple_choice", "prompt": "1. What made Owen decide to study architecture?",
+   "data": {"options": [
+     {"id": "a", "text": "his father's encouragement to follow a creative career"},
+     {"id": "b", "text": "his frustration with a badly designed building"},
+     {"id": "c", "text": "his enjoyment of physical work on a building site"},
+     {"id": "d", "text": "his wish for a job with clear right and wrong answers"}]},
+   "answer": {"items": {"q": ["b"]}},
+   "explanation": "The house had dark rooms and awkward stairs, and \"That annoyed me enough to apply to architecture school.\" His father was an engineer, not an architect (a). He liked certainty, but that is why he first wanted engineering (d). He does not say he enjoyed carrying bricks (c)."},
+  {"type": "multiple_choice", "prompt": "2. How does Owen now feel about the culture of working late at architecture school?",
+   "data": {"options": [
+     {"id": "a", "text": "He believes it helped him produce his best ideas."},
+     {"id": "b", "text": "He regrets not taking part in it more fully."},
+     {"id": "c", "text": "He thinks it does more harm than good."},
+     {"id": "d", "text": "He sees it as proof of students' commitment."}]},
+   "answer": {"items": {"q": ["c"]}},
+   "explanation": "\"my best ideas came after a proper night's sleep, not at four in the morning\" and \"Tired people make expensive mistakes.\" Option d was his belief \"at first\", not now. Option a is the opposite of what he says."},
+  {"type": "multiple_choice", "prompt": "3. What did Owen learn from the meetings with local residents?",
+   "data": {"options": [
+     {"id": "a", "text": "They wanted more space for books than the brief allowed."},
+     {"id": "b", "text": "They needed a free place to spend time in."},
+     {"id": "c", "text": "They hoped the building would include a new cinema."},
+     {"id": "d", "text": "They were against building a new library at all."}]},
+   "answer": {"items": {"q": ["b"]}},
+   "explanation": "\"People wanted somewhere to simply be, without having to buy anything.\" The cinema is mentioned only as something the town had lost (c). The books \"became almost secondary\", so a is wrong."},
+  {"type": "multiple_choice", "prompt": "4. How does Owen respond to the criticism that the building looks unfinished?",
+   "data": {"options": [
+     {"id": "a", "text": "He admits that a shortage of money was the only reason."},
+     {"id": "b", "text": "He explains that it was intended to make people feel at ease."},
+     {"id": "c", "text": "He says he intends to finish the building in the future."},
+     {"id": "d", "text": "He says he is still upset by what the critics wrote."}]},
+   "answer": {"items": {"q": ["b"]}},
+   "explanation": "\"A polished building tells people to behave. I wanted this one to tell them to relax.\" Cost was \"partly\" the reason, not the only one (a). It bothered him only \"for about a day\" (d)."},
+  {"type": "multiple_choice", "prompt": "5. What point does Owen make about sustainability?",
+   "data": {"options": [
+     {"id": "a", "text": "New buildings are now efficient enough to justify replacing old ones."},
+     {"id": "b", "text": "Architects have been reluctant to accept that reusing buildings is often greener."},
+     {"id": "c", "text": "Award competitions now reward the most sustainable designs."},
+     {"id": "d", "text": "Most clients would prefer to renovate an existing building."}]},
+   "answer": {"items": {"q": ["b"]}},
+   "explanation": "\"my profession has been rather slow to face an uncomfortable fact, which is that the greenest building is often the one that already exists.\" He says new designs win awards, the opposite of c, and his question to clients is \"not always a popular question\", so d is wrong. \"However efficient it is\" rejects a."},
+  {"type": "multiple_choice", "prompt": "6. What is the main point of Owen's advice to young architects?",
+   "data": {"options": [
+     {"id": "a", "text": "They should develop their drawing skills before anything else."},
+     {"id": "b", "text": "They should avoid being too ambitious early in their careers."},
+     {"id": "c", "text": "They should put understanding people before expressing themselves."},
+     {"id": "d", "text": "They should photograph the buildings they admire."}]},
+   "answer": {"items": {"q": ["c"]}},
+   "explanation": "\"Learn to listen before you learn to draw\" and his best buildings \"came from paying close attention to how people actually live\". He says \"There's nothing wrong with ambition\", so b is wrong; drawing comes second, so a is wrong."},
+  {"type": "sentence_completion", "prompt": "Extra practice (not part of the exam task). Complete the sentences. Write ONE WORD for each answer.",
+   "data": {"max_words": 1, "text": "Owen's library is in the town of [[1]].\nAs a teenager, Owen expected to become an [[2]].\nIn ten years the town had lost its cinema, its bank and two [[3]].\nIn the library, the concrete is left [[4]]."},
+   "answer": {"items": {"1": ["Harrowfield"], "2": ["engineer"], "3": ["cafés", "cafes"], "4": ["exposed"]}},
+   "explanation": "\"the town of Harrowfield\"; \"I was convinced I'd be an engineer\"; \"its cinema, its bank and two cafés\"; \"The concrete is left exposed\"."},
+  {"type": "true_false_not_given", "prompt": "Extra practice (not part of the exam task). True, False or Not Given?",
+   "data": {"statements": [
+     {"id": "1", "text": "Owen's library has won a national award."},
+     {"id": "2", "text": "Owen encourages his staff to work late when deadlines are close."},
+     {"id": "3", "text": "The library cost less to build than the town had expected."}]},
+   "answer": {"items": {"1": ["T"], "2": ["F"], "3": ["NG"]}},
+   "explanation": "1: the library \"has just won a national design award\". 2: \"I'm quite strict with my own staff about going home on time.\" 3: cost is mentioned only as one reason for the exposed concrete; the budget is never compared with expectations."}
+ ],
+ "vocab": [
+  {"word": "brief", "pos": "noun", "ipa": "/briːf/", "definition": "instructions that describe what a piece of work must include", "uzbek": "topshiriq, buyurtma shartlari", "example": "On paper, it was a fairly ordinary brief.", "collocations": ["a design brief", "stick to the brief"], "cefr": "C1", "approved": true},
+  {"word": "buy into", "pos": "phrasal verb", "ipa": "/ˌbaɪ ˈɪntuː/", "definition": "to believe in an idea completely, often without questioning it", "uzbek": "ko'r-ko'rona ishonmoq, qabul qilmoq", "example": "I bought into the culture of working through the night.", "collocations": ["buy into an idea", "buy into the hype"], "cefr": "C1", "approved": true},
+  {"word": "secondary", "pos": "adjective", "ipa": "/ˈsekəndri/", "definition": "less important than something else", "uzbek": "ikkinchi darajali", "example": "So the books became almost secondary.", "collocations": ["of secondary importance", "a secondary concern"], "cefr": "B2", "approved": true},
+  {"word": "deliberate", "pos": "adjective", "ipa": "/dɪˈlɪbərət/", "definition": "done on purpose, not by accident", "uzbek": "ataylab qilingan, qasddan", "example": "That was partly about cost, but it was also deliberate.", "collocations": ["a deliberate choice", "a deliberate attempt"], "cefr": "B2", "approved": true},
+  {"word": "robust", "pos": "adjective", "ipa": "/rəʊˈbʌst/", "definition": "strong and not easily damaged", "uzbek": "mustahkam, pishiq", "example": "I wanted the building to feel robust.", "collocations": ["a robust design", "robust materials"], "cefr": "C1", "approved": true},
+  {"word": "sprawl", "pos": "verb", "ipa": "/sprɔːl/", "definition": "to sit or lie with your arms and legs spread out in a relaxed way", "uzbek": "yoyilib o'tirmoq yoki yotmoq", "example": "Teenagers could sprawl on the steps.", "collocations": ["sprawl on the sofa", "sprawl across"], "cefr": "C1", "approved": true},
+  {"word": "striking", "pos": "adjective", "ipa": "/ˈstraɪkɪŋ/", "definition": "very noticeable or attractive in an unusual way", "uzbek": "ko'zga tashlanadigan, hayratlanarli", "example": "Everyone wants to design something striking.", "collocations": ["a striking design", "striking contrast"], "cefr": "C1", "approved": true}
+ ],
+ "post_listening": {
+  "discussion": ["Which wrong options nearly caught you? What word in the recording made them tempting?", "Owen says \"the greenest building is often the one that already exists\". Can you think of an old building in your town that has been given a new use?"],
+  "speaking": ["Describe a public place in your town where people can spend time without buying anything. What makes it work, or not work?"],
+  "writing": "Write a 220-260 word proposal for your town council suggesting how an empty old building could be turned into a free public space.",
+  "critical": ["Owen says the critics' opinion matters less to him than whether the town uses the building. Is public use the best way to judge architecture?"]
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "slug": "b2-a-negotiation-at-work",
+ "title": "Closing the Deal: Bowls from Rishton",
+ "summary": "A buyer for a British homeware shop and a ceramics supplier in Rishton, Uzbekistan, negotiate price, quantity, delivery and payment on a video call. Follow each offer and concession.",
+ "level": "B2", "content_type": "conversation", "accent": "british", "difficulty": 4, "featured": false,
+ "categories": ["business-english", "conversations"],
+ "speakers": [
+  {"id": "A", "name": "Helen Price", "role": "Buyer for a British homeware chain", "voice": "bf_isabella", "accent": "british"},
+  {"id": "B", "name": "Akmal Yusupov", "role": "Sales director of a ceramics workshop in Rishton", "voice": "bm_daniel", "accent": "british"}
+ ],
+ "settings": {"transcript": "after", "exam_max_plays": 2, "exam_allow_pause": false},
+ "pre_listening": {
+  "intro": "Rishton, in the Fergana Valley, is known for its hand-painted blue ceramics. You will hear a video call between a buyer from a British shop and a sales director from a ceramics workshop there. The people and companies are fictional.",
+  "warmup": ["What do you know about Rishton ceramics or other traditional crafts in Uzbekistan?", "When you buy something at a bazaar, how do you bargain for a better price?"],
+  "prediction": ["In a business negotiation, what can a buyer offer in return for a lower price?"],
+  "tips": ["Prices in pounds are often said without the word \"pence\": \"six fifty\" means six pounds and fifty pence.", "Listen for conditions: \"What if...\", \"on one condition\", \"I'd need...\"."]
+ },
+ "lines": [
+  {"s": "A", "t": "Akmal, good morning. Can you hear me all right?"},
+  {"s": "B", "t": "Perfectly, Helen. Good morning from Rishton. Well, good afternoon for me."},
+  {"s": "A", "t": "Of course. Thanks for sending the quote. I'll be honest with you, customers loved the samples. The blue bowls were the most popular item in our test stores. But the price is a problem."},
+  {"s": "B", "t": "I thought you might say that."},
+  {"s": "A", "t": "You quoted seven pounds twenty per bowl for three thousand bowls. For our margins to work, we need to be much closer to six pounds."},
+  {"s": "B", "t": "Six pounds. Helen, every bowl is painted by hand. We have twenty-two painters, and some of them have been doing this for thirty years. That's what your customers are buying. If I drop to six pounds, I'm paying my painters less, and I won't do that."},
+  {"s": "A", "t": "I understand, and I'm not asking you to cut corners. But I can't sell a bowl at a price our customers won't pay. Where's your floor?"},
+  {"s": "B", "t": "For three thousand, the lowest I can go is six pounds eighty."},
+  {"s": "A", "t": "Then let me change the picture. What if we increased the order to four thousand? Would that move the price?"},
+  {"s": "B", "t": "It would help. Larger orders mean we can buy clay and glaze in bulk. At four thousand, I could do six pounds fifty."},
+  {"s": "A", "t": "Six fifty. Now that's getting interesting. What about delivery? We need stock in our stores by the start of September, for the autumn season."},
+  {"s": "B", "t": "That's the difficulty. Four thousand bowls take us about twelve weeks. From today, that brings us to the middle of September."},
+  {"s": "A", "t": "Too late for our launch. Could you split it? Send part of the order early and the rest later?"},
+  {"s": "B", "t": "That's possible. We could ship two thousand by the end of August and the other two thousand by the end of September. But two shipments mean more cost and more risk for me, so I'd need a larger deposit. Normally we ask for twenty per cent. For this, I'd need thirty."},
+  {"s": "A", "t": "Thirty per cent upfront is a lot for a new supplier. Our finance team won't love it."},
+  {"s": "B", "t": "I understand. But I'm buying materials for four thousand bowls before you've sold a single one."},
+  {"s": "A", "t": "Fair enough. Then I'll agree to thirty per cent on one condition. Last year we had a supplier whose plates arrived in pieces. If we're paying more upfront, I need you to provide proper protective packaging, at no extra cost."},
+  {"s": "B", "t": "Hmm. Good packaging isn't cheap. But a broken bowl costs us both. All right. Protective packaging included."},
+  {"s": "A", "t": "Great. So let me read it back. Four thousand bowls at six pounds fifty each. A thirty per cent deposit. Two thousand delivered by the end of August, two thousand by the end of September, with protective packaging included."},
+  {"s": "B", "t": "That's it. And one more thing from my side. You mentioned a green glaze for your spring collection. I'll send you a sample next week, so you can test it before your next order."},
+  {"s": "A", "t": "You're already selling me the next order."},
+  {"s": "B", "t": "Of course. That's my job."},
+  {"s": "A", "t": "I'll send the written agreement this afternoon. It's been a pleasure, Akmal."}
+ ],
+ "questions": [
+  {"type": "note_completion", "prompt": "Complete Helen's notes on the agreement. Write NO MORE THAN TWO WORDS OR A NUMBER for each answer.",
+   "data": {"title": "Agreement with the Rishton workshop", "max_words": 2,
+    "text": "Product: hand-painted blue [[1]]\nQuantity: [[2]]\nDeposit: [[3]] per cent\nFirst delivery: 2,000 by the end of [[4]]\nIncluded at no extra cost: protective [[5]]\nNext week: sample of a [[6]] glaze for the spring collection"},
+   "answer": {"items": {"1": ["bowls"], "2": ["four thousand", "4,000", "4000", "4 000"], "3": ["thirty", "30"], "4": ["August"], "5": ["packaging"], "6": ["green"]}},
+   "explanation": "Helen reads it back: \"Four thousand bowls at six pounds fifty each. A thirty per cent deposit. Two thousand delivered by the end of August... with protective packaging included.\" Akmal then offers a sample of \"a green glaze\". Three thousand was the first quantity, not the final one, and twenty per cent is the normal deposit, not this one."},
+  {"type": "number_recognition", "prompt": "Listen for the numbers. Write each answer as a number, for example 5.75 or 40.",
+   "data": {"items": [
+     {"id": "1", "text": "The first price Akmal quoted per bowl (£):"},
+     {"id": "2", "text": "Akmal's lowest price for three thousand bowls (£):"},
+     {"id": "3", "text": "The final agreed price per bowl (£):"},
+     {"id": "4", "text": "The number of painters at the workshop:"},
+     {"id": "5", "text": "The number of weeks needed to make four thousand bowls:"}]},
+   "answer": {"items": {"1": ["7.20", "£7.20", "7,20", "seven pounds twenty", "seven twenty"], "2": ["6.80", "£6.80", "6,80", "six pounds eighty", "six eighty"], "3": ["6.50", "£6.50", "6,50", "six pounds fifty", "six fifty"], "4": ["22", "twenty-two", "twenty two"], "5": ["12", "twelve"]}},
+   "explanation": "\"You quoted seven pounds twenty per bowl\"; \"For three thousand, the lowest I can go is six pounds eighty\"; \"At four thousand, I could do six pounds fifty\"; \"We have twenty-two painters\"; \"Four thousand bowls take us about twelve weeks\". Six pounds is only Helen's target, and thirty is the number of years some painters have worked."},
+  {"type": "ordering", "prompt": "Put the steps of the negotiation in the order they happen.",
+   "data": {"events": [
+     {"id": "d", "text": "Helen offers to buy more bowls."},
+     {"id": "a", "text": "Helen says the quoted price is too high."},
+     {"id": "f", "text": "Helen asks for free protective packaging."},
+     {"id": "b", "text": "Akmal refuses to pay his painters less."},
+     {"id": "e", "text": "Helen suggests sending the order in two parts."},
+     {"id": "c", "text": "Akmal asks for a bigger deposit."}]},
+   "answer": {"order": ["a", "b", "d", "e", "c", "f"]},
+   "explanation": "Helen first says \"the price is a problem\". Akmal replies \"I'm paying my painters less, and I won't do that.\" Helen then asks \"What if we increased the order to four thousand?\" Because of the delivery date she asks \"Could you split it?\" Akmal agrees but says \"I'd need a larger deposit\", and finally Helen agrees \"on one condition\": free protective packaging."},
+  {"type": "multiple_choice", "prompt": "Why does Akmal refuse to lower the price to six pounds?",
+   "data": {"options": [
+     {"id": "a", "text": "Because clay and glaze have become more expensive this year."},
+     {"id": "b", "text": "Because it would mean paying his skilled painters less."},
+     {"id": "c", "text": "Because other shops have offered him a higher price."},
+     {"id": "d", "text": "Because the bowls are made by machine and the machines are costly."}]},
+   "answer": {"items": {"q": ["b"]}},
+   "explanation": "\"every bowl is painted by hand... If I drop to six pounds, I'm paying my painters less, and I won't do that.\" Clay and glaze are mentioned only later, as a reason a larger order can be cheaper. The bowls are hand-painted, not machine-made."},
+  {"type": "multiple_choice", "prompt": "Why does Helen ask for protective packaging at no extra cost?",
+   "data": {"options": [
+     {"id": "a", "text": "To make up for paying a larger deposit, after a bad experience with broken goods."},
+     {"id": "b", "text": "Because British law requires it for ceramics."},
+     {"id": "c", "text": "Because Akmal's samples arrived broken."},
+     {"id": "d", "text": "To reduce the price of each bowl below six pounds."}]},
+   "answer": {"items": {"q": ["a"]}},
+   "explanation": "\"Last year we had a supplier whose plates arrived in pieces. If we're paying more upfront, I need you to provide proper protective packaging.\" It was a different supplier's plates that broke, not Akmal's samples, and no law is mentioned."}
+ ],
+ "vocab": [
+  {"word": "quote", "pos": "noun", "ipa": "/kwəʊt/", "definition": "a written statement of how much a supplier will charge", "uzbek": "narx taklifi", "example": "Thanks for sending the quote.", "collocations": ["send a quote", "get a quote"], "cefr": "B2", "approved": true},
+  {"word": "margin", "pos": "noun", "ipa": "/ˈmɑːdʒɪn/", "definition": "the difference between what something costs a business and the price it sells it for", "uzbek": "foyda ulushi (ustama)", "example": "For our margins to work, we need to be closer to six pounds.", "collocations": ["profit margin", "a tight margin"], "cefr": "C1", "approved": true},
+  {"word": "cut corners", "pos": "idiom", "ipa": "/kʌt ˈkɔːnəz/", "definition": "to do something cheaply or quickly by not doing it properly", "uzbek": "ishni yengil-yelpi, sifatsiz qilmoq", "example": "I'm not asking you to cut corners.", "collocations": [], "cefr": "C1", "approved": true},
+  {"word": "floor", "pos": "noun", "ipa": "/flɔː/", "definition": "in business, the lowest price someone will accept", "uzbek": "eng past chegara narx", "example": "Where's your floor?", "collocations": ["a price floor"], "cefr": "C1", "approved": true},
+  {"word": "in bulk", "pos": "phrase", "ipa": "/ɪn ˈbʌlk/", "definition": "in large amounts, usually at a lower price", "uzbek": "ulgurji, katta hajmda", "example": "Larger orders mean we can buy clay and glaze in bulk.", "collocations": ["buy in bulk", "order in bulk"], "cefr": "B2", "approved": true},
+  {"word": "deposit", "pos": "noun", "ipa": "/dɪˈpɒzɪt/", "definition": "part of the price that you pay before you receive the goods", "uzbek": "oldindan to'lov", "example": "I'd need a larger deposit.", "collocations": ["pay a deposit", "a thirty per cent deposit"], "cefr": "B2", "approved": true},
+  {"word": "upfront", "pos": "adverb", "ipa": "/ʌpˈfrʌnt/", "definition": "paid before the work is done or the goods arrive", "uzbek": "oldindan", "example": "Thirty per cent upfront is a lot for a new supplier.", "collocations": ["pay upfront", "money upfront"], "cefr": "B2", "approved": true},
+  {"word": "shipment", "pos": "noun", "ipa": "/ˈʃɪpmənt/", "definition": "a quantity of goods sent together", "uzbek": "jo'natma, yuk partiyasi", "example": "Two shipments mean more cost and more risk.", "collocations": ["a shipment arrives", "split a shipment"], "cefr": "B2", "approved": true}
+ ],
+ "post_listening": {
+  "discussion": ["Who do you think got the better deal, Helen or Akmal? Why?", "Why is it useful to \"read back\" an agreement at the end of a negotiation?"],
+  "speaking": ["Role-play: you sell hand-made silk scarves. Your partner wants a lower price. Use \"What if...\" and \"on one condition\"."],
+  "writing": "Write the email (120–150 words) Helen sends after the call to confirm the agreed terms.",
+  "critical": ["Akmal says \"a broken bowl costs us both\". What does he mean, and why does this help the negotiation?"]
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "slug": "a1-a-picnic-in-the-park",
+ "title": "A Picnic in the Rain",
+ "summary": "Mia and her friends have a picnic in the park. Then the rain starts! Listen to the story.",
+ "level": "A1", "content_type": "story", "accent": "american", "difficulty": 1, "featured": false,
+ "categories": ["short-stories", "everyday-english", "american-english"],
+ "speakers": [
+  {"id": "A", "name": "Mia", "role": "Storyteller", "voice": "af_nova", "accent": "american"}
+ ],
+ "settings": {"transcript": "after", "exam_max_plays": 2, "exam_allow_pause": false},
+ "pre_listening": {
+  "intro": "Mia tells a story about a picnic with her three friends.",
+  "warmup": ["Do you like picnics? Where do you go?", "What food do you take on a picnic?"],
+  "prediction": ["The title is A Picnic in the Rain. What happens in the story, do you think?"]
+ },
+ "lines": [
+  {"s": "A", "t": "Hi, I'm Mia. It's Saturday, and the sun is shining."},
+  {"s": "A", "t": "My friends and I are in the park."},
+  {"s": "A", "t": "There are four of us: me, Amy, Josh and Leo."},
+  {"s": "A", "t": "We have a big red blanket."},
+  {"s": "A", "t": "Amy has sandwiches. Josh has a chocolate cake."},
+  {"s": "A", "t": "Leo has a big bottle of lemonade."},
+  {"s": "A", "t": "I have strawberries and bananas."},
+  {"s": "A", "t": "We sit on the blanket under a tree."},
+  {"s": "A", "t": "We eat, we talk and we laugh."},
+  {"s": "A", "t": "Josh is playing his guitar."},
+  {"s": "A", "t": "Then, at three o'clock, the sky is gray."},
+  {"s": "A", "t": "Oh no! It's raining!"},
+  {"s": "A", "t": "The rain is very heavy."},
+  {"s": "A", "t": "We put the food in our bags."},
+  {"s": "A", "t": "We run to a small café near the park."},
+  {"s": "A", "t": "We are wet, but we are happy."},
+  {"s": "A", "t": "In the café, we drink hot chocolate."},
+  {"s": "A", "t": "We eat Josh's cake there too."},
+  {"s": "A", "t": "The rain stops at four o'clock."},
+  {"s": "A", "t": "Picnics are fun, in the sun and in the rain!"}
+ ],
+ "questions": [
+  {"type": "matching_information", "prompt": "Who brings this food or drink? Use each name once.",
+   "data": {"items": [{"id": "1", "text": "sandwiches"}, {"id": "2", "text": "a chocolate cake"}, {"id": "3", "text": "lemonade"}, {"id": "4", "text": "strawberries and bananas"}],
+    "options": [{"id": "a", "text": "Amy"}, {"id": "b", "text": "Josh"}, {"id": "c", "text": "Leo"}, {"id": "d", "text": "Mia"}]},
+   "answer": {"items": {"1": ["a"], "2": ["b"], "3": ["c"], "4": ["d"]}},
+   "explanation": "\"Amy has sandwiches. Josh has a chocolate cake. Leo has a big bottle of lemonade. I have strawberries and bananas.\" \"I\" is Mia."},
+  {"type": "ordering", "prompt": "Put the story in the correct order.",
+   "data": {"events": [
+     {"id": "a", "text": "The friends eat and talk on the blanket."},
+     {"id": "b", "text": "It starts to rain."},
+     {"id": "c", "text": "They drink hot chocolate."},
+     {"id": "d", "text": "They run to a café."},
+     {"id": "e", "text": "The rain stops."}]},
+   "answer": {"order": ["a", "b", "d", "c", "e"]},
+   "explanation": "\"We eat, we talk and we laugh.\" Then \"It's raining!\" \"We run to a small café.\" \"In the café, we drink hot chocolate.\" \"The rain stops at four o'clock.\""},
+  {"type": "multiple_choice", "prompt": "What time does the rain start?",
+   "data": {"options": [{"id": "a", "text": "At two o'clock"}, {"id": "b", "text": "At three o'clock"}, {"id": "c", "text": "At four o'clock"}]},
+   "answer": {"items": {"q": ["b"]}},
+   "explanation": "\"Then, at three o'clock, the sky is gray. Oh no! It's raining!\" At four o'clock the rain stops."},
+  {"type": "gap_fill", "prompt": "Complete the sentences with ONE word from the story.",
+   "data": {"text": "The friends have a big red [[1]].\nJosh is playing his [[2]].\nThe friends are wet, but they are [[3]].", "max_words": 1},
+   "answer": {"items": {"1": ["blanket"], "2": ["guitar"], "3": ["happy"]}},
+   "explanation": "\"We have a big red blanket.\" / \"Josh is playing his guitar.\" / \"We are wet, but we are happy.\""}
+ ],
+ "vocab": [
+  {"word": "picnic", "pos": "noun", "ipa": "/ˈpɪknɪk/", "definition": "a meal that you eat outside, for example in a park", "uzbek": "piknik, ochiq havoda ovqatlanish", "example": "Picnics are fun, in the sun and in the rain!", "collocations": ["have a picnic", "a picnic in the park"], "cefr": "A2", "approved": true},
+  {"word": "blanket", "pos": "noun", "ipa": "/ˈblæŋkɪt/", "definition": "a big soft cover; you can sit on it outside", "uzbek": "adyol, yopinchiq", "example": "We sit on the blanket under a tree.", "collocations": ["a picnic blanket", "sit on a blanket"], "cefr": "A2", "approved": true},
+  {"word": "laugh", "pos": "verb", "ipa": "/læf/", "definition": "to make a happy sound because something is funny", "uzbek": "kulmoq", "example": "We eat, we talk and we laugh.", "collocations": ["laugh a lot", "laugh at a joke"], "cefr": "A1", "approved": true},
+  {"word": "heavy", "pos": "adjective", "ipa": "/ˈhevi/", "definition": "(about rain) a lot of rain, very strong", "uzbek": "kuchli (yomg'ir)", "example": "The rain is very heavy.", "collocations": ["heavy rain", "very heavy"], "cefr": "A2", "approved": true},
+  {"word": "wet", "pos": "adjective", "ipa": "/wet/", "definition": "with water on it; not dry", "uzbek": "ho'l", "example": "We are wet, but we are happy.", "collocations": ["get wet", "wet clothes"], "cefr": "A1", "approved": true},
+  {"word": "stop", "pos": "verb", "ipa": "/stɒp/", "definition": "to end; not continue", "uzbek": "to'xtamoq", "example": "The rain stops at four o'clock.", "collocations": ["the rain stops", "stop talking"], "cefr": "A1", "approved": true}
+ ],
+ "post_listening": {
+  "discussion": ["What do you do on a rainy day?", "What food is good for a picnic?"],
+  "speaking": ["Tell a partner about a day out with friends. What do you eat? What happens?"],
+  "writing": "Write 5 sentences about a picnic with your friends. Say who brings what food."
+ }
+}

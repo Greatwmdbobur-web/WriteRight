@@ -1,0 +1,511 @@
+{
+ "slug": "b2-teenagers-and-social-media",
+ "title": "Teenagers and Social Media: A Panel",
+ "summary": "A parent, a teacher and a child psychologist debate whether social media harms teenagers, and what families and schools can realistically do about it.",
+ "level": "B2",
+ "content_type": "debate",
+ "accent": "mixed",
+ "difficulty": 4,
+ "featured": false,
+ "categories": [
+  "psychology",
+  "debates",
+  "international-accents"
+ ],
+ "speakers": [
+  {
+   "id": "S",
+   "name": "Simon Hart",
+   "role": "Radio presenter",
+   "voice": "bm_george",
+   "accent": "british"
+  },
+  {
+   "id": "K",
+   "name": "Karen Lowe",
+   "role": "Parent of two teenagers",
+   "voice": "af_bella",
+   "accent": "american"
+  },
+  {
+   "id": "D",
+   "name": "Daniel Ortiz",
+   "role": "Secondary school teacher",
+   "voice": "am_eric",
+   "accent": "american"
+  },
+  {
+   "id": "F",
+   "name": "Doctor Fiona Reid",
+   "role": "Child psychologist",
+   "voice": "bf_isabella",
+   "accent": "british"
+  }
+ ],
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "pre_listening": {
+  "intro": "You will hear a radio panel discussion. A presenter asks a parent, a teacher and a child psychologist about teenagers and social media. They agree on some points and disagree on others.",
+  "warmup": [
+   "How many hours a day do you think teenagers in your country spend on social media?",
+   "Did your parents have any rules about phones when you were at school?"
+  ],
+  "prediction": [
+   "Which speaker do you think will be most worried: the parent, the teacher or the psychologist? Why?"
+  ],
+  "tips": [
+   "In a debate, listen for phrases that show agreement and disagreement, such as \"I agree with\", \"I'm less convinced\" and \"Mind you\"."
+  ]
+ },
+ "lines": [
+  {
+   "s": "S",
+   "t": "Good evening and welcome to Open Question. Tonight we're asking whether social media is harming teenagers, or whether we're simply panicking about something new, the way older generations once panicked about television."
+  },
+  {
+   "s": "S",
+   "t": "With me are Karen Lowe, a mother of two teenagers, Daniel Ortiz, who teaches at a large secondary school, and the child psychologist Doctor Fiona Reid. Karen, let's start with you."
+  },
+  {
+   "s": "K",
+   "t": "Thanks, Simon. I'll be honest, I'm worried. My daughter is fifteen, and some nights I can hear her phone buzzing at one in the morning. She's exhausted at breakfast, she's irritable, and when I ask what's wrong, she says nothing."
+  },
+  {
+   "s": "K",
+   "t": "I'm not saying the phone is the only cause, but it's hard to believe it isn't part of the picture."
+  },
+  {
+   "s": "S",
+   "t": "Fiona, is Karen right to be worried?"
+  },
+  {
+   "s": "F",
+   "t": "Her concern about sleep is very reasonable. Sleep is one area where the evidence is fairly consistent. Teenagers who use screens late at night tend to sleep less, and lack of sleep affects mood, concentration, almost everything."
+  },
+  {
+   "s": "F",
+   "t": "But I'd be careful about jumping from there to the big claim that social media is causing a mental health crisis. The research on that is genuinely mixed. Some studies find a link between heavy use and anxiety, others find the effect is very small, and it's often hard to say which comes first."
+  },
+  {
+   "s": "S",
+   "t": "What do you mean, which comes first?"
+  },
+  {
+   "s": "F",
+   "t": "Well, a teenager who already feels lonely or anxious might spend more time online looking for comfort. So the phone could be a symptom rather than the cause. In many cases, it's probably a bit of both."
+  },
+  {
+   "s": "D",
+   "t": "Can I come in here? Because from where I stand, in a classroom, the bigger issue isn't anxiety, it's attention. I've been teaching for eighteen years, and I've noticed that students find it harder to stay with a long text."
+  },
+  {
+   "s": "K",
+   "t": "That's exactly what I see at home. She can't watch a film without checking her phone."
+  },
+  {
+   "s": "D",
+   "t": "Mind you, I don't want to sound like a grumpy old man. Social media also does a lot of good. Some of my quieter students have found communities online that they simply couldn't find in a small town."
+  },
+  {
+   "s": "D",
+   "t": "A boy in my class who's into astronomy talks to people all over the world about it. That's not nothing."
+  },
+  {
+   "s": "F",
+   "t": "And that's an important point. For teenagers who feel isolated, for example because of a disability or because they don't fit in at school, online friendships can be a real lifeline. Banning everything would hurt those young people most."
+  },
+  {
+   "s": "S",
+   "t": "So what should be done? Karen, some parents simply take the phone away."
+  },
+  {
+   "s": "K",
+   "t": "We tried that. It lasted three days and it was a disaster. She felt punished, and she just used a friend's phone."
+  },
+  {
+   "s": "K",
+   "t": "What's worked better is a family rule. All phones, including mine and my husband's, go in the kitchen at ten o'clock. It's hard to argue when the adults have to follow it too."
+  },
+  {
+   "s": "F",
+   "t": "I like that a lot, because it's about routine rather than punishment. And it shows that parents' own habits matter."
+  },
+  {
+   "s": "S",
+   "t": "Daniel, what about schools? Should phones be banned in class?"
+  },
+  {
+   "s": "D",
+   "t": "In lessons, yes, I think they should be put away. But I'm less convinced by total bans across the whole school day. Students need to learn to manage their phones, not just to be protected from them. At some point they'll be adults with no one to take the phone away."
+  },
+  {
+   "s": "F",
+   "t": "I agree with Daniel there. The goal should be teaching self-control, not just removing temptation."
+  },
+  {
+   "s": "S",
+   "t": "A final thought from each of you, briefly. Karen?"
+  },
+  {
+   "s": "K",
+   "t": "Talk to your kids before you set rules, not after."
+  },
+  {
+   "s": "D",
+   "t": "Teach them to think carefully about what they're reading online. That's a skill, and schools should teach it."
+  },
+  {
+   "s": "F",
+   "t": "Watch the sleep. If you change only one thing, protect their sleep."
+  },
+  {
+   "s": "S",
+   "t": "Karen Lowe, Daniel Ortiz and Doctor Fiona Reid, thank you all."
+  }
+ ],
+ "questions": [
+  {
+   "type": "matching_speakers",
+   "prompt": "Who expresses each opinion? Choose Karen (K), Daniel (D) or Fiona (F).",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "Taking a phone away as a punishment did not work."
+     },
+     {
+      "id": "2",
+      "text": "There is no clear proof that social media causes a crisis in young people's mental health."
+     },
+     {
+      "id": "3",
+      "text": "Young people now have more difficulty concentrating on long pieces of writing."
+     },
+     {
+      "id": "4",
+      "text": "Removing social media completely would harm the most vulnerable teenagers."
+     },
+     {
+      "id": "5",
+      "text": "Schools should help students judge what they read on the internet."
+     },
+     {
+      "id": "6",
+      "text": "Studies on screens and sleep give fairly clear results."
+     }
+    ],
+    "options": [
+     {
+      "id": "K",
+      "text": "Karen"
+     },
+     {
+      "id": "D",
+      "text": "Daniel"
+     },
+     {
+      "id": "F",
+      "text": "Fiona"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "K"
+     ],
+     "2": [
+      "F"
+     ],
+     "3": [
+      "D"
+     ],
+     "4": [
+      "F"
+     ],
+     "5": [
+      "D"
+     ],
+     "6": [
+      "F"
+     ]
+    }
+   },
+   "explanation": "1: Karen: \"We tried that. It lasted three days and it was a disaster. She felt punished.\" 2: Fiona: \"I'd be careful about jumping from there to the big claim that social media is causing a mental health crisis. The research on that is genuinely mixed.\" 3: Daniel: \"students find it harder to stay with a long text.\" Karen says her daughter can't watch a film without her phone, but that is about films, not long texts. 4: Fiona: \"Banning everything would hurt those young people most.\" Daniel talks about online communities, but he does not talk about banning. 5: Daniel: \"Teach them to think carefully about what they're reading online. That's a skill, and schools should teach it.\" 6: Fiona: \"Sleep is one area where the evidence is fairly consistent.\" Karen worries about sleep but does not mention research."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "Why does Fiona describe a lonely teenager who looks for comfort online?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "to show that heavy phone use may be a result of a problem, not only its cause"
+     },
+     {
+      "id": "b",
+      "text": "to argue that online friendships are usually harmful"
+     },
+     {
+      "id": "c",
+      "text": "to explain why teenagers sleep badly"
+     },
+     {
+      "id": "d",
+      "text": "to criticise parents who do not notice loneliness"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "a"
+     ]
+    }
+   },
+   "explanation": "She is explaining \"which comes first\": \"the phone could be a symptom rather than the cause.\" Later she says online friendships can be \"a real lifeline\", so b is the opposite of her view. She does not connect this example to sleep or criticise parents."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "What is Daniel's view on phones in schools?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "They should be banned for the whole school day."
+     },
+     {
+      "id": "b",
+      "text": "They should be put away in lessons, but students also need to learn to control their use."
+     },
+     {
+      "id": "c",
+      "text": "They should be allowed in lessons for research."
+     },
+     {
+      "id": "d",
+      "text": "Parents, not schools, should decide."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"In lessons, yes, I think they should be put away. But I'm less convinced by total bans across the whole school day. Students need to learn to manage their phones.\" He is against a whole-day ban (a), and he never mentions research in lessons or leaving it to parents."
+  },
+  {
+   "type": "speaker_attitude",
+   "prompt": "Choose the word that best describes each speaker's attitude at that moment.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "Karen, talking about her daughter's phone buzzing at night"
+     },
+     {
+      "id": "2",
+      "text": "Fiona, on the claim that social media causes a mental health crisis"
+     },
+     {
+      "id": "3",
+      "text": "Fiona, on Karen's family rule about phones in the kitchen"
+     },
+     {
+      "id": "4",
+      "text": "Daniel, on banning phones across the whole school day"
+     }
+    ],
+    "options": [
+     {
+      "id": "worry",
+      "text": "worry"
+     },
+     {
+      "id": "caution",
+      "text": "caution"
+     },
+     {
+      "id": "approval",
+      "text": "approval"
+     },
+     {
+      "id": "doubt",
+      "text": "doubt"
+     },
+     {
+      "id": "amusement",
+      "text": "amusement"
+     },
+     {
+      "id": "anger",
+      "text": "anger"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "worry"
+     ],
+     "2": [
+      "caution"
+     ],
+     "3": [
+      "approval"
+     ],
+     "4": [
+      "doubt"
+     ]
+    }
+   },
+   "explanation": "1: \"I'll be honest, I'm worried.\" 2: \"I'd be careful about jumping from there to the big claim\" shows caution: she does not say the claim is false, only that the research is mixed. 3: \"I like that a lot.\" 4: \"I'm less convinced by total bans\" shows doubt. Nobody sounds angry, and Daniel's \"grumpy old man\" comment is about himself, not a moment of amusement."
+  },
+  {
+   "type": "sentence_completion",
+   "prompt": "Complete the sentences. Write NO MORE THAN TWO WORDS or A NUMBER for each answer.",
+   "data": {
+    "max_words": 2,
+    "text": "Daniel has been teaching for [[1]] years.\nOne of Daniel's students talks to people around the world about [[2]].\nIn Karen's house, all phones go in the [[3]] at ten o'clock.\nFiona likes Karen's rule because it is about routine rather than [[4]]."
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "eighteen",
+      "18"
+     ],
+     "2": [
+      "astronomy"
+     ],
+     "3": [
+      "kitchen",
+      "the kitchen"
+     ],
+     "4": [
+      "punishment"
+     ]
+    }
+   },
+   "explanation": "1: \"I've been teaching for eighteen years.\" Karen's daughter is fifteen, which is a different number. 2: \"A boy in my class who's into astronomy talks to people all over the world about it.\" 3: \"All phones... go in the kitchen at ten o'clock.\" 4: \"it's about routine rather than punishment.\""
+  }
+ ],
+ "vocab": [
+  {
+   "word": "irritable",
+   "pos": "adjective",
+   "ipa": "/ˈɪrɪtəbl/",
+   "definition": "easily annoyed or made angry, often because you are tired",
+   "uzbek": "jizzaki, asabiy",
+   "example": "She's exhausted at breakfast, she's irritable.",
+   "collocations": [
+    "feel irritable",
+    "get irritable"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "consistent",
+   "pos": "adjective",
+   "ipa": "/kənˈsɪstənt/",
+   "definition": "the same in different situations or studies; not changing",
+   "uzbek": "izchil, bir xil natija beradigan",
+   "example": "Sleep is one area where the evidence is fairly consistent.",
+   "collocations": [
+    "consistent evidence",
+    "consistent results"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "symptom",
+   "pos": "noun",
+   "ipa": "/ˈsɪmptəm/",
+   "definition": "a sign that a problem exists",
+   "uzbek": "alomat, belgi",
+   "example": "The phone could be a symptom rather than the cause.",
+   "collocations": [
+    "a symptom of stress",
+    "early symptoms"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "isolated",
+   "pos": "adjective",
+   "ipa": "/ˈaɪsəleɪtɪd/",
+   "definition": "alone and without friends or contact with other people",
+   "uzbek": "yolg'iz qolgan, boshqalardan ajralib qolgan",
+   "example": "For teenagers who feel isolated, online friendships can help.",
+   "collocations": [
+    "feel isolated",
+    "socially isolated"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "lifeline",
+   "pos": "noun",
+   "ipa": "/ˈlaɪflaɪn/",
+   "definition": "something that helps you survive a difficult situation",
+   "uzbek": "najot yo'li, hayotiy tayanch",
+   "example": "Online friendships can be a real lifeline.",
+   "collocations": [
+    "a real lifeline",
+    "provide a lifeline"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "temptation",
+   "pos": "noun",
+   "ipa": "/tempˈteɪʃn/",
+   "definition": "the wish to do something that you know you should not do",
+   "uzbek": "vasvasa, nafs",
+   "example": "The goal should be teaching self-control, not just removing temptation.",
+   "collocations": [
+    "resist temptation",
+    "remove temptation"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "grumpy",
+   "pos": "adjective",
+   "ipa": "/ˈɡrʌmpi/",
+   "definition": "in a bad mood and complaining a lot",
+   "uzbek": "to'ng, qovog'i soliq",
+   "example": "I don't want to sound like a grumpy old man.",
+   "collocations": [
+    "a grumpy old man",
+    "feel grumpy"
+   ],
+   "cefr": "B2",
+   "approved": true
+  }
+ ],
+ "post_listening": {
+  "discussion": [
+   "Which speaker do you agree with most? Why?",
+   "Karen says the family rule works because adults follow it too. Do you think this would work in your family?"
+  ],
+  "speaking": [
+   "Role-play: one student is a parent, one is a teenager. Agree on three phone rules for your home."
+  ],
+  "writing": "Write an opinion paragraph (150-180 words): Should phones be banned in schools for the whole day? Use ideas from the panel.",
+  "critical": [
+   "Fiona says the phone could be \"a symptom rather than the cause\". Think of another situation where it is hard to say which comes first."
+  ]
+ }
+}

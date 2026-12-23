@@ -1,0 +1,103 @@
+{
+ "slug": "c1-talk-the-science-of-motivation",
+ "title": "Talk: What Really Keeps Us Going",
+ "summary": "A psychologist gives a public talk on intrinsic and extrinsic motivation: when rewards help, when they backfire, and three needs that keep people engaged.",
+ "level": "C1", "content_type": "monologue", "accent": "american", "difficulty": 4, "featured": false,
+ "categories": ["psychology", "education"],
+ "speakers": [
+  {"id": "S", "name": "Doctor Laura Bennett", "role": "Psychologist and public speaker (fictional)", "voice": "af_sarah", "accent": "american"}
+ ],
+ "settings": {"transcript": "after", "exam_max_plays": 2, "exam_allow_pause": false},
+ "pre_listening": {
+  "intro": "You will hear a talk given to a general audience by a psychologist. She explains the difference between doing something for its own sake and doing it for a reward, and what research suggests about each.",
+  "warmup": ["Think of something you do just because you enjoy it. Why do you keep doing it?", "Do grades make you study harder, or do they sometimes make learning less enjoyable?"],
+  "prediction": ["Can a reward ever make people less interested in an activity? How?"],
+  "tips": ["The speaker begins with a personal story. Stories in talks usually illustrate the main argument, so ask yourself what point it makes.", "Listen for hedging such as \"tends to\" and \"in many situations\": the speaker avoids absolute claims."]
+ },
+ "lines": [
+  {"s": "S", "t": "When I was nine, my father made me an offer. For every hour I practised the piano, he'd pay me a small amount of money. It seemed like a brilliant deal. I practised more that month than I ever had."},
+  {"s": "S", "t": "And then, slowly, something strange happened. I started watching the clock. I'd play the easiest pieces, over and over, because all that mattered was the hour. By the end of the year, I'd given up the piano completely. I didn't touch it again until I was in my twenties."},
+  {"s": "S", "t": "I tell this story not to blame my father, who meant well, but because it captures a puzzle that psychologists have been studying for about fifty years. Why can a reward sometimes make us less interested in the very thing it's supposed to encourage?"},
+  {"s": "S", "t": "Let's start with two terms. Intrinsic motivation is doing something because it's interesting or satisfying in itself. Extrinsic motivation is doing something to get a separate outcome: money, grades, praise, or to avoid punishment."},
+  {"s": "S", "t": "Now, it's tempting to assume these two simply add up. If I enjoy drawing, and you pay me to draw, surely I'll be twice as motivated. But a famous study from the nineteen seventies suggested otherwise."},
+  {"s": "S", "t": "Researchers chose young children who already loved drawing. Some were told they'd receive a certificate with a gold seal if they drew. Others drew without any mention of a reward."},
+  {"s": "S", "t": "Later, when the children were free to choose any activity, those who had expected the reward spent noticeably less time drawing than the others. The reward seemed to have changed the activity from play into work."},
+  {"s": "S", "t": "Psychologists call this the overjustification effect. In simple terms, when we're given an external reason for doing something, we may start to believe that's the real reason we do it."},
+  {"s": "S", "t": "But I want to be careful here, because this finding is often exaggerated. Rewards are not always harmful. Three details matter a great deal."},
+  {"s": "S", "t": "First, the type of task. For dull, routine tasks, which nobody finds interesting anyway, rewards tend to work perfectly well. There's no intrinsic motivation to damage."},
+  {"s": "S", "t": "Second, whether the reward is expected. In that same study, children who received the certificate unexpectedly, as a surprise after drawing, didn't lose interest."},
+  {"s": "S", "t": "And third, whether the reward feels controlling or informative. Praise that tells you something useful, such as, your use of colour has really improved, can strengthen motivation. A reward that feels like a lever to make you behave, as my piano money did, tends to weaken it."},
+  {"s": "S", "t": "So what does keep people going? One influential framework, self-determination theory, developed by the psychologists Edward Deci and Richard Ryan, suggests that we have three basic psychological needs."},
+  {"s": "S", "t": "The first is autonomy: the feeling that we're choosing what we do, rather than being pushed. The second is competence: the sense that we're getting better at something, that our efforts have an effect. And the third is relatedness: feeling connected to other people who care about what we're doing."},
+  {"s": "S", "t": "When these three needs are met, intrinsic motivation tends to flourish. When they're frustrated, people may still comply, but the energy drains away."},
+  {"s": "S", "t": "And here's a point I find hopeful. Extrinsic motivation isn't all the same. If you study for an exam you find boring because you genuinely value becoming a doctor, that's very different from studying only because your parents will be angry. Researchers describe the first kind as internalised. The goal has become yours, even if the task itself isn't fun."},
+  {"s": "S", "t": "What does this mean in practice? For teachers, it might mean offering real choices, even small ones, such as which of three topics to write about. It means giving feedback that shows progress, not just a mark. And it means building a classroom where students feel they belong."},
+  {"s": "S", "t": "For employers, it suggests that pay should be fair and clear, so that people stop thinking about it, and then the real work of motivation can happen through meaningful tasks and supportive colleagues."},
+  {"s": "S", "t": "As for me, I went back to the piano at twenty-six. Nobody paid me. I chose my own pieces, I joined a small group of adult beginners, and I could hear myself improving week by week. Autonomy, competence, relatedness. I'm still playing today."},
+  {"s": "S", "t": "So the next time you're tempted to motivate someone, or yourself, with a reward, it might be worth asking a different question. Not, what can I offer? But, what need is not being met? Thank you."}
+ ],
+ "questions": [
+  {"type": "multiple_choice", "prompt": "What point does the speaker's piano story illustrate?",
+   "data": {"options": [
+    {"id": "a", "text": "Children should not be allowed to choose their own hobbies."},
+    {"id": "b", "text": "A reward can shift attention away from the activity itself."},
+    {"id": "c", "text": "Money is the most effective way to build a habit."},
+    {"id": "d", "text": "Parents usually reward the wrong behaviour on purpose."}]},
+   "answer": {"items": {"q": ["b"]}},
+   "explanation": "\"I started watching the clock... all that mattered was the hour.\" The story shows how a reward can make us \"less interested in the very thing it's supposed to encourage\". She says her father \"meant well\", so d is wrong, and the story shows money did NOT build a lasting habit."},
+  {"type": "summary_completion", "prompt": "Complete the summary of the study with words from the box. There are more words than gaps.",
+   "data": {"max_words": 1, "text": "In a study from the 1970s, children who already loved [[1]] were chosen.\nSome expected a [[2]] with a gold seal.\nLater, these children spent less [[3]] time on the activity.\nThe reward seemed to turn play into [[4]].\nChildren who received the reward as a [[5]] did not lose interest.",
+            "word_bank": ["drawing", "painting", "certificate", "medal", "free", "class", "work", "study", "surprise", "promise"]},
+   "answer": {"items": {"1": ["drawing"], "2": ["certificate"], "3": ["free"], "4": ["work"], "5": ["surprise"]}},
+   "explanation": "1: \"young children who already loved drawing\". 2: \"a certificate with a gold seal\". 3: \"when the children were free to choose any activity, those who had expected the reward spent noticeably less time drawing\". 4: \"changed the activity from play into work\". 5: children who got it \"as a surprise after drawing, didn't lose interest\"."},
+  {"type": "true_false_not_given", "prompt": "Do these statements agree with the speaker's views? Choose True, False or Not Given.",
+   "data": {"mode": "tfng", "statements": [
+    {"id": "1", "text": "The speaker thinks the overjustification effect is often described as stronger than it is."},
+    {"id": "2", "text": "Rewards usually work well for boring, repetitive tasks."},
+    {"id": "3", "text": "All kinds of praise reduce intrinsic motivation."},
+    {"id": "4", "text": "Deci and Ryan carried out the drawing study with the children."},
+    {"id": "5", "text": "The speaker believes pay is unimportant at work."}]},
+   "answer": {"items": {"1": ["T"], "2": ["T"], "3": ["F"], "4": ["NG"], "5": ["F"]}},
+   "explanation": "1: \"this finding is often exaggerated\". 2: \"For dull, routine tasks... rewards tend to work perfectly well.\" 3: informative praise \"can strengthen motivation\". 4: she names Deci and Ryan only for self-determination theory and never says who ran the drawing study. 5: pay \"should be fair and clear, so that people stop thinking about it\": it matters, but it is not the main source of motivation."},
+  {"type": "short_answer", "prompt": "Answer the questions. Write ONE WORD ONLY for each answer.",
+   "data": {"max_words": 1, "items": [
+    {"id": "1", "text": "Which need is about feeling that you choose what you do?"},
+    {"id": "2", "text": "Which need is about feeling that you are getting better?"},
+    {"id": "3", "text": "Which need is about feeling connected to others?"},
+    {"id": "4", "text": "What word do researchers use for an extrinsic goal that has become your own?"}]},
+   "answer": {"items": {"1": ["autonomy"], "2": ["competence"], "3": ["relatedness"], "4": ["internalised", "internalized"]}},
+   "explanation": "\"The first is autonomy: the feeling that we're choosing what we do... The second is competence: the sense that we're getting better... the third is relatedness: feeling connected to other people\". \"Researchers describe the first kind as internalised. The goal has become yours\"."},
+  {"type": "ordering", "prompt": "Put the parts of the talk in the order the speaker presents them.",
+   "data": {"events": [
+    {"id": "a", "text": "She defines intrinsic and extrinsic motivation."},
+    {"id": "b", "text": "She explains three conditions that affect whether rewards harm motivation."},
+    {"id": "c", "text": "She describes giving up a musical instrument."},
+    {"id": "d", "text": "She suggests practical steps for teachers and employers."},
+    {"id": "e", "text": "She introduces a theory of three psychological needs."}]},
+   "answer": {"order": ["c", "a", "b", "e", "d"]},
+   "explanation": "She opens with the piano story, then says \"Let's start with two terms\", then \"Three details matter\", then introduces \"self-determination theory\", and finally asks \"What does this mean in practice?\" for teachers and employers."},
+  {"type": "multiple_choice", "prompt": "What does the speaker suggest asking at the end of the talk?",
+   "data": {"options": [
+    {"id": "a", "text": "What reward would this person like most?"},
+    {"id": "b", "text": "Which of the person's needs is not being satisfied?"},
+    {"id": "c", "text": "How can I make this task more fun?"},
+    {"id": "d", "text": "How much should I pay for better results?"}]},
+   "answer": {"items": {"q": ["b"]}},
+   "explanation": "\"Not, what can I offer? But, what need is not being met?\" Options a and d are the reward-based thinking she warns against."}
+ ],
+ "vocab": [
+  {"word": "intrinsic", "pos": "adjective", "ipa": "/ɪnˈtrɪnzɪk/", "definition": "coming from inside something or someone, part of its nature", "uzbek": "ichki", "example": "Intrinsic motivation is doing something because it's interesting or satisfying in itself.", "collocations": ["intrinsic motivation", "intrinsic value"], "cefr": "C1", "approved": true},
+  {"word": "exaggerate", "pos": "verb", "ipa": "/ɪɡˈzædʒəreɪt/", "definition": "to make something seem bigger or more important than it is", "uzbek": "bo'rttirmoq, oshirib yubormoq", "example": "This finding is often exaggerated.", "collocations": ["greatly exaggerated", "exaggerate the risk"], "cefr": "B2", "approved": true},
+  {"word": "lever", "pos": "noun", "ipa": "/ˈliːvə/", "definition": "here: something used to force or influence someone's behaviour", "uzbek": "ta'sir vositasi, richag", "example": "A reward that feels like a lever to make you behave tends to weaken motivation.", "collocations": ["a lever for change", "use something as a lever"], "cefr": "C1", "approved": true},
+  {"word": "autonomy", "pos": "noun", "ipa": "/ɔːˈtɒnəmi/", "definition": "the freedom to make your own decisions", "uzbek": "mustaqillik, erkinlik", "example": "The first is autonomy: the feeling that we're choosing what we do.", "collocations": ["a sense of autonomy", "personal autonomy"], "cefr": "C1", "approved": true},
+  {"word": "flourish", "pos": "verb", "ipa": "/ˈflʌrɪʃ/", "definition": "to grow or develop well and successfully", "uzbek": "gullab-yashnamoq, rivojlanmoq", "example": "When these three needs are met, intrinsic motivation tends to flourish.", "collocations": ["flourish in", "allow something to flourish"], "cefr": "C1", "approved": true},
+  {"word": "comply", "pos": "verb", "ipa": "/kəmˈplaɪ/", "definition": "to do what you are told or what a rule says", "uzbek": "bo'ysunmoq, rioya qilmoq", "example": "People may still comply, but the energy drains away.", "collocations": ["comply with rules", "refuse to comply"], "cefr": "C1", "approved": true},
+  {"word": "internalise", "pos": "verb", "ipa": "/ɪnˈtɜːnəlaɪz/", "definition": "to accept a value or goal so that it becomes part of you", "uzbek": "o'zlashtirmoq, o'ziniki qilib olmoq", "example": "Researchers describe the first kind as internalised.", "collocations": ["internalise values", "fully internalised"], "cefr": "C2", "approved": true}
+ ],
+ "post_listening": {
+  "discussion": ["Think of a class or job where you felt very motivated. Which of the three needs were met?", "Should schools give rewards for reading books? Why or why not?"],
+  "speaking": ["Give a one-minute talk about an activity you gave up or returned to, and explain it using the ideas of autonomy, competence and relatedness."],
+  "writing": "Write a 200-word letter to a teacher or manager suggesting two changes that would improve motivation, using ideas from the talk.",
+  "critical": ["The speaker says pay should be fair 'so that people stop thinking about it'. Is this realistic in countries where many people struggle financially?"]
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "slug": "b1-the-four-day-week",
+ "title": "Should We Work Four Days a Week?",
+ "summary": "Two colleagues at a marketing company discuss a staff survey about a four-day working week. Nadia is excited, but Colin has some worries.",
+ "level": "B1", "content_type": "debate", "accent": "mixed", "difficulty": 3, "featured": false,
+ "categories": ["business-english", "debates"],
+ "speakers": [
+  {"id": "N", "name": "Nadia", "role": "Marketing assistant", "voice": "af_bella", "accent": "american"},
+  {"id": "C", "name": "Colin", "role": "Account manager", "voice": "bm_lewis", "accent": "british"}
+ ],
+ "settings": {"transcript": "after", "exam_max_plays": 2, "exam_allow_pause": false},
+ "pre_listening": {
+  "intro": "You will hear two colleagues discussing whether their company should try a four-day working week. The company is fictional.",
+  "warmup": ["How many days a week do people in your family work?", "What would you do with an extra free day every week?"],
+  "prediction": ["Write one advantage and one disadvantage of a four-day working week."],
+  "tips": ["Listen for phrases that show agreement and disagreement, such as \"That's a fair point\", \"Maybe, but\" and \"I can't argue with that\"."]
+ },
+ "lines": [
+  {"s": "N", "t": "Colin, did you fill in the survey about the four-day week?"},
+  {"s": "C", "t": "Not yet. Honestly, I'm not sure what to write. Are you for it?"},
+  {"s": "N", "t": "Completely. Think about it. Three days off every week. I could finally visit my parents without rushing, and I'd come back on Monday with much more energy."},
+  {"s": "C", "t": "I understand that. But is it the same hours in four days, or the same work squeezed into four days? Because ten-hour days sound exhausting."},
+  {"s": "N", "t": "From what I've read, the idea is usually fewer hours, not longer days. Thirty-two hours instead of forty, with the same pay."},
+  {"s": "C", "t": "Same pay for less work? Our managers will never agree to that."},
+  {"s": "N", "t": "But it might not be less work. Some companies that tried it said people wasted less time. Fewer long meetings, more focus. And people took fewer sick days."},
+  {"s": "C", "t": "Maybe, but every company is different. We deal with clients. If a client calls on Friday with a problem, who answers? They won't care that it's our day off."},
+  {"s": "N", "t": "That's a fair point. But we could take turns. Half the team is off on Mondays, the other half on Fridays. Someone's always there."},
+  {"s": "C", "t": "Hmm. That could work, but then team meetings would be harder. We'd only all be together three days a week."},
+  {"s": "N", "t": "True, we'd need to plan better. Maybe that's not a bad thing. Half our meetings could be emails anyway."},
+  {"s": "C", "t": "Ha, I can't argue with that. I suppose my real worry is that the work won't get done, and we'll all end up answering emails on our day off. Then it's not really a day off, is it?"},
+  {"s": "N", "t": "That's why it should be a trial first. Six months, and we measure everything: sales, how happy clients are, and how stressed people feel. If it doesn't work, we go back."},
+  {"s": "C", "t": "A trial I could support. As long as it's honest, and we don't pretend it's working just because everyone likes the free day."},
+  {"s": "N", "t": "Agreed. So, will you fill in the survey?"},
+  {"s": "C", "t": "I'll write: yes to a trial, with conditions. That's as far as I'll go."}
+ ],
+ "questions": [
+  {"type": "matching_speakers", "prompt": "Who expresses this idea? Choose Nadia (N) or Colin (C).",
+   "data": {"items": [
+     {"id": "1", "text": "Very long working days would be tiring."},
+     {"id": "2", "text": "An extra day off would give more time for family."},
+     {"id": "3", "text": "The bosses will not accept paying the same for fewer hours."},
+     {"id": "4", "text": "Staff could have different days off."},
+     {"id": "5", "text": "Many meetings are not really necessary."},
+     {"id": "6", "text": "People might have to work on their free day."}],
+    "options": [{"id": "N", "text": "Nadia"}, {"id": "C", "text": "Colin"}]},
+   "answer": {"items": {"1": ["C"], "2": ["N"], "3": ["C"], "4": ["N"], "5": ["N"], "6": ["C"]}},
+   "explanation": "1: Colin: \"ten-hour days sound exhausting\". 2: Nadia: \"I could finally visit my parents\". 3: Colin: \"Our managers will never agree to that.\" 4: Nadia: \"Half the team is off on Mondays, the other half on Fridays.\" 5: Nadia: \"Half our meetings could be emails anyway.\" Colin only agrees with her. 6: Colin: \"we'll all end up answering emails on our day off\"."},
+  {"type": "speaker_attitude", "prompt": "Choose the best description of each attitude. There is one extra description.",
+   "data": {"items": [
+     {"id": "1", "text": "Nadia's attitude to the four-day week at the start"},
+     {"id": "2", "text": "Colin's attitude when he thinks about clients calling on Friday"},
+     {"id": "3", "text": "Colin's attitude to a trial at the end"}],
+    "options": [{"id": "enthusiastic", "text": "very enthusiastic"}, {"id": "concerned", "text": "concerned"}, {"id": "cautious", "text": "supportive, but with conditions"}, {"id": "opposed", "text": "completely opposed"}]},
+   "answer": {"items": {"1": ["enthusiastic"], "2": ["concerned"], "3": ["cautious"]}},
+   "explanation": "1: Nadia says \"Completely. Think about it. Three days off every week.\" 2: Colin asks \"who answers? They won't care that it's our day off.\" 3: \"A trial I could support. As long as it's honest\" and \"yes to a trial, with conditions\". He is never completely opposed."},
+  {"type": "summary_completion", "prompt": "Complete the summary with words from the box. There are more words than gaps.",
+   "data": {"max_words": 1, "text": "Nadia says the usual idea is to work [[1]] hours for the same pay.\nShe says some companies found that staff wasted less time and took fewer [[2]] days.\nColin points out that the team must always be available for [[3]].\nIn the end, they agree that the company should start with a six-month [[4]].",
+    "word_bank": ["fewer", "longer", "sick", "holiday", "clients", "managers", "trial", "survey"]},
+   "answer": {"items": {"1": ["fewer"], "2": ["sick"], "3": ["clients"], "4": ["trial"]}},
+   "explanation": "\"the idea is usually fewer hours, not longer days\" / \"people took fewer sick days\" / \"We deal with clients. If a client calls on Friday with a problem, who answers?\" / \"it should be a trial first. Six months\". The survey is what they fill in, not what the company should start."},
+  {"type": "multiple_choice", "prompt": "What will Colin write in the survey?",
+   "data": {"options": [{"id": "a", "text": "He is against any change."}, {"id": "b", "text": "He supports testing the idea if certain conditions are met."}, {"id": "c", "text": "He wants a four-day week to start immediately."}]},
+   "answer": {"items": {"q": ["b"]}},
+   "explanation": "\"I'll write: yes to a trial, with conditions.\" He is not against all change (a), and he does not want it immediately; he wants a trial first (c)."}
+ ],
+ "vocab": [
+  {"word": "squeeze", "pos": "verb", "definition": "to fit a lot of something into a small space or short time", "uzbek": "siqib joylamoq, tiqmoq", "example": "Is it the same work squeezed into four days?", "ipa": "/skwiːz/", "collocations": ["squeeze into", "squeeze in a meeting"], "cefr": "B2", "approved": true},
+  {"word": "exhausting", "pos": "adjective", "definition": "making you feel extremely tired", "uzbek": "juda charchatadigan, holdan toydiradigan", "example": "Ten-hour days sound exhausting.", "ipa": "/ɪɡˈzɔːstɪŋ/", "collocations": ["an exhausting day", "physically exhausting"], "cefr": "B1", "approved": true},
+  {"word": "focus", "pos": "noun", "definition": "giving your full attention to one thing", "uzbek": "diqqatni jamlash", "example": "Fewer long meetings, more focus.", "ipa": "/ˈfəʊkəs/", "collocations": ["more focus", "lose focus"], "cefr": "B1", "approved": true},
+  {"word": "take turns", "pos": "phrase", "definition": "to do something one after another, not at the same time", "uzbek": "navbatma-navbat qilmoq", "example": "But we could take turns.", "ipa": "/teɪk ˈtɜːnz/", "collocations": ["take turns to do something", "take turns with"], "cefr": "B1", "approved": true},
+  {"word": "trial", "pos": "noun", "definition": "a test of something for a short time to see if it works", "uzbek": "sinov (muddati)", "example": "That's why it should be a trial first.", "ipa": "/ˈtraɪəl/", "collocations": ["a six-month trial", "on a trial basis"], "cefr": "B2", "approved": true},
+  {"word": "condition", "pos": "noun", "definition": "something that must happen before something else can happen", "uzbek": "shart", "example": "Yes to a trial, with conditions.", "ipa": "/kənˈdɪʃn/", "collocations": ["with conditions", "on one condition"], "cefr": "B1", "approved": true}
+ ],
+ "post_listening": {
+  "discussion": ["Whose opinion is closer to yours, Nadia's or Colin's? Why?", "Would a four-day week work for teachers, doctors or shop workers? Why or why not?"],
+  "speaking": ["Debate in pairs: one student is for a four-day school week, the other is against. Then try to agree on a compromise."],
+  "writing": "Write a short paragraph (100-120 words) giving your opinion on a four-day working week, with two reasons.",
+  "critical": ["Nadia says \"Some companies that tried it\" found good results. What else would you want to know about those companies before you believe this?"]
+ }
+}

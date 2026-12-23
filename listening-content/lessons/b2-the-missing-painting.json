@@ -1,0 +1,101 @@
+{
+ "slug": "b2-the-missing-painting",
+ "title": "The Missing Painting",
+ "summary": "A gallery attendant tells the story of the morning a much-loved painting disappeared, the suspects everyone talked about, and the surprising answer.",
+ "level": "B2", "content_type": "story", "accent": "british", "difficulty": 3, "featured": false,
+ "categories": ["short-stories", "british-english"],
+ "speakers": [
+  {"id": "M", "name": "Martha", "role": "Gallery attendant and storyteller", "voice": "bf_lily", "accent": "british"}
+ ],
+ "settings": {"transcript": "after", "exam_max_plays": 2, "exam_allow_pause": false},
+ "pre_listening": {
+  "intro": "Listen to Martha, who works in a small art gallery, telling the story of a strange morning at work. Try to solve the mystery before she does.",
+  "warmup": ["Have you ever lost something important and found it in an unexpected place?", "What kind of people work in a museum or gallery?"],
+  "prediction": ["A painting disappears from a small gallery. Who do you think took it, and why?"],
+  "tips": ["Stories often include red herrings: clues that seem important but lead nowhere. Note each suspect and why they seem suspicious."]
+ },
+ "lines": [
+  {"s": "M", "t": "I've worked as an attendant at the Fenwick Gallery for eleven years, and in all that time, nothing exciting has ever happened. Until last March."},
+  {"s": "M", "t": "The Fenwick is a small gallery in an old wool merchant's house, and our most famous picture is a little oil painting called Blue Boat at Dawn."},
+  {"s": "M", "t": "It isn't our most valuable work, but it's certainly the most loved. People come back year after year just to stand in front of it."},
+  {"s": "M", "t": "That Tuesday, I unlocked the doors at nine as usual. At twenty to ten, I walked into the second room and stopped."},
+  {"s": "M", "t": "Where Blue Boat at Dawn should have been, there was nothing. Just an empty hook and a pale rectangle on the wallpaper."},
+  {"s": "M", "t": "Our director, Mr Hale, went completely white. Within five minutes he had phoned the police, and within ten he had phoned the local newspaper."},
+  {"s": "M", "t": "Only three groups of visitors had come in since we'd opened."},
+  {"s": "M", "t": "There was a school class of about twenty children with two teachers, a delivery man bringing flowers for the café, and an elderly woman carrying a large black umbrella."},
+  {"s": "M", "t": "Now, it was a bright, cloudless morning. Why would anyone need an umbrella? I'll admit my imagination started running."},
+  {"s": "M", "t": "When the police officer arrived, I told him about the umbrella, and he went to look for the woman."},
+  {"s": "M", "t": "He found her at the bus stop across the road. She was very polite and rather embarrassed."},
+  {"s": "M", "t": "She opened her umbrella for him right there in the street. There was nothing inside it at all. She told him she never trusted weather forecasts."},
+  {"s": "M", "t": "Meanwhile, the teachers offered to let us check the children's bags, but the officer said that wouldn't be necessary. A painting that size would never fit in a school bag."},
+  {"s": "M", "t": "By lunchtime we still had no answers, and Mr Hale was giving an interview to a young reporter in the hall, calling the theft a terrible loss for the town."},
+  {"s": "M", "t": "I went back to the front desk to write my report. And then something small happened. I dropped my pen, and it rolled under the desk."},
+  {"s": "M", "t": "When I bent down to get it, I found a folded piece of paper that had fallen behind the desk."},
+  {"s": "M", "t": "It was a note from Agnes, our new cleaner, who had started only the week before."},
+  {"s": "M", "t": "It said, the wire on the boat painting is loose, so I've put it somewhere safe in the storeroom. Please tell Mr Hale. Sorry."},
+  {"s": "M", "t": "She had left it on the desk on Monday evening, and it must have slipped off."},
+  {"s": "M", "t": "I walked to the storeroom, and there it was, wrapped carefully in a clean towel, without a scratch on it."},
+  {"s": "M", "t": "I'm not sure who was more embarrassed that afternoon, Mr Hale or the police officer."},
+  {"s": "M", "t": "Agnes was mortified, but honestly, she'd done exactly the right thing. A loose wire could have sent the painting crashing to the floor."},
+  {"s": "M", "t": "The next week, the newspaper ran the story anyway, with the headline, Gallery finds painting it never lost."},
+  {"s": "M", "t": "And here's the strange part. Since then, we've had more visitors than ever."},
+  {"s": "M", "t": "Everybody wants to see the painting that nobody stole."}
+ ],
+ "questions": [
+  {"type": "ordering", "prompt": "Put these events in the order they actually happened.",
+   "data": {"events": [
+     {"id": "a", "text": "A police officer questioned a woman at a bus stop."},
+     {"id": "b", "text": "Agnes left a note on the front desk."},
+     {"id": "c", "text": "Martha dropped her pen."},
+     {"id": "d", "text": "Mr Hale phoned the police."},
+     {"id": "e", "text": "The painting was found in the storeroom."}]},
+   "answer": {"order": ["b", "d", "a", "c", "e"]},
+   "explanation": "Agnes \"had left it on the desk on Monday evening\", the day before. On Tuesday Mr Hale \"had phoned the police\" within five minutes; the officer then \"found her at the bus stop\"; after lunchtime Martha \"dropped my pen\", found the note, and then the painting \"in the storeroom\". Martha learns about the note late in the story, but it was written first."},
+  {"type": "multiple_choice", "prompt": "Why did Martha suspect the elderly woman?",
+   "data": {"options": [
+     {"id": "a", "text": "She was the last visitor to leave the gallery."},
+     {"id": "b", "text": "She carried an umbrella on a sunny day."},
+     {"id": "c", "text": "She looked nervous when Martha spoke to her."},
+     {"id": "d", "text": "She had asked questions about the painting."}]},
+   "answer": {"items": {"q": ["b"]}},
+   "explanation": "\"it was a bright, cloudless morning. Why would anyone need an umbrella?\" The woman was \"polite and rather embarrassed\" with the officer, but Martha never spoke to her, so c is wrong."},
+  {"type": "multiple_choice", "prompt": "Why did the officer decide not to check the children's bags?",
+   "data": {"options": [
+     {"id": "a", "text": "The teachers refused to allow it."},
+     {"id": "b", "text": "The children had left before he arrived."},
+     {"id": "c", "text": "The painting was too big to be hidden in them."},
+     {"id": "d", "text": "He had already found the person he suspected."}]},
+   "answer": {"items": {"q": ["c"]}},
+   "explanation": "\"A painting that size would never fit in a school bag.\" The teachers actually \"offered to let us check\", so a is the opposite."},
+  {"type": "true_false_not_given", "prompt": "True, False or Not Given?",
+   "data": {"statements": [
+     {"id": "1", "text": "Blue Boat at Dawn is the most valuable work in the gallery."},
+     {"id": "2", "text": "Mr Hale contacted a newspaper on the morning the painting disappeared."},
+     {"id": "3", "text": "The delivery man had brought flowers to the café many times before."},
+     {"id": "4", "text": "Agnes had worked at the gallery for many years."},
+     {"id": "5", "text": "The painting was slightly damaged when it was found."}]},
+   "answer": {"items": {"1": ["F"], "2": ["T"], "3": ["NG"], "4": ["F"], "5": ["F"]}},
+   "explanation": "1: \"It isn't our most valuable work, but it's certainly the most loved.\" 2: \"within ten he had phoned the local newspaper\". 3: we only know he was \"bringing flowers for the café\" that day. 4: she \"had started only the week before\". 5: it was found \"without a scratch on it\"."},
+  {"type": "gap_fill", "prompt": "Complete the sentences. Write NO MORE THAN THREE WORDS for each answer.",
+   "data": {"max_words": 3, "text": "Martha noticed that the painting was missing at [[1]].\nOn the wall there was only an empty hook and a pale [[2]].\nThe elderly woman said she never trusted weather [[3]].\nAgnes had noticed that the [[4]] on the painting was loose.\nThe painting was found wrapped in a clean [[5]]."},
+   "answer": {"items": {"1": ["twenty to ten", "9:40", "9.40", "nine forty"], "2": ["rectangle"], "3": ["forecasts"], "4": ["wire"], "5": ["towel"]}},
+   "explanation": "\"At twenty to ten, I walked into the second room\"; \"an empty hook and a pale rectangle on the wallpaper\"; \"she never trusted weather forecasts\"; \"the wire on the boat painting is loose\"; \"wrapped carefully in a clean towel\". Nine o'clock was when Martha opened the doors, not when she noticed."},
+  {"type": "dictation", "prompt": "Sentence 1: write what you hear.", "line": 24, "points": 2,
+   "explanation": "\"Everybody wants to see the painting that nobody stole.\" Note the irregular past tense stole (steal, stole, stolen)."}
+ ],
+ "vocab": [
+  {"word": "attendant", "pos": "noun", "ipa": "/əˈtendənt/", "definition": "a person whose job is to look after a place or help visitors", "uzbek": "nazoratchi xodim, xizmatchi", "example": "I've worked as an attendant at the Fenwick Gallery for eleven years.", "collocations": ["gallery attendant", "museum attendant"], "cefr": "B2", "approved": true},
+  {"word": "cloudless", "pos": "adjective", "ipa": "/ˈklaʊdləs/", "definition": "with no clouds in the sky", "uzbek": "bulutsiz", "example": "It was a bright, cloudless morning.", "collocations": ["a cloudless sky", "a cloudless day"], "cefr": "B2", "approved": true},
+  {"word": "my imagination started running", "pos": "phrase", "ipa": "", "definition": "I began to imagine exciting or unlikely explanations", "uzbek": "xayolim ishlay boshladi", "example": "I'll admit my imagination started running.", "collocations": ["let your imagination run wild", "an overactive imagination"], "cefr": "B2", "approved": true},
+  {"word": "meanwhile", "pos": "adverb", "ipa": "/ˈmiːnwaɪl/", "definition": "at the same time as something else is happening", "uzbek": "shu orada, ayni vaqtda", "example": "Meanwhile, the teachers offered to let us check the children's bags.", "collocations": ["meanwhile, back at", "in the meanwhile"], "cefr": "B1", "approved": true},
+  {"word": "theft", "pos": "noun", "ipa": "/θeft/", "definition": "the crime of stealing something", "uzbek": "o'g'irlik", "example": "Mr Hale called the theft a terrible loss for the town.", "collocations": ["report a theft", "art theft"], "cefr": "B2", "approved": true},
+  {"word": "mortified", "pos": "adjective", "ipa": "/ˈmɔːtɪfaɪd/", "definition": "extremely embarrassed", "uzbek": "qattiq xijolat bo'lgan", "example": "Agnes was mortified, but she'd done exactly the right thing.", "collocations": ["absolutely mortified", "feel mortified"], "cefr": "C1", "approved": true},
+  {"word": "headline", "pos": "noun", "ipa": "/ˈhedlaɪn/", "definition": "the title of a newspaper story, printed in large letters", "uzbek": "sarlavha", "example": "The newspaper ran the story with the headline, Gallery finds painting it never lost.", "collocations": ["front-page headline", "make the headlines"], "cefr": "B1", "approved": true}
+ ],
+ "post_listening": {
+  "discussion": ["Who do you think was most to blame for the confusion: Agnes, Mr Hale or nobody? Why?", "Why do you think the gallery got more visitors after the story?"],
+  "speaking": ["Retell the story from Agnes's point of view in about one minute."],
+  "writing": "Write the short newspaper article (150–180 words) with the headline \"Gallery finds painting it never lost\".",
+  "critical": ["Martha suspected the woman because of one unusual detail. How can first suspicions lead people to the wrong conclusion?"]
+ }
+}

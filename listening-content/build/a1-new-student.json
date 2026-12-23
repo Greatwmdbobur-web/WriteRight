@@ -1,0 +1,506 @@
+{
+ "slug": "a1-new-student",
+ "title": "The First Day",
+ "summary": "Two new students meet on their first day at university. Listen for their names, countries, ages and subjects.",
+ "level": "A1",
+ "content_type": "conversation",
+ "accent": "mixed",
+ "categories": [
+  "education",
+  "conversations"
+ ],
+ "pre_listening": {
+  "intro": "Clara and Yusuf are new students at a university. They meet in a classroom on the first day.",
+  "warmup": [
+   "What do you say when you meet a new person?",
+   "What questions do you ask a new classmate?"
+  ],
+  "prediction": [
+   "What do you think Clara and Yusuf talk about? Make a list: name, country..."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "How do you feel on the first day at a new school or university?",
+   "How many languages do you speak?"
+  ],
+  "speaking": [
+   "Work with a partner. You are new students. Ask and answer: name, city, age, subject, languages."
+  ],
+  "writing": "Write 5 sentences about you for a new classmate: your name, city, age, subject and languages."
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 1,
+ "duration_band": "short",
+ "duration_sec": 105,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "C",
+   "name": "Clara",
+   "role": "New student from Brazil",
+   "accent": "british"
+  },
+  {
+   "id": "Y",
+   "name": "Yusuf",
+   "role": "New student from Uzbekistan",
+   "accent": "american"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/a1-new-student.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 3.46,
+   "speaker": "C"
+  },
+  {
+   "start": 4.71,
+   "end": 7.78,
+   "speaker": "Y"
+  },
+  {
+   "start": 9.03,
+   "end": 12.44,
+   "speaker": "C"
+  },
+  {
+   "start": 13.69,
+   "end": 17.75,
+   "speaker": "Y"
+  },
+  {
+   "start": 19.0,
+   "end": 23.22,
+   "speaker": "C"
+  },
+  {
+   "start": 24.47,
+   "end": 28.61,
+   "speaker": "Y"
+  },
+  {
+   "start": 29.86,
+   "end": 34.49,
+   "speaker": "C"
+  },
+  {
+   "start": 35.74,
+   "end": 39.0,
+   "speaker": "Y"
+  },
+  {
+   "start": 40.25,
+   "end": 43.07,
+   "speaker": "C"
+  },
+  {
+   "start": 44.32,
+   "end": 47.26,
+   "speaker": "Y"
+  },
+  {
+   "start": 48.51,
+   "end": 53.19,
+   "speaker": "C"
+  },
+  {
+   "start": 54.44,
+   "end": 59.79,
+   "speaker": "Y"
+  },
+  {
+   "start": 61.04,
+   "end": 64.05,
+   "speaker": "C"
+  },
+  {
+   "start": 65.3,
+   "end": 69.42,
+   "speaker": "Y"
+  },
+  {
+   "start": 70.67,
+   "end": 77.68,
+   "speaker": "C"
+  },
+  {
+   "start": 78.93,
+   "end": 81.88,
+   "speaker": "Y"
+  },
+  {
+   "start": 83.13,
+   "end": 86.86,
+   "speaker": "C"
+  },
+  {
+   "start": 88.11,
+   "end": 91.59,
+   "speaker": "Y"
+  },
+  {
+   "start": 92.84,
+   "end": 97.08,
+   "speaker": "C"
+  },
+  {
+   "start": 98.33,
+   "end": 101.06,
+   "speaker": "Y"
+  },
+  {
+   "start": 102.31,
+   "end": 104.38,
+   "speaker": "C"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 3.46,
+   "speaker": "C",
+   "text": "Hi! Is this seat free?"
+  },
+  {
+   "start": 4.71,
+   "end": 7.78,
+   "speaker": "Y",
+   "text": "Yes, it is. Please sit down."
+  },
+  {
+   "start": 9.03,
+   "end": 12.44,
+   "speaker": "C",
+   "text": "Thanks. I'm Clara. I'm new here."
+  },
+  {
+   "start": 13.69,
+   "end": 17.75,
+   "speaker": "Y",
+   "text": "Me too! It's my first day. My name is Yusuf."
+  },
+  {
+   "start": 19.0,
+   "end": 23.22,
+   "speaker": "C",
+   "text": "Nice to meet you, Yusuf. Where are you from?"
+  },
+  {
+   "start": 24.47,
+   "end": 28.61,
+   "speaker": "Y",
+   "text": "I'm from Uzbekistan. From Bukhara. And you?"
+  },
+  {
+   "start": 29.86,
+   "end": 34.49,
+   "speaker": "C",
+   "text": "I'm from Brazil. From a small town near Rio."
+  },
+  {
+   "start": 35.74,
+   "end": 39.0,
+   "speaker": "Y",
+   "text": "Oh, cool. How old are you, Clara?"
+  },
+  {
+   "start": 40.25,
+   "end": 43.07,
+   "speaker": "C",
+   "text": "I'm nineteen. And you?"
+  },
+  {
+   "start": 44.32,
+   "end": 47.26,
+   "speaker": "Y",
+   "text": "I'm twenty. What do you study?"
+  },
+  {
+   "start": 48.51,
+   "end": 53.19,
+   "speaker": "C",
+   "text": "I study art. I love painting. What about you?"
+  },
+  {
+   "start": 54.44,
+   "end": 59.79,
+   "speaker": "Y",
+   "text": "I study computer science. I like computers and maths."
+  },
+  {
+   "start": 61.04,
+   "end": 64.05,
+   "speaker": "C",
+   "text": "Your English is very good!"
+  },
+  {
+   "start": 65.3,
+   "end": 69.42,
+   "speaker": "Y",
+   "text": "Thank you. I speak Uzbek, Russian and English."
+  },
+  {
+   "start": 70.67,
+   "end": 77.68,
+   "speaker": "C",
+   "text": "Wow, three languages! I speak Portuguese and English, and a little Spanish."
+  },
+  {
+   "start": 78.93,
+   "end": 81.88,
+   "speaker": "Y",
+   "text": "What time is our English lesson?"
+  },
+  {
+   "start": 83.13,
+   "end": 86.86,
+   "speaker": "C",
+   "text": "It's at nine o'clock, in room twelve."
+  },
+  {
+   "start": 88.11,
+   "end": 91.59,
+   "speaker": "Y",
+   "text": "Room twelve? I think it's room twenty."
+  },
+  {
+   "start": 92.84,
+   "end": 97.08,
+   "speaker": "C",
+   "text": "Let me look. Oh, you're right. It's room twenty."
+  },
+  {
+   "start": 98.33,
+   "end": 101.06,
+   "speaker": "Y",
+   "text": "OK. Let's go together!"
+  },
+  {
+   "start": 102.31,
+   "end": 104.38,
+   "speaker": "C",
+   "text": "Good idea."
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "type": "matching_speakers",
+   "prompt": "Who says this about himself or herself? Choose Clara (C) or Yusuf (Y).",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "is from Brazil"
+     },
+     {
+      "id": "2",
+      "text": "studies art"
+     },
+     {
+      "id": "3",
+      "text": "speaks three languages"
+     },
+     {
+      "id": "4",
+      "text": "likes maths"
+     },
+     {
+      "id": "5",
+      "text": "speaks a little Spanish"
+     }
+    ],
+    "options": [
+     {
+      "id": "C",
+      "text": "Clara"
+     },
+     {
+      "id": "Y",
+      "text": "Yusuf"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "C"
+     ],
+     "2": [
+      "C"
+     ],
+     "3": [
+      "Y"
+     ],
+     "4": [
+      "Y"
+     ],
+     "5": [
+      "C"
+     ]
+    }
+   },
+   "explanation": "1: Clara: \"I'm from Brazil.\" 2: Clara: \"I study art.\" 3: Yusuf: \"I speak Uzbek, Russian and English.\" 4: Yusuf: \"I like computers and maths.\" 5: Clara: \"and a little Spanish.\""
+  },
+  {
+   "type": "number_recognition",
+   "prompt": "Listen for the numbers. Write them as numbers.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "Clara's age:"
+     },
+     {
+      "id": "2",
+      "text": "Yusuf's age:"
+     },
+     {
+      "id": "3",
+      "text": "The English lesson starts at ... o'clock."
+     },
+     {
+      "id": "4",
+      "text": "The English lesson is in room"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "19",
+      "nineteen"
+     ],
+     "2": [
+      "20",
+      "twenty"
+     ],
+     "3": [
+      "9",
+      "9:00",
+      "nine"
+     ],
+     "4": [
+      "20",
+      "twenty"
+     ]
+    }
+   },
+   "explanation": "\"I'm nineteen.\" / \"I'm twenty.\" / \"It's at nine o'clock\". Clara first says \"room twelve\", but then she looks and says \"you're right. It's room twenty.\""
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "Which city is Yusuf from?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Tashkent"
+     },
+     {
+      "id": "b",
+      "text": "Bukhara"
+     },
+     {
+      "id": "c",
+      "text": "Samarkand"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"I'm from Uzbekistan. From Bukhara.\""
+  }
+ ],
+ "vocab": [
+  {
+   "word": "seat",
+   "pos": "noun",
+   "ipa": "/siːt/",
+   "definition": "a place where you can sit",
+   "uzbek": "o'rindiq, joy",
+   "example": "Is this seat free?",
+   "collocations": [
+    "a free seat",
+    "take a seat"
+   ],
+   "cefr": "A1",
+   "approved": true
+  },
+  {
+   "word": "free",
+   "pos": "adjective",
+   "ipa": "/friː/",
+   "definition": "not used by another person",
+   "uzbek": "bo'sh",
+   "example": "Is this seat free?",
+   "collocations": [
+    "a free seat",
+    "free time"
+   ],
+   "cefr": "A1",
+   "approved": true
+  },
+  {
+   "word": "study",
+   "pos": "verb",
+   "ipa": "/ˈstʌdi/",
+   "definition": "to learn a subject at school or university",
+   "uzbek": "o'qimoq, o'rganmoq",
+   "example": "I study computer science.",
+   "collocations": [
+    "study art",
+    "study at university"
+   ],
+   "cefr": "A1",
+   "approved": true
+  },
+  {
+   "word": "language",
+   "pos": "noun",
+   "ipa": "/ˈlæŋɡwɪdʒ/",
+   "definition": "the words people use to speak and write, for example English or Uzbek",
+   "uzbek": "til",
+   "example": "Wow, three languages!",
+   "collocations": [
+    "speak a language",
+    "a foreign language"
+   ],
+   "cefr": "A1",
+   "approved": true
+  },
+  {
+   "word": "together",
+   "pos": "adverb",
+   "ipa": "/təˈɡeðə/",
+   "definition": "with another person",
+   "uzbek": "birga",
+   "example": "Let's go together!",
+   "collocations": [
+    "go together",
+    "work together"
+   ],
+   "cefr": "A1",
+   "approved": true
+  }
+ ]
+}

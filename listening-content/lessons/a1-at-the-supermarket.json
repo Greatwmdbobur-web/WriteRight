@@ -1,0 +1,387 @@
+{
+ "slug": "a1-at-the-supermarket",
+ "title": "At the Supermarket",
+ "summary": "Mark asks a shop assistant where to find food in a supermarket, then pays. Listen for places and prices.",
+ "level": "A1",
+ "content_type": "conversation",
+ "accent": "american",
+ "difficulty": 1,
+ "featured": false,
+ "categories": [
+  "everyday-english",
+  "conversations",
+  "american-english"
+ ],
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Rosa",
+   "role": "Shop assistant",
+   "voice": "af_bella",
+   "accent": "american"
+  },
+  {
+   "id": "B",
+   "name": "Mark",
+   "role": "Customer",
+   "voice": "am_adam",
+   "accent": "american"
+  }
+ ],
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "pre_listening": {
+  "intro": "Mark is in a big supermarket. He can't find some things, so he asks a shop assistant.",
+  "warmup": [
+   "Where do you buy food?",
+   "What do you buy every week?"
+  ],
+  "prediction": [
+   "What questions do people ask in a supermarket?"
+  ]
+ },
+ "lines": [
+  {
+   "s": "B",
+   "t": "Excuse me. Can you help me, please?"
+  },
+  {
+   "s": "A",
+   "t": "Yes, of course. What do you need?"
+  },
+  {
+   "s": "B",
+   "t": "Where is the rice?"
+  },
+  {
+   "s": "A",
+   "t": "The rice is in aisle three. It's next to the pasta."
+  },
+  {
+   "s": "B",
+   "t": "Aisle three. Thank you. And where are the eggs?"
+  },
+  {
+   "s": "A",
+   "t": "The eggs are at the back of the store, near the milk."
+  },
+  {
+   "s": "B",
+   "t": "Great. Do you have fresh bread?"
+  },
+  {
+   "s": "A",
+   "t": "Yes, we do. The bread is by the door. It's very fresh today."
+  },
+  {
+   "s": "B",
+   "t": "How much are the apples?"
+  },
+  {
+   "s": "A",
+   "t": "The red apples are two dollars a kilo."
+  },
+  {
+   "s": "A",
+   "t": "The green apples are three dollars a kilo."
+  },
+  {
+   "s": "B",
+   "t": "I'd like the red apples, please. One kilo."
+  },
+  {
+   "s": "A",
+   "t": "OK. Anything else?"
+  },
+  {
+   "s": "B",
+   "t": "Yes. I want some cheese, but I can't see it."
+  },
+  {
+   "s": "A",
+   "t": "Sorry, we don't have any cheese today. Come back tomorrow."
+  },
+  {
+   "s": "B",
+   "t": "Oh, OK. No problem. Can I pay now?"
+  },
+  {
+   "s": "A",
+   "t": "Yes, sure. I can help you here at the checkout."
+  },
+  {
+   "s": "A",
+   "t": "So, rice, eggs, bread and apples."
+  },
+  {
+   "s": "A",
+   "t": "That's eleven dollars and forty cents."
+  },
+  {
+   "s": "B",
+   "t": "Here's twenty dollars."
+  },
+  {
+   "s": "A",
+   "t": "Thank you. Here's your change. Eight dollars and sixty cents."
+  },
+  {
+   "s": "A",
+   "t": "Do you need a bag?"
+  },
+  {
+   "s": "B",
+   "t": "No, thanks. I have a bag."
+  },
+  {
+   "s": "A",
+   "t": "Have a nice day!"
+  }
+ ],
+ "questions": [
+  {
+   "type": "matching_information",
+   "prompt": "Where are these things in the supermarket? Use each answer once. There is one extra answer.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "the rice"
+     },
+     {
+      "id": "2",
+      "text": "the eggs"
+     },
+     {
+      "id": "3",
+      "text": "the bread"
+     }
+    ],
+    "options": [
+     {
+      "id": "a",
+      "text": "in aisle three"
+     },
+     {
+      "id": "b",
+      "text": "at the back, near the milk"
+     },
+     {
+      "id": "c",
+      "text": "by the door"
+     },
+     {
+      "id": "d",
+      "text": "next to the fruit"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "a"
+     ],
+     "2": [
+      "b"
+     ],
+     "3": [
+      "c"
+     ]
+    }
+   },
+   "explanation": "\"The rice is in aisle three.\" / \"The eggs are at the back of the store, near the milk.\" / \"The bread is by the door.\" Nobody says \"next to the fruit\"; the rice is next to the pasta."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "What can't Mark buy today?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Eggs"
+     },
+     {
+      "id": "b",
+      "text": "Cheese"
+     },
+     {
+      "id": "c",
+      "text": "Apples"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "Rosa says: \"Sorry, we don't have any cheese today. Come back tomorrow.\" Mark buys eggs and apples."
+  },
+  {
+   "type": "number_recognition",
+   "prompt": "Listen for the prices. Write them as numbers, for example $4.20.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "Red apples: $ ... a kilo"
+     },
+     {
+      "id": "2",
+      "text": "Green apples: $ ... a kilo"
+     },
+     {
+      "id": "3",
+      "text": "Mark pays a total of $"
+     },
+     {
+      "id": "4",
+      "text": "Mark's change: $"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "2",
+      "$2",
+      "2.00",
+      "two"
+     ],
+     "2": [
+      "3",
+      "$3",
+      "3.00",
+      "three"
+     ],
+     "3": [
+      "11.40",
+      "$11.40",
+      "11,40"
+     ],
+     "4": [
+      "8.60",
+      "$8.60",
+      "8,60"
+     ]
+    }
+   },
+   "explanation": "\"The red apples are two dollars a kilo. The green apples are three dollars a kilo.\" \"That's eleven dollars and forty cents.\" He pays with twenty dollars, so his change is \"eight dollars and sixty cents\"."
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Are these sentences true or false?",
+   "data": {
+    "mode": "tf",
+    "statements": [
+     {
+      "id": "1",
+      "text": "Mark buys green apples."
+     },
+     {
+      "id": "2",
+      "text": "Mark needs a bag."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "F"
+     ],
+     "2": [
+      "F"
+     ]
+    }
+   },
+   "explanation": "1: Mark says \"I'd like the red apples, please.\" 2: \"No, thanks. I have a bag.\""
+  }
+ ],
+ "vocab": [
+  {
+   "word": "aisle",
+   "pos": "noun",
+   "ipa": "/aɪl/",
+   "definition": "a long way between the shelves in a supermarket",
+   "uzbek": "rastalar orasidagi yo'lak",
+   "example": "The rice is in aisle three.",
+   "collocations": [
+    "in aisle three",
+    "the next aisle"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "fresh",
+   "pos": "adjective",
+   "ipa": "/freʃ/",
+   "definition": "new and good to eat; made or picked a short time ago",
+   "uzbek": "yangi, toza (yangi uzilgan, yangi pishgan)",
+   "example": "Do you have fresh bread?",
+   "collocations": [
+    "fresh bread",
+    "fresh fruit"
+   ],
+   "cefr": "A1",
+   "approved": true
+  },
+  {
+   "word": "kilo",
+   "pos": "noun",
+   "ipa": "/ˈkiːləʊ/",
+   "definition": "a kilogram: 1,000 grams",
+   "uzbek": "kilogramm, kilo",
+   "example": "The red apples are two dollars a kilo.",
+   "collocations": [
+    "a kilo of apples",
+    "two dollars a kilo"
+   ],
+   "cefr": "A1",
+   "approved": true
+  },
+  {
+   "word": "checkout",
+   "pos": "noun",
+   "ipa": "/ˈtʃekaʊt/",
+   "definition": "the place in a shop where you pay",
+   "uzbek": "kassa",
+   "example": "I can help you here at the checkout.",
+   "collocations": [
+    "at the checkout",
+    "checkout line"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "change",
+   "pos": "noun",
+   "ipa": "/tʃeɪndʒ/",
+   "definition": "the money you get back when you pay too much",
+   "uzbek": "qaytim",
+   "example": "Here's your change.",
+   "collocations": [
+    "your change",
+    "keep the change"
+   ],
+   "cefr": "A1",
+   "approved": true
+  }
+ ],
+ "post_listening": {
+  "discussion": [
+   "Do you like shopping for food? Why or why not?",
+   "What can you buy at a market but not in a supermarket?"
+  ],
+  "speaking": [
+   "Work with a partner. One person is a shop assistant. Ask where three things are and how much they cost."
+  ],
+  "writing": "Write a shopping list of 6 things. Then write 3 sentences: where you buy them and how much they cost."
+ }
+}

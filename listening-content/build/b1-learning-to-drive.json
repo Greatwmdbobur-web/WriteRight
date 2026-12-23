@@ -1,0 +1,610 @@
+{
+ "slug": "b1-learning-to-drive",
+ "title": "Failing the Driving Test",
+ "summary": "Leo has just failed his driving test. His friend Hannah tells him a secret about her own test and gives him some useful advice.",
+ "level": "B1",
+ "content_type": "conversation",
+ "accent": "british",
+ "categories": [
+  "conversations",
+  "everyday-english",
+  "british-english"
+ ],
+ "pre_listening": {
+  "intro": "Two friends meet in town. Leo is learning to drive, and he has some bad news.",
+  "warmup": [
+   "Can you drive? If not, would you like to learn?",
+   "What is the most difficult part of learning to drive, in your opinion?"
+  ],
+  "prediction": [
+   "Look at the title. Why do you think Leo failed his test?"
+  ],
+  "tips": [
+   "Listen for the reason, not only the first problem a speaker mentions.",
+   "Both speakers talk about lessons and prices. Note who says what."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Is it better to have a strict teacher or a relaxed one? Why?",
+   "Why do people often hide their failures from their friends?"
+  ],
+  "speaking": [
+   "Tell a partner about a test or exam that you found difficult. What happened, and what did you learn?"
+  ],
+  "writing": "Write a short message (80-100 words) from Leo to Hannah after his second driving test. Did he pass?",
+  "critical": [
+   "Hannah says practising the scary part until it is boring helps. Do you agree? Can this idea help with other skills, like speaking English?"
+  ]
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 3,
+ "duration_band": "short",
+ "duration_sec": 156,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "H",
+   "name": "Hannah",
+   "role": "Leo's friend",
+   "accent": "british"
+  },
+  {
+   "id": "L",
+   "name": "Leo",
+   "role": "Learner driver",
+   "accent": "british"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/b1-learning-to-drive.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 5.25,
+   "speaker": "H"
+  },
+  {
+   "start": 6.0,
+   "end": 10.74,
+   "speaker": "L"
+  },
+  {
+   "start": 11.49,
+   "end": 13.9,
+   "speaker": "H"
+  },
+  {
+   "start": 14.65,
+   "end": 25.21,
+   "speaker": "L"
+  },
+  {
+   "start": 25.96,
+   "end": 27.62,
+   "speaker": "H"
+  },
+  {
+   "start": 28.37,
+   "end": 42.24,
+   "speaker": "L"
+  },
+  {
+   "start": 42.99,
+   "end": 47.21,
+   "speaker": "H"
+  },
+  {
+   "start": 47.96,
+   "end": 50.84,
+   "speaker": "L"
+  },
+  {
+   "start": 51.59,
+   "end": 61.7,
+   "speaker": "H"
+  },
+  {
+   "start": 62.45,
+   "end": 67.85,
+   "speaker": "L"
+  },
+  {
+   "start": 68.6,
+   "end": 74.77,
+   "speaker": "H"
+  },
+  {
+   "start": 75.52,
+   "end": 82.94,
+   "speaker": "L"
+  },
+  {
+   "start": 83.69,
+   "end": 91.26,
+   "speaker": "H"
+  },
+  {
+   "start": 92.01,
+   "end": 102.32,
+   "speaker": "L"
+  },
+  {
+   "start": 103.07,
+   "end": 105.73,
+   "speaker": "H"
+  },
+  {
+   "start": 106.48,
+   "end": 116.98,
+   "speaker": "L"
+  },
+  {
+   "start": 117.73,
+   "end": 127.86,
+   "speaker": "H"
+  },
+  {
+   "start": 128.61,
+   "end": 134.44,
+   "speaker": "L"
+  },
+  {
+   "start": 135.19,
+   "end": 139.09,
+   "speaker": "H"
+  },
+  {
+   "start": 139.84,
+   "end": 145.11,
+   "speaker": "L"
+  },
+  {
+   "start": 145.86,
+   "end": 150.32,
+   "speaker": "H"
+  },
+  {
+   "start": 151.07,
+   "end": 155.08,
+   "speaker": "L"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 5.25,
+   "speaker": "H",
+   "text": "Leo! I haven't seen you for ages. How are the driving lessons going?"
+  },
+  {
+   "start": 6.0,
+   "end": 10.74,
+   "speaker": "L",
+   "text": "Don't ask. I took my test on Monday, and I failed."
+  },
+  {
+   "start": 11.49,
+   "end": 13.9,
+   "speaker": "H",
+   "text": "Oh no, I'm sorry. What happened?"
+  },
+  {
+   "start": 14.65,
+   "end": 25.21,
+   "speaker": "L",
+   "text": "Well, the first twenty minutes were fine. I did the parking perfectly, which really surprised me, because parking is usually my worst thing."
+  },
+  {
+   "start": 25.96,
+   "end": 27.62,
+   "speaker": "H",
+   "text": "So what went wrong?"
+  },
+  {
+   "start": 28.37,
+   "end": 42.24,
+   "speaker": "L",
+   "text": "A roundabout. There was a big lorry on my right, I got nervous, and I stopped when I didn't need to. The examiner had to tell me it was clear. Apparently that's a serious fault."
+  },
+  {
+   "start": 42.99,
+   "end": 47.21,
+   "speaker": "H",
+   "text": "Ah, I know that feeling. I failed my first test too, you know."
+  },
+  {
+   "start": 47.96,
+   "end": 50.84,
+   "speaker": "L",
+   "text": "Really? I thought you passed first time."
+  },
+  {
+   "start": 51.59,
+   "end": 61.7,
+   "speaker": "H",
+   "text": "No, everyone thinks that. I failed because I forgot to check my mirror before I changed lanes. I was so embarrassed that I didn't tell anyone for a week."
+  },
+  {
+   "start": 62.45,
+   "end": 67.85,
+   "speaker": "L",
+   "text": "That makes me feel a bit better, actually. How many lessons did you have?"
+  },
+  {
+   "start": 68.6,
+   "end": 74.77,
+   "speaker": "H",
+   "text": "About thirty with an instructor, plus practice with my dad on Sundays. What about you?"
+  },
+  {
+   "start": 75.52,
+   "end": 82.94,
+   "speaker": "L",
+   "text": "Twenty-two lessons. And they're not cheap. My instructor charges thirty-five pounds an hour."
+  },
+  {
+   "start": 83.69,
+   "end": 91.26,
+   "speaker": "H",
+   "text": "That's more than mine. Mine was thirty. But she was very strict. She shouted at me once for driving with one hand."
+  },
+  {
+   "start": 92.01,
+   "end": 102.32,
+   "speaker": "L",
+   "text": "Mine never shouts. He's really relaxed. Maybe too relaxed, to be honest. He spends half the lesson talking about his football team."
+  },
+  {
+   "start": 103.07,
+   "end": 105.73,
+   "speaker": "H",
+   "text": "Ha! So, are you going to book another test?"
+  },
+  {
+   "start": 106.48,
+   "end": 116.98,
+   "speaker": "L",
+   "text": "I want to, but the next free date is in nine weeks. I'll keep having lessons until then, but maybe one a week instead of two, to save money."
+  },
+  {
+   "start": 117.73,
+   "end": 127.86,
+   "speaker": "H",
+   "text": "Can I give you some advice? Ask your instructor to take you to the same roundabout again and again until it's boring. That's what I did with changing lanes."
+  },
+  {
+   "start": 128.61,
+   "end": 134.44,
+   "speaker": "L",
+   "text": "That's a good idea. Practise the scary part until it isn't scary any more."
+  },
+  {
+   "start": 135.19,
+   "end": 139.09,
+   "speaker": "H",
+   "text": "Exactly. And on the day, don't drink three coffees like I did."
+  },
+  {
+   "start": 139.84,
+   "end": 145.11,
+   "speaker": "L",
+   "text": "Too late. I had two on Monday morning. Next time, just water."
+  },
+  {
+   "start": 145.86,
+   "end": 150.32,
+   "speaker": "H",
+   "text": "Good plan. And when you pass, you can drive me to the airport in July."
+  },
+  {
+   "start": 151.07,
+   "end": 155.08,
+   "speaker": "L",
+   "text": "Deal. When I pass, I'll drive you anywhere you like."
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "type": "multiple_choice",
+   "prompt": "Why did Leo fail his driving test?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "He made mistakes when he parked the car."
+     },
+     {
+      "id": "b",
+      "text": "He stopped at a roundabout when it was safe to go."
+     },
+     {
+      "id": "c",
+      "text": "He changed lanes without checking his mirror."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "Leo says: \"I got nervous, and I stopped when I didn't need to. The examiner had to tell me it was clear.\" Option a is wrong because he \"did the parking perfectly\". Option c is Hannah's mistake in her first test, not Leo's."
+  },
+  {
+   "type": "matching_speakers",
+   "prompt": "Who does each sentence describe? Choose Hannah (H), Leo (L) or both (B).",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "failed a first driving test"
+     },
+     {
+      "id": "2",
+      "text": "had a very strict instructor"
+     },
+     {
+      "id": "3",
+      "text": "practised with a family member"
+     },
+     {
+      "id": "4",
+      "text": "has had twenty-two lessons"
+     },
+     {
+      "id": "5",
+      "text": "drank coffee on the day of the test"
+     }
+    ],
+    "options": [
+     {
+      "id": "H",
+      "text": "Hannah"
+     },
+     {
+      "id": "L",
+      "text": "Leo"
+     },
+     {
+      "id": "B",
+      "text": "Both"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "B"
+     ],
+     "2": [
+      "H"
+     ],
+     "3": [
+      "H"
+     ],
+     "4": [
+      "L"
+     ],
+     "5": [
+      "B"
+     ]
+    }
+   },
+   "explanation": "1: Leo failed on Monday and Hannah says \"I failed my first test too\". 2: Hannah's instructor \"was very strict\"; Leo's is \"really relaxed\". 3: Hannah had \"practice with my dad on Sundays\". 4: Leo: \"Twenty-two lessons.\" 5: Hannah drank three coffees, and Leo says \"I had two on Monday morning\"."
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "True, False or Not Given?",
+   "data": {
+    "mode": "tfng",
+    "statements": [
+     {
+      "id": "1",
+      "text": "Leo did not expect his parking to go well."
+     },
+     {
+      "id": "2",
+      "text": "Hannah told her friends about her failed test the same day."
+     },
+     {
+      "id": "3",
+      "text": "Leo's instructor sometimes talks about sport during lessons."
+     },
+     {
+      "id": "4",
+      "text": "Leo's instructor has taught many people who passed first time."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "T"
+     ],
+     "2": [
+      "F"
+     ],
+     "3": [
+      "T"
+     ],
+     "4": [
+      "NG"
+     ]
+    }
+   },
+   "explanation": "1: \"I did the parking perfectly, which really surprised me\". 2: \"I didn't tell anyone for a week\". 3: \"He spends half the lesson talking about his football team.\" 4: the conversation never mentions the instructor's other students."
+  },
+  {
+   "type": "sentence_completion",
+   "prompt": "Complete the sentences. Write ONE WORD or A NUMBER for each answer.",
+   "data": {
+    "max_words": 1,
+    "text": "Leo's instructor charges [[1]] pounds an hour.\nHannah's instructor charged [[2]] pounds an hour.\nThe next free test date is in [[3]] weeks.\nHannah would like Leo to drive her to the airport in [[4]]."
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "thirty-five",
+      "35",
+      "thirty five"
+     ],
+     "2": [
+      "thirty",
+      "30"
+     ],
+     "3": [
+      "nine",
+      "9"
+     ],
+     "4": [
+      "July"
+     ]
+    }
+   },
+   "explanation": "\"My instructor charges thirty-five pounds an hour.\" / \"Mine was thirty.\" / \"the next free date is in nine weeks\" / \"drive me to the airport in July\". Be careful: \"thirty\" is also the number of lessons Hannah had, but here it is the price of her lessons."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "What is Hannah's main advice to Leo?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Find a different instructor before the next test."
+     },
+     {
+      "id": "b",
+      "text": "Practise the situation that frightens him many times."
+     },
+     {
+      "id": "c",
+      "text": "Have more lessons every week until the test."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "Hannah says: \"Ask your instructor to take you to the same roundabout again and again until it's boring.\" Leo repeats the idea: \"Practise the scary part until it isn't scary any more.\" She doesn't suggest a new instructor, and Leo plans fewer lessons, not more."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "examiner",
+   "pos": "noun",
+   "definition": "a person who tests how well someone can do something",
+   "uzbek": "imtihon oluvchi",
+   "example": "The examiner had to tell me it was clear.",
+   "ipa": "/ɪɡˈzæmɪnə/",
+   "collocations": [
+    "driving examiner",
+    "the examiner marks"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "roundabout",
+   "pos": "noun",
+   "definition": "a round place where several roads meet and cars drive around a circle",
+   "uzbek": "aylanma chorraha",
+   "example": "There was a big lorry on my right at the roundabout.",
+   "ipa": "/ˈraʊndəbaʊt/",
+   "collocations": [
+    "at the roundabout",
+    "take the second exit at the roundabout"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "fault",
+   "pos": "noun",
+   "definition": "a mistake or problem, for example in a test",
+   "uzbek": "xato, kamchilik",
+   "example": "Apparently that's a serious fault.",
+   "ipa": "/fɔːlt/",
+   "collocations": [
+    "a serious fault",
+    "a minor fault"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "embarrassed",
+   "pos": "adjective",
+   "definition": "feeling shy or uncomfortable because of something you did",
+   "uzbek": "xijolat bo'lgan, uyalgan",
+   "example": "I was so embarrassed that I didn't tell anyone for a week.",
+   "ipa": "/ɪmˈbærəst/",
+   "collocations": [
+    "feel embarrassed",
+    "embarrassed about something"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "strict",
+   "pos": "adjective",
+   "definition": "expecting people to follow rules exactly",
+   "uzbek": "qattiqqo'l, talabchan",
+   "example": "She was very strict.",
+   "ipa": "/strɪkt/",
+   "collocations": [
+    "a strict teacher",
+    "strict rules"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "instructor",
+   "pos": "noun",
+   "definition": "a person who teaches a practical skill, like driving or swimming",
+   "uzbek": "o'rgatuvchi, instruktor",
+   "example": "My instructor charges thirty-five pounds an hour.",
+   "ipa": "/ɪnˈstrʌktə/",
+   "collocations": [
+    "driving instructor",
+    "a qualified instructor"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "book",
+   "pos": "verb",
+   "definition": "to arrange a time for something, such as a test or a table",
+   "uzbek": "oldindan band qilmoq, yozilmoq",
+   "example": "Are you going to book another test?",
+   "ipa": "/bʊk/",
+   "collocations": [
+    "book a test",
+    "book in advance"
+   ],
+   "cefr": "A2",
+   "approved": true
+  }
+ ]
+}

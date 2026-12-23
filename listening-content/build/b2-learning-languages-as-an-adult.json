@@ -1,0 +1,643 @@
+{
+ "slug": "b2-learning-languages-as-an-adult",
+ "title": "Too Old to Learn a Language?",
+ "summary": "A podcast host and a language researcher test common beliefs about adult learners: are children really better, does your accent matter, and is living abroad enough?",
+ "level": "B2",
+ "content_type": "podcast",
+ "accent": "mixed",
+ "categories": [
+  "education",
+  "podcasts"
+ ],
+ "pre_listening": {
+  "intro": "You will hear an episode of a podcast about languages. The guest is a researcher who studies how adults learn new languages. Both people in the episode are fictional.",
+  "warmup": [
+   "Do you know someone who started learning a language as an adult? How did they do?",
+   "Is it important to sound like a native speaker? Why or why not?"
+  ],
+  "prediction": [
+   "Read the summary task before you listen. Which words in the box do you think will fill the gaps?"
+  ],
+  "tips": [
+   "The guest often says \"in one sense... in another\" or \"partly\". Listen for how she qualifies her answers."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Which of the myths in the podcast did you believe before you listened?",
+   "Do you feel embarrassed when you speak English? What helps you to keep going?"
+  ],
+  "speaking": [
+   "Give Dilshod your own advice in one minute. Use at least two ideas from the podcast."
+  ],
+  "writing": "Write a reply (130–160 words) to a 50-year-old relative who says they are \"too old\" to start learning English.",
+  "critical": [
+   "Ana says the child's advantage is \"partly about the situation, not just the brain\". What evidence does she give for this?"
+  ]
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 3,
+ "duration_band": "medium",
+ "duration_sec": 226,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Sam Fletcher",
+   "role": "Podcast host",
+   "accent": "british"
+  },
+  {
+   "id": "B",
+   "name": "Professor Ana Ortega",
+   "role": "Researcher in adult language learning",
+   "accent": "american"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/b2-learning-languages-as-an-adult.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 18.37,
+   "speaker": "A"
+  },
+  {
+   "start": 19.02,
+   "end": 21.07,
+   "speaker": "B"
+  },
+  {
+   "start": 21.72,
+   "end": 30.27,
+   "speaker": "A"
+  },
+  {
+   "start": 30.92,
+   "end": 44.17,
+   "speaker": "B"
+  },
+  {
+   "start": 44.57,
+   "end": 53.92,
+   "speaker": "B"
+  },
+  {
+   "start": 54.57,
+   "end": 56.31,
+   "speaker": "A"
+  },
+  {
+   "start": 56.96,
+   "end": 73.28,
+   "speaker": "B"
+  },
+  {
+   "start": 73.93,
+   "end": 79.29,
+   "speaker": "A"
+  },
+  {
+   "start": 79.94,
+   "end": 91.78,
+   "speaker": "B"
+  },
+  {
+   "start": 92.43,
+   "end": 113.12,
+   "speaker": "A"
+  },
+  {
+   "start": 113.77,
+   "end": 128.88,
+   "speaker": "B"
+  },
+  {
+   "start": 129.28,
+   "end": 140.11,
+   "speaker": "B"
+  },
+  {
+   "start": 140.76,
+   "end": 143.28,
+   "speaker": "A"
+  },
+  {
+   "start": 143.93,
+   "end": 152.44,
+   "speaker": "B"
+  },
+  {
+   "start": 153.09,
+   "end": 157.98,
+   "speaker": "A"
+  },
+  {
+   "start": 158.63,
+   "end": 176.16,
+   "speaker": "B"
+  },
+  {
+   "start": 176.81,
+   "end": 182.87,
+   "speaker": "A"
+  },
+  {
+   "start": 183.52,
+   "end": 199.01,
+   "speaker": "B"
+  },
+  {
+   "start": 199.66,
+   "end": 204.23,
+   "speaker": "A"
+  },
+  {
+   "start": 204.88,
+   "end": 219.43,
+   "speaker": "B"
+  },
+  {
+   "start": 220.08,
+   "end": 223.23,
+   "speaker": "A"
+  },
+  {
+   "start": 223.88,
+   "end": 224.97,
+   "speaker": "B"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 18.37,
+   "speaker": "A",
+   "text": "Hello and welcome to Second Language, the podcast for anyone learning, teaching, or just curious about languages. I'm Sam Fletcher, and today I'm talking to Professor Ana Ortega, who researches how adults learn new languages. Ana, welcome."
+  },
+  {
+   "start": 19.02,
+   "end": 21.07,
+   "speaker": "B",
+   "text": "Thanks, Sam. Happy to be here."
+  },
+  {
+   "start": 21.72,
+   "end": 30.27,
+   "speaker": "A",
+   "text": "Let's start with the big one. Almost everyone I know believes that children are better language learners than adults. Is that true?"
+  },
+  {
+   "start": 30.92,
+   "end": 44.17,
+   "speaker": "B",
+   "text": "Well, it's true in one sense and misleading in another. Children who move to a new country young and grow up surrounded by the language usually end up sounding like native speakers, especially in their pronunciation. Adults rarely do."
+  },
+  {
+   "start": 44.57,
+   "end": 53.92,
+   "speaker": "B",
+   "text": "But if you take a group of children and a group of adults and give them the same lessons for, say, a year, the adults often make faster progress, at least at the beginning."
+  },
+  {
+   "start": 54.57,
+   "end": 56.31,
+   "speaker": "A",
+   "text": "Really? Why is that?"
+  },
+  {
+   "start": 56.96,
+   "end": 73.28,
+   "speaker": "B",
+   "text": "Adults bring a lot with them. They can read, they know how their own language works, and they can ask why a rule works the way it does. A six-year-old can't do any of that. Children have one huge advantage, which is time. They get years and years of exposure, and nobody expects them to be perfect."
+  },
+  {
+   "start": 73.93,
+   "end": 79.29,
+   "speaker": "A",
+   "text": "So the child's advantage is partly about the situation, not just the brain."
+  },
+  {
+   "start": 79.94,
+   "end": 91.78,
+   "speaker": "B",
+   "text": "Largely, yes. I'm not saying age doesn't matter at all. It does, especially for accent. But the idea that a door closes at twelve, and after that you've missed your chance, just isn't supported by what we see."
+  },
+  {
+   "start": 92.43,
+   "end": 113.12,
+   "speaker": "A",
+   "text": "That's a relief. Now, a listener called Dilshod wrote in about accent. He's a doctor from Samarkand, he's forty-two, and he's learning German because he hopes to work in a hospital in Germany. He says, my grammar is good, but my accent is terrible. Should I give up on speaking and focus on writing?"
+  },
+  {
+   "start": 113.77,
+   "end": 128.88,
+   "speaker": "B",
+   "text": "Oh, Dilshod, please don't give up on speaking. A foreign accent isn't a problem in itself. Millions of people speak excellent German or English with an accent. What matters is whether people can understand you easily. Researchers call that intelligibility."
+  },
+  {
+   "start": 129.28,
+   "end": 140.11,
+   "speaker": "B",
+   "text": "And intelligibility can definitely be improved at any age, usually by working on a few key sounds, and on stress and rhythm, rather than trying to sound exactly like a native speaker."
+  },
+  {
+   "start": 140.76,
+   "end": 143.28,
+   "speaker": "A",
+   "text": "So aim to be clear, not perfect."
+  },
+  {
+   "start": 143.93,
+   "end": 152.44,
+   "speaker": "B",
+   "text": "Exactly. And for a doctor, being clear is what counts. His patients won't mind his accent, but they will mind if they can't follow his instructions."
+  },
+  {
+   "start": 153.09,
+   "end": 157.98,
+   "speaker": "A",
+   "text": "Another myth I hear a lot is, just live in the country and you'll pick it up."
+  },
+  {
+   "start": 158.63,
+   "end": 176.16,
+   "speaker": "B",
+   "text": "I call that the magic airport myth. People believe the language will somehow enter them when they land. In reality, lots of adults live abroad for years and stay at a fairly basic level, because they work in their own language and only use the new one for shopping. Exposure helps, but only if you actually engage with it."
+  },
+  {
+   "start": 176.81,
+   "end": 182.87,
+   "speaker": "A",
+   "text": "What about grammar? Some people say adults should learn like children, with no rules at all."
+  },
+  {
+   "start": 183.52,
+   "end": 199.01,
+   "speaker": "B",
+   "text": "I'd disagree with that. Adults usually benefit from clear explanations. The best approach seems to combine the two: some explanation, and then lots of meaningful practice. Rules without practice don't stick, and practice without any explanation can be slow for adults."
+  },
+  {
+   "start": 199.66,
+   "end": 204.23,
+   "speaker": "A",
+   "text": "Last question. What's the biggest obstacle you see in adult learners?"
+  },
+  {
+   "start": 204.88,
+   "end": 219.43,
+   "speaker": "B",
+   "text": "Honestly, it's rarely memory or age. It's embarrassment. Adults are used to being competent. Suddenly they sound like a child, and they hate it, so they stop speaking. The learners who do well are usually the ones who can laugh at their mistakes and keep going."
+  },
+  {
+   "start": 220.08,
+   "end": 223.23,
+   "speaker": "A",
+   "text": "Professor Ana Ortega, thank you so much."
+  },
+  {
+   "start": 223.88,
+   "end": 224.97,
+   "speaker": "B",
+   "text": "My pleasure."
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "type": "true_false_not_given",
+   "prompt": "Do the statements agree with what Ana says? Choose True, False or Not Given.",
+   "data": {
+    "statements": [
+     {
+      "id": "1",
+      "text": "In the same classes, adults often progress faster than children at first."
+     },
+     {
+      "id": "2",
+      "text": "Ana believes there is an age after which a new language cannot be learned."
+     },
+     {
+      "id": "3",
+      "text": "Dilshod has already passed an official German exam."
+     },
+     {
+      "id": "4",
+      "text": "Ana advises Dilshod to concentrate on writing instead of speaking."
+     },
+     {
+      "id": "5",
+      "text": "Many adults who live abroad never get beyond a basic level."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "T"
+     ],
+     "2": [
+      "F"
+     ],
+     "3": [
+      "NG"
+     ],
+     "4": [
+      "F"
+     ],
+     "5": [
+      "T"
+     ]
+    }
+   },
+   "explanation": "1: \"the adults often make faster progress, at least at the beginning.\" 2: \"the idea that a door closes at twelve... just isn't supported by what we see.\" 3: We only hear that his grammar is good; no exam is mentioned. 4: \"please don't give up on speaking.\" 5: \"lots of adults live abroad for years and stay at a fairly basic level.\""
+  },
+  {
+   "type": "summary_completion",
+   "prompt": "Complete the summary using words from the box. There are more words than gaps.",
+   "data": {
+    "word_bank": [
+     "pronunciation",
+     "time",
+     "intelligibility",
+     "engage",
+     "practice",
+     "embarrassment",
+     "memory",
+     "grammar",
+     "money",
+     "travel"
+    ],
+    "text": "Children who grow up in a new country usually develop native-like [[1]].\nHowever, adults bring useful skills, and children's main advantage is [[2]].\nFor accent, the most important goal is [[3]], which means how easily others understand you.\nLiving abroad only helps if learners actively [[4]] with the language.\nAna recommends combining explanation with meaningful [[5]].\nThe biggest obstacle for adults is usually not age but [[6]]."
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "pronunciation"
+     ],
+     "2": [
+      "time"
+     ],
+     "3": [
+      "intelligibility"
+     ],
+     "4": [
+      "engage"
+     ],
+     "5": [
+      "practice"
+     ],
+     "6": [
+      "embarrassment"
+     ]
+    }
+   },
+   "explanation": "\"sounding like native speakers, especially in their pronunciation\"; \"Children have one huge advantage, which is time\"; \"Researchers call that intelligibility\"; \"only if you actually engage with it\"; \"some explanation, and then lots of meaningful practice\"; \"it's rarely memory or age. It's embarrassment.\" Memory and grammar are mentioned, but not in these meanings."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "What does Ana mean by the \"magic airport\" myth?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "The idea that airports are good places to practise a language."
+     },
+     {
+      "id": "b",
+      "text": "The belief that simply arriving in a country is enough to learn its language."
+     },
+     {
+      "id": "c",
+      "text": "The idea that travel is the fastest way to lose an accent."
+     },
+     {
+      "id": "d",
+      "text": "The belief that adults should learn on short trips abroad."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"People believe the language will somehow enter them when they land.\" She then explains that many people abroad stay at a basic level because they do not engage with the language."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "Why does Ana mention Dilshod's job?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Because doctors need a native-like accent to be trusted."
+     },
+     {
+      "id": "b",
+      "text": "Because doctors have little time to practise speaking."
+     },
+     {
+      "id": "c",
+      "text": "Because for a doctor, being easy to understand matters more than sounding native."
+     },
+     {
+      "id": "d",
+      "text": "Because medical German has very difficult grammar."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "c"
+     ]
+    }
+   },
+   "explanation": "\"for a doctor, being clear is what counts. His patients won't mind his accent, but they will mind if they can't follow his instructions.\" Option a says the opposite of her point."
+  },
+  {
+   "type": "speaker_attitude",
+   "prompt": "Choose the best description of each moment.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "Sam: \"That's a relief.\""
+     },
+     {
+      "id": "2",
+      "text": "Ana, about learning \"with no rules at all\""
+     },
+     {
+      "id": "3",
+      "text": "Ana's reply to Dilshod: \"please don't give up on speaking\""
+     }
+    ],
+    "options": [
+     {
+      "id": "relief",
+      "text": "feeling reassured"
+     },
+     {
+      "id": "disagreement",
+      "text": "disagreement"
+     },
+     {
+      "id": "encouragement",
+      "text": "encouragement"
+     },
+     {
+      "id": "sarcasm",
+      "text": "sarcasm"
+     },
+     {
+      "id": "confusion",
+      "text": "confusion"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "relief"
+     ],
+     "2": [
+      "disagreement"
+     ],
+     "3": [
+      "encouragement"
+     ]
+    }
+   },
+   "explanation": "1: Sam has just heard that you have not \"missed your chance\" after twelve, so he feels reassured. 2: Ana says \"I'd disagree with that.\" 3: She urges Dilshod to keep speaking and explains that his accent \"isn't a problem in itself\"."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "misleading",
+   "pos": "adjective",
+   "ipa": "/ˌmɪsˈliːdɪŋ/",
+   "definition": "giving a wrong idea, even if partly true",
+   "uzbek": "chalg'ituvchi, noto'g'ri tasavvur beruvchi",
+   "example": "It's true in one sense and misleading in another.",
+   "collocations": [
+    "misleading information",
+    "slightly misleading"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "exposure",
+   "pos": "noun",
+   "ipa": "/ɪkˈspəʊʒə/",
+   "definition": "the experience of hearing, seeing or using something, such as a language",
+   "uzbek": "(tilga) duch kelish, tilni eshitib-ko'rib turish",
+   "example": "They get years and years of exposure.",
+   "collocations": [
+    "exposure to a language",
+    "daily exposure"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "intelligibility",
+   "pos": "noun",
+   "ipa": "/ɪnˌtelɪdʒəˈbɪləti/",
+   "definition": "how easy it is for others to understand you",
+   "uzbek": "tushunarlilik",
+   "example": "Researchers call that intelligibility.",
+   "collocations": [
+    "improve intelligibility",
+    "intelligibility of speech"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "pick up",
+   "pos": "phrasal verb",
+   "ipa": "/pɪk ˈʌp/",
+   "definition": "to learn something without formal study",
+   "uzbek": "o'z-o'zidan o'rganib olmoq",
+   "example": "Just live in the country and you'll pick it up.",
+   "collocations": [
+    "pick up a language",
+    "pick up a few words"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "engage with",
+   "pos": "phrasal verb",
+   "ipa": "/ɪnˈɡeɪdʒ wɪð/",
+   "definition": "to take an active part in something and give it attention",
+   "uzbek": "faol shug'ullanmoq, faol ishtirok etmoq",
+   "example": "Exposure helps, but only if you actually engage with it.",
+   "collocations": [
+    "engage with the material",
+    "engage with people"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "stick",
+   "pos": "verb",
+   "ipa": "/stɪk/",
+   "definition": "(of information) to stay in your memory",
+   "uzbek": "esda qolmoq",
+   "example": "Rules without practice don't stick.",
+   "collocations": [
+    "the words didn't stick",
+    "help something stick"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "obstacle",
+   "pos": "noun",
+   "ipa": "/ˈɒbstəkl/",
+   "definition": "something that makes it difficult to do or achieve something",
+   "uzbek": "to'siq, g'ov",
+   "example": "What's the biggest obstacle you see in adult learners?",
+   "collocations": [
+    "the biggest obstacle",
+    "overcome an obstacle"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "competent",
+   "pos": "adjective",
+   "ipa": "/ˈkɒmpɪtənt/",
+   "definition": "able to do something well enough",
+   "uzbek": "malakali, uddaburon",
+   "example": "Adults are used to being competent.",
+   "collocations": [
+    "highly competent",
+    "feel competent"
+   ],
+   "cefr": "B2",
+   "approved": true
+  }
+ ]
+}

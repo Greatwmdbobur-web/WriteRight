@@ -1,0 +1,530 @@
+{
+ "slug": "a2-a-letter-from-grandma",
+ "title": "A Voice Letter from Grandma",
+ "summary": "A grandmother in a village in the Fergana Valley records a voice message for her granddaughter in Tashkent: news from home and plans for the year.",
+ "level": "A2",
+ "content_type": "monologue",
+ "accent": "british",
+ "categories": [
+  "culture-traditions",
+  "short-stories",
+  "everyday-english"
+ ],
+ "pre_listening": {
+  "intro": "Malika is a student in Tashkent. Her grandmother lives in a village in the Fergana Valley. Grandmother can't write messages on the phone, so she records a voice letter.",
+  "warmup": [
+   "Do you send voice messages to your family? Who to?",
+   "What do you like about village life?"
+  ],
+  "prediction": [
+   "What news do you think the grandmother will give? Think of two things."
+  ],
+  "tips": [
+   "The letter has five parts. Listen for words of time: last week, yesterday, in June, in September."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "How do you stay in touch with your grandparents or older relatives?",
+   "What is different about life in a village and life in a big city?"
+  ],
+  "speaking": [
+   "Record a short voice message (one minute) to a family member. Give one piece of news and one plan."
+  ],
+  "writing": "Write a reply from Malika to her grandmother (60–80 words). Answer her questions and say if you can come to the wedding."
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 2,
+ "duration_band": "short",
+ "duration_sec": 127,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Grandmother Zulfiya",
+   "role": "Grandmother in a village",
+   "accent": "british"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/a2-a-letter-from-grandma.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 11.61,
+   "speaker": "A"
+  },
+  {
+   "start": 12.41,
+   "end": 19.62,
+   "speaker": "A"
+  },
+  {
+   "start": 20.42,
+   "end": 31.0,
+   "speaker": "A"
+  },
+  {
+   "start": 31.8,
+   "end": 39.91,
+   "speaker": "A"
+  },
+  {
+   "start": 40.71,
+   "end": 46.64,
+   "speaker": "A"
+  },
+  {
+   "start": 47.44,
+   "end": 53.92,
+   "speaker": "A"
+  },
+  {
+   "start": 54.72,
+   "end": 61.83,
+   "speaker": "A"
+  },
+  {
+   "start": 62.63,
+   "end": 70.35,
+   "speaker": "A"
+  },
+  {
+   "start": 71.15,
+   "end": 75.39,
+   "speaker": "A"
+  },
+  {
+   "start": 76.19,
+   "end": 87.89,
+   "speaker": "A"
+  },
+  {
+   "start": 88.69,
+   "end": 95.28,
+   "speaker": "A"
+  },
+  {
+   "start": 96.08,
+   "end": 104.72,
+   "speaker": "A"
+  },
+  {
+   "start": 105.52,
+   "end": 109.81,
+   "speaker": "A"
+  },
+  {
+   "start": 110.61,
+   "end": 117.43,
+   "speaker": "A"
+  },
+  {
+   "start": 118.23,
+   "end": 126.51,
+   "speaker": "A"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 11.61,
+   "speaker": "A",
+   "text": "Hello, my dear Malika. This is your grandmother. Your brother showed me how to record a message on the phone, so this is my letter to you."
+  },
+  {
+   "start": 12.41,
+   "end": 19.62,
+   "speaker": "A",
+   "text": "How are you? How is life in Tashkent? Are you eating well? You looked thin in your last photo."
+  },
+  {
+   "start": 20.42,
+   "end": 31.0,
+   "speaker": "A",
+   "text": "Here in the village, everything is fine. Spring came early this year. The apricot trees in our garden are covered in white flowers."
+  },
+  {
+   "start": 31.8,
+   "end": 39.91,
+   "speaker": "A",
+   "text": "Your grandfather works in the garden every morning. Yesterday he planted tomatoes and peppers."
+  },
+  {
+   "start": 40.71,
+   "end": 46.64,
+   "speaker": "A",
+   "text": "He says this summer we're going to have the best apricots in the village."
+  },
+  {
+   "start": 47.44,
+   "end": 53.92,
+   "speaker": "A",
+   "text": "Our old cow is well too. Every morning I make fresh yogurt from her milk."
+  },
+  {
+   "start": 54.72,
+   "end": 61.83,
+   "speaker": "A",
+   "text": "Last week we had a big day. Your cousin Aziz finished his new house, next to the school."
+  },
+  {
+   "start": 62.63,
+   "end": 70.35,
+   "speaker": "A",
+   "text": "All the neighbours came to help, and the women cooked plov for fifty people. I cooked too, of course."
+  },
+  {
+   "start": 71.15,
+   "end": 75.39,
+   "speaker": "A",
+   "text": "My back hurt the next day, but it was a happy day."
+  },
+  {
+   "start": 76.19,
+   "end": 87.89,
+   "speaker": "A",
+   "text": "Now, some news about our plans. In June, when the apricots are ready, your grandfather and I are going to dry them on the roof, like every year."
+  },
+  {
+   "start": 88.69,
+   "end": 95.28,
+   "speaker": "A",
+   "text": "Then I'm going to send you a big bag of dried apricots for you and your friends."
+  },
+  {
+   "start": 96.08,
+   "end": 104.72,
+   "speaker": "A",
+   "text": "And in September, your cousin Dilnoza is getting married. The wedding is going to be here, in the village."
+  },
+  {
+   "start": 105.52,
+   "end": 109.81,
+   "speaker": "A",
+   "text": "You must come, Malika. Everybody wants to see you."
+  },
+  {
+   "start": 110.61,
+   "end": 117.43,
+   "speaker": "A",
+   "text": "Please call your mother more often. She worries about you. Study hard, but rest too."
+  },
+  {
+   "start": 118.23,
+   "end": 126.51,
+   "speaker": "A",
+   "text": "That's all for today. Your brother says I'm talking too long. I love you very much. Goodbye, my dear."
+  }
+ ],
+ "sections": [
+  {
+   "title": "Part 1",
+   "start": 0.6,
+   "end": 19.62
+  },
+  {
+   "title": "Part 2",
+   "start": 19.62,
+   "end": 53.92
+  },
+  {
+   "title": "Part 3",
+   "start": 53.92,
+   "end": 75.39
+  },
+  {
+   "title": "Part 4",
+   "start": 75.39,
+   "end": 109.81
+  },
+  {
+   "title": "Part 5",
+   "start": 109.81,
+   "end": 127.31
+  }
+ ],
+ "questions": [
+  {
+   "type": "matching_headings",
+   "prompt": "Choose the best heading for each part of the letter. There is one extra heading.",
+   "data": {
+    "items": [
+     {
+      "id": "2",
+      "text": "Part 2"
+     },
+     {
+      "id": "3",
+      "text": "Part 3"
+     },
+     {
+      "id": "4",
+      "text": "Part 4"
+     },
+     {
+      "id": "5",
+      "text": "Part 5"
+     }
+    ],
+    "options": [
+     {
+      "id": "a",
+      "text": "News about the garden and the animals"
+     },
+     {
+      "id": "b",
+      "text": "A busy day in the village"
+     },
+     {
+      "id": "c",
+      "text": "Plans for the summer and autumn"
+     },
+     {
+      "id": "d",
+      "text": "Advice for Malika"
+     },
+     {
+      "id": "e",
+      "text": "A trip to Tashkent"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "2": [
+      "a"
+     ],
+     "3": [
+      "b"
+     ],
+     "4": [
+      "c"
+     ],
+     "5": [
+      "d"
+     ]
+    }
+   },
+   "explanation": "Part 2 talks about \"the apricot trees in our garden\" and \"Our old cow\". Part 3: \"Last week we had a big day\" when Aziz finished his house. Part 4: \"some news about our plans\" for June and September. Part 5: \"Please call your mother more often... Study hard, but rest too.\" Nobody plans a trip to Tashkent."
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Are these sentences true or false?",
+   "data": {
+    "mode": "tf",
+    "statements": [
+     {
+      "id": "1",
+      "text": "Grandmother learned to record the message without any help."
+     },
+     {
+      "id": "2",
+      "text": "The apricot trees have white flowers now."
+     },
+     {
+      "id": "3",
+      "text": "Grandfather planted potatoes yesterday."
+     },
+     {
+      "id": "4",
+      "text": "Dilnoza's wedding is going to be in the village."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "F"
+     ],
+     "2": [
+      "T"
+     ],
+     "3": [
+      "F"
+     ],
+     "4": [
+      "T"
+     ]
+    }
+   },
+   "explanation": "1: \"Your brother showed me how to record a message.\" 2: \"The apricot trees in our garden are covered in white flowers.\" 3: \"Yesterday he planted tomatoes and peppers.\" 4: \"The wedding is going to be here, in the village.\""
+  },
+  {
+   "type": "sentence_completion",
+   "prompt": "Complete the sentences. Write ONE WORD or A NUMBER for each answer.",
+   "data": {
+    "max_words": 1,
+    "text": "Grandmother makes fresh [[1]] from the cow's milk.\nAziz's new house is next to the [[2]].\nThe women cooked plov for [[3]] people.\nGrandmother is going to send Malika a big bag of dried [[4]]."
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "yogurt",
+      "yoghurt"
+     ],
+     "2": [
+      "school"
+     ],
+     "3": [
+      "fifty",
+      "50"
+     ],
+     "4": [
+      "apricots"
+     ]
+    }
+   },
+   "explanation": "\"I make fresh yogurt from her milk\" / \"his new house, next to the school\" / \"the women cooked plov for fifty people\" / \"a big bag of dried apricots\"."
+  },
+  {
+   "type": "ordering",
+   "prompt": "Put these events in time order, from the earliest to the latest. Be careful: this is not the order in the letter.",
+   "data": {
+    "events": [
+     {
+      "id": "a",
+      "text": "Grandmother sends Malika a voice letter."
+     },
+     {
+      "id": "b",
+      "text": "Dilnoza gets married."
+     },
+     {
+      "id": "c",
+      "text": "Aziz finishes his new house."
+     },
+     {
+      "id": "d",
+      "text": "Grandfather and Grandmother dry the apricots."
+     },
+     {
+      "id": "e",
+      "text": "Grandfather plants tomatoes and peppers."
+     }
+    ]
+   },
+   "answer": {
+    "order": [
+     "c",
+     "e",
+     "a",
+     "d",
+     "b"
+    ]
+   },
+   "explanation": "\"Last week\" Aziz finished his house. \"Yesterday\" Grandfather planted tomatoes and peppers. Today she records the letter. \"In June\" they dry the apricots. \"In September\" Dilnoza is getting married."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "record",
+   "pos": "verb",
+   "ipa": "/rɪˈkɔːd/",
+   "definition": "to save sound or pictures so you can play them later",
+   "uzbek": "yozib olmoq (ovoz, video)",
+   "example": "Your brother showed me how to record a message on the phone.",
+   "collocations": [
+    "record a message",
+    "record a video"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "apricot",
+   "pos": "noun",
+   "ipa": "/ˈeɪprɪkɒt/",
+   "definition": "a small, soft, orange fruit with a stone inside",
+   "uzbek": "o'rik",
+   "example": "The apricot trees in our garden are covered in white flowers.",
+   "collocations": [
+    "dried apricots",
+    "an apricot tree"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "plant",
+   "pos": "verb",
+   "ipa": "/plɑːnt/",
+   "definition": "to put seeds or young plants in the ground to grow",
+   "uzbek": "ekmoq",
+   "example": "Yesterday he planted tomatoes and peppers.",
+   "collocations": [
+    "plant trees",
+    "plant vegetables"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "neighbour",
+   "pos": "noun",
+   "ipa": "/ˈneɪbə/",
+   "definition": "a person who lives next to you or near you",
+   "uzbek": "qo'shni",
+   "example": "All the neighbours came to help.",
+   "collocations": [
+    "a friendly neighbour",
+    "next-door neighbour"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "dry",
+   "pos": "verb",
+   "ipa": "/draɪ/",
+   "definition": "to take the water out of something, for example fruit in the sun",
+   "uzbek": "quritmoq",
+   "example": "We are going to dry them on the roof, like every year.",
+   "collocations": [
+    "dry fruit",
+    "dry in the sun"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "get married",
+   "pos": "phrase",
+   "ipa": "/ɡet ˈmærid/",
+   "definition": "to become husband and wife",
+   "uzbek": "turmush qurmoq, uylanmoq",
+   "example": "In September, your cousin Dilnoza is getting married.",
+   "collocations": [
+    "get married in September",
+    "get married to someone"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "worry",
+   "pos": "verb",
+   "ipa": "/ˈwʌri/",
+   "definition": "to think a lot about problems or bad things that may happen",
+   "uzbek": "xavotir olmoq, tashvishlanmoq",
+   "example": "She worries about you.",
+   "collocations": [
+    "worry about someone",
+    "don't worry"
+   ],
+   "cefr": "A2",
+   "approved": true
+  }
+ ]
+}

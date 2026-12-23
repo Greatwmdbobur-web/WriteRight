@@ -1,0 +1,483 @@
+{
+ "slug": "a1-at-the-doctors",
+ "title": "At the Doctor's",
+ "summary": "Ben feels ill and visits the doctor. Listen for his problems and the doctor's advice.",
+ "level": "A1",
+ "content_type": "conversation",
+ "accent": "american",
+ "categories": [
+  "health-lifestyle",
+  "conversations",
+  "american-english"
+ ],
+ "pre_listening": {
+  "intro": "Ben doesn't feel well. He talks to a doctor.",
+  "warmup": [
+   "What do you do when you have a cold?",
+   "Do you drink tea with lemon when you are ill?"
+  ],
+  "prediction": [
+   "What advice does a doctor give for a cold? Make a list: rest, drink water..."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "What do you eat or drink when you have a cold?",
+   "Do you go to the doctor when you have a cold?"
+  ],
+  "speaking": [
+   "Work with a partner. One person is the doctor and one is the patient. Talk about the problem and the advice."
+  ],
+  "writing": "Write 4–5 sentences of advice for a friend with a cold. Use: Stay..., Drink..., Don't..."
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 2,
+ "duration_band": "short",
+ "duration_sec": 106,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Doctor Kim",
+   "role": "Doctor",
+   "accent": "american"
+  },
+  {
+   "id": "B",
+   "name": "Ben",
+   "role": "Patient",
+   "accent": "american"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/a1-at-the-doctors.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 5.7,
+   "speaker": "A"
+  },
+  {
+   "start": 6.95,
+   "end": 11.88,
+   "speaker": "B"
+  },
+  {
+   "start": 13.13,
+   "end": 16.48,
+   "speaker": "A"
+  },
+  {
+   "start": 17.73,
+   "end": 23.96,
+   "speaker": "B"
+  },
+  {
+   "start": 25.21,
+   "end": 27.4,
+   "speaker": "A"
+  },
+  {
+   "start": 28.65,
+   "end": 30.3,
+   "speaker": "B"
+  },
+  {
+   "start": 31.55,
+   "end": 37.6,
+   "speaker": "A"
+  },
+  {
+   "start": 38.85,
+   "end": 40.54,
+   "speaker": "B"
+  },
+  {
+   "start": 41.79,
+   "end": 47.68,
+   "speaker": "A"
+  },
+  {
+   "start": 48.93,
+   "end": 50.74,
+   "speaker": "B"
+  },
+  {
+   "start": 51.99,
+   "end": 58.86,
+   "speaker": "A"
+  },
+  {
+   "start": 60.11,
+   "end": 63.03,
+   "speaker": "B"
+  },
+  {
+   "start": 64.28,
+   "end": 69.3,
+   "speaker": "A"
+  },
+  {
+   "start": 70.55,
+   "end": 74.64,
+   "speaker": "B"
+  },
+  {
+   "start": 75.89,
+   "end": 81.97,
+   "speaker": "A"
+  },
+  {
+   "start": 83.22,
+   "end": 87.51,
+   "speaker": "B"
+  },
+  {
+   "start": 88.76,
+   "end": 91.49,
+   "speaker": "A"
+  },
+  {
+   "start": 92.74,
+   "end": 95.34,
+   "speaker": "B"
+  },
+  {
+   "start": 96.59,
+   "end": 101.27,
+   "speaker": "A"
+  },
+  {
+   "start": 102.52,
+   "end": 105.54,
+   "speaker": "B"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 5.7,
+   "speaker": "A",
+   "text": "Good afternoon. Please sit down. What's the problem?"
+  },
+  {
+   "start": 6.95,
+   "end": 11.88,
+   "speaker": "B",
+   "text": "Hello, Doctor. I don't feel well. I have a headache."
+  },
+  {
+   "start": 13.13,
+   "end": 16.48,
+   "speaker": "A",
+   "text": "Oh dear. Do you have a cold too?"
+  },
+  {
+   "start": 17.73,
+   "end": 23.96,
+   "speaker": "B",
+   "text": "Yes, I think so. I have a sore throat, and I'm very tired."
+  },
+  {
+   "start": 25.21,
+   "end": 27.4,
+   "speaker": "A",
+   "text": "Do you have a temperature?"
+  },
+  {
+   "start": 28.65,
+   "end": 30.3,
+   "speaker": "B",
+   "text": "I don't know."
+  },
+  {
+   "start": 31.55,
+   "end": 37.6,
+   "speaker": "A",
+   "text": "Let me check. Yes, it's thirty-eight degrees. That's a little high."
+  },
+  {
+   "start": 38.85,
+   "end": 40.54,
+   "speaker": "B",
+   "text": "Is it bad?"
+  },
+  {
+   "start": 41.79,
+   "end": 47.68,
+   "speaker": "A",
+   "text": "No, don't worry. It's a cold. It's very common in winter."
+  },
+  {
+   "start": 48.93,
+   "end": 50.74,
+   "speaker": "B",
+   "text": "What can I do?"
+  },
+  {
+   "start": 51.99,
+   "end": 58.86,
+   "speaker": "A",
+   "text": "Stay at home for two days. Drink a lot of water and hot tea with lemon."
+  },
+  {
+   "start": 60.11,
+   "end": 63.03,
+   "speaker": "B",
+   "text": "Can I go to work tomorrow?"
+  },
+  {
+   "start": 64.28,
+   "end": 69.3,
+   "speaker": "A",
+   "text": "No, not tomorrow. Rest at home and sleep a lot."
+  },
+  {
+   "start": 70.55,
+   "end": 74.64,
+   "speaker": "B",
+   "text": "OK. Can I take something for my headache?"
+  },
+  {
+   "start": 75.89,
+   "end": 81.97,
+   "speaker": "A",
+   "text": "Yes. Take one of these tablets three times a day, after food."
+  },
+  {
+   "start": 83.22,
+   "end": 87.51,
+   "speaker": "B",
+   "text": "Three times a day, after food. OK."
+  },
+  {
+   "start": 88.76,
+   "end": 91.49,
+   "speaker": "A",
+   "text": "And don't drink coffee this week."
+  },
+  {
+   "start": 92.74,
+   "end": 95.34,
+   "speaker": "B",
+   "text": "No coffee? Oh no!"
+  },
+  {
+   "start": 96.59,
+   "end": 101.27,
+   "speaker": "A",
+   "text": "Sorry! Come back on Friday if you don't feel better."
+  },
+  {
+   "start": 102.52,
+   "end": 105.54,
+   "speaker": "B",
+   "text": "Thank you, Doctor. Goodbye."
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "type": "multiple_choice",
+   "prompt": "Which TWO problems does Ben have?",
+   "data": {
+    "multi": true,
+    "pick": 2,
+    "options": [
+     {
+      "id": "a",
+      "text": "a headache"
+     },
+     {
+      "id": "b",
+      "text": "a stomach ache"
+     },
+     {
+      "id": "c",
+      "text": "a sore throat"
+     },
+     {
+      "id": "d",
+      "text": "a bad leg"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "a",
+      "c"
+     ]
+    }
+   },
+   "explanation": "Ben says \"I have a headache\" and \"I have a sore throat\". He does not talk about his stomach or his leg."
+  },
+  {
+   "type": "note_completion",
+   "prompt": "Complete the doctor's notes. Write ONE WORD or A NUMBER for each answer.",
+   "data": {
+    "title": "Patient: Ben",
+    "max_words": 1,
+    "text": "Temperature: [[1]] degrees\nStay at home for [[2]] days\nDrink water and hot tea with [[3]]\nTablets: three times a day, after [[4]]\nNo [[5]] this week\nCome back on [[6]] if not better"
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "thirty-eight",
+      "38",
+      "thirty eight"
+     ],
+     "2": [
+      "two",
+      "2"
+     ],
+     "3": [
+      "lemon"
+     ],
+     "4": [
+      "food"
+     ],
+     "5": [
+      "coffee"
+     ],
+     "6": [
+      "Friday"
+     ]
+    }
+   },
+   "explanation": "\"it's thirty-eight degrees\" / \"Stay at home for two days. Drink a lot of water and hot tea with lemon.\" / \"three times a day, after food\" / \"don't drink coffee this week\" / \"Come back on Friday if you don't feel better.\""
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Are these sentences true or false?",
+   "data": {
+    "mode": "tf",
+    "statements": [
+     {
+      "id": "1",
+      "text": "The doctor checks Ben's temperature."
+     },
+     {
+      "id": "2",
+      "text": "The doctor says Ben has a cold."
+     },
+     {
+      "id": "3",
+      "text": "Ben can go to work tomorrow."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "T"
+     ],
+     "2": [
+      "T"
+     ],
+     "3": [
+      "F"
+     ]
+    }
+   },
+   "explanation": "1: \"Let me check. Yes, it's thirty-eight degrees.\" 2: \"It's a cold.\" 3: \"Can I go to work tomorrow?\" \"No, not tomorrow.\""
+  }
+ ],
+ "vocab": [
+  {
+   "word": "headache",
+   "pos": "noun",
+   "ipa": "/ˈhedeɪk/",
+   "definition": "a pain in your head",
+   "uzbek": "bosh og'rig'i",
+   "example": "I have a headache.",
+   "collocations": [
+    "have a headache",
+    "a bad headache"
+   ],
+   "cefr": "A1",
+   "approved": true
+  },
+  {
+   "word": "cold",
+   "pos": "noun",
+   "ipa": "/koʊld/",
+   "definition": "a common illness; you have a sore throat and feel tired",
+   "uzbek": "shamollash",
+   "example": "It's a cold. It's very common in winter.",
+   "collocations": [
+    "have a cold",
+    "catch a cold"
+   ],
+   "cefr": "A1",
+   "approved": true
+  },
+  {
+   "word": "sore throat",
+   "pos": "noun",
+   "ipa": "/ˌsɔːr ˈθroʊt/",
+   "definition": "a pain in your throat when you eat or speak",
+   "uzbek": "tomoq og'rig'i",
+   "example": "I have a sore throat.",
+   "collocations": [
+    "have a sore throat",
+    "a bad sore throat"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "temperature",
+   "pos": "noun",
+   "ipa": "/ˈtemprətʃər/",
+   "definition": "how hot your body is; a high temperature means you are ill",
+   "uzbek": "harorat",
+   "example": "Do you have a temperature?",
+   "collocations": [
+    "have a temperature",
+    "a high temperature"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "rest",
+   "pos": "verb",
+   "ipa": "/rest/",
+   "definition": "to stop working and relax or sleep",
+   "uzbek": "dam olmoq",
+   "example": "Rest at home and sleep a lot.",
+   "collocations": [
+    "rest at home",
+    "rest for a day"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "tablet",
+   "pos": "noun",
+   "ipa": "/ˈtæblət/",
+   "definition": "a small hard piece of medicine that you swallow",
+   "uzbek": "tabletka, dori",
+   "example": "Take one of these tablets three times a day.",
+   "collocations": [
+    "take a tablet",
+    "two tablets a day"
+   ],
+   "cefr": "A2",
+   "approved": true
+  }
+ ]
+}

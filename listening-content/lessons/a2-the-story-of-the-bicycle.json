@@ -1,0 +1,361 @@
+{
+ "slug": "a2-the-story-of-the-bicycle",
+ "title": "The Story of the Bicycle",
+ "summary": "From a wooden machine with no pedals to the bikes we ride today: a short history of the bicycle.",
+ "level": "A2",
+ "content_type": "documentary",
+ "accent": "american",
+ "difficulty": 2,
+ "featured": false,
+ "categories": [
+  "history",
+  "interesting-facts",
+  "american-english"
+ ],
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Narrator",
+   "role": "Documentary narrator",
+   "voice": "af_heart",
+   "accent": "american"
+  }
+ ],
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "pre_listening": {
+  "intro": "This short documentary tells the story of the bicycle. Listen for the different bicycles and how they changed.",
+  "warmup": [
+   "Can you ride a bicycle? Who taught you?",
+   "Why do people ride bicycles today?"
+  ],
+  "prediction": [
+   "The first bicycle was very different from bicycles today. How was it different, do you think?"
+  ],
+  "tips": [
+   "Listen for sequence words: then, next, after that, soon, today."
+  ]
+ },
+ "lines": [
+  {
+   "s": "A",
+   "t": "Today, people all over the world ride bicycles. But the bicycle is not very old."
+  },
+  {
+   "s": "A",
+   "t": "Its story started about two hundred years ago, in Germany. A man called Karl Drais built a wooden machine with two wheels."
+  },
+  {
+   "s": "A",
+   "t": "It had no pedals. People sat on it and pushed the ground with their feet. It was called a running machine."
+  },
+  {
+   "s": "A",
+   "t": "Then, in the eighteen sixties, people in France put pedals on the front wheel."
+  },
+  {
+   "s": "A",
+   "t": "These bicycles were very heavy, and the ride was not comfortable. People called them boneshakers, because they shook your whole body."
+  },
+  {
+   "s": "A",
+   "t": "Next came a very strange bicycle. The front wheel was huge, and the back wheel was very small."
+  },
+  {
+   "s": "A",
+   "t": "In English, its name was the penny-farthing. The name came from two old coins. A penny was a big coin, and a farthing was a small coin."
+  },
+  {
+   "s": "A",
+   "t": "This bicycle was fast, but it was also dangerous. Riders sat very high, and they often fell off."
+  },
+  {
+   "s": "A",
+   "t": "After that, people in England made the safety bicycle. Its two wheels were the same size, and a chain turned the back wheel."
+  },
+  {
+   "s": "A",
+   "t": "It looked like the bicycles we ride today."
+  },
+  {
+   "s": "A",
+   "t": "Soon, bicycles got rubber tires with air inside. Now the ride was soft and comfortable."
+  },
+  {
+   "s": "A",
+   "t": "Bicycles became cheaper, and many people bought one. They could ride to work, visit friends and go to the countryside."
+  },
+  {
+   "s": "A",
+   "t": "Bicycles also gave many women more freedom, because they could travel alone."
+  },
+  {
+   "s": "A",
+   "t": "Today, bicycles are still very popular. They are cheap and healthy, and they are good for the environment, because they don't use any fuel."
+  }
+ ],
+ "questions": [
+  {
+   "type": "ordering",
+   "prompt": "Put the bicycles in the order they appeared.",
+   "data": {
+    "events": [
+     {
+      "id": "a",
+      "text": "the penny-farthing"
+     },
+     {
+      "id": "b",
+      "text": "the running machine"
+     },
+     {
+      "id": "c",
+      "text": "the safety bicycle"
+     },
+     {
+      "id": "d",
+      "text": "the boneshaker"
+     }
+    ]
+   },
+   "answer": {
+    "order": [
+     "b",
+     "d",
+     "a",
+     "c"
+    ]
+   },
+   "explanation": "First Karl Drais's \"running machine\". \"Then, in the eighteen sixties\" the bicycles with pedals, called \"boneshakers\". \"Next came\" the penny-farthing. \"After that, people in England made the safety bicycle.\""
+  },
+  {
+   "type": "matching_information",
+   "prompt": "Which bicycle is it? Choose the correct answer. There is one extra answer.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "It had no pedals."
+     },
+     {
+      "id": "2",
+      "text": "It had a huge front wheel."
+     },
+     {
+      "id": "3",
+      "text": "A chain turned the back wheel."
+     },
+     {
+      "id": "4",
+      "text": "It shook the rider's whole body."
+     }
+    ],
+    "options": [
+     {
+      "id": "a",
+      "text": "the running machine"
+     },
+     {
+      "id": "b",
+      "text": "the boneshaker"
+     },
+     {
+      "id": "c",
+      "text": "the penny-farthing"
+     },
+     {
+      "id": "d",
+      "text": "the safety bicycle"
+     },
+     {
+      "id": "e",
+      "text": "the mountain bike"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "a"
+     ],
+     "2": [
+      "c"
+     ],
+     "3": [
+      "d"
+     ],
+     "4": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "1: The running machine \"had no pedals\". 2: The penny-farthing: \"The front wheel was huge\". 3: The safety bicycle: \"a chain turned the back wheel\". 4: Boneshakers \"shook your whole body\". The mountain bike is not in the documentary."
+  },
+  {
+   "type": "sentence_completion",
+   "prompt": "Complete the sentences. Write ONE WORD for each answer.",
+   "data": {
+    "max_words": 1,
+    "text": "Karl Drais built a [[1]] machine with two wheels.\nThe name penny-farthing comes from the names of two [[2]].\nLater, bicycles got rubber tires with [[3]] inside.\nBicycles gave many women more [[4]]."
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "wooden"
+     ],
+     "2": [
+      "coins"
+     ],
+     "3": [
+      "air"
+     ],
+     "4": [
+      "freedom"
+     ]
+    }
+   },
+   "explanation": "\"Karl Drais built a wooden machine with two wheels.\" \"The name came from two old coins.\" \"bicycles got rubber tires with air inside.\" \"Bicycles also gave many women more freedom.\""
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Are these sentences true or false?",
+   "data": {
+    "mode": "tf",
+    "statements": [
+     {
+      "id": "1",
+      "text": "The first bicycle came from France."
+     },
+     {
+      "id": "2",
+      "text": "Boneshakers were very light."
+     },
+     {
+      "id": "3",
+      "text": "Riders often fell off the penny-farthing."
+     },
+     {
+      "id": "4",
+      "text": "Bicycles don't use fuel."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "F"
+     ],
+     "2": [
+      "F"
+     ],
+     "3": [
+      "T"
+     ],
+     "4": [
+      "T"
+     ]
+    }
+   },
+   "explanation": "1: False. The story \"started about two hundred years ago, in Germany\". France added pedals later. 2: False. \"These bicycles were very heavy.\" 3: \"Riders sat very high, and they often fell off.\" 4: \"they don't use any fuel.\""
+  }
+ ],
+ "vocab": [
+  {
+   "word": "wheel",
+   "pos": "noun",
+   "ipa": "/wiːl/",
+   "definition": "a round thing that turns and helps a bicycle or car move",
+   "uzbek": "g'ildirak",
+   "example": "The front wheel was huge.",
+   "collocations": [
+    "front wheel",
+    "back wheel"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "pedal",
+   "pos": "noun",
+   "ipa": "/ˈpedəl/",
+   "definition": "the part of a bicycle that you push with your foot",
+   "uzbek": "pedal",
+   "example": "People in France put pedals on the front wheel.",
+   "collocations": [
+    "push the pedals",
+    "bicycle pedals"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "dangerous",
+   "pos": "adjective",
+   "ipa": "/ˈdeɪndʒərəs/",
+   "definition": "that can hurt you",
+   "uzbek": "xavfli",
+   "example": "This bicycle was fast, but it was also dangerous.",
+   "collocations": [
+    "very dangerous",
+    "a dangerous road"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "fall off",
+   "pos": "phrasal verb",
+   "ipa": "/fɔːl ɒf/",
+   "definition": "to drop to the ground from something",
+   "uzbek": "yiqilib tushmoq",
+   "example": "Riders sat very high, and they often fell off.",
+   "collocations": [
+    "fall off a bike",
+    "fall off a horse"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "freedom",
+   "pos": "noun",
+   "ipa": "/ˈfriːdəm/",
+   "definition": "being able to go where you want and do what you want",
+   "uzbek": "erkinlik",
+   "example": "Bicycles gave many women more freedom.",
+   "collocations": [
+    "more freedom",
+    "freedom to travel"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "fuel",
+   "pos": "noun",
+   "ipa": "/ˈfjuːəl/",
+   "definition": "something like petrol that gives energy to a machine",
+   "uzbek": "yoqilg'i",
+   "example": "Bicycles don't use any fuel.",
+   "collocations": [
+    "use fuel",
+    "fuel prices"
+   ],
+   "cefr": "B1",
+   "approved": true
+  }
+ ],
+ "post_listening": {
+  "discussion": [
+   "Which old bicycle would you like to try? Why?",
+   "Do many people ride bicycles in your town? Why or why not?"
+  ],
+  "speaking": [
+   "Tell a partner the story of the bicycle in five sentences. Use first, then, next and after that."
+  ],
+  "writing": "Write 60–80 words about a machine that you use every day. Why is it useful?"
+ }
+}

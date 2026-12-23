@@ -1,0 +1,77 @@
+{
+ "slug": "a1-the-sports-club",
+ "title": "Joining a Sports Club",
+ "summary": "Jake wants to join a sports club. He asks about classes, days and prices.",
+ "level": "A1", "content_type": "interview", "accent": "mixed", "difficulty": 1, "featured": false,
+ "categories": ["health-lifestyle", "conversations", "everyday-english"],
+ "speakers": [
+  {"id": "A", "name": "Megan", "role": "Receptionist at the sports club", "voice": "bf_lily", "accent": "british"},
+  {"id": "B", "name": "Jake", "role": "New member", "voice": "am_liam", "accent": "american"}
+ ],
+ "settings": {"transcript": "after", "exam_max_plays": 2, "exam_allow_pause": false},
+ "pre_listening": {
+  "intro": "Jake is a student from the United States. He wants to join a sports club in Britain. He asks the receptionist some questions.",
+  "warmup": ["Do you do any sport? Which one?", "Is there a sports club near your home?"],
+  "prediction": ["What questions can you ask at a sports club? For example: How much is it?"]
+ },
+ "lines": [
+  {"s": "A", "t": "Hello. Welcome to Fit Life Sports Club."},
+  {"s": "B", "t": "Hi. I want to join the club. Can I ask some questions?"},
+  {"s": "A", "t": "Of course."},
+  {"s": "B", "t": "What classes do you have?"},
+  {"s": "A", "t": "We have swimming, yoga and boxing."},
+  {"s": "B", "t": "When is the yoga class?"},
+  {"s": "A", "t": "Yoga is on Tuesday and Thursday evening."},
+  {"s": "B", "t": "What time?"},
+  {"s": "A", "t": "At seven o'clock. It's one hour."},
+  {"s": "B", "t": "And swimming?"},
+  {"s": "A", "t": "You can swim every day, from six in the morning."},
+  {"s": "B", "t": "Every day? Great. And boxing?"},
+  {"s": "A", "t": "Boxing is on Saturday morning, at ten."},
+  {"s": "B", "t": "How much is it?"},
+  {"s": "A", "t": "It's thirty pounds a month."},
+  {"s": "A", "t": "For students, it's twenty pounds a month."},
+  {"s": "B", "t": "I'm a student. So it's twenty pounds for me."},
+  {"s": "A", "t": "Yes. Can I see your student card, please?"},
+  {"s": "B", "t": "Sure. Here you are."},
+  {"s": "A", "t": "Thank you. What's your name?"},
+  {"s": "B", "t": "Jake Morris. That's M, O, R, R, I, S."},
+  {"s": "A", "t": "Thank you, Jake. You can start today!"}
+ ],
+ "questions": [
+  {"type": "matching_information", "prompt": "When is each class? Use each answer once. There is one extra answer.",
+   "data": {"items": [{"id": "1", "text": "yoga"}, {"id": "2", "text": "swimming"}, {"id": "3", "text": "boxing"}],
+    "options": [{"id": "a", "text": "every day"}, {"id": "b", "text": "Monday and Friday"}, {"id": "c", "text": "Saturday morning"}, {"id": "d", "text": "Tuesday and Thursday evening"}]},
+   "answer": {"items": {"1": ["d"], "2": ["a"], "3": ["c"]}},
+   "explanation": "\"Yoga is on Tuesday and Thursday evening.\" / \"You can swim every day.\" / \"Boxing is on Saturday morning.\" Nobody says Monday or Friday."},
+  {"type": "note_completion", "prompt": "Complete the club form. Write ONE WORD or A NUMBER for each answer.",
+   "data": {"title": "Fit Life Sports Club – New Member", "max_words": 1,
+    "text": "Name: Jake [[1]]\nPrice for students: £[[2]] a month\nYoga starts at: [[3]] o'clock"},
+   "answer": {"items": {"1": ["Morris"], "2": ["twenty", "20"], "3": ["seven", "7"]}},
+   "explanation": "\"Jake Morris. That's M, O, R, R, I, S.\" / \"For students, it's twenty pounds a month.\" Thirty pounds is the price for other people. / Yoga: \"At seven o'clock.\""},
+  {"type": "true_false_not_given", "prompt": "Are these sentences true or false?",
+   "data": {"mode": "tf", "statements": [
+     {"id": "1", "text": "Jake is a student."},
+     {"id": "2", "text": "The yoga class is two hours long."},
+     {"id": "3", "text": "Swimming starts at six in the morning."}]},
+   "answer": {"items": {"1": ["T"], "2": ["F"], "3": ["T"]}},
+   "explanation": "1: \"I'm a student.\" 2: \"At seven o'clock. It's one hour.\" 3: \"You can swim every day, from six in the morning.\""},
+  {"type": "multiple_choice", "prompt": "What does Megan want to see?",
+   "data": {"options": [{"id": "a", "text": "Jake's passport"}, {"id": "b", "text": "Jake's student card"}, {"id": "c", "text": "Jake's photo"}]},
+   "answer": {"items": {"q": ["b"]}},
+   "explanation": "\"Can I see your student card, please?\" She needs it because students pay less."}
+ ],
+ "vocab": [
+  {"word": "join", "pos": "verb", "ipa": "/dʒɔɪn/", "definition": "to become a member of a club or group", "uzbek": "a'zo bo'lmoq, qo'shilmoq", "example": "I want to join the club.", "collocations": ["join a club", "join a gym"], "cefr": "A1", "approved": true},
+  {"word": "club", "pos": "noun", "ipa": "/klʌb/", "definition": "a group of people who meet to do an activity, or the place where they meet", "uzbek": "klub", "example": "Welcome to Fit Life Sports Club.", "collocations": ["a sports club", "join a club"], "cefr": "A1", "approved": true},
+  {"word": "class", "pos": "noun", "ipa": "/klɑːs/", "definition": "a time when a teacher shows a group how to do something", "uzbek": "mashg'ulot, dars", "example": "When is the yoga class?", "collocations": ["a yoga class", "go to a class"], "cefr": "A1", "approved": true},
+  {"word": "a month", "pos": "phrase", "ipa": "/ə mʌnθ/", "definition": "for each month", "uzbek": "oyiga", "example": "It's thirty pounds a month.", "collocations": ["twenty pounds a month", "once a month"], "cefr": "A1", "approved": true},
+  {"word": "student card", "pos": "noun", "ipa": "/ˈstjuːdnt kɑːd/", "definition": "a card that shows you are a student", "uzbek": "talabalik guvohnomasi", "example": "Can I see your student card, please?", "collocations": ["show your student card", "a student card"], "cefr": "A2", "approved": true},
+  {"word": "start", "pos": "verb", "ipa": "/stɑːt/", "definition": "to begin doing something", "uzbek": "boshlamoq", "example": "You can start today!", "collocations": ["start today", "start a class"], "cefr": "A1", "approved": true}
+ ],
+ "post_listening": {
+  "discussion": ["Which class do you want to try: swimming, yoga or boxing? Why?", "Are sports clubs expensive in your town?"],
+  "speaking": ["Work with a partner. One person works at a sports club. The other wants to join. Ask about days, times and prices."],
+  "writing": "Write 4–5 sentences about a sport you do or want to do. Say when and where."
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "slug": "a2-the-weekly-weather",
+ "title": "The Weather This Week",
+ "summary": "A radio weather presenter gives the forecast for Monday to Sunday in a river valley. Which day is best for a picnic?",
+ "level": "A2", "content_type": "news", "accent": "american", "difficulty": 2, "featured": false,
+ "categories": ["news", "geography", "american-english"],
+ "speakers": [
+  {"id": "A", "name": "Kelly Moore", "role": "Radio weather presenter", "voice": "af_jessica", "accent": "american"}
+ ],
+ "settings": {"transcript": "after", "exam_max_plays": 2, "exam_allow_pause": false},
+ "pre_listening": {
+  "intro": "Kelly Moore presents the weather on a local radio station. Listen to her forecast for the Clearwater Valley for the whole week.",
+  "warmup": ["What is the weather like today where you are?", "Do you check the weather forecast? When and how?"],
+  "prediction": ["Look at the questions. Which words for weather do you expect to hear?"],
+  "tips": ["Make a small table with the seven days. Write one or two words for each day while you listen."]
+ },
+ "lines": [
+  {"s": "A", "t": "Good morning. This is Kelly Moore with the weather for the week ahead in the Clearwater Valley."},
+  {"s": "A", "t": "Let's start with today, Monday. It's a cold, gray morning, with fog near the river."},
+  {"s": "A", "t": "The fog is going to clear by eleven o'clock, and the afternoon will be dry, with a high of nine degrees."},
+  {"s": "A", "t": "On Tuesday, the wind is going to get stronger, especially in the hills."},
+  {"s": "A", "t": "Take an umbrella too, because we're expecting heavy rain in the evening."},
+  {"s": "A", "t": "Wednesday will be wet all day. Some roads near the river may flood, so please drive carefully."},
+  {"s": "A", "t": "On Thursday, the rain stops and the sun comes back. It'll be warmer than earlier in the week, with a high of fourteen degrees."},
+  {"s": "A", "t": "Friday is going to be the best day of the week. Sunny, almost no wind, and a high of seventeen degrees."},
+  {"s": "A", "t": "It's a great day to eat lunch outside."},
+  {"s": "A", "t": "The weekend is a little more difficult. On Saturday, it'll be cloudy but dry in the morning."},
+  {"s": "A", "t": "But there may be thunderstorms in the afternoon. So if you're planning a picnic, have it early."},
+  {"s": "A", "t": "And on Sunday, it's going to be colder again. In the mountains, above one thousand meters, we may even see some snow."},
+  {"s": "A", "t": "Down in the valley, expect a high of only six degrees."},
+  {"s": "A", "t": "That's your weather. Have a great week, and stay dry on Wednesday!"}
+ ],
+ "questions": [
+  {"type": "matching_headings", "prompt": "Match each day with its weather. There is one extra answer.",
+   "data": {"items": [{"id": "1", "text": "Monday"}, {"id": "2", "text": "Tuesday"}, {"id": "3", "text": "Wednesday"}, {"id": "4", "text": "Friday"}, {"id": "5", "text": "Sunday"}],
+            "options": [{"id": "a", "text": "foggy in the morning, dry in the afternoon"}, {"id": "b", "text": "windy, with heavy rain in the evening"}, {"id": "c", "text": "rainy all day"}, {"id": "d", "text": "sunny and calm"}, {"id": "e", "text": "cold, with snow in the mountains"}, {"id": "f", "text": "very hot and sunny"}]},
+   "answer": {"items": {"1": ["a"], "2": ["b"], "3": ["c"], "4": ["d"], "5": ["e"]}},
+   "explanation": "Monday: \"fog near the river\" then \"the afternoon will be dry\". Tuesday: \"the wind is going to get stronger\" and \"heavy rain in the evening\". Wednesday: \"wet all day\". Friday: \"Sunny, almost no wind\". Sunday: \"colder again\" with \"some snow\" in the mountains. No day is very hot: the highest temperature is seventeen degrees."},
+  {"type": "number_recognition", "prompt": "Write the highest temperature for each day as a number.",
+   "data": {"items": [{"id": "1", "text": "Monday: ... degrees"}, {"id": "2", "text": "Thursday: ... degrees"}, {"id": "3", "text": "Friday: ... degrees"}, {"id": "4", "text": "Sunday (in the valley): ... degrees"}]},
+   "answer": {"items": {"1": ["9", "nine"], "2": ["14", "fourteen"], "3": ["17", "seventeen"], "4": ["6", "six"]}},
+   "explanation": "\"a high of nine degrees\" / \"a high of fourteen degrees\" / \"a high of seventeen degrees\" / \"expect a high of only six degrees\". One thousand is not a temperature: it is the height of the mountains."},
+  {"type": "multiple_choice", "prompt": "When is the best time for a picnic on Saturday?",
+   "data": {"options": [{"id": "a", "text": "in the morning"}, {"id": "b", "text": "in the afternoon"}, {"id": "c", "text": "in the evening"}]},
+   "answer": {"items": {"q": ["a"]}},
+   "explanation": "Saturday is \"cloudy but dry in the morning\", but \"there may be thunderstorms in the afternoon. So if you're planning a picnic, have it early.\""},
+  {"type": "gap_fill", "prompt": "Complete the sentences with ONE word or A NUMBER from the forecast.",
+   "data": {"max_words": 1, "text": "On Monday the fog is going to clear by [[1]] o'clock.\nOn Wednesday some roads near the river may [[2]].\nOn Saturday afternoon there may be [[3]]."},
+   "answer": {"items": {"1": ["eleven", "11"], "2": ["flood"], "3": ["thunderstorms", "thunderstorm"]}},
+   "explanation": "\"The fog is going to clear by eleven o'clock\" / \"Some roads near the river may flood\" / \"there may be thunderstorms in the afternoon\"."},
+  {"type": "true_false_not_given", "prompt": "Are these sentences true or false?",
+   "data": {"mode": "tf", "statements": [
+     {"id": "1", "text": "On Tuesday the wind is strongest in the hills."},
+     {"id": "2", "text": "Thursday will be colder than Monday."},
+     {"id": "3", "text": "Sunday will be warmer than Friday."}]},
+   "answer": {"items": {"1": ["T"], "2": ["F"], "3": ["F"]}},
+   "explanation": "1: \"the wind is going to get stronger, especially in the hills\". 2: Thursday \"will be warmer than earlier in the week\" (fourteen degrees; Monday is nine). 3: Sunday is \"colder again\" (six degrees); Friday is seventeen."}
+ ],
+ "vocab": [
+  {"word": "forecast", "pos": "noun", "ipa": "/ˈfɔːrkæst/", "definition": "what people think the weather will be in the future", "uzbek": "ob-havo ma'lumoti (prognoz)", "example": "Listen to the weather forecast for the week.", "collocations": ["the weather forecast", "check the forecast"], "cefr": "A2", "approved": true},
+  {"word": "fog", "pos": "noun", "ipa": "/fɑːɡ/", "definition": "thick cloud near the ground that makes it difficult to see", "uzbek": "tuman", "example": "It's a cold, gray morning, with fog near the river.", "collocations": ["thick fog", "the fog clears"], "cefr": "A2", "approved": true},
+  {"word": "heavy rain", "pos": "noun", "ipa": "/ˌhevi ˈreɪn/", "definition": "a lot of rain", "uzbek": "kuchli yomg'ir, jala", "example": "We're expecting heavy rain in the evening.", "collocations": ["heavy rain and wind", "periods of heavy rain"], "cefr": "A2", "approved": true},
+  {"word": "flood", "pos": "verb", "ipa": "/flʌd/", "definition": "to become covered with water", "uzbek": "suv bosmoq", "example": "Some roads near the river may flood.", "collocations": ["roads flood", "the river floods"], "cefr": "B1", "approved": true},
+  {"word": "thunderstorm", "pos": "noun", "ipa": "/ˈθʌndɚstɔːrm/", "definition": "a storm with loud noise from the sky and flashes of light", "uzbek": "momaqaldiroqli bo'ron", "example": "There may be thunderstorms in the afternoon.", "collocations": ["a heavy thunderstorm", "thunderstorms in the afternoon"], "cefr": "B1", "approved": true},
+  {"word": "degree", "pos": "noun", "ipa": "/dɪˈɡriː/", "definition": "a unit for measuring temperature", "uzbek": "daraja (harorat)", "example": "Friday will have a high of seventeen degrees.", "collocations": ["seventeen degrees", "minus five degrees"], "cefr": "A2", "approved": true}
+ ],
+ "post_listening": {
+  "discussion": ["Which day in this forecast would you choose for a day out? Why?", "What is the weather usually like in your region in spring?"],
+  "speaking": ["Give a weather forecast for your city for the next three days. Use: going to, will, may."],
+  "writing": "Write a weather forecast (60–80 words) for your town for the weekend. Give the weather and the temperature for each day."
+ }
+}

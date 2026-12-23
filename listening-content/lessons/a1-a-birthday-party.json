@@ -1,0 +1,76 @@
+{
+ "slug": "a1-a-birthday-party",
+ "title": "A Birthday Party",
+ "summary": "Lucy phones her friend Sam and invites him to her birthday party. Listen for the day, the time, the address and what to bring.",
+ "level": "A1", "content_type": "conversation", "accent": "british", "difficulty": 1, "featured": false,
+ "categories": ["conversations", "everyday-english", "british-english"],
+ "speakers": [
+  {"id": "A", "name": "Lucy", "role": "Birthday girl", "voice": "bf_lily", "accent": "british"},
+  {"id": "B", "name": "Sam", "role": "Lucy's friend", "voice": "bm_daniel", "accent": "british"}
+ ],
+ "settings": {"transcript": "after", "exam_max_plays": 2, "exam_allow_pause": false},
+ "pre_listening": {
+  "intro": "Lucy phones her friend Sam. She invites him to a party.",
+  "warmup": ["When is your birthday?", "What do you do on your birthday?"],
+  "prediction": ["What information do you need for a party? Make a list: the day, the time..."]
+ },
+ "lines": [
+  {"s": "A", "t": "Hello, Sam? It's Lucy."},
+  {"s": "B", "t": "Hi, Lucy! How are you?"},
+  {"s": "A", "t": "I'm fine, thanks. Listen, it's my birthday on Saturday. I'm having a party. Can you come?"},
+  {"s": "B", "t": "A party? Yes, I'd love to! What time?"},
+  {"s": "A", "t": "It starts at seven o'clock in the evening."},
+  {"s": "B", "t": "Seven o'clock. Is it at your house?"},
+  {"s": "A", "t": "No, it's at my sister's flat. Her flat is bigger."},
+  {"s": "B", "t": "What's the address?"},
+  {"s": "A", "t": "It's forty-two Park Road."},
+  {"s": "B", "t": "Sorry, forty-two or forty-four?"},
+  {"s": "A", "t": "Forty-two. Park Road, near the cinema."},
+  {"s": "B", "t": "OK. What can I bring? A cake?"},
+  {"s": "A", "t": "No, my sister is making a big chocolate cake. Can you bring some music? You have a lot of great songs."},
+  {"s": "B", "t": "Sure. I can bring my speaker too."},
+  {"s": "A", "t": "Great! And bring a friend if you want."},
+  {"s": "B", "t": "Can I bring my brother, Tom?"},
+  {"s": "A", "t": "Yes, of course."},
+  {"s": "B", "t": "And how old are you this year?"},
+  {"s": "A", "t": "I'm twenty-one!"},
+  {"s": "B", "t": "Wow! See you on Saturday, Lucy."},
+  {"s": "A", "t": "Thanks, Sam. Bye!"}
+ ],
+ "questions": [
+  {"type": "note_completion", "prompt": "Complete the party information. Write ONE WORD or A NUMBER for each answer.",
+   "data": {"title": "Lucy's Birthday Party", "max_words": 1, "text": "Day: [[1]]\nTime: [[2]] o'clock in the evening\nPlace: Lucy's sister's [[3]]\nAddress: [[4]] Park Road\nIt is near the [[5]]"},
+   "answer": {"items": {"1": ["Saturday"], "2": ["seven", "7"], "3": ["flat", "apartment"], "4": ["forty-two", "42", "forty two"], "5": ["cinema"]}},
+   "explanation": "\"it's my birthday on Saturday\" / \"It starts at seven o'clock in the evening.\" / \"it's at my sister's flat\" / \"Forty-two. Park Road, near the cinema.\" Sam asks about forty-four, but the number is forty-two."},
+  {"type": "multiple_choice", "prompt": "What is Sam going to bring?",
+   "data": {"options": [{"id": "a", "text": "a chocolate cake"}, {"id": "b", "text": "music and a speaker"}, {"id": "c", "text": "a present"}]},
+   "answer": {"items": {"q": ["b"]}},
+   "explanation": "Lucy asks \"Can you bring some music?\" and Sam says \"I can bring my speaker too.\" Sam offers a cake, but Lucy's sister is making the cake."},
+  {"type": "true_false_not_given", "prompt": "Are these sentences true or false?",
+   "data": {"mode": "tf", "statements": [
+     {"id": "1", "text": "The party is at Lucy's house."},
+     {"id": "2", "text": "Sam's brother can come to the party."},
+     {"id": "3", "text": "Lucy is twenty-one this year."}]},
+   "answer": {"items": {"1": ["F"], "2": ["T"], "3": ["T"]}},
+   "explanation": "1: \"Is it at your house?\" \"No, it's at my sister's flat.\" 2: \"Can I bring my brother, Tom?\" \"Yes, of course.\" 3: \"I'm twenty-one!\""},
+  {"type": "short_answer", "prompt": "Answer the questions. Write ONE WORD.",
+   "data": {"max_words": 1, "items": [
+     {"id": "1", "text": "What is the name of Sam's brother?"},
+     {"id": "2", "text": "What kind of cake is Lucy's sister making?"}]},
+   "answer": {"items": {"1": ["Tom"], "2": ["chocolate"]}},
+   "explanation": "\"Can I bring my brother, Tom?\" / \"my sister is making a big chocolate cake.\""}
+ ],
+ "vocab": [
+  {"word": "party", "pos": "noun", "ipa": "/ˈpɑːti/", "definition": "a time when people meet to eat, talk and have fun", "uzbek": "ziyofat, bazm", "example": "I'm having a party.", "collocations": ["have a party", "a birthday party"], "cefr": "A1", "approved": true},
+  {"word": "invite", "pos": "verb", "ipa": "/ɪnˈvaɪt/", "definition": "to ask someone to come to a party or event", "uzbek": "taklif qilmoq", "example": "Lucy invites Sam to her party.", "collocations": ["invite a friend", "invite someone to a party"], "cefr": "A2", "approved": true},
+  {"word": "address", "pos": "noun", "ipa": "/əˈdres/", "definition": "the number and street where a person lives", "uzbek": "manzil", "example": "What's the address?", "collocations": ["my address", "a new address"], "cefr": "A1", "approved": true},
+  {"word": "flat", "pos": "noun", "ipa": "/flæt/", "definition": "a home with rooms on one floor of a building", "uzbek": "kvartira, xonadon", "example": "It's at my sister's flat.", "collocations": ["a big flat", "live in a flat"], "cefr": "A1", "approved": true},
+  {"word": "bring", "pos": "verb", "ipa": "/brɪŋ/", "definition": "to take something or someone with you to a place", "uzbek": "olib kelmoq", "example": "Can you bring some music?", "collocations": ["bring a friend", "bring some food"], "cefr": "A1", "approved": true},
+  {"word": "near", "pos": "preposition", "ipa": "/nɪə/", "definition": "not far from", "uzbek": "yaqinida", "example": "Park Road, near the cinema.", "collocations": ["near the station", "near my house"], "cefr": "A1", "approved": true}
+ ],
+ "post_listening": {
+  "discussion": ["What do you like to do at a birthday party?", "What is a good birthday present for a friend?"],
+  "speaking": ["Phone a partner and invite him or her to your party. Say the day, the time, the address and what to bring."],
+  "writing": "Write a short invitation (30–40 words) to your birthday party. Write the day, the time, the address and what to bring."
+ }
+}

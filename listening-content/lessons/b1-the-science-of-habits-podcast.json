@@ -1,0 +1,83 @@
+{
+ "slug": "b1-the-science-of-habits-podcast",
+ "title": "How Habits Really Work",
+ "summary": "In a podcast episode, a psychologist explains how habits form, why the famous twenty-one days idea is probably wrong, and gives three practical tips for building a new habit.",
+ "level": "B1", "content_type": "podcast", "accent": "british", "difficulty": 3, "featured": false,
+ "categories": ["psychology", "podcasts", "health-lifestyle"],
+ "speakers": [
+  {"id": "P", "name": "Priya", "role": "Podcast host", "voice": "bf_lily", "accent": "british"},
+  {"id": "O", "name": "Doctor Owen Price", "role": "Psychologist", "voice": "bm_george", "accent": "british"}
+ ],
+ "settings": {"transcript": "after", "exam_max_plays": 2, "exam_allow_pause": false},
+ "pre_listening": {
+  "intro": "You will hear an episode of a podcast called Small Changes. The host talks to a psychologist about habits.",
+  "warmup": ["Name one good habit and one bad habit that you have.", "Have you ever tried to start a new habit? Did it work?"],
+  "prediction": ["How long do you think it takes to form a new habit? Make a guess before you listen."],
+  "tips": ["Scientists often speak carefully. Listen for words like \"probably\", \"it seems\" and \"on average\"."]
+ },
+ "lines": [
+  {"s": "P", "t": "Hello and welcome to Small Changes. I'm Priya. Today we're talking about habits, and my guest is psychologist Doctor Owen Price. Owen, let's start simply. What exactly is a habit?"},
+  {"s": "O", "t": "A habit is something you do almost automatically, without really deciding to do it. Like checking your phone as soon as you wake up. You don't think, should I check my phone now? You just do it."},
+  {"s": "P", "t": "Guilty. So how does a habit form?"},
+  {"s": "O", "t": "Researchers often describe it as a loop with three parts. First there's a cue, something that starts the behaviour. Then there's the routine, the behaviour itself. And finally there's a reward, something pleasant that you get. For the phone, the cue might be waking up, the routine is checking messages, and the reward is that small feeling of excitement when you see something new."},
+  {"s": "P", "t": "I've always heard that it takes twenty-one days to form a new habit. Is that true?"},
+  {"s": "O", "t": "It's a very popular idea, but there's not much science behind it. One well-known study in London followed people who were trying to build a new habit, like drinking a glass of water with lunch or doing some exercise before dinner. On average, it took around two months before the behaviour felt automatic. But the range was huge. For some people it was a few weeks, and for others it was most of a year."},
+  {"s": "P", "t": "That's actually quite encouraging. If it takes me longer, I'm not a failure."},
+  {"s": "O", "t": "Exactly. And another interesting result was that missing one day didn't seem to make much difference. People often give up after one bad day, but it seems that one mistake doesn't destroy the habit."},
+  {"s": "P", "t": "So what are your practical tips for our listeners?"},
+  {"s": "O", "t": "Well, first, start tiny. If you want to read more, don't promise to read for an hour every day. Promise to read one page. It sounds silly, but small actions are easier to repeat, and repetition is what builds the habit."},
+  {"s": "P", "t": "Okay, tip number two?"},
+  {"s": "O", "t": "Connect the new habit to something you already do. For example, after I brush my teeth in the evening, I write down three things I'm grateful for. The old habit becomes the cue for the new one."},
+  {"s": "P", "t": "I like that. And the third?"},
+  {"s": "O", "t": "Change your environment. Make good habits easy and bad habits difficult. If you want to eat more fruit, put a bowl of fruit on the kitchen table. If you want to use your phone less at night, charge it in another room."},
+  {"s": "P", "t": "That last one might be the hardest for me. Owen, thank you. Listeners, try one tiny habit this week and tell us how it goes."}
+ ],
+ "questions": [
+  {"type": "sentence_completion", "prompt": "Complete the sentences. Write ONE WORD for each answer.",
+   "data": {"max_words": 1, "text": "The habit loop starts with a [[1]], which makes the behaviour begin.\nThe behaviour itself is called the [[2]].\nThe pleasant feeling at the end is the [[3]].\nOwen says that doing something again and again, or [[4]], is what builds a habit."},
+   "answer": {"items": {"1": ["cue"], "2": ["routine"], "3": ["reward"], "4": ["repetition"]}},
+   "explanation": "\"First there's a cue, something that starts the behaviour. Then there's the routine, the behaviour itself. And finally there's a reward, something pleasant.\" Later: \"repetition is what builds the habit.\""},
+  {"type": "multiple_choice", "prompt": "What does Owen say about the idea that a habit takes twenty-one days?",
+   "data": {"options": [{"id": "a", "text": "It is true for most simple habits."}, {"id": "b", "text": "It is popular, but science does not really support it."}, {"id": "c", "text": "It comes from the study in London."}]},
+   "answer": {"items": {"q": ["b"]}},
+   "explanation": "\"It's a very popular idea, but there's not much science behind it.\" The London study found \"around two months\" on average, so the number did not come from that study."},
+  {"type": "true_false_not_given", "prompt": "Do these statements agree with the podcast? Choose True, False or Not Given.",
+   "data": {"mode": "tfng", "statements": [
+     {"id": "1", "text": "In the London study, everyone needed about the same amount of time to form a habit."},
+     {"id": "2", "text": "Missing one day seemed to have little effect on forming the habit."},
+     {"id": "3", "text": "The people in the study were all university students."},
+     {"id": "4", "text": "Priya feels more positive after hearing about the study."}]},
+   "answer": {"items": {"1": ["F"], "2": ["T"], "3": ["NG"], "4": ["T"]}},
+   "explanation": "1: \"the range was huge ... a few weeks ... most of a year\". 2: \"missing one day didn't seem to make much difference\". 3: we don't know who the people in the study were. 4: Priya says \"That's actually quite encouraging. If it takes me longer, I'm not a failure.\""},
+  {"type": "matching_headings", "prompt": "Match each example to Owen's tip. There is one extra tip.",
+   "data": {"items": [
+     {"id": "1", "text": "reading one page instead of one hour"},
+     {"id": "2", "text": "writing three good things after brushing your teeth"},
+     {"id": "3", "text": "putting a bowl of fruit on the table"},
+     {"id": "4", "text": "charging your phone in another room"}],
+    "options": [{"id": "a", "text": "Start with a very small action."}, {"id": "b", "text": "Link the new habit to an old one."}, {"id": "c", "text": "Change the place around you."}, {"id": "d", "text": "Give yourself a prize every week."}]},
+   "answer": {"items": {"1": ["a"], "2": ["b"], "3": ["c"], "4": ["c"]}},
+   "explanation": "Tip one is \"start tiny ... Promise to read one page\". Tip two: \"Connect the new habit to something you already do. For example, after I brush my teeth\". Tip three: \"Change your environment\", with the fruit bowl and charging the phone \"in another room\". Owen never suggests weekly prizes."},
+  {"type": "short_answer", "prompt": "Answer the questions. Write NO MORE THAN THREE WORDS.",
+   "data": {"max_words": 3, "items": [
+     {"id": "1", "text": "What habit does Owen use as his first example of an automatic behaviour?"},
+     {"id": "2", "text": "On average, how long did people in the study need before a behaviour felt automatic?"}]},
+   "answer": {"items": {"1": ["checking your phone", "checking the phone", "checking phone", "checking messages", "checking your messages"], "2": ["around two months", "two months", "about two months", "2 months", "around 2 months"]}},
+   "explanation": "1: \"Like checking your phone as soon as you wake up.\" 2: \"On average, it took around two months before the behaviour felt automatic.\""}
+ ],
+ "vocab": [
+  {"word": "automatically", "pos": "adverb", "definition": "without thinking about it", "uzbek": "avtomatik ravishda, o'ylamasdan", "example": "A habit is something you do almost automatically.", "ipa": "/ˌɔːtəˈmætɪkli/", "collocations": ["happen automatically", "almost automatically"], "cefr": "B1", "approved": true},
+  {"word": "cue", "pos": "noun", "definition": "a signal that tells you to start doing something", "uzbek": "ishora, signal", "example": "The old habit becomes the cue for the new one.", "ipa": "/kjuː/", "collocations": ["a cue for something", "take your cue from"], "cefr": "B2", "approved": true},
+  {"word": "reward", "pos": "noun", "definition": "something good you get because you did something", "uzbek": "mukofot", "example": "The reward is a small feeling of excitement.", "ipa": "/rɪˈwɔːd/", "collocations": ["get a reward", "as a reward"], "cefr": "B1", "approved": true},
+  {"word": "on average", "pos": "phrase", "definition": "usually, when you look at all the results together", "uzbek": "o'rtacha", "example": "On average, it took around two months.", "ipa": "/ɒn ˈævərɪdʒ/", "collocations": ["on average, people...", "take on average"], "cefr": "B1", "approved": true},
+  {"word": "encouraging", "pos": "adjective", "definition": "giving you hope or confidence", "uzbek": "ruhlantiruvchi, umid beruvchi", "example": "That's actually quite encouraging.", "ipa": "/ɪnˈkʌrɪdʒɪŋ/", "collocations": ["encouraging news", "very encouraging"], "cefr": "B1", "approved": true},
+  {"word": "grateful", "pos": "adjective", "definition": "feeling thankful for something", "uzbek": "minnatdor", "example": "I write down three things I'm grateful for.", "ipa": "/ˈɡreɪtfəl/", "collocations": ["grateful for something", "deeply grateful"], "cefr": "B1", "approved": true},
+  {"word": "environment", "pos": "noun", "definition": "the place and things around you", "uzbek": "atrof-muhit, muhit", "example": "Change your environment.", "ipa": "/ɪnˈvaɪrənmənt/", "collocations": ["a learning environment", "change your environment"], "cefr": "B1", "approved": true}
+ ],
+ "post_listening": {
+  "discussion": ["Which of Owen's three tips would work best for you? Why?", "Think of one of your habits. What is its cue, routine and reward?"],
+  "speaking": ["Tell a partner about a habit you want to start. Use Owen's tips to make a plan, then ask your partner to check it."],
+  "writing": "Write a short plan (80–100 words) for a new habit. Say what the habit is, what the cue will be, and how you will make it easy.",
+  "critical": ["Owen uses words like \"it seems\" and \"on average\". Why do you think scientists speak so carefully about results?"]
+ }
+}

@@ -1,0 +1,512 @@
+{
+ "slug": "a1-my-new-flat",
+ "title": "My New Flat",
+ "summary": "Lucy shows us her new flat, room by room. Listen for rooms, furniture and numbers.",
+ "level": "A1",
+ "content_type": "monologue",
+ "accent": "british",
+ "categories": [
+  "everyday-english",
+  "british-english"
+ ],
+ "pre_listening": {
+  "intro": "Lucy has a new flat. She talks about each room.",
+  "warmup": [
+   "How many rooms are there in your home?",
+   "What is your favourite room? Why?"
+  ],
+  "prediction": [
+   "What things can you find in a kitchen? In a bedroom?"
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Do you live in a flat or a house?",
+   "What do you do in your living room?"
+  ],
+  "speaking": [
+   "Describe your home to a partner. Say what is in each room."
+  ],
+  "writing": "Write 5 sentences about your home. Use there is, there are and there isn't."
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 1,
+ "duration_band": "short",
+ "duration_sec": 86,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Lucy",
+   "role": "Young teacher",
+   "accent": "british"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/a1-my-new-flat.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 5.31,
+   "speaker": "A"
+  },
+  {
+   "start": 6.31,
+   "end": 9.86,
+   "speaker": "A"
+  },
+  {
+   "start": 10.86,
+   "end": 14.74,
+   "speaker": "A"
+  },
+  {
+   "start": 15.74,
+   "end": 18.32,
+   "speaker": "A"
+  },
+  {
+   "start": 19.32,
+   "end": 24.18,
+   "speaker": "A"
+  },
+  {
+   "start": 25.18,
+   "end": 29.07,
+   "speaker": "A"
+  },
+  {
+   "start": 30.07,
+   "end": 33.78,
+   "speaker": "A"
+  },
+  {
+   "start": 34.78,
+   "end": 38.09,
+   "speaker": "A"
+  },
+  {
+   "start": 39.09,
+   "end": 43.89,
+   "speaker": "A"
+  },
+  {
+   "start": 44.89,
+   "end": 49.51,
+   "speaker": "A"
+  },
+  {
+   "start": 50.51,
+   "end": 53.67,
+   "speaker": "A"
+  },
+  {
+   "start": 54.67,
+   "end": 57.81,
+   "speaker": "A"
+  },
+  {
+   "start": 58.81,
+   "end": 63.48,
+   "speaker": "A"
+  },
+  {
+   "start": 64.48,
+   "end": 68.28,
+   "speaker": "A"
+  },
+  {
+   "start": 69.28,
+   "end": 72.07,
+   "speaker": "A"
+  },
+  {
+   "start": 73.07,
+   "end": 76.27,
+   "speaker": "A"
+  },
+  {
+   "start": 77.27,
+   "end": 80.75,
+   "speaker": "A"
+  },
+  {
+   "start": 81.75,
+   "end": 85.7,
+   "speaker": "A"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 5.31,
+   "speaker": "A",
+   "text": "Hello! My name is Lucy, and this is my new flat."
+  },
+  {
+   "start": 6.31,
+   "end": 9.86,
+   "speaker": "A",
+   "text": "It's on the third floor of a big building."
+  },
+  {
+   "start": 10.86,
+   "end": 14.74,
+   "speaker": "A",
+   "text": "There isn't a lift, so I walk up the stairs."
+  },
+  {
+   "start": 15.74,
+   "end": 18.32,
+   "speaker": "A",
+   "text": "The flat has four rooms."
+  },
+  {
+   "start": 19.32,
+   "end": 24.18,
+   "speaker": "A",
+   "text": "There's a living room, a kitchen, a bedroom and a bathroom."
+  },
+  {
+   "start": 25.18,
+   "end": 29.07,
+   "speaker": "A",
+   "text": "First, the living room. It's big and sunny."
+  },
+  {
+   "start": 30.07,
+   "end": 33.78,
+   "speaker": "A",
+   "text": "There are two windows and a green sofa."
+  },
+  {
+   "start": 34.78,
+   "end": 38.09,
+   "speaker": "A",
+   "text": "I watch TV and read books here."
+  },
+  {
+   "start": 39.09,
+   "end": 43.89,
+   "speaker": "A",
+   "text": "Next is the kitchen. It's small, but it's very clean."
+  },
+  {
+   "start": 44.89,
+   "end": 49.51,
+   "speaker": "A",
+   "text": "There's a white fridge and a little table for two people."
+  },
+  {
+   "start": 50.51,
+   "end": 53.67,
+   "speaker": "A",
+   "text": "I cook dinner here every evening."
+  },
+  {
+   "start": 54.67,
+   "end": 57.81,
+   "speaker": "A",
+   "text": "My bedroom is next to the kitchen."
+  },
+  {
+   "start": 58.81,
+   "end": 63.48,
+   "speaker": "A",
+   "text": "There's a bed, a desk and a big cupboard for my clothes."
+  },
+  {
+   "start": 64.48,
+   "end": 68.28,
+   "speaker": "A",
+   "text": "From the bedroom window, I can see the park."
+  },
+  {
+   "start": 69.28,
+   "end": 72.07,
+   "speaker": "A",
+   "text": "The bathroom is very small."
+  },
+  {
+   "start": 73.07,
+   "end": 76.27,
+   "speaker": "A",
+   "text": "There's a shower, but there isn't a bath."
+  },
+  {
+   "start": 77.27,
+   "end": 80.75,
+   "speaker": "A",
+   "text": "The rent is five hundred pounds a month."
+  },
+  {
+   "start": 81.75,
+   "end": 85.7,
+   "speaker": "A",
+   "text": "I love my new flat. It's my first home!"
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "type": "multiple_choice",
+   "prompt": "Where is Lucy's flat?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "On the first floor"
+     },
+     {
+      "id": "b",
+      "text": "On the second floor"
+     },
+     {
+      "id": "c",
+      "text": "On the third floor"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "c"
+     ]
+    }
+   },
+   "explanation": "Lucy says: \"It's on the third floor of a big building.\" The first and second floors are not mentioned."
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Are these sentences true or false?",
+   "data": {
+    "mode": "tf",
+    "statements": [
+     {
+      "id": "1",
+      "text": "There is a lift in the building."
+     },
+     {
+      "id": "2",
+      "text": "The sofa is green."
+     },
+     {
+      "id": "3",
+      "text": "The kitchen is big."
+     },
+     {
+      "id": "4",
+      "text": "Lucy can see the park from her bedroom."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "F"
+     ],
+     "2": [
+      "T"
+     ],
+     "3": [
+      "F"
+     ],
+     "4": [
+      "T"
+     ]
+    }
+   },
+   "explanation": "1: \"There isn't a lift, so I walk up the stairs.\" 2: \"a green sofa\". 3: \"It's small, but it's very clean.\" 4: \"From the bedroom window, I can see the park.\""
+  },
+  {
+   "type": "matching_information",
+   "prompt": "Which room is each thing in? Use each answer once. There is one extra answer.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "living room"
+     },
+     {
+      "id": "2",
+      "text": "kitchen"
+     },
+     {
+      "id": "3",
+      "text": "bedroom"
+     },
+     {
+      "id": "4",
+      "text": "bathroom"
+     }
+    ],
+    "options": [
+     {
+      "id": "a",
+      "text": "a green sofa"
+     },
+     {
+      "id": "b",
+      "text": "a white fridge"
+     },
+     {
+      "id": "c",
+      "text": "a big cupboard"
+     },
+     {
+      "id": "d",
+      "text": "a shower"
+     },
+     {
+      "id": "e",
+      "text": "a piano"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "a"
+     ],
+     "2": [
+      "b"
+     ],
+     "3": [
+      "c"
+     ],
+     "4": [
+      "d"
+     ]
+    }
+   },
+   "explanation": "Living room: \"two windows and a green sofa\". Kitchen: \"a white fridge\". Bedroom: \"a big cupboard for my clothes\". Bathroom: \"There's a shower\". Lucy does not talk about a piano."
+  },
+  {
+   "type": "number_recognition",
+   "prompt": "Listen for the numbers. Write them as numbers.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "How many rooms does the flat have?"
+     },
+     {
+      "id": "2",
+      "text": "The rent is £ ... a month."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "4",
+      "four"
+     ],
+     "2": [
+      "500",
+      "£500",
+      "five hundred"
+     ]
+    }
+   },
+   "explanation": "\"The flat has four rooms.\" / \"The rent is five hundred pounds a month.\""
+  }
+ ],
+ "vocab": [
+  {
+   "word": "flat",
+   "pos": "noun",
+   "ipa": "/flæt/",
+   "definition": "a home with rooms on one floor of a big building",
+   "uzbek": "kvartira",
+   "example": "This is my new flat.",
+   "collocations": [
+    "a new flat",
+    "rent a flat"
+   ],
+   "cefr": "A1",
+   "approved": true
+  },
+  {
+   "word": "floor",
+   "pos": "noun",
+   "ipa": "/flɔː/",
+   "definition": "one level of a building",
+   "uzbek": "qavat",
+   "example": "It's on the third floor.",
+   "collocations": [
+    "the third floor",
+    "the ground floor"
+   ],
+   "cefr": "A1",
+   "approved": true
+  },
+  {
+   "word": "lift",
+   "pos": "noun",
+   "ipa": "/lɪft/",
+   "definition": "a small room that takes people up and down in a building (American: elevator)",
+   "uzbek": "lift",
+   "example": "There isn't a lift, so I walk up the stairs.",
+   "collocations": [
+    "take the lift",
+    "there isn't a lift"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "sofa",
+   "pos": "noun",
+   "ipa": "/ˈsəʊfə/",
+   "definition": "a long soft seat for two or more people",
+   "uzbek": "divan",
+   "example": "There are two windows and a green sofa.",
+   "collocations": [
+    "sit on the sofa",
+    "a green sofa"
+   ],
+   "cefr": "A1",
+   "approved": true
+  },
+  {
+   "word": "cupboard",
+   "pos": "noun",
+   "ipa": "/ˈkʌbəd/",
+   "definition": "a piece of furniture with doors, for clothes or other things",
+   "uzbek": "shkaf",
+   "example": "There's a big cupboard for my clothes.",
+   "collocations": [
+    "a big cupboard",
+    "in the cupboard"
+   ],
+   "cefr": "A1",
+   "approved": true
+  },
+  {
+   "word": "rent",
+   "pos": "noun",
+   "ipa": "/rent/",
+   "definition": "the money you pay every month to live in a flat or house",
+   "uzbek": "ijara haqi",
+   "example": "The rent is five hundred pounds a month.",
+   "collocations": [
+    "pay the rent",
+    "the rent is high"
+   ],
+   "cefr": "A2",
+   "approved": true
+  }
+ ]
+}

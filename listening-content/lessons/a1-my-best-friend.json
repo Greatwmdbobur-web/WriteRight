@@ -1,0 +1,73 @@
+{
+ "slug": "a1-my-best-friend",
+ "title": "My Best Friend",
+ "summary": "Omar talks about his best friend, Leo. Listen for what Leo looks like, his job and his hobbies.",
+ "level": "A1", "content_type": "monologue", "accent": "american", "difficulty": 1, "featured": false,
+ "categories": ["everyday-english", "american-english"],
+ "speakers": [
+  {"id": "A", "name": "Omar", "role": "Student", "voice": "am_adam", "accent": "american"}
+ ],
+ "settings": {"transcript": "after", "exam_max_plays": 2, "exam_allow_pause": false},
+ "pre_listening": {
+  "intro": "Omar is a student. He talks about his best friend.",
+  "warmup": ["Who is your best friend?", "What do you do with your friends at the weekend?"],
+  "prediction": ["What words can we use to describe a person? Make a list: tall, short hair..."]
+ },
+ "lines": [
+  {"s": "A", "t": "Hello! My name is Omar. I want to tell you about my best friend."},
+  {"s": "A", "t": "His name is Leo. We are both twenty-two."},
+  {"s": "A", "t": "Leo is tall. He has short black hair and brown eyes."},
+  {"s": "A", "t": "He wears glasses, and he often wears a green jacket."},
+  {"s": "A", "t": "Leo is a cook. He works in an Italian restaurant in the city center."},
+  {"s": "A", "t": "He starts work at eleven o'clock in the morning."},
+  {"s": "A", "t": "He makes very good pasta. His pizza is great too."},
+  {"s": "A", "t": "Leo has a lot of hobbies. He plays the guitar, and he sings."},
+  {"s": "A", "t": "On Saturdays, he plays basketball with me in the park."},
+  {"s": "A", "t": "He doesn't like watching TV. He likes reading books."},
+  {"s": "A", "t": "Leo has a sister. Her name is Rosa. She is a teacher."},
+  {"s": "A", "t": "Leo is my best friend because he is kind and funny."},
+  {"s": "A", "t": "He always helps me, and he always makes me laugh."},
+  {"s": "A", "t": "We meet every Friday evening for dinner."}
+ ],
+ "questions": [
+  {"type": "multiple_choice", "prompt": "Which sentence describes Leo?",
+   "data": {"options": [{"id": "a", "text": "He is short, with long black hair."}, {"id": "b", "text": "He is tall, with short black hair and glasses."}, {"id": "c", "text": "He is tall, with short brown hair and no glasses."}]},
+   "answer": {"items": {"q": ["b"]}},
+   "explanation": "\"Leo is tall. He has short black hair and brown eyes. He wears glasses.\" His eyes are brown, not his hair."},
+  {"type": "short_answer", "prompt": "Answer the questions. Write ONE WORD.",
+   "data": {"max_words": 1, "items": [
+     {"id": "1", "text": "What is Leo's job?"},
+     {"id": "2", "text": "On which day do Omar and Leo play basketball?"},
+     {"id": "3", "text": "What is the name of Leo's sister?"}]},
+   "answer": {"items": {"1": ["cook", "a cook", "chef"], "2": ["Saturday", "Saturdays"], "3": ["Rosa"]}},
+   "explanation": "1: \"Leo is a cook.\" 2: \"On Saturdays, he plays basketball with me in the park.\" They meet for dinner on Friday, not for basketball. 3: \"Her name is Rosa.\""},
+  {"type": "multiple_choice", "prompt": "Which TWO things does Leo do in his free time?",
+   "data": {"multi": true, "pick": 2, "options": [{"id": "a", "text": "He plays the guitar."}, {"id": "b", "text": "He goes swimming."}, {"id": "c", "text": "He plays basketball."}, {"id": "d", "text": "He watches TV."}]},
+   "answer": {"items": {"q": ["a", "c"]}},
+   "explanation": "\"He plays the guitar, and he sings.\" / \"he plays basketball with me in the park.\" Omar says \"He doesn't like watching TV.\" Swimming is not in the text."},
+  {"type": "true_false_not_given", "prompt": "Are these sentences true or false?",
+   "data": {"mode": "tf", "statements": [
+     {"id": "1", "text": "Omar and Leo are the same age."},
+     {"id": "2", "text": "Leo likes reading books."},
+     {"id": "3", "text": "Leo's sister is a cook."}]},
+   "answer": {"items": {"1": ["T"], "2": ["T"], "3": ["F"]}},
+   "explanation": "1: \"We are both twenty-two.\" 2: \"He likes reading books.\" 3: Leo is the cook. His sister Rosa \"is a teacher\"."},
+  {"type": "sentence_completion", "prompt": "Complete the sentences. Write ONE WORD or A NUMBER.",
+   "data": {"max_words": 1, "text": "Leo works in an [[1]] restaurant.\nHe starts work at [[2]] o'clock.\nOmar and Leo meet every Friday for [[3]]."},
+   "answer": {"items": {"1": ["Italian"], "2": ["eleven", "11"], "3": ["dinner"]}},
+   "explanation": "\"He works in an Italian restaurant\" / \"He starts work at eleven o'clock in the morning.\" / \"We meet every Friday evening for dinner.\""}
+ ],
+ "vocab": [
+  {"word": "best friend", "pos": "noun", "ipa": "/ˌbest ˈfrend/", "definition": "the friend you like most", "uzbek": "eng yaqin do'st", "example": "Leo is my best friend.", "collocations": ["my best friend", "best friends"], "cefr": "A1", "approved": true},
+  {"word": "glasses", "pos": "noun", "ipa": "/ˈɡlæsɪz/", "definition": "two pieces of glass in a frame that help you see better", "uzbek": "ko'zoynak", "example": "He wears glasses.", "collocations": ["wear glasses", "a pair of glasses"], "cefr": "A1", "approved": true},
+  {"word": "cook", "pos": "noun", "ipa": "/kʊk/", "definition": "a person who makes food as a job", "uzbek": "oshpaz", "example": "Leo is a cook.", "collocations": ["a good cook", "work as a cook"], "cefr": "A1", "approved": true},
+  {"word": "hobby", "pos": "noun", "ipa": "/ˈhɑːbi/", "definition": "something you like doing in your free time", "uzbek": "qiziqish, sevimli mashg'ulot", "example": "Leo has a lot of hobbies.", "collocations": ["have a hobby", "my favorite hobby"], "cefr": "A1", "approved": true},
+  {"word": "kind", "pos": "adjective", "ipa": "/kaɪnd/", "definition": "nice and helpful to other people", "uzbek": "mehribon", "example": "He is kind and funny.", "collocations": ["very kind", "kind to people"], "cefr": "A1", "approved": true},
+  {"word": "funny", "pos": "adjective", "ipa": "/ˈfʌni/", "definition": "making people laugh", "uzbek": "kulgili, hazilkash", "example": "He always makes me laugh because he is funny.", "collocations": ["really funny", "a funny story"], "cefr": "A1", "approved": true}
+ ],
+ "post_listening": {
+  "discussion": ["What makes a good friend?", "How often do you meet your best friend?"],
+  "speaking": ["Tell a partner about your best friend: name, age, looks, job or studies, and hobbies."],
+  "writing": "Write 5–6 sentences about your best friend. Use: is, has, likes, doesn't like."
+ }
+}

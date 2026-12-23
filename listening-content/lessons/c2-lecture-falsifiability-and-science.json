@@ -1,0 +1,592 @@
+{
+ "slug": "c2-lecture-falsifiability-and-science",
+ "title": "Lecture: What Makes Something Science?",
+ "summary": "A philosophy of science lecture on Karl Popper's idea of falsifiability, the famous criticisms of Duhem and Quine, Kuhn and Lakatos, and what remains useful today.",
+ "level": "C2",
+ "content_type": "lecture",
+ "accent": "british",
+ "difficulty": 5,
+ "featured": false,
+ "categories": [
+  "academic-lectures",
+  "science-technology"
+ ],
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Professor Daniel Hart",
+   "role": "Lecturer in philosophy of science",
+   "voice": "bm_lewis",
+   "accent": "british"
+  }
+ ],
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "pre_listening": {
+  "intro": "This is an undergraduate lecture in the philosophy of science. The lecturer explains one famous answer to the question \"what makes something science?\" and then tests it against three objections, using real episodes from the history of astronomy.",
+  "warmup": [
+   "Why do most scientists not accept astrology as a science?",
+   "If an experiment gives an unexpected result, should scientists immediately give up their theory?"
+  ],
+  "prediction": [
+   "The lecturer uses the example of white and black swans. What do you think it shows?"
+  ],
+  "tips": [
+   "Note the structure the lecturer announces at the start, then follow the signposts: \"First\", \"So far, so elegant\", \"The second criticism\".",
+   "Dates are spoken as words: \"nineteen thirty-four\" = 1934."
+  ]
+ },
+ "lines": [
+  {
+   "section": "Part 1: The problem of induction"
+  },
+  {
+   "s": "A",
+   "t": "Good morning, everyone. Today we turn to a question that sounds as if it ought to have an easy answer: what makes something science? Not good science, or useful science, but science at all, as opposed to astrology, say, or a conspiracy theory."
+  },
+  {
+   "s": "A",
+   "t": "Philosophers call this the demarcation problem, and the most famous attempt to solve it belongs to Karl Popper. I'll begin with his proposal, then look at three serious criticisms, and finish with what I think survives."
+  },
+  {
+   "s": "A",
+   "t": "First, the background. Popper's starting point was an old puzzle associated with the Scottish philosopher David Hume, in the eighteenth century: the problem of induction."
+  },
+  {
+   "s": "A",
+   "t": "However many white swans you observe, you are never logically entitled to conclude that all swans are white. The next one might be black. And, famously, European naturalists did eventually encounter black swans, in Australia. No finite number of confirming instances can prove a universal law."
+  },
+  {
+   "section": "Part 2: Popper's proposal"
+  },
+  {
+   "s": "A",
+   "t": "Popper's response, set out in his book The Logic of Scientific Discovery, first published in German in nineteen thirty-four and in English in nineteen fifty-nine, was to turn the problem upside down."
+  },
+  {
+   "s": "A",
+   "t": "We can't prove a universal theory true, he argued, but we can show one to be false. A single genuine black swan refutes the claim that all swans are white. So there's an asymmetry between verification and falsification, and Popper built his whole account of science on it."
+  },
+  {
+   "s": "A",
+   "t": "A theory is scientific, on this view, if it's falsifiable, that is, if it rules something out. It must make claims that could, in principle, be shown wrong by an observation. And the more it rules out, the more it risks, the better."
+  },
+  {
+   "s": "A",
+   "t": "Popper liked to contrast Einstein's general theory of relativity with certain theories that were fashionable in the Vienna of his youth, particularly some forms of psychoanalysis and Marxist history."
+  },
+  {
+   "s": "A",
+   "t": "Einstein's theory predicted that light passing close to the sun would be bent by a specific amount, a prediction tested during the solar eclipse of nineteen nineteen. The theory could have failed, publicly and embarrassingly. It didn't."
+  },
+  {
+   "s": "A",
+   "t": "The other theories, Popper complained, seemed able to explain absolutely anything. Whatever a patient did, the theory had an account of it; whatever happened in politics could be fitted into the scheme."
+  },
+  {
+   "s": "A",
+   "t": "Their admirers saw this as a strength. Popper saw it as a fatal weakness. A theory compatible with every possible observation tells you nothing about the world."
+  },
+  {
+   "section": "Part 3: Three criticisms"
+  },
+  {
+   "s": "A",
+   "t": "So far, so elegant. Now let's complicate it. The first difficulty is often called the Duhem-Quine problem, after the French physicist Pierre Duhem and, later, the American philosopher Willard Van Orman Quine."
+  },
+  {
+   "s": "A",
+   "t": "The point is that no theory is ever tested on its own. Every test also relies on auxiliary assumptions: that your instruments work, that there's no unknown interference, and so on. So when a prediction fails, logic alone doesn't tell you which assumption to blame. You can always save the main theory by sacrificing something else."
+  },
+  {
+   "s": "A",
+   "t": "And that isn't necessarily bad science. History gives us a beautiful example. In the nineteenth century, astronomers found that the planet Uranus wasn't moving quite as Newton's theory predicted. A strict falsificationist might have abandoned Newton."
+  },
+  {
+   "s": "A",
+   "t": "Instead, astronomers proposed that an unseen planet was pulling on Uranus, calculated where it should be, and in eighteen forty-six Neptune was found close to the predicted position. Rescuing the theory led to a discovery."
+  },
+  {
+   "s": "A",
+   "t": "But, and this is the twist, a similar move was tried for an anomaly in the orbit of Mercury. Astronomers proposed another hidden planet and even gave it a name, Vulcan. It was never found. The anomaly was eventually explained by Einstein's general relativity."
+  },
+  {
+   "s": "A",
+   "t": "The same strategy, saving the theory, was brilliant in one case and a dead end in the other. And logic alone couldn't tell them apart in advance."
+  },
+  {
+   "s": "A",
+   "t": "The second criticism comes from the historian of science Thomas Kuhn, whose book The Structure of Scientific Revolutions appeared in nineteen sixty-two. Kuhn argued that Popper's picture simply doesn't describe how scientists behave."
+  },
+  {
+   "s": "A",
+   "t": "Most of the time, scientists work within an accepted framework, which Kuhn called a paradigm, solving puzzles rather than trying to overthrow it. Anomalies are routinely set aside, not treated as refutations. Only when they pile up does a crisis, and eventually a revolution, occur."
+  },
+  {
+   "s": "A",
+   "t": "The third response, from Imre Lakatos, tries to rescue something from both. Lakatos suggested we judge not single theories but research programmes over time. Every programme protects its core ideas with a belt of adjustable assumptions."
+  },
+  {
+   "s": "A",
+   "t": "The question is whether those adjustments lead to new, surprising predictions that are then confirmed, as with Neptune, in which case the programme is progressive; or whether they merely patch holes after the fact, in which case it's degenerating."
+  },
+  {
+   "section": "Part 4: What survives"
+  },
+  {
+   "s": "A",
+   "t": "So where does that leave falsifiability? My own view, and you're welcome to disagree in the seminar, is that as a strict logical test for separating science from non-science, it doesn't quite work."
+  },
+  {
+   "s": "A",
+   "t": "But as an attitude, it's remarkably durable. Asking of any theory, what would show this to be wrong, remains one of the most useful questions you can ask, in a laboratory or in a newspaper. If the honest answer is nothing at all, you should be suspicious."
+  },
+  {
+   "s": "A",
+   "t": "For next week, please read the chapter on Kuhn, and come prepared to argue."
+  }
+ ],
+ "questions": [
+  {
+   "type": "number_recognition",
+   "prompt": "Write the year you hear for each event. Write the year as a number, for example 1888.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "Popper's book first appears in German:"
+     },
+     {
+      "id": "2",
+      "text": "The book appears in English:"
+     },
+     {
+      "id": "3",
+      "text": "The solar eclipse tests Einstein's prediction:"
+     },
+     {
+      "id": "4",
+      "text": "Neptune is found:"
+     },
+     {
+      "id": "5",
+      "text": "Kuhn's book appears:"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "1934",
+      "nineteen thirty-four"
+     ],
+     "2": [
+      "1959",
+      "nineteen fifty-nine"
+     ],
+     "3": [
+      "1919",
+      "nineteen nineteen"
+     ],
+     "4": [
+      "1846",
+      "eighteen forty-six"
+     ],
+     "5": [
+      "1962",
+      "nineteen sixty-two"
+     ]
+    }
+   },
+   "explanation": "\"first published in German in nineteen thirty-four and in English in nineteen fifty-nine\" / \"the solar eclipse of nineteen nineteen\" / \"in eighteen forty-six Neptune was found\" / \"appeared in nineteen sixty-two\"."
+  },
+  {
+   "type": "matching_headings",
+   "prompt": "Choose the best heading for each part of the lecture. There are two extra headings.",
+   "data": {
+    "items": [
+     {
+      "id": "p1",
+      "text": "Part 1"
+     },
+     {
+      "id": "p2",
+      "text": "Part 2"
+     },
+     {
+      "id": "p3",
+      "text": "Part 3"
+     },
+     {
+      "id": "p4",
+      "text": "Part 4"
+     }
+    ],
+    "options": [
+     {
+      "id": "a",
+      "text": "Why observation can never prove a general rule"
+     },
+     {
+      "id": "b",
+      "text": "Risky predictions versus theories that explain everything"
+     },
+     {
+      "id": "c",
+      "text": "Rescues, revolutions and research programmes"
+     },
+     {
+      "id": "d",
+      "text": "A failed criterion but a lasting habit of mind"
+     },
+     {
+      "id": "e",
+      "text": "How astrology was finally disproved"
+     },
+     {
+      "id": "f",
+      "text": "Popper's early life and education in Vienna"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "p1": [
+      "a"
+     ],
+     "p2": [
+      "b"
+     ],
+     "p3": [
+      "c"
+     ],
+     "p4": [
+      "d"
+     ]
+    }
+   },
+   "explanation": "Part 1: \"No finite number of confirming instances can prove a universal law.\" Part 2: Einstein's prediction \"could have failed\" while other theories \"explain absolutely anything\". Part 3: Uranus and Neptune (rescue), Kuhn (revolutions), Lakatos (research programmes). Part 4: \"it doesn't quite work\" as a test, but \"as an attitude, it's remarkably durable\". Astrology is only mentioned as an example, and Vienna only in passing."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "Why did Popper regard the ability to explain any outcome as a weakness?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Because such theories were too difficult for most people to understand."
+     },
+     {
+      "id": "b",
+      "text": "Because a theory that fits every possible observation says nothing about the world."
+     },
+     {
+      "id": "c",
+      "text": "Because their supporters refused to publish their results."
+     },
+     {
+      "id": "d",
+      "text": "Because they had already been proved false by the eclipse of 1919."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"A theory compatible with every possible observation tells you nothing about the world.\" The eclipse tested Einstein's theory, not psychoanalysis or Marxist history, so d is wrong."
+  },
+  {
+   "type": "matching_information",
+   "prompt": "Match each thinker or idea with the claim the lecturer attributes to it. There are two extra claims.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "The Duhem-Quine problem"
+     },
+     {
+      "id": "2",
+      "text": "Thomas Kuhn"
+     },
+     {
+      "id": "3",
+      "text": "Imre Lakatos"
+     }
+    ],
+    "options": [
+     {
+      "id": "a",
+      "text": "A failed prediction does not show which of several assumptions is wrong."
+     },
+     {
+      "id": "b",
+      "text": "Scientists normally work inside a shared framework and put anomalies aside."
+     },
+     {
+      "id": "c",
+      "text": "Adjustments are acceptable if they lead to new predictions that are confirmed."
+     },
+     {
+      "id": "d",
+      "text": "Science is ultimately no more rational than astrology."
+     },
+     {
+      "id": "e",
+      "text": "Enough confirming observations can prove a universal law."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "a"
+     ],
+     "2": [
+      "b"
+     ],
+     "3": [
+      "c"
+     ]
+    }
+   },
+   "explanation": "Duhem-Quine: \"no theory is ever tested on its own ... logic alone doesn't tell you which assumption to blame\". Kuhn: scientists work within \"a paradigm\" and \"anomalies are routinely set aside\". Lakatos: a programme is \"progressive\" if adjustments \"lead to new, surprising predictions that are then confirmed\". Option e is the view Hume and Popper reject; option d is never said."
+  },
+  {
+   "type": "summary_completion",
+   "prompt": "Complete the summary using words from the box. There are more words than gaps.",
+   "data": {
+    "max_words": 1,
+    "word_bank": [
+     "predicted",
+     "unseen",
+     "Vulcan",
+     "anomaly",
+     "advance",
+     "Neptune",
+     "refuted",
+     "distant",
+     "theory"
+    ],
+    "text": "When Uranus did not move as Newton's theory [[1]], astronomers kept the theory and proposed an [[2]] planet, which led to the discovery of Neptune.\nA similar rescue for Mercury failed, because the planet called [[3]] was never found.\nThe [[4]] in Mercury's orbit was finally explained by general relativity.\nThe lecturer's point is that logic alone could not tell these two cases apart in [[5]]."
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "predicted"
+     ],
+     "2": [
+      "unseen"
+     ],
+     "3": [
+      "Vulcan"
+     ],
+     "4": [
+      "anomaly"
+     ],
+     "5": [
+      "advance"
+     ]
+    }
+   },
+   "explanation": "\"Uranus wasn't moving quite as Newton's theory predicted\" / \"an unseen planet was pulling on Uranus\" / \"even gave it a name, Vulcan. It was never found\" / \"The anomaly was eventually explained by Einstein's general relativity\" / \"logic alone couldn't tell them apart in advance\". Neptune does not fit gap 2 grammatically or in meaning; refuted is the opposite of what happened to Newton's theory."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "What does the Neptune example show, in the lecturer's view?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "That Newton's theory should have been abandoned earlier."
+     },
+     {
+      "id": "b",
+      "text": "That protecting a theory from a failed prediction can be legitimate and productive."
+     },
+     {
+      "id": "c",
+      "text": "That Popper's criterion was proved correct by astronomers."
+     },
+     {
+      "id": "d",
+      "text": "That auxiliary assumptions are usually the main cause of failed predictions."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"And that isn't necessarily bad science ... Rescuing the theory led to a discovery.\" The example is used against a strict falsificationist reading, so a and c are wrong. The lecturer never says how often auxiliary assumptions are to blame (d)."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "What is the lecturer's own conclusion about falsifiability?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "It is a perfect test for separating science from non-science."
+     },
+     {
+      "id": "b",
+      "text": "It should be replaced entirely by Kuhn's idea of paradigms."
+     },
+     {
+      "id": "c",
+      "text": "It fails as a strict logical test but remains valuable as a questioning attitude."
+     },
+     {
+      "id": "d",
+      "text": "It is useful in newspapers but not in laboratories."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "c"
+     ]
+    }
+   },
+   "explanation": "\"As a strict logical test ... it doesn't quite work. But as an attitude, it's remarkably durable.\" The question \"what would show this to be wrong\" is useful \"in a laboratory or in a newspaper\", so d is wrong. The cautious phrase \"doesn't quite work\" rules out a."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "demarcation",
+   "pos": "noun",
+   "ipa": "/ˌdiːmɑːˈkeɪʃn/",
+   "definition": "the act of marking a clear border between two things",
+   "uzbek": "chegaralash, ajratib ko'rsatish",
+   "example": "Philosophers call this the demarcation problem.",
+   "collocations": [
+    "the demarcation problem",
+    "clear demarcation"
+   ],
+   "cefr": "C2",
+   "approved": true
+  },
+  {
+   "word": "induction",
+   "pos": "noun",
+   "ipa": "/ɪnˈdʌkʃn/",
+   "definition": "reasoning from many particular cases to a general rule",
+   "uzbek": "induksiya (xususiydan umumiyga xulosa chiqarish)",
+   "example": "Popper's starting point was the problem of induction.",
+   "collocations": [
+    "the problem of induction",
+    "reasoning by induction"
+   ],
+   "cefr": "C2",
+   "approved": true
+  },
+  {
+   "word": "refute",
+   "pos": "verb",
+   "ipa": "/rɪˈfjuːt/",
+   "definition": "to prove that a statement or theory is wrong",
+   "uzbek": "rad etmoq, inkor etib isbotlamoq",
+   "example": "A single genuine black swan refutes the claim that all swans are white.",
+   "collocations": [
+    "refute a claim",
+    "refute a theory"
+   ],
+   "cefr": "C2",
+   "approved": true
+  },
+  {
+   "word": "asymmetry",
+   "pos": "noun",
+   "ipa": "/eɪˈsɪmətri/",
+   "definition": "a lack of balance or equality between two things",
+   "uzbek": "nosimmetriklik, nomutanosiblik",
+   "example": "There's an asymmetry between verification and falsification.",
+   "collocations": [
+    "a basic asymmetry",
+    "asymmetry between"
+   ],
+   "cefr": "C2",
+   "approved": true
+  },
+  {
+   "word": "auxiliary",
+   "pos": "adjective",
+   "ipa": "/ɔːɡˈzɪliəri/",
+   "definition": "giving extra support; additional",
+   "uzbek": "yordamchi, qo'shimcha",
+   "example": "Every test also relies on auxiliary assumptions.",
+   "collocations": [
+    "auxiliary assumption",
+    "auxiliary staff"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "anomaly",
+   "pos": "noun",
+   "ipa": "/əˈnɒməli/",
+   "definition": "something that is different from what is normal or expected",
+   "uzbek": "anomaliya, odatdan tashqari hol",
+   "example": "A similar move was tried for an anomaly in the orbit of Mercury.",
+   "collocations": [
+    "a statistical anomaly",
+    "explain an anomaly"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "durable",
+   "pos": "adjective",
+   "ipa": "/ˈdjʊərəbl/",
+   "definition": "lasting for a long time",
+   "uzbek": "uzoq yashovchi, bardoshli",
+   "example": "As an attitude, it's remarkably durable.",
+   "collocations": [
+    "remarkably durable",
+    "durable goods"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "patch",
+   "pos": "verb",
+   "ipa": "/pætʃ/",
+   "definition": "to repair something quickly and not very thoroughly",
+   "uzbek": "yamoq solmoq, vaqtincha tuzatmoq",
+   "example": "Some adjustments merely patch holes after the fact.",
+   "collocations": [
+    "patch a hole",
+    "patch up a quarrel"
+   ],
+   "cefr": "C1",
+   "approved": true
+  }
+ ],
+ "post_listening": {
+  "discussion": [
+   "Think of a popular belief or theory that seems able to explain any outcome. Is it falsifiable?",
+   "Was it right for astronomers to rescue Newton's theory instead of abandoning it?"
+  ],
+  "speaking": [
+   "Explain the difference between the Neptune case and the Vulcan case to a partner in under two minutes, without notes."
+  ],
+  "writing": "Write 300 words: \"A good theory is one that could be proved wrong.\" Explain what this means and whether you agree, using one example from any field.",
+  "critical": [
+   "The lecturer says logic alone could not tell the two rescues apart in advance. What else, apart from logic, might help scientists decide when to keep or abandon a theory?"
+  ]
+ }
+}

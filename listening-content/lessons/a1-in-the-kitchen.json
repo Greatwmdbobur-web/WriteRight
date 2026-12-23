@@ -1,0 +1,80 @@
+{
+ "slug": "a1-in-the-kitchen",
+ "title": "Making a Salad",
+ "summary": "Danny helps his mom make a salad for dinner. Listen for food words and who does what.",
+ "level": "A1", "content_type": "conversation", "accent": "american", "difficulty": 1, "featured": false,
+ "categories": ["everyday-english", "conversations", "american-english"],
+ "speakers": [
+  {"id": "A", "name": "Mom", "role": "Danny's mother", "voice": "af_kore", "accent": "american"},
+  {"id": "B", "name": "Danny", "role": "Teenage son", "voice": "am_puck", "accent": "american"}
+ ],
+ "settings": {"transcript": "after", "exam_max_plays": 2, "exam_allow_pause": false},
+ "pre_listening": {
+  "intro": "Danny and his mom are in the kitchen. They are making a salad for dinner.",
+  "warmup": ["Do you help at home in the kitchen?", "What is in your favourite salad?"],
+  "prediction": ["What do you need for a simple salad? Make a list: tomatoes, ..."]
+ },
+ "lines": [
+  {"s": "A", "t": "Danny, can you help me in the kitchen?"},
+  {"s": "B", "t": "Sure, Mom. What are we making?"},
+  {"s": "A", "t": "A salad for dinner. It's easy."},
+  {"s": "B", "t": "OK. What do we need?"},
+  {"s": "A", "t": "We need two tomatoes, one cucumber and an onion."},
+  {"s": "B", "t": "Is there any cheese?"},
+  {"s": "A", "t": "Yes, there's some cheese in the fridge."},
+  {"s": "B", "t": "And lettuce? Do we need lettuce?"},
+  {"s": "A", "t": "No. There isn't any lettuce today."},
+  {"s": "A", "t": "Can you wash the tomatoes, please?"},
+  {"s": "B", "t": "OK. Where's the knife?"},
+  {"s": "A", "t": "It's in the drawer, next to the sink."},
+  {"s": "A", "t": "Be careful. It's very sharp."},
+  {"s": "B", "t": "I'm cutting the cucumber now."},
+  {"s": "A", "t": "Good. I'm cutting the onion. Oh, my eyes!"},
+  {"s": "B", "t": "Ha ha. Onions always make you cry, Mom."},
+  {"s": "A", "t": "Now we need some salt and some olive oil."},
+  {"s": "B", "t": "The salt is on the table. Here you are."},
+  {"s": "A", "t": "Thank you. And a little lemon juice."},
+  {"s": "B", "t": "Mmm. It looks great. Can I try it?"},
+  {"s": "A", "t": "Not now. Wait for dinner at seven!"}
+ ],
+ "questions": [
+  {"type": "true_false_not_given", "prompt": "Are these sentences true or false?",
+   "data": {"mode": "tf", "statements": [
+     {"id": "1", "text": "There is lettuce in the salad."},
+     {"id": "2", "text": "The cheese is in the fridge."},
+     {"id": "3", "text": "The knife is very sharp."}]},
+   "answer": {"items": {"1": ["F"], "2": ["T"], "3": ["T"]}},
+   "explanation": "1: \"There isn't any lettuce today.\" 2: \"There's some cheese in the fridge.\" 3: \"Be careful. It's very sharp.\""},
+  {"type": "note_completion", "prompt": "Complete the list for the salad. Write ONE WORD or A NUMBER for each answer.",
+   "data": {"title": "Salad for dinner", "max_words": 1,
+    "text": "[[1]] tomatoes\none [[2]]\none onion\ncheese\nsalt, olive oil and a little lemon [[3]]"},
+   "answer": {"items": {"1": ["two", "2"], "2": ["cucumber"], "3": ["juice"]}},
+   "explanation": "\"We need two tomatoes, one cucumber and an onion.\" / \"And a little lemon juice.\""},
+  {"type": "multiple_choice", "prompt": "Where is the knife?",
+   "data": {"options": [{"id": "a", "text": "On the table"}, {"id": "b", "text": "In the fridge"}, {"id": "c", "text": "In the drawer"}]},
+   "answer": {"items": {"q": ["c"]}},
+   "explanation": "\"It's in the drawer, next to the sink.\" The salt is on the table, and the cheese is in the fridge."},
+  {"type": "multiple_matching", "prompt": "Who does or says this? Choose Danny (D) or Mom (M).",
+   "data": {"items": [{"id": "1", "text": "cuts the cucumber"}, {"id": "2", "text": "cuts the onion"}, {"id": "3", "text": "gives the salt"}, {"id": "4", "text": "says \"wait for dinner\""}],
+    "options": [{"id": "D", "text": "Danny"}, {"id": "M", "text": "Mom"}]},
+   "answer": {"items": {"1": ["D"], "2": ["M"], "3": ["D"], "4": ["M"]}},
+   "explanation": "1: Danny: \"I'm cutting the cucumber now.\" 2: Mom: \"I'm cutting the onion. Oh, my eyes!\" 3: Danny: \"The salt is on the table. Here you are.\" 4: Mom: \"Not now. Wait for dinner at seven!\""},
+  {"type": "short_answer", "prompt": "Answer the question. Write ONE WORD or A NUMBER.",
+   "data": {"max_words": 1, "items": [{"id": "1", "text": "What time is dinner?"}]},
+   "answer": {"items": {"1": ["7", "seven", "7:00"]}},
+   "explanation": "\"Wait for dinner at seven!\""}
+ ],
+ "vocab": [
+  {"word": "salad", "pos": "noun", "ipa": "/ˈsæləd/", "definition": "a cold food made of vegetables cut into pieces", "uzbek": "salat", "example": "We are making a salad for dinner.", "collocations": ["make a salad", "a tomato salad"], "cefr": "A1", "approved": true},
+  {"word": "cucumber", "pos": "noun", "ipa": "/ˈkjuːkʌmbər/", "definition": "a long green vegetable you often eat in salads", "uzbek": "bodring", "example": "I'm cutting the cucumber now.", "collocations": ["cut a cucumber", "tomatoes and cucumbers"], "cefr": "A2", "approved": true},
+  {"word": "fridge", "pos": "noun", "ipa": "/frɪdʒ/", "definition": "a cold box in the kitchen for keeping food", "uzbek": "muzlatkich", "example": "There's some cheese in the fridge.", "collocations": ["in the fridge", "open the fridge"], "cefr": "A1", "approved": true},
+  {"word": "wash", "pos": "verb", "ipa": "/wɒʃ/", "definition": "to clean something with water", "uzbek": "yuvmoq", "example": "Can you wash the tomatoes, please?", "collocations": ["wash the tomatoes", "wash your hands"], "cefr": "A1", "approved": true},
+  {"word": "drawer", "pos": "noun", "ipa": "/drɔːr/", "definition": "a small box in a table or cupboard that you pull out", "uzbek": "tortma", "example": "It's in the drawer, next to the sink.", "collocations": ["in the drawer", "open a drawer"], "cefr": "A2", "approved": true},
+  {"word": "sharp", "pos": "adjective", "ipa": "/ʃɑːrp/", "definition": "able to cut things easily", "uzbek": "o'tkir", "example": "Be careful. It's very sharp.", "collocations": ["a sharp knife", "very sharp"], "cefr": "A2", "approved": true}
+ ],
+ "post_listening": {
+  "discussion": ["Who cooks in your family?", "What salads do people make in Uzbekistan?"],
+  "speaking": ["Tell a partner how to make your favourite salad. Say what you need."],
+  "writing": "Write 5 sentences: how do you make a simple salad? Use first, then and need."
+ }
+}

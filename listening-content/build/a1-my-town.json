@@ -1,0 +1,509 @@
+{
+ "slug": "a1-my-town",
+ "title": "My Small Town",
+ "summary": "Nora describes her small town by a lake. Listen for places, numbers and things you can do there.",
+ "level": "A1",
+ "content_type": "monologue",
+ "accent": "american",
+ "categories": [
+  "geography",
+  "everyday-english",
+  "american-english"
+ ],
+ "pre_listening": {
+  "intro": "Nora lives in a small town called Pine Lake. She talks about the places in her town.",
+  "warmup": [
+   "Do you live in a big city or a small town?",
+   "What is your favourite place in your town?"
+  ],
+  "prediction": [
+   "What places are there in a small town? Make a list: a school, ..."
+  ],
+  "tips": [
+   "Listen for there is and there are. Then you hear a number or a place."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "What can you do in your town in summer and in winter?",
+   "Is there a market in your town? When is it?"
+  ],
+  "speaking": [
+   "Describe your town or village to a partner. Use there is, there are and you can."
+  ],
+  "writing": "Write 5–6 sentences about your town. Say what places there are and what you can do there."
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 1,
+ "duration_band": "short",
+ "duration_sec": 82,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Nora",
+   "role": "Young woman from Pine Lake",
+   "accent": "american"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/a1-my-town.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 3.07,
+   "speaker": "A"
+  },
+  {
+   "start": 4.07,
+   "end": 7.89,
+   "speaker": "A"
+  },
+  {
+   "start": 8.89,
+   "end": 12.26,
+   "speaker": "A"
+  },
+  {
+   "start": 13.26,
+   "end": 16.08,
+   "speaker": "A"
+  },
+  {
+   "start": 17.08,
+   "end": 20.19,
+   "speaker": "A"
+  },
+  {
+   "start": 21.19,
+   "end": 24.63,
+   "speaker": "A"
+  },
+  {
+   "start": 25.63,
+   "end": 28.36,
+   "speaker": "A"
+  },
+  {
+   "start": 29.36,
+   "end": 32.99,
+   "speaker": "A"
+  },
+  {
+   "start": 33.99,
+   "end": 37.27,
+   "speaker": "A"
+  },
+  {
+   "start": 38.27,
+   "end": 41.66,
+   "speaker": "A"
+  },
+  {
+   "start": 42.66,
+   "end": 45.69,
+   "speaker": "A"
+  },
+  {
+   "start": 46.69,
+   "end": 49.68,
+   "speaker": "A"
+  },
+  {
+   "start": 50.68,
+   "end": 54.01,
+   "speaker": "A"
+  },
+  {
+   "start": 55.01,
+   "end": 58.34,
+   "speaker": "A"
+  },
+  {
+   "start": 59.34,
+   "end": 62.22,
+   "speaker": "A"
+  },
+  {
+   "start": 63.22,
+   "end": 66.69,
+   "speaker": "A"
+  },
+  {
+   "start": 67.69,
+   "end": 70.74,
+   "speaker": "A"
+  },
+  {
+   "start": 71.74,
+   "end": 75.48,
+   "speaker": "A"
+  },
+  {
+   "start": 76.48,
+   "end": 80.83,
+   "speaker": "A"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 3.07,
+   "speaker": "A",
+   "text": "Hi. My name is Nora."
+  },
+  {
+   "start": 4.07,
+   "end": 7.89,
+   "speaker": "A",
+   "text": "I live in Pine Lake. It's a small town."
+  },
+  {
+   "start": 8.89,
+   "end": 12.26,
+   "speaker": "A",
+   "text": "About five thousand people live here."
+  },
+  {
+   "start": 13.26,
+   "end": 16.08,
+   "speaker": "A",
+   "text": "There is a big lake near the town."
+  },
+  {
+   "start": 17.08,
+   "end": 20.19,
+   "speaker": "A",
+   "text": "In summer, you can swim in the lake."
+  },
+  {
+   "start": 21.19,
+   "end": 24.63,
+   "speaker": "A",
+   "text": "In winter, the lake is white with ice."
+  },
+  {
+   "start": 25.63,
+   "end": 28.36,
+   "speaker": "A",
+   "text": "There are two schools in my town."
+  },
+  {
+   "start": 29.36,
+   "end": 32.99,
+   "speaker": "A",
+   "text": "There is one hospital and one library."
+  },
+  {
+   "start": 33.99,
+   "end": 37.27,
+   "speaker": "A",
+   "text": "The library is my favorite place."
+  },
+  {
+   "start": 38.27,
+   "end": 41.66,
+   "speaker": "A",
+   "text": "It's quiet, and you can read for free."
+  },
+  {
+   "start": 42.66,
+   "end": 45.69,
+   "speaker": "A",
+   "text": "There are three cafés on Lake Street."
+  },
+  {
+   "start": 46.69,
+   "end": 49.68,
+   "speaker": "A",
+   "text": "There is no cinema in Pine Lake."
+  },
+  {
+   "start": 50.68,
+   "end": 54.01,
+   "speaker": "A",
+   "text": "For a film, we go to the big city."
+  },
+  {
+   "start": 55.01,
+   "end": 58.34,
+   "speaker": "A",
+   "text": "The city is forty kilometers away."
+  },
+  {
+   "start": 59.34,
+   "end": 62.22,
+   "speaker": "A",
+   "text": "We have a market every Friday."
+  },
+  {
+   "start": 63.22,
+   "end": 66.69,
+   "speaker": "A",
+   "text": "You can buy fruit, bread and cheese there."
+  },
+  {
+   "start": 67.69,
+   "end": 70.74,
+   "speaker": "A",
+   "text": "There is a park in the center of town."
+  },
+  {
+   "start": 71.74,
+   "end": 75.48,
+   "speaker": "A",
+   "text": "Old people walk there, and children play."
+  },
+  {
+   "start": 76.48,
+   "end": 80.83,
+   "speaker": "A",
+   "text": "I like my town. It's small, but it's friendly."
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "type": "number_recognition",
+   "prompt": "Listen for the numbers. Write them as numbers, for example 12 or 300.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "People in Pine Lake: about"
+     },
+     {
+      "id": "2",
+      "text": "Schools:"
+     },
+     {
+      "id": "3",
+      "text": "Cafés on Lake Street:"
+     },
+     {
+      "id": "4",
+      "text": "The big city is ... kilometers away."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "5000",
+      "5,000",
+      "5 000",
+      "five thousand"
+     ],
+     "2": [
+      "2",
+      "two"
+     ],
+     "3": [
+      "3",
+      "three"
+     ],
+     "4": [
+      "40",
+      "forty"
+     ]
+    }
+   },
+   "explanation": "\"About five thousand people live here.\" / \"There are two schools.\" / \"There are three cafés on Lake Street.\" / \"The city is forty kilometers away.\" There is one hospital and one library."
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Are these sentences true or false?",
+   "data": {
+    "mode": "tf",
+    "statements": [
+     {
+      "id": "1",
+      "text": "There is a cinema in Pine Lake."
+     },
+     {
+      "id": "2",
+      "text": "The market is on Friday."
+     },
+     {
+      "id": "3",
+      "text": "You can swim in the lake in winter."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "F"
+     ],
+     "2": [
+      "T"
+     ],
+     "3": [
+      "F"
+     ]
+    }
+   },
+   "explanation": "1: \"There is no cinema in Pine Lake.\" 2: \"We have a market every Friday.\" 3: You can swim \"in summer\". \"In winter, the lake is white with ice.\""
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "What is Nora's favourite place?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "The park"
+     },
+     {
+      "id": "b",
+      "text": "The library"
+     },
+     {
+      "id": "c",
+      "text": "A café on Lake Street"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"The library is my favorite place. It's quiet, and you can read for free.\" She talks about the park and the cafés, but she does not say they are her favourite."
+  },
+  {
+   "type": "summary_completion",
+   "prompt": "Complete the text with words from the box. There are more words than gaps.",
+   "data": {
+    "max_words": 1,
+    "word_bank": [
+     "small",
+     "big",
+     "cheese",
+     "milk",
+     "play",
+     "swim",
+     "friendly",
+     "noisy"
+    ],
+    "text": "Pine Lake is a [[1]] town.\nAt the market, you can buy fruit, bread and [[2]].\nIn the park, old people walk and children [[3]].\nNora says her town is [[4]]."
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "small"
+     ],
+     "2": [
+      "cheese"
+     ],
+     "3": [
+      "play"
+     ],
+     "4": [
+      "friendly"
+     ]
+    }
+   },
+   "explanation": "\"It's a small town.\" / \"You can buy fruit, bread and cheese there.\" / \"Old people walk there, and children play.\" / \"It's small, but it's friendly.\" The lake is big, not the town."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "town",
+   "pos": "noun",
+   "ipa": "/taʊn/",
+   "definition": "a place where people live; smaller than a city",
+   "uzbek": "shaharcha",
+   "example": "I live in Pine Lake. It's a small town.",
+   "collocations": [
+    "a small town",
+    "my home town"
+   ],
+   "cefr": "A1",
+   "approved": true
+  },
+  {
+   "word": "lake",
+   "pos": "noun",
+   "ipa": "/leɪk/",
+   "definition": "a big area of water with land all around it",
+   "uzbek": "ko'l",
+   "example": "There is a big lake near the town.",
+   "collocations": [
+    "swim in the lake",
+    "a big lake"
+   ],
+   "cefr": "A1",
+   "approved": true
+  },
+  {
+   "word": "library",
+   "pos": "noun",
+   "ipa": "/ˈlaɪbrəri/",
+   "definition": "a place with many books that you can read or borrow",
+   "uzbek": "kutubxona",
+   "example": "The library is my favorite place.",
+   "collocations": [
+    "go to the library",
+    "the town library"
+   ],
+   "cefr": "A1",
+   "approved": true
+  },
+  {
+   "word": "market",
+   "pos": "noun",
+   "ipa": "/ˈmɑːkɪt/",
+   "definition": "a place outside where people buy and sell food and other things",
+   "uzbek": "bozor",
+   "example": "We have a market every Friday.",
+   "collocations": [
+    "a food market",
+    "at the market"
+   ],
+   "cefr": "A1",
+   "approved": true
+  },
+  {
+   "word": "quiet",
+   "pos": "adjective",
+   "ipa": "/ˈkwaɪət/",
+   "definition": "with very little noise",
+   "uzbek": "tinch, sokin",
+   "example": "It's quiet, and you can read for free.",
+   "collocations": [
+    "very quiet",
+    "a quiet place"
+   ],
+   "cefr": "A1",
+   "approved": true
+  },
+  {
+   "word": "friendly",
+   "pos": "adjective",
+   "ipa": "/ˈfrendli/",
+   "definition": "kind and nice to other people",
+   "uzbek": "samimiy, do'stona",
+   "example": "It's small, but it's friendly.",
+   "collocations": [
+    "friendly people",
+    "very friendly"
+   ],
+   "cefr": "A1",
+   "approved": true
+  }
+ ]
+}

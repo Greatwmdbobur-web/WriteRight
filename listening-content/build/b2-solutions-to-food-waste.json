@@ -1,0 +1,634 @@
+{
+ "slug": "b2-solutions-to-food-waste",
+ "title": "Rescuing Food: An Interview",
+ "summary": "The founder of a food-rescue charity explains how one night shift in a supermarket started it all, how surplus food becomes free meals, and what every household can do.",
+ "level": "B2",
+ "content_type": "interview",
+ "accent": "mixed",
+ "categories": [
+  "nature-environment",
+  "interviews"
+ ],
+ "pre_listening": {
+  "intro": "You will hear a radio interview with the founder of a charity that collects unwanted food and turns it into meals. The charity and the people are fictional.",
+  "warmup": [
+   "What food is most often thrown away in your home?",
+   "What happens to bread and cakes that shops don't sell by the end of the day?"
+  ],
+  "prediction": [
+   "What problems might a charity have when it tries to give away food from shops?"
+  ],
+  "tips": [
+   "The interviewer's questions tell you what the next part will be about. Use them to find your place in the questions."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Would a pay as you feel café work in your town? Why or why not?",
+   "Which of Joanna's three tips do you already follow? Which will you try?"
+  ],
+  "speaking": [
+   "Explain the difference between a use-by date and a best-before date to a younger family member."
+  ],
+  "writing": "Write a short article (140–170 words) for a student website: \"Five ways students can waste less food\".",
+  "critical": [
+   "Joanna says the charity rescued food \"by its own count\". Why might the interviewer use those words?"
+  ]
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 3,
+ "duration_band": "short",
+ "duration_sec": 201,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Chris Lane",
+   "role": "Radio interviewer",
+   "accent": "american"
+  },
+  {
+   "id": "B",
+   "name": "Joanna Bell",
+   "role": "Founder of the food-rescue charity Table Twice",
+   "accent": "british"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/b2-solutions-to-food-waste.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 11.8,
+   "speaker": "A"
+  },
+  {
+   "start": 12.45,
+   "end": 14.54,
+   "speaker": "B"
+  },
+  {
+   "start": 15.19,
+   "end": 18.07,
+   "speaker": "A"
+  },
+  {
+   "start": 18.72,
+   "end": 33.44,
+   "speaker": "B"
+  },
+  {
+   "start": 33.84,
+   "end": 41.9,
+   "speaker": "B"
+  },
+  {
+   "start": 42.55,
+   "end": 44.07,
+   "speaker": "A"
+  },
+  {
+   "start": 44.72,
+   "end": 63.64,
+   "speaker": "B"
+  },
+  {
+   "start": 64.29,
+   "end": 65.98,
+   "speaker": "A"
+  },
+  {
+   "start": 66.63,
+   "end": 84.8,
+   "speaker": "B"
+  },
+  {
+   "start": 85.2,
+   "end": 91.33,
+   "speaker": "B"
+  },
+  {
+   "start": 91.98,
+   "end": 94.3,
+   "speaker": "A"
+  },
+  {
+   "start": 94.95,
+   "end": 108.01,
+   "speaker": "B"
+  },
+  {
+   "start": 108.41,
+   "end": 119.95,
+   "speaker": "B"
+  },
+  {
+   "start": 120.6,
+   "end": 124.52,
+   "speaker": "A"
+  },
+  {
+   "start": 125.17,
+   "end": 144.86,
+   "speaker": "B"
+  },
+  {
+   "start": 145.51,
+   "end": 148.37,
+   "speaker": "A"
+  },
+  {
+   "start": 149.02,
+   "end": 159.05,
+   "speaker": "B"
+  },
+  {
+   "start": 159.7,
+   "end": 164.07,
+   "speaker": "A"
+  },
+  {
+   "start": 164.72,
+   "end": 179.25,
+   "speaker": "B"
+  },
+  {
+   "start": 179.9,
+   "end": 182.25,
+   "speaker": "A"
+  },
+  {
+   "start": 182.9,
+   "end": 193.82,
+   "speaker": "B"
+  },
+  {
+   "start": 194.22,
+   "end": 200.13,
+   "speaker": "B"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 11.8,
+   "speaker": "A",
+   "text": "My guest today runs a charity that has rescued, by its own count, enough food for more than a million meals over the last six years. Joanna Bell is the founder of Table Twice. Joanna, welcome."
+  },
+  {
+   "start": 12.45,
+   "end": 14.54,
+   "speaker": "B",
+   "text": "Thanks, Chris. Lovely to be here."
+  },
+  {
+   "start": 15.19,
+   "end": 18.07,
+   "speaker": "A",
+   "text": "Let's go back to the beginning. How did it all start?"
+  },
+  {
+   "start": 18.72,
+   "end": 33.44,
+   "speaker": "B",
+   "text": "Completely by accident. I was working nights in a supermarket while I was at university, and one of my jobs at closing time was to throw away the bread from the bakery counter. Perfectly good loaves, baked that morning, straight into the bin."
+  },
+  {
+   "start": 33.84,
+   "end": 41.9,
+   "speaker": "B",
+   "text": "Some nights it was three or four big bags. And I remember thinking, there are people in this city going to bed hungry, and I'm throwing this away."
+  },
+  {
+   "start": 42.55,
+   "end": 44.07,
+   "speaker": "A",
+   "text": "So what did you do?"
+  },
+  {
+   "start": 44.72,
+   "end": 63.64,
+   "speaker": "B",
+   "text": "Something quite small, at first. I asked the manager if I could take the bread to a homeless shelter round the corner. He said no, because of rules and paperwork. It took me about four months of emails to get a yes. That taught me my first lesson. Wasting food is easy. Giving it away is surprisingly complicated."
+  },
+  {
+   "start": 64.29,
+   "end": 65.98,
+   "speaker": "A",
+   "text": "And how does it work now?"
+  },
+  {
+   "start": 66.63,
+   "end": 84.8,
+   "speaker": "B",
+   "text": "Now we have about three hundred volunteers. Shops, bakeries and the city's wholesale fruit and vegetable market post their surplus food on our app at the end of the day. A volunteer nearby gets a notification, collects it, usually by bike or car, and takes it to one of our community kitchens."
+  },
+  {
+   "start": 85.2,
+   "end": 91.33,
+   "speaker": "B",
+   "text": "Our cooks turn it into meals, and anything we can't cook goes into a community fridge that anyone can use."
+  },
+  {
+   "start": 91.98,
+   "end": 94.3,
+   "speaker": "A",
+   "text": "People must ask you about safety."
+  },
+  {
+   "start": 94.95,
+   "end": 108.01,
+   "speaker": "B",
+   "text": "All the time, and they're right to. We follow the same food hygiene rules as any restaurant. And we spend a lot of time explaining date labels. A use-by date is about safety. After that date, you really shouldn't eat the food."
+  },
+  {
+   "start": 108.41,
+   "end": 119.95,
+   "speaker": "B",
+   "text": "A best-before date is about quality. After it, the food might be a bit less crisp or fresh, but it's usually perfectly safe. A lot of good food is thrown away because people confuse the two."
+  },
+  {
+   "start": 120.6,
+   "end": 124.52,
+   "speaker": "A",
+   "text": "Your kitchens work on a pay as you feel basis. What does that mean?"
+  },
+  {
+   "start": 125.17,
+   "end": 144.86,
+   "speaker": "B",
+   "text": "There are no prices. You eat, and then you give what you can, whether that's ten pounds, nothing at all, or an hour helping in the kitchen. It was important to us that nobody felt they were receiving charity. Students, pensioners, office workers and people who are really struggling all sit at the same tables, and nobody knows who paid what."
+  },
+  {
+   "start": 145.51,
+   "end": 148.37,
+   "speaker": "A",
+   "text": "Isn't there a risk that people with money pay nothing?"
+  },
+  {
+   "start": 149.02,
+   "end": 159.05,
+   "speaker": "B",
+   "text": "Some do, I'm sure. But on average it balances out surprisingly well. People who can afford it often pay more than a café would charge, because they like what we're doing."
+  },
+  {
+   "start": 159.7,
+   "end": 164.07,
+   "speaker": "A",
+   "text": "Shops and restaurants get a lot of the blame for food waste. Is that fair?"
+  },
+  {
+   "start": 164.72,
+   "end": 179.25,
+   "speaker": "B",
+   "text": "Partly. But in many wealthy countries, research suggests that a large share of food waste actually happens at home. That's the part nobody likes to hear. Bags of salad going slimy at the back of the fridge, leftovers that nobody eats."
+  },
+  {
+   "start": 179.9,
+   "end": 182.25,
+   "speaker": "A",
+   "text": "So what can our listeners do tonight?"
+  },
+  {
+   "start": 182.9,
+   "end": 193.82,
+   "speaker": "B",
+   "text": "Three things. Check your fridge before you go shopping, not after. Freeze bread you won't finish, because it toasts perfectly from frozen. And learn the difference between use-by and best-before."
+  },
+  {
+   "start": 194.22,
+   "end": 200.13,
+   "speaker": "B",
+   "text": "Honestly, if every household did just that, we'd need fewer volunteers. And I'd be delighted."
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "type": "short_answer",
+   "prompt": "Answer the questions. Write NO MORE THAN THREE WORDS OR A NUMBER for each answer.",
+   "data": {
+    "max_words": 3,
+    "items": [
+     {
+      "id": "1",
+      "text": "What did Joanna have to throw away at closing time?"
+     },
+     {
+      "id": "2",
+      "text": "How long did it take her to get permission to give it away?"
+     },
+     {
+      "id": "3",
+      "text": "How many volunteers does the charity have now?"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "bread",
+      "the bread",
+      "loaves",
+      "bakery bread",
+      "the loaves"
+     ],
+     "2": [
+      "about four months",
+      "four months",
+      "4 months",
+      "about 4 months"
+     ],
+     "3": [
+      "about three hundred",
+      "three hundred",
+      "300",
+      "about 300"
+     ]
+    }
+   },
+   "explanation": "\"to throw away the bread from the bakery counter\"; \"It took me about four months of emails to get a yes\"; \"Now we have about three hundred volunteers.\""
+  },
+  {
+   "type": "matching_information",
+   "prompt": "Match each term with the correct description. There are two extra descriptions.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "use-by date"
+     },
+     {
+      "id": "2",
+      "text": "best-before date"
+     },
+     {
+      "id": "3",
+      "text": "community fridge"
+     },
+     {
+      "id": "4",
+      "text": "pay as you feel"
+     }
+    ],
+    "options": [
+     {
+      "id": "a",
+      "text": "tells you when food may stop being safe to eat"
+     },
+     {
+      "id": "b",
+      "text": "is about how good the food tastes or looks, not safety"
+     },
+     {
+      "id": "c",
+      "text": "where food that cannot be cooked is left for anyone to take"
+     },
+     {
+      "id": "d",
+      "text": "customers decide what to give for their meal"
+     },
+     {
+      "id": "e",
+      "text": "a discount offered only to students and pensioners"
+     },
+     {
+      "id": "f",
+      "text": "where food from farmers is stored before it reaches shops"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "a"
+     ],
+     "2": [
+      "b"
+     ],
+     "3": [
+      "c"
+     ],
+     "4": [
+      "d"
+     ]
+    }
+   },
+   "explanation": "\"A use-by date is about safety\"; \"A best-before date is about quality\"; \"anything we can't cook goes into a community fridge that anyone can use\"; \"There are no prices. You eat, and then you give what you can.\" Students and pensioners are mentioned as people who eat there, not as a discount group."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "What was the \"first lesson\" Joanna learned?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Supermarket managers do not care about hungry people."
+     },
+     {
+      "id": "b",
+      "text": "It is much harder to give food away than to throw it away."
+     },
+     {
+      "id": "c",
+      "text": "Homeless shelters do not accept bread."
+     },
+     {
+      "id": "d",
+      "text": "Students should not work night shifts."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"Wasting food is easy. Giving it away is surprisingly complicated.\" The manager refused \"because of rules and paperwork\", not because he did not care, so a is not supported."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "What does Joanna suggest when she says \"That's the part nobody likes to hear\"?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Shops and restaurants refuse to admit how much food they waste."
+     },
+     {
+      "id": "b",
+      "text": "People prefer to blame businesses rather than accept that they waste food at home too."
+     },
+     {
+      "id": "c",
+      "text": "Research on food waste is often wrong."
+     },
+     {
+      "id": "d",
+      "text": "Listeners do not like hearing about salad."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "She has just said that shops get \"a lot of the blame\" but \"a large share of food waste actually happens at home\". The part that is unpleasant to hear is that ordinary households are responsible too."
+  },
+  {
+   "type": "gap_fill",
+   "prompt": "Complete the sentences. Write ONE WORD for each answer.",
+   "data": {
+    "max_words": 1,
+    "text": "Shops and bakeries post their surplus food on the charity's [[1]].\nVolunteers usually collect the food by [[2]] or car.\nJoanna did not want anyone to feel that they were receiving [[3]].\nBread can be toasted straight from [[4]]."
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "app"
+     ],
+     "2": [
+      "bike",
+      "bicycle"
+     ],
+     "3": [
+      "charity"
+     ],
+     "4": [
+      "frozen"
+     ]
+    }
+   },
+   "explanation": "\"post their surplus food on our app\"; \"collects it, usually by bike or car\"; \"nobody felt they were receiving charity\"; \"it toasts perfectly from frozen\"."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "surplus",
+   "pos": "noun / adjective",
+   "ipa": "/ˈsɜːpləs/",
+   "definition": "more of something than is needed or can be sold",
+   "uzbek": "ortiqcha (mahsulot)",
+   "example": "Shops post their surplus food on our app.",
+   "collocations": [
+    "surplus food",
+    "a surplus of"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "wholesale",
+   "pos": "adjective",
+   "ipa": "/ˈhəʊlseɪl/",
+   "definition": "selling goods in large amounts, usually to shops rather than to the public",
+   "uzbek": "ulgurji",
+   "example": "the city's wholesale fruit and vegetable market",
+   "collocations": [
+    "a wholesale market",
+    "wholesale prices"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "hygiene",
+   "pos": "noun",
+   "ipa": "/ˈhaɪdʒiːn/",
+   "definition": "keeping things clean to prevent illness",
+   "uzbek": "gigiyena, tozalik qoidalari",
+   "example": "We follow the same food hygiene rules as any restaurant.",
+   "collocations": [
+    "food hygiene",
+    "personal hygiene"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "use-by date",
+   "pos": "noun",
+   "ipa": "/ˈjuːz baɪ deɪt/",
+   "definition": "the date after which food may not be safe to eat",
+   "uzbek": "iste'mol qilishning oxirgi muddati",
+   "example": "A use-by date is about safety.",
+   "collocations": [
+    "past its use-by date",
+    "check the use-by date"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "best-before date",
+   "pos": "noun",
+   "ipa": "/ˌbest bɪˈfɔː deɪt/",
+   "definition": "the date until which food is at its best quality",
+   "uzbek": "sifat saqlanadigan muddat",
+   "example": "A best-before date is about quality.",
+   "collocations": [
+    "after the best-before date"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "struggle",
+   "pos": "verb",
+   "ipa": "/ˈstrʌɡl/",
+   "definition": "to have serious difficulties, for example with money",
+   "uzbek": "qiynalmoq",
+   "example": "People who are really struggling all sit at the same tables.",
+   "collocations": [
+    "struggle financially",
+    "struggle to pay"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "leftovers",
+   "pos": "noun",
+   "ipa": "/ˈleftəʊvəz/",
+   "definition": "food that has not been eaten at the end of a meal",
+   "uzbek": "ortib qolgan ovqat",
+   "example": "leftovers that nobody eats",
+   "collocations": [
+    "eat the leftovers",
+    "freeze leftovers"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "balance out",
+   "pos": "phrasal verb",
+   "ipa": "/ˈbæləns aʊt/",
+   "definition": "to become equal in the end, because different amounts cancel each other",
+   "uzbek": "oxir-oqibat tenglashmoq",
+   "example": "On average it balances out surprisingly well.",
+   "collocations": [
+    "it balances out",
+    "balance out the costs"
+   ],
+   "cefr": "B2",
+   "approved": true
+  }
+ ]
+}

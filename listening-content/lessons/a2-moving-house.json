@@ -1,0 +1,395 @@
+{
+ "slug": "a2-moving-house",
+ "title": "Moving Day",
+ "summary": "Megan is moving to a new apartment. She and her friend Chris plan the day: the van, the boxes and the times.",
+ "level": "A2",
+ "content_type": "conversation",
+ "accent": "american",
+ "difficulty": 2,
+ "featured": false,
+ "categories": [
+  "everyday-english",
+  "conversations",
+  "american-english"
+ ],
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Megan",
+   "role": "Moving to a new apartment",
+   "voice": "af_bella",
+   "accent": "american"
+  },
+  {
+   "id": "B",
+   "name": "Chris",
+   "role": "Megan's friend",
+   "voice": "am_adam",
+   "accent": "american"
+  }
+ ],
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "pre_listening": {
+  "intro": "Megan is moving to a new apartment on Saturday. Her friend Chris is going to help. They talk about the plan for the day.",
+  "warmup": [
+   "Have you ever moved to a new home? Was it easy or difficult?",
+   "What things are the hardest to move?"
+  ],
+  "prediction": [
+   "What will Megan and Chris need on moving day? Make a list."
+  ],
+  "tips": [
+   "Be careful: sometimes a speaker says one time and then changes it."
+  ]
+ },
+ "lines": [
+  {
+   "s": "B",
+   "t": "So, Megan, you're moving on Saturday. Let's make a plan."
+  },
+  {
+   "s": "A",
+   "t": "Thanks, Chris. Let's start at eight o'clock. No, wait. The van company opens at eight thirty. So let's meet at nine."
+  },
+  {
+   "s": "B",
+   "t": "OK, nine. Where are we picking up the van?"
+  },
+  {
+   "s": "A",
+   "t": "From Quick Move on Bridge Street. It's near the bank."
+  },
+  {
+   "s": "B",
+   "t": "How much does it cost?"
+  },
+  {
+   "s": "A",
+   "t": "Sixty dollars for the day. I already paid online."
+  },
+  {
+   "s": "B",
+   "t": "Great. How many boxes do you have?"
+  },
+  {
+   "s": "A",
+   "t": "Right now I have twenty. But I need about ten more for my books."
+  },
+  {
+   "s": "B",
+   "t": "I can bring some boxes from work. We have lots of empty ones."
+  },
+  {
+   "s": "A",
+   "t": "Oh, thank you. That's really helpful."
+  },
+  {
+   "s": "B",
+   "t": "What about the big things, like the bed and the sofa?"
+  },
+  {
+   "s": "A",
+   "t": "My brother Sam is coming at ten. He's really strong, so he can help with the sofa."
+  },
+  {
+   "s": "B",
+   "t": "Good. And how far is your new apartment?"
+  },
+  {
+   "s": "A",
+   "t": "It's only fifteen minutes by car. It's on the third floor, but there's an elevator."
+  },
+  {
+   "s": "B",
+   "t": "Lucky you. My last apartment was on the fifth floor, and there was no elevator."
+  },
+  {
+   "s": "A",
+   "t": "I remember. That was hard work. Let's finish at about four. Then I'm going to buy pizza for everyone."
+  },
+  {
+   "s": "B",
+   "t": "Sounds perfect. Should I bring anything else?"
+  },
+  {
+   "s": "A",
+   "t": "Maybe some tape for the boxes. I don't have enough."
+  },
+  {
+   "s": "B",
+   "t": "No problem. See you on Saturday at nine."
+  }
+ ],
+ "questions": [
+  {
+   "type": "number_recognition",
+   "prompt": "Listen for the numbers. Write a number for each answer.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "Megan and Chris are going to meet at ... o'clock."
+     },
+     {
+      "id": "2",
+      "text": "The van costs $ ... for the day."
+     },
+     {
+      "id": "3",
+      "text": "Right now, Megan has ... boxes."
+     },
+     {
+      "id": "4",
+      "text": "The new apartment is ... minutes away by car."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "9",
+      "9:00",
+      "9.00",
+      "nine"
+     ],
+     "2": [
+      "60",
+      "$60",
+      "sixty"
+     ],
+     "3": [
+      "20",
+      "twenty"
+     ],
+     "4": [
+      "15",
+      "fifteen"
+     ]
+    }
+   },
+   "explanation": "Megan first says eight, then changes it: \"So let's meet at nine.\" The van is \"Sixty dollars for the day.\" \"Right now I have twenty.\" The apartment is \"only fifteen minutes by car.\""
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "Why don't they meet at eight o'clock?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Chris has to work in the morning."
+     },
+     {
+      "id": "b",
+      "text": "The van company opens at eight thirty."
+     },
+     {
+      "id": "c",
+      "text": "Megan's brother can't come early."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "Megan says \"The van company opens at eight thirty. So let's meet at nine.\" Chris brings boxes from work, but he doesn't work on Saturday morning. Sam comes at ten, but that is not the reason."
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Are these sentences true or false?",
+   "data": {
+    "mode": "tf",
+    "statements": [
+     {
+      "id": "1",
+      "text": "Megan has already paid for the van."
+     },
+     {
+      "id": "2",
+      "text": "Chris is going to bring some empty boxes."
+     },
+     {
+      "id": "3",
+      "text": "Megan's brother is coming at nine."
+     },
+     {
+      "id": "4",
+      "text": "Chris's last apartment was on the third floor."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "T"
+     ],
+     "2": [
+      "T"
+     ],
+     "3": [
+      "F"
+     ],
+     "4": [
+      "F"
+     ]
+    }
+   },
+   "explanation": "1: \"I already paid online.\" 2: \"I can bring some boxes from work. We have lots of empty ones.\" 3: False. \"My brother Sam is coming at ten.\" 4: False. Megan's new apartment is on the third floor; Chris's last apartment \"was on the fifth floor\"."
+  },
+  {
+   "type": "ordering",
+   "prompt": "Put the plan for Saturday in the correct order.",
+   "data": {
+    "events": [
+     {
+      "id": "a",
+      "text": "Megan's brother arrives."
+     },
+     {
+      "id": "b",
+      "text": "Megan and Chris meet and get the van."
+     },
+     {
+      "id": "c",
+      "text": "Megan buys pizza for everyone."
+     },
+     {
+      "id": "d",
+      "text": "They finish moving."
+     }
+    ]
+   },
+   "answer": {
+    "order": [
+     "b",
+     "a",
+     "d",
+     "c"
+    ]
+   },
+   "explanation": "They meet at nine and get the van from Quick Move. Sam is \"coming at ten\". They \"finish at about four\", and \"Then I'm going to buy pizza for everyone.\""
+  },
+  {
+   "type": "gap_fill",
+   "prompt": "Complete the sentences with ONE word from the conversation.",
+   "data": {
+    "max_words": 1,
+    "text": "Megan needs about ten more boxes for her [[1]].\nChris is going to bring some [[2]] for the boxes."
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "books"
+     ],
+     "2": [
+      "tape"
+     ]
+    }
+   },
+   "explanation": "\"I need about ten more for my books.\" / \"Maybe some tape for the boxes. I don't have enough.\""
+  }
+ ],
+ "vocab": [
+  {
+   "word": "move",
+   "pos": "verb",
+   "ipa": "/muːv/",
+   "definition": "to go and live in a different home",
+   "uzbek": "ko'chmoq",
+   "example": "You're moving on Saturday.",
+   "collocations": [
+    "move house",
+    "move to a new apartment"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "van",
+   "pos": "noun",
+   "ipa": "/væn/",
+   "definition": "a vehicle, bigger than a car, for carrying things",
+   "uzbek": "furgon, yuk mashinasi",
+   "example": "Where are we picking up the van?",
+   "collocations": [
+    "rent a van",
+    "pick up the van"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "pick up",
+   "pos": "phrasal verb",
+   "ipa": "/pɪk ʌp/",
+   "definition": "to go and get something or someone",
+   "uzbek": "olib ketmoq",
+   "example": "We're picking up the van from Quick Move.",
+   "collocations": [
+    "pick up a car",
+    "pick someone up"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "empty",
+   "pos": "adjective",
+   "ipa": "/ˈempti/",
+   "definition": "with nothing inside",
+   "uzbek": "bo'sh",
+   "example": "We have lots of empty boxes.",
+   "collocations": [
+    "an empty box",
+    "an empty room"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "helpful",
+   "pos": "adjective",
+   "ipa": "/ˈhelpfəl/",
+   "definition": "useful; making things easier for someone",
+   "uzbek": "foydali, yordam beradigan",
+   "example": "That's really helpful.",
+   "collocations": [
+    "really helpful",
+    "helpful advice"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "elevator",
+   "pos": "noun",
+   "ipa": "/ˈelɪveɪtər/",
+   "definition": "a machine that carries people up and down in a building (British English: lift)",
+   "uzbek": "lift",
+   "example": "It's on the third floor, but there's an elevator.",
+   "collocations": [
+    "take the elevator",
+    "there's no elevator"
+   ],
+   "cefr": "A2",
+   "approved": true
+  }
+ ],
+ "post_listening": {
+  "discussion": [
+   "Would you ask friends to help you move, or pay a company? Why?",
+   "What is the best way to say thank you to friends who help you?"
+  ],
+  "speaking": [
+   "With a partner, plan a moving day. Decide the time, the transport, who helps and what you need to bring."
+  ],
+  "writing": "Write a message (40–60 words) to a friend. Ask them to help you move. Give the day, the time and the plan."
+ }
+}

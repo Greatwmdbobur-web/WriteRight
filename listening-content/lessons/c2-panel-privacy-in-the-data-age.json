@@ -1,0 +1,621 @@
+{
+ "slug": "c2-panel-privacy-in-the-data-age",
+ "title": "Is Privacy Dead? A Panel Debate",
+ "summary": "A technologist, a data protection lawyer and an investigative journalist argue about consent, metadata, anonymous data and who should protect our privacy. Dense argument with concessions and pointed irony.",
+ "level": "C2",
+ "content_type": "debate",
+ "accent": "mixed",
+ "difficulty": 5,
+ "featured": false,
+ "categories": [
+  "science-technology",
+  "debates"
+ ],
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Helen Ward",
+   "role": "Moderator",
+   "voice": "bf_emma",
+   "accent": "british"
+  },
+  {
+   "id": "B",
+   "name": "Marcus Bell",
+   "role": "Software engineer, recommendation systems",
+   "voice": "am_adam",
+   "accent": "american"
+  },
+  {
+   "id": "C",
+   "name": "Ruth Okafor",
+   "role": "Data protection lawyer",
+   "voice": "bf_lily",
+   "accent": "british"
+  },
+  {
+   "id": "D",
+   "name": "Owen Marsh",
+   "role": "Investigative journalist",
+   "voice": "bm_george",
+   "accent": "british"
+  }
+ ],
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "pre_listening": {
+  "intro": "You will hear a public panel debate with three fictional experts. They agree on some facts but differ sharply on solutions. Listen for how they challenge, concede and qualify.",
+  "warmup": [
+   "When did you last read the privacy policy of an app before clicking \"accept\"?",
+   "What could someone learn about you from your phone's location history alone?"
+  ],
+  "prediction": [
+   "Which speaker do you expect to be most optimistic about technology? Why?"
+  ],
+  "tips": [
+   "Short reactions such as \"Fair enough\" or \"In theory\" carry a lot of meaning at this level.",
+   "Keep track of who proposes a solution and who criticises it."
+  ]
+ },
+ "lines": [
+  {
+   "section": "Part 1: Is privacy dead?"
+  },
+  {
+   "s": "A",
+   "t": "Good evening, and welcome to tonight's debate. There's a phrase you hear surprisingly often in technology circles: privacy is dead, get used to it. Tonight we'll test that claim with three people who come at it from very different directions."
+  },
+  {
+   "s": "A",
+   "t": "Marcus Bell has spent fifteen years designing recommendation systems for online shops. Ruth Okafor is a data protection lawyer. And Owen Marsh is an investigative journalist. Marcus, is privacy dead?"
+  },
+  {
+   "s": "B",
+   "t": "No, but it's been transformed, and we haven't caught up with the transformation. For most of history, privacy meant keeping certain facts hidden. Today almost nobody's facts are hidden in that sense. What matters now is what's done with them."
+  },
+  {
+   "s": "B",
+   "t": "And I'd be the first to admit that the business model of the free internet is, essentially, that you pay with information rather than money. Most people, when they think about it, accept that trade."
+  },
+  {
+   "s": "C",
+   "t": "When they think about it. That phrase is doing a lot of work in your sentence, Marcus."
+  },
+  {
+   "s": "B",
+   "t": "Fair enough."
+  },
+  {
+   "s": "C",
+   "t": "The legal model we built rests on something called notice and consent. A company tells you what it will do with your data, you agree, and the matter is settled. But nobody reads the notices."
+  },
+  {
+   "s": "C",
+   "t": "One well-known estimate suggested that reading every privacy policy you meet in a year would take weeks of your life. So people click accept the way you'd swat a fly. Lawyers call it consent fatigue. I'd call it a fiction we've all agreed to maintain."
+  },
+  {
+   "section": "Part 2: What the data reveals"
+  },
+  {
+   "s": "A",
+   "t": "Owen, where does journalism fit into this?"
+  },
+  {
+   "s": "D",
+   "t": "Right at the sharp end. My job depends on people being able to tell me things without their employer, or the government, finding out. And what worries me most isn't the content of messages, which is increasingly encrypted. It's the metadata: who called whom, when, for how long, and from where."
+  },
+  {
+   "s": "D",
+   "t": "If a civil servant calls a reporter three times the evening before a story breaks, nobody needs to read the conversation. The pattern tells the story."
+  },
+  {
+   "s": "B",
+   "t": "I'd actually agree with Owen there, and I'd go further. The real shift isn't collection, it's inference. A well-trained system doesn't need you to tell it you're pregnant, or unwell, or thinking of leaving your job."
+  },
+  {
+   "s": "B",
+   "t": "It can infer those things, sometimes with uncomfortable accuracy, from changes in what you buy or when you're awake. You never disclosed anything, and yet something has been revealed."
+  },
+  {
+   "s": "A",
+   "t": "Doesn't that undermine your own optimism?"
+  },
+  {
+   "s": "B",
+   "t": "It complicates it. But it also points to technical answers. There are techniques now, differential privacy is one, where you add carefully calculated statistical noise to data, so that patterns across a population remain visible but no individual can be picked out. We can build systems that learn without knowing who you are."
+  },
+  {
+   "s": "C",
+   "t": "In theory. My caution is with the word anonymous. Time and again, data sets described as anonymous have turned out to be re-identifiable once they're combined with other information: a postcode, a date of birth, a few locations."
+  },
+  {
+   "s": "C",
+   "t": "Anonymity isn't a property a company can simply declare. It's a claim that has to survive testing, and many don't."
+  },
+  {
+   "section": "Part 3: Nothing to hide?"
+  },
+  {
+   "s": "A",
+   "t": "Let me put to you the argument many listeners will be thinking. If I've done nothing wrong, why should I care?"
+  },
+  {
+   "s": "D",
+   "t": "Because privacy was never mainly about wrongdoing. It's about power. The question isn't whether you have something to hide; it's who gets to know what about whom, and what they can do with it."
+  },
+  {
+   "s": "D",
+   "t": "The person with nothing to hide today may find that the rules change tomorrow, or that an innocent pattern looks suspicious to an algorithm. And frankly, the nothing to hide argument is usually made by people who've never had to hide anything."
+  },
+  {
+   "s": "B",
+   "t": "That's slightly unfair. Plenty of thoughtful people make it."
+  },
+  {
+   "s": "D",
+   "t": "Perhaps. I'll withdraw the frankly, but not the point."
+  },
+  {
+   "section": "Part 4: Who should fix it?"
+  },
+  {
+   "s": "A",
+   "t": "So, solutions. Marcus?"
+  },
+  {
+   "s": "B",
+   "t": "Give people real control. Clear dashboards where you can see what's held about you and delete it with one click. And build privacy into the design from the very start, rather than bolting it on afterwards."
+  },
+  {
+   "s": "C",
+   "t": "I support privacy by design, and in Europe it's actually written into data protection law. But I'm wary of the control dashboard. It sounds empowering, yet it hands the work back to the individual, the same exhausted individual who didn't read the policy."
+  },
+  {
+   "s": "C",
+   "t": "And it misunderstands the problem, which is increasingly collective. If your cousin uploads their genetic data to a family history website, they've disclosed something about you too, and you were never asked. No dashboard fixes that."
+  },
+  {
+   "s": "C",
+   "t": "That's why the law has moved towards principles like data minimisation: collect only what you need, for a stated purpose, and no more."
+  },
+  {
+   "s": "D",
+   "t": "And laws are only as good as their enforcement. Regulators are often small, slow and outgunned by the companies they oversee."
+  },
+  {
+   "s": "C",
+   "t": "That I won't argue with."
+  },
+  {
+   "s": "A",
+   "t": "We're almost out of time. One sentence each, please. Owen."
+  },
+  {
+   "s": "D",
+   "t": "I'll simply confess that, preparing for tonight, I found the home towns, the running routes and the holiday photos of both my fellow panellists in about ten minutes, which rather answers the question we started with."
+  },
+  {
+   "s": "B",
+   "t": "Privacy isn't dead, but it needs engineers who treat it as a design requirement rather than a legal nuisance."
+  },
+  {
+   "s": "C",
+   "t": "Privacy is less a secret we each keep than a condition we build together, and at the moment we're building it badly."
+  },
+  {
+   "s": "A",
+   "t": "Marcus Bell, Ruth Okafor and Owen Marsh, thank you all."
+  }
+ ],
+ "questions": [
+  {
+   "type": "matching_speakers",
+   "prompt": "Which speaker expresses each view? Choose Marcus, Ruth or Owen.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "The current system of agreeing to terms is a pretence everyone goes along with."
+     },
+     {
+      "id": "2",
+      "text": "Records of who contacts whom can endanger journalists' sources."
+     },
+     {
+      "id": "3",
+      "text": "Computer systems can work out personal facts that users never shared."
+     },
+     {
+      "id": "4",
+      "text": "Simply calling data anonymous does not make it so."
+     },
+     {
+      "id": "5",
+      "text": "Privacy is fundamentally a question of power."
+     },
+     {
+      "id": "6",
+      "text": "Personal control panels put the burden back on individuals."
+     }
+    ],
+    "options": [
+     {
+      "id": "M",
+      "text": "Marcus"
+     },
+     {
+      "id": "R",
+      "text": "Ruth"
+     },
+     {
+      "id": "O",
+      "text": "Owen"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "R"
+     ],
+     "2": [
+      "O"
+     ],
+     "3": [
+      "M"
+     ],
+     "4": [
+      "R"
+     ],
+     "5": [
+      "O"
+     ],
+     "6": [
+      "R"
+     ]
+    }
+   },
+   "explanation": "1: Ruth on consent: \"a fiction we've all agreed to maintain\". 2: Owen: \"who called whom, when\" and the civil servant example. 3: Marcus: \"The real shift isn't collection, it's inference.\" 4: Ruth: \"Anonymity isn't a property a company can simply declare.\" 5: Owen: \"It's about power.\" 6: Ruth on dashboards: \"it hands the work back to the individual\". Marcus proposes the dashboards; he does not criticise them."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "What does Ruth imply when she says \"That phrase is doing a lot of work in your sentence\"?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Marcus's claim depends on a condition that rarely holds."
+     },
+     {
+      "id": "b",
+      "text": "Marcus is speaking for too long."
+     },
+     {
+      "id": "c",
+      "text": "Marcus has worked very hard to prepare his answer."
+     },
+     {
+      "id": "d",
+      "text": "Most people do in fact think carefully about their data."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "a"
+     ]
+    }
+   },
+   "explanation": "Marcus said people accept the trade \"when they think about it\". Ruth repeats the phrase and then shows that people do not think about it: \"nobody reads the notices\". So his argument rests on a condition that is rarely true. Option d is the opposite of her point."
+  },
+  {
+   "type": "note_completion",
+   "prompt": "Complete the notes. Write NO MORE THAN TWO WORDS for each answer.",
+   "data": {
+    "title": "Privacy debate: key ideas",
+    "max_words": 2,
+    "text": "Legal model: notice and [[1]]\nPeople click accept without reading: consent [[2]]\nDifferential privacy: add statistical [[3]] so no individual can be picked out\nRe-identification: combine data with a postcode, a date of birth or a few [[4]]\nLegal principle: data [[5]] = collect only what you need for a stated purpose"
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "consent"
+     ],
+     "2": [
+      "fatigue"
+     ],
+     "3": [
+      "noise"
+     ],
+     "4": [
+      "locations"
+     ],
+     "5": [
+      "minimisation",
+      "minimization"
+     ]
+    }
+   },
+   "explanation": "Ruth: \"notice and consent\", \"consent fatigue\", \"a postcode, a date of birth, a few locations\", \"data minimisation\". Marcus: \"add carefully calculated statistical noise to data\"."
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Choose True, False or Not Given.",
+   "data": {
+    "mode": "tfng",
+    "statements": [
+     {
+      "id": "1",
+      "text": "Marcus has designed recommendation systems for a decade and a half."
+     },
+     {
+      "id": "2",
+      "text": "Owen says the content of most messages is now easy for governments to read."
+     },
+     {
+      "id": "3",
+      "text": "According to Ruth, privacy by design is part of data protection law in Europe."
+     },
+     {
+      "id": "4",
+      "text": "Marcus has personally built systems that use differential privacy."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "T"
+     ],
+     "2": [
+      "F"
+     ],
+     "3": [
+      "T"
+     ],
+     "4": [
+      "NG"
+     ]
+    }
+   },
+   "explanation": "1: \"fifteen years designing recommendation systems\". 2: Owen says content \"is increasingly encrypted\"; his worry is metadata. 3: \"in Europe it's actually written into data protection law\". 4: Marcus describes the technique but never says whether he has used it."
+  },
+  {
+   "type": "speaker_attitude",
+   "prompt": "What is the speaker doing in each short remark?",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "Marcus: \"Fair enough.\""
+     },
+     {
+      "id": "2",
+      "text": "Owen: \"I'll withdraw the frankly, but not the point.\""
+     },
+     {
+      "id": "3",
+      "text": "Ruth: \"That I won't argue with.\""
+     }
+    ],
+    "options": [
+     {
+      "id": "concede",
+      "text": "accepting a criticism of his or her own claim"
+     },
+     {
+      "id": "soften",
+      "text": "softening the tone while keeping the position"
+     },
+     {
+      "id": "endorse",
+      "text": "agreeing with a point made by another speaker"
+     },
+     {
+      "id": "mock",
+      "text": "making fun of another speaker"
+     },
+     {
+      "id": "doubt",
+      "text": "expressing doubt about a technical solution"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "concede"
+     ],
+     "2": [
+      "soften"
+     ],
+     "3": [
+      "endorse"
+     ]
+    }
+   },
+   "explanation": "1: Marcus accepts Ruth's criticism of his phrase \"when they think about it\". 2: after Marcus calls him \"slightly unfair\", Owen drops the word frankly but keeps his argument. 3: Ruth agrees with Owen that regulators are \"small, slow and outgunned\". Doubt about a technical solution (Ruth's \"In theory\") is not one of these three remarks."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "Why does Ruth mention a cousin's genetic data?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "To show that family history websites break the law."
+     },
+     {
+      "id": "b",
+      "text": "To show that one person's choices can expose others who were never asked."
+     },
+     {
+      "id": "c",
+      "text": "To argue that genetic data should never be collected."
+     },
+     {
+      "id": "d",
+      "text": "To support Marcus's proposal for better dashboards."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"They've disclosed something about you too, and you were never asked. No dashboard fixes that.\" She uses it to show the problem is \"collective\" and to argue against dashboards, so d is wrong. She does not say the websites break the law or call for a ban."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "What is the purpose of Owen's final remark?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "To demonstrate, with some irony, how easily personal information can be found."
+     },
+     {
+      "id": "b",
+      "text": "To apologise for investigating the other panellists."
+     },
+     {
+      "id": "c",
+      "text": "To argue that public figures deserve less privacy than others."
+     },
+     {
+      "id": "d",
+      "text": "To suggest that social media should be banned."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "a"
+     ]
+    }
+   },
+   "explanation": "He found the panellists' \"home towns, the running routes and the holiday photos\" in \"about ten minutes\", \"which rather answers the question we started with\", that is, whether privacy is dead. \"I'll simply confess\" is ironic, not a real apology."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "consent",
+   "pos": "noun",
+   "ipa": "/kənˈsent/",
+   "definition": "permission or agreement to let something happen",
+   "uzbek": "rozilik",
+   "example": "The legal model rests on something called notice and consent.",
+   "collocations": [
+    "give consent",
+    "informed consent"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "metadata",
+   "pos": "noun",
+   "ipa": "/ˈmetədeɪtə/",
+   "definition": "information about other data, such as who sent a message, when and from where",
+   "uzbek": "metama'lumotlar (ma'lumot haqidagi ma'lumot)",
+   "example": "What worries me most is the metadata.",
+   "collocations": [
+    "collect metadata",
+    "phone metadata"
+   ],
+   "cefr": "C2",
+   "approved": true
+  },
+  {
+   "word": "inference",
+   "pos": "noun",
+   "ipa": "/ˈɪnfərəns/",
+   "definition": "a conclusion reached from facts or patterns rather than from direct statements",
+   "uzbek": "xulosa chiqarish",
+   "example": "The real shift isn't collection, it's inference.",
+   "collocations": [
+    "draw an inference",
+    "make inferences"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "undermine",
+   "pos": "verb",
+   "ipa": "/ˌʌndəˈmaɪn/",
+   "definition": "to make something weaker or less certain",
+   "uzbek": "zaiflashtirmoq, putur yetkazmoq",
+   "example": "Doesn't that undermine your own optimism?",
+   "collocations": [
+    "undermine confidence",
+    "undermine an argument"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "bolt on",
+   "pos": "phrasal verb",
+   "ipa": "/ˌbəʊlt ˈɒn/",
+   "definition": "to add something later as an extra part instead of including it from the start",
+   "uzbek": "keyinchalik qo'shimcha sifatida biriktirmoq",
+   "example": "Build privacy in from the start, rather than bolting it on afterwards.",
+   "collocations": [
+    "bolt on a feature",
+    "a bolted-on solution"
+   ],
+   "cefr": "C2",
+   "approved": true
+  },
+  {
+   "word": "outgunned",
+   "pos": "adjective",
+   "ipa": "/ˌaʊtˈɡʌnd/",
+   "definition": "having much less power or resources than an opponent",
+   "uzbek": "kuchi ancha ustun raqib oldida ojiz qolgan",
+   "example": "Regulators are often outgunned by the companies they oversee.",
+   "collocations": [
+    "completely outgunned",
+    "outgunned by"
+   ],
+   "cefr": "C2",
+   "approved": true
+  },
+  {
+   "word": "enforcement",
+   "pos": "noun",
+   "ipa": "/ɪnˈfɔːsmənt/",
+   "definition": "making sure that people obey a law or rule",
+   "uzbek": "qonun ijrosini ta'minlash",
+   "example": "Laws are only as good as their enforcement.",
+   "collocations": [
+    "law enforcement",
+    "strict enforcement"
+   ],
+   "cefr": "C1",
+   "approved": true
+  }
+ ],
+ "post_listening": {
+  "discussion": [
+   "Do you agree with Owen that privacy is \"about power\" rather than about hiding wrongdoing?",
+   "Which solution is more realistic in your country: better technology, stronger laws, or more careful users?"
+  ],
+  "speaking": [
+   "Take one speaker's side and defend it for ninety seconds, then answer one objection from a partner."
+  ],
+  "writing": "Write an essay of 300-350 words: \"Free online services are a fair trade: we pay with data instead of money.\" To what extent do you agree?",
+  "critical": [
+   "Each speaker's job may shape their view. Explain how, and decide whether this makes any argument weaker."
+  ]
+ }
+}

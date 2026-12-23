@@ -1,0 +1,484 @@
+{
+ "slug": "a1-lost-cat",
+ "title": "Where Is Snow?",
+ "summary": "A little boy, Ali, can't find his white cat. Listen to the story and find out where she is.",
+ "level": "A1",
+ "content_type": "story",
+ "accent": "british",
+ "categories": [
+  "short-stories",
+  "british-english"
+ ],
+ "pre_listening": {
+  "intro": "This is a short story about a boy and his cat.",
+  "warmup": [
+   "Do you have a pet? What is its name?",
+   "Where do cats like to sleep?"
+  ],
+  "prediction": [
+   "The cat is lost. Where do you think it is?"
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Did you ever lose something important? What did you do?",
+   "Is a poster a good idea for a lost pet? Why?"
+  ],
+  "speaking": [
+   "Tell the story of Snow to a partner. Use: first, then, at six o'clock, at the end."
+  ],
+  "writing": "Write a poster for a lost pet (30–40 words): the name, colour, size and your phone number."
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 1,
+ "duration_band": "short",
+ "duration_sec": 115,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Narrator",
+   "role": "Storyteller",
+   "accent": "british"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/a1-lost-cat.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 8.43,
+   "speaker": "A"
+  },
+  {
+   "start": 9.43,
+   "end": 17.0,
+   "speaker": "A"
+  },
+  {
+   "start": 18.0,
+   "end": 22.61,
+   "speaker": "A"
+  },
+  {
+   "start": 23.61,
+   "end": 28.75,
+   "speaker": "A"
+  },
+  {
+   "start": 29.75,
+   "end": 36.54,
+   "speaker": "A"
+  },
+  {
+   "start": 37.54,
+   "end": 42.12,
+   "speaker": "A"
+  },
+  {
+   "start": 43.12,
+   "end": 48.54,
+   "speaker": "A"
+  },
+  {
+   "start": 49.54,
+   "end": 55.66,
+   "speaker": "A"
+  },
+  {
+   "start": 56.66,
+   "end": 62.57,
+   "speaker": "A"
+  },
+  {
+   "start": 63.57,
+   "end": 69.97,
+   "speaker": "A"
+  },
+  {
+   "start": 70.97,
+   "end": 75.26,
+   "speaker": "A"
+  },
+  {
+   "start": 76.26,
+   "end": 82.43,
+   "speaker": "A"
+  },
+  {
+   "start": 83.43,
+   "end": 88.33,
+   "speaker": "A"
+  },
+  {
+   "start": 89.33,
+   "end": 96.05,
+   "speaker": "A"
+  },
+  {
+   "start": 97.05,
+   "end": 100.47,
+   "speaker": "A"
+  },
+  {
+   "start": 101.47,
+   "end": 108.31,
+   "speaker": "A"
+  },
+  {
+   "start": 109.31,
+   "end": 113.86,
+   "speaker": "A"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 8.43,
+   "speaker": "A",
+   "text": "This is Ali. He is eight years old. He lives in a small house with a garden."
+  },
+  {
+   "start": 9.43,
+   "end": 17.0,
+   "speaker": "A",
+   "text": "Ali has a cat. Her name is Snow. She is white, and she has blue eyes."
+  },
+  {
+   "start": 18.0,
+   "end": 22.61,
+   "speaker": "A",
+   "text": "Every morning, Snow sleeps on Ali's bed."
+  },
+  {
+   "start": 23.61,
+   "end": 28.75,
+   "speaker": "A",
+   "text": "But today is different. Snow is not on the bed."
+  },
+  {
+   "start": 29.75,
+   "end": 36.54,
+   "speaker": "A",
+   "text": "Ali looks in the kitchen. No cat. He looks in the garden. No cat."
+  },
+  {
+   "start": 37.54,
+   "end": 42.12,
+   "speaker": "A",
+   "text": "Ali is very sad. He starts to cry."
+  },
+  {
+   "start": 43.12,
+   "end": 48.54,
+   "speaker": "A",
+   "text": "His mother says, \"Don't cry, Ali. Let's look together.\""
+  },
+  {
+   "start": 49.54,
+   "end": 55.66,
+   "speaker": "A",
+   "text": "They look under the table and behind the sofa. Nothing."
+  },
+  {
+   "start": 56.66,
+   "end": 62.57,
+   "speaker": "A",
+   "text": "Then Ali's mother has an idea. \"Let's make a poster.\""
+  },
+  {
+   "start": 63.57,
+   "end": 69.97,
+   "speaker": "A",
+   "text": "Ali draws a picture of Snow. His mother writes their phone number."
+  },
+  {
+   "start": 70.97,
+   "end": 75.26,
+   "speaker": "A",
+   "text": "They put the poster on a tree in the street."
+  },
+  {
+   "start": 76.26,
+   "end": 82.43,
+   "speaker": "A",
+   "text": "At six o'clock, the phone rings. It is their neighbour, Anna."
+  },
+  {
+   "start": 83.43,
+   "end": 88.33,
+   "speaker": "A",
+   "text": "\"Hello! There's a white cat in my car!\" she says."
+  },
+  {
+   "start": 89.33,
+   "end": 96.05,
+   "speaker": "A",
+   "text": "Ali runs next door. Snow is in Anna's car, on the back seat."
+  },
+  {
+   "start": 97.05,
+   "end": 100.47,
+   "speaker": "A",
+   "text": "She is sleeping. She is fine."
+  },
+  {
+   "start": 101.47,
+   "end": 108.31,
+   "speaker": "A",
+   "text": "Ali is very happy. He takes Snow home and gives her some fish."
+  },
+  {
+   "start": 109.31,
+   "end": 113.86,
+   "speaker": "A",
+   "text": "Tonight, Snow is sleeping on Ali's bed again."
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "type": "multiple_choice",
+   "prompt": "Where is Snow?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "behind the sofa"
+     },
+     {
+      "id": "b",
+      "text": "in a tree in the street"
+     },
+     {
+      "id": "c",
+      "text": "in the neighbour's car"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "c"
+     ]
+    }
+   },
+   "explanation": "Anna says \"There's a white cat in my car!\" and \"Snow is in Anna's car, on the back seat.\" They look behind the sofa, but she is not there. The poster is on a tree, not the cat."
+  },
+  {
+   "type": "ordering",
+   "prompt": "Put the story in the correct order.",
+   "data": {
+    "events": [
+     {
+      "id": "a",
+      "text": "The phone rings."
+     },
+     {
+      "id": "b",
+      "text": "Ali looks in the kitchen."
+     },
+     {
+      "id": "c",
+      "text": "Ali draws a picture of Snow."
+     },
+     {
+      "id": "d",
+      "text": "Ali gives Snow some fish."
+     },
+     {
+      "id": "e",
+      "text": "Ali runs next door."
+     }
+    ]
+   },
+   "answer": {
+    "order": [
+     "b",
+     "c",
+     "a",
+     "e",
+     "d"
+    ]
+   },
+   "explanation": "\"Ali looks in the kitchen.\" Then \"Ali draws a picture of Snow.\" Then \"At six o'clock, the phone rings.\" Then \"Ali runs next door.\" At the end \"He takes Snow home and gives her some fish.\""
+  },
+  {
+   "type": "summary_completion",
+   "prompt": "Complete the text with words from the box. There are more words than gaps.",
+   "data": {
+    "max_words": 1,
+    "text": "Snow is a white cat with blue [[1]].\nAli and his mother make a [[2]].\nThey put it on a [[3]] in the street.\nThe phone rings at [[4]] o'clock.",
+    "word_bank": [
+     "eyes",
+     "ears",
+     "poster",
+     "cake",
+     "tree",
+     "door",
+     "six",
+     "eight"
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "eyes"
+     ],
+     "2": [
+      "poster"
+     ],
+     "3": [
+      "tree"
+     ],
+     "4": [
+      "six"
+     ]
+    }
+   },
+   "explanation": "\"she has blue eyes\" / \"Let's make a poster.\" / \"They put the poster on a tree in the street.\" / \"At six o'clock, the phone rings.\" Ali is eight years old, but the phone rings at six."
+  },
+  {
+   "type": "speaker_attitude",
+   "prompt": "How does Ali feel? Choose the best word.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "when he can't find Snow"
+     },
+     {
+      "id": "2",
+      "text": "when he finds Snow"
+     }
+    ],
+    "options": [
+     {
+      "id": "sad",
+      "text": "sad"
+     },
+     {
+      "id": "happy",
+      "text": "happy"
+     },
+     {
+      "id": "angry",
+      "text": "angry"
+     },
+     {
+      "id": "bored",
+      "text": "bored"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "sad"
+     ],
+     "2": [
+      "happy"
+     ]
+    }
+   },
+   "explanation": "1: \"Ali is very sad. He starts to cry.\" 2: \"Ali is very happy.\" He is never angry or bored."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "garden",
+   "pos": "noun",
+   "ipa": "/ˈɡɑːdn/",
+   "definition": "a place next to a house with grass, flowers or trees",
+   "uzbek": "bog', hovli",
+   "example": "He lives in a small house with a garden.",
+   "collocations": [
+    "in the garden",
+    "a small garden"
+   ],
+   "cefr": "A1",
+   "approved": true
+  },
+  {
+   "word": "cry",
+   "pos": "verb",
+   "ipa": "/kraɪ/",
+   "definition": "to have water come from your eyes because you are sad",
+   "uzbek": "yig'lamoq",
+   "example": "Ali is very sad. He starts to cry.",
+   "collocations": [
+    "start to cry",
+    "don't cry"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "poster",
+   "pos": "noun",
+   "ipa": "/ˈpəʊstə/",
+   "definition": "a big paper with a picture or words, for a wall or a tree",
+   "uzbek": "e'lon, plakat",
+   "example": "Let's make a poster.",
+   "collocations": [
+    "make a poster",
+    "put up a poster"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "neighbour",
+   "pos": "noun",
+   "ipa": "/ˈneɪbə/",
+   "definition": "a person who lives next to you",
+   "uzbek": "qo'shni",
+   "example": "It is their neighbour, Anna.",
+   "collocations": [
+    "my neighbour",
+    "next-door neighbour"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "next door",
+   "pos": "adverb",
+   "ipa": "/ˌnekst ˈdɔː/",
+   "definition": "in the house next to yours",
+   "uzbek": "qo'shni uyga, yonidagi uyda",
+   "example": "Ali runs next door.",
+   "collocations": [
+    "live next door",
+    "go next door"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "behind",
+   "pos": "preposition",
+   "ipa": "/bɪˈhaɪnd/",
+   "definition": "at the back of something",
+   "uzbek": "orqasida",
+   "example": "They look behind the sofa.",
+   "collocations": [
+    "behind the sofa",
+    "behind the door"
+   ],
+   "cefr": "A1",
+   "approved": true
+  }
+ ]
+}

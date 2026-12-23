@@ -1,0 +1,81 @@
+{
+ "slug": "a1-a-day-at-the-beach",
+ "title": "A Day at the Beach",
+ "summary": "Lucy and her family spend a hot Sunday at the beach. Listen for what they do, eat and find.",
+ "level": "A1", "content_type": "story", "accent": "british", "difficulty": 1, "featured": false,
+ "categories": ["short-stories", "everyday-english", "british-english"],
+ "speakers": [
+  {"id": "A", "name": "Lucy", "role": "Storyteller, ten years old", "voice": "bf_emma", "accent": "british"}
+ ],
+ "settings": {"transcript": "after", "exam_max_plays": 2, "exam_allow_pause": false},
+ "pre_listening": {
+  "intro": "Lucy is ten years old. She tells us about a Sunday at the beach with her family.",
+  "warmup": ["Do you like the beach or the mountains?", "What do you eat on a hot day?"],
+  "prediction": ["What can a family do at the beach? Make a list: swim, ..."],
+  "tips": ["Listen for words like first, then and after lunch. They tell you the order."]
+ },
+ "lines": [
+  {"s": "A", "t": "Hello. My name is Lucy, and I'm ten years old."},
+  {"s": "A", "t": "Today is Sunday, and it's very hot."},
+  {"s": "A", "t": "My family and I are at the beach."},
+  {"s": "A", "t": "We go there by car. It takes one hour."},
+  {"s": "A", "t": "My dad has a big blue umbrella."},
+  {"s": "A", "t": "My mum has a bag with sandwiches and water."},
+  {"s": "A", "t": "First, my brother Ben and I swim in the sea."},
+  {"s": "A", "t": "The water is cold, but it's fun."},
+  {"s": "A", "t": "Then we make a sandcastle. It's very big!"},
+  {"s": "A", "t": "At one o'clock, we eat our lunch."},
+  {"s": "A", "t": "We have cheese sandwiches, apples and orange juice."},
+  {"s": "A", "t": "After lunch, Dad is sleeping under the umbrella."},
+  {"s": "A", "t": "Mum is reading a book."},
+  {"s": "A", "t": "Ben and I are looking for shells."},
+  {"s": "A", "t": "I find seven white shells. Ben finds three."},
+  {"s": "A", "t": "At four o'clock, we buy ice cream."},
+  {"s": "A", "t": "My ice cream is chocolate. Ben's ice cream is strawberry."},
+  {"s": "A", "t": "At six o'clock, we go home."},
+  {"s": "A", "t": "We are tired, but we are very happy."},
+  {"s": "A", "t": "I love the beach!"}
+ ],
+ "questions": [
+  {"type": "ordering", "prompt": "Put Lucy's day in the correct order.",
+   "data": {"events": [
+     {"id": "a", "text": "Lucy and Ben swim in the sea."},
+     {"id": "b", "text": "The family eats lunch."},
+     {"id": "c", "text": "They buy ice cream."},
+     {"id": "d", "text": "Lucy and Ben make a sandcastle."},
+     {"id": "e", "text": "Lucy and Ben look for shells."}]},
+   "answer": {"order": ["a", "d", "b", "e", "c"]},
+   "explanation": "\"First, my brother Ben and I swim in the sea.\" \"Then we make a sandcastle.\" \"At one o'clock, we eat our lunch.\" After lunch \"Ben and I are looking for shells.\" \"At four o'clock, we buy ice cream.\""},
+  {"type": "true_false_not_given", "prompt": "Are these sentences true or false?",
+   "data": {"mode": "tf", "statements": [
+     {"id": "1", "text": "It is cold today."},
+     {"id": "2", "text": "The family goes to the beach by car."},
+     {"id": "3", "text": "Dad reads a book after lunch."}]},
+   "answer": {"items": {"1": ["F"], "2": ["T"], "3": ["F"]}},
+   "explanation": "1: Lucy says \"it's very hot\". Only the sea water is cold. 2: \"We go there by car.\" 3: \"Dad is sleeping under the umbrella. Mum is reading a book.\" Mum reads, not Dad."},
+  {"type": "short_answer", "prompt": "Answer the questions. Write ONE WORD or A NUMBER.",
+   "data": {"max_words": 1, "items": [
+     {"id": "1", "text": "How old is Lucy?"},
+     {"id": "2", "text": "How many shells does Lucy find?"},
+     {"id": "3", "text": "What flavour is Ben's ice cream?"}]},
+   "answer": {"items": {"1": ["10", "ten"], "2": ["7", "seven"], "3": ["strawberry"]}},
+   "explanation": "\"I'm ten years old.\" / \"I find seven white shells. Ben finds three.\" Three is Ben's number, not Lucy's. / \"Ben's ice cream is strawberry.\" Lucy's ice cream is chocolate."},
+  {"type": "gap_fill", "prompt": "Complete the sentences with ONE word from the story.",
+   "data": {"text": "Dad has a big blue [[1]].\nThe water in the sea is [[2]], but it's fun.", "max_words": 1},
+   "answer": {"items": {"1": ["umbrella"], "2": ["cold"]}},
+   "explanation": "\"My dad has a big blue umbrella.\" / \"The water is cold, but it's fun.\""}
+ ],
+ "vocab": [
+  {"word": "beach", "pos": "noun", "ipa": "/biːtʃ/", "definition": "the land with sand next to the sea", "uzbek": "plyaj, dengiz sohili", "example": "My family and I are at the beach.", "collocations": ["at the beach", "go to the beach"], "cefr": "A1", "approved": true},
+  {"word": "sea", "pos": "noun", "ipa": "/siː/", "definition": "a very big area of salt water", "uzbek": "dengiz", "example": "Ben and I swim in the sea.", "collocations": ["swim in the sea", "by the sea"], "cefr": "A1", "approved": true},
+  {"word": "umbrella", "pos": "noun", "ipa": "/ʌmˈbrelə/", "definition": "a thing you hold or put up to stop the sun or rain", "uzbek": "soyabon", "example": "Dad is sleeping under the umbrella.", "collocations": ["under the umbrella", "a beach umbrella"], "cefr": "A2", "approved": true},
+  {"word": "sandcastle", "pos": "noun", "ipa": "/ˈsændkɑːsl/", "definition": "a small castle that children make from sand", "uzbek": "qumdan yasalgan qasr", "example": "Then we make a sandcastle.", "collocations": ["make a sandcastle", "a big sandcastle"], "cefr": "A2", "approved": true},
+  {"word": "shell", "pos": "noun", "ipa": "/ʃel/", "definition": "the hard outside part of a small sea animal; you find shells on the beach", "uzbek": "chig'anoq", "example": "I find seven white shells.", "collocations": ["look for shells", "a white shell"], "cefr": "A2", "approved": true},
+  {"word": "tired", "pos": "adjective", "ipa": "/ˈtaɪəd/", "definition": "wanting to rest or sleep", "uzbek": "charchagan", "example": "We are tired, but we are very happy.", "collocations": ["very tired", "feel tired"], "cefr": "A1", "approved": true}
+ ],
+ "post_listening": {
+  "discussion": ["Do you go to a beach, a lake or a river in summer?", "What do you like to eat on a day out?"],
+  "speaking": ["Tell a partner about a day out with your family. Where do you go? What do you do?"],
+  "writing": "Write 5 sentences about a day out with your family. Use first, then and after lunch."
+ }
+}

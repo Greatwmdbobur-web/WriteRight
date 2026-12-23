@@ -1,0 +1,66 @@
+{
+ "slug": "a1-dictation-my-family",
+ "title": "Dictation: Malika's Family",
+ "summary": "Malika from Tashkent talks about her family. Listen, then write six sentences exactly as you hear them.",
+ "level": "A1", "content_type": "dictation", "accent": "british", "difficulty": 1, "featured": false,
+ "categories": ["everyday-english", "british-english"],
+ "speakers": [
+  {"id": "A", "name": "Malika", "role": "Student", "voice": "bf_emma", "accent": "british", "speed": 0.9}
+ ],
+ "settings": {"transcript": "after", "exam_max_plays": 3, "exam_allow_pause": true},
+ "pre_listening": {
+  "intro": "First listen to the whole text. Then write each sentence. In Practice mode you can play each sentence many times.",
+  "warmup": ["How many people are in your family?", "What do your parents do?"],
+  "tips": ["Listen for small words: a, the, in, on, at.", "Write the numbers as words, for example five.", "Check your spelling at the end."]
+ },
+ "lines": [
+  {"s": "A", "t": "My name is Malika, and I live in Tashkent."},
+  {"s": "A", "t": "There are five people in my family."},
+  {"s": "A", "t": "My father is a doctor at a big hospital."},
+  {"s": "A", "t": "My mother is a teacher. She teaches English."},
+  {"s": "A", "t": "I have one brother and one sister."},
+  {"s": "A", "t": "My brother is ten, and he likes football."},
+  {"s": "A", "t": "My sister is a baby. Her name is Nodira."},
+  {"s": "A", "t": "She is one year old, and she is very small."},
+  {"s": "A", "t": "We live in a flat on the fourth floor."},
+  {"s": "A", "t": "On Sundays, we visit my grandparents in Samarkand."},
+  {"s": "A", "t": "My grandmother makes plov for lunch. It is delicious."},
+  {"s": "A", "t": "I love my family very much."}
+ ],
+ "questions": [
+  {"type": "dictation", "prompt": "Sentence 1: write what you hear.", "line": 1, "points": 2,
+   "explanation": "\"There are\" is for more than one thing. \"Five people\": people is the plural of person."},
+  {"type": "dictation", "prompt": "Sentence 2: write what you hear.", "line": 2, "points": 2,
+   "explanation": "Listen for \"a doctor\" and \"a big hospital\". Don't forget the small word \"at\"."},
+  {"type": "dictation", "prompt": "Sentence 3: write what you hear.", "line": 4, "points": 2,
+   "explanation": "\"One brother and one sister\": the word \"one\" comes two times."},
+  {"type": "dictation", "prompt": "Sentence 4: write what you hear.", "line": 5, "points": 2,
+   "explanation": "\"He likes football\": with he and she, the verb ends in -s."},
+  {"type": "dictation", "prompt": "Sentence 5: write what you hear.", "line": 8, "points": 2,
+   "explanation": "\"In a flat\" and \"on the fourth floor\". Fourth is spelled F, O, U, R, T, H."},
+  {"type": "dictation", "prompt": "Sentence 6: write what you hear.", "line": 9, "points": 2,
+   "explanation": "\"On Sundays\" has a capital S. \"Grandparents\" is one word."},
+  {"type": "multiple_choice", "prompt": "What does Malika's grandmother make for lunch?",
+   "data": {"options": [{"id": "a", "text": "soup"}, {"id": "b", "text": "plov"}, {"id": "c", "text": "bread"}]},
+   "answer": {"items": {"q": ["b"]}},
+   "explanation": "\"My grandmother makes plov for lunch. It is delicious.\""},
+  {"type": "short_answer", "prompt": "Answer the questions. Write ONE WORD or A NUMBER.",
+   "data": {"max_words": 1, "items": [
+     {"id": "1", "text": "What is the baby's name?"},
+     {"id": "2", "text": "What does Malika's mother teach?"}]},
+   "answer": {"items": {"1": ["Nodira"], "2": ["English"]}},
+   "explanation": "\"Her name is Nodira.\" / \"My mother is a teacher. She teaches English.\""}
+ ],
+ "vocab": [
+  {"word": "people", "pos": "noun", "ipa": "/ˈpiːpl/", "definition": "more than one person", "uzbek": "odamlar, kishilar", "example": "There are five people in my family.", "collocations": ["five people", "a lot of people"], "cefr": "A1", "approved": true},
+  {"word": "hospital", "pos": "noun", "ipa": "/ˈhɒspɪtl/", "definition": "a big building where doctors help ill people", "uzbek": "kasalxona, shifoxona", "example": "My father is a doctor at a big hospital.", "collocations": ["work at a hospital", "go to hospital"], "cefr": "A1", "approved": true},
+  {"word": "floor", "pos": "noun", "ipa": "/flɔː/", "definition": "one level of a building", "uzbek": "qavat", "example": "We live in a flat on the fourth floor.", "collocations": ["the fourth floor", "the ground floor"], "cefr": "A1", "approved": true},
+  {"word": "grandparents", "pos": "noun", "ipa": "/ˈɡrænpeərənts/", "definition": "the mother and father of your mother or father", "uzbek": "buvi va buva", "example": "We visit my grandparents in Samarkand.", "collocations": ["visit my grandparents", "my grandparents' house"], "cefr": "A1", "approved": true},
+  {"word": "delicious", "pos": "adjective", "ipa": "/dɪˈlɪʃəs/", "definition": "very good to eat", "uzbek": "mazali", "example": "My grandmother makes plov. It is delicious.", "collocations": ["delicious food", "really delicious"], "cefr": "A2", "approved": true}
+ ],
+ "post_listening": {
+  "discussion": ["Who lives in your home?", "What do you do with your family on Sundays?"],
+  "speaking": ["Tell a partner about your family in five sentences."],
+  "writing": "Write 6 sentences about your family, like Malika. Use: There are..., My father is..., I have..."
+ }
+}

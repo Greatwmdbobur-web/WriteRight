@@ -2,7 +2,8 @@ import Link from "next/link";
 import { requireRole } from "@/lib/auth";
 import ActionForm from "@/components/listening/ActionForm";
 import { BUILTIN_LESSONS } from "@/lib/listening/builtin";
-import { installBuiltIn } from "./actions";
+import { installBuiltIn, publishReviewed } from "./actions";
+import { LEVELS } from "@/lib/listening/types";
 
 export const metadata = { title: "Admin analytics" };
 
@@ -14,6 +15,9 @@ export default async function Admin() {
     supabase.rpc("listening_admin_stats"),
     supabase.from("listening_attempts").select("lesson_id,percent,listening_lessons(title,id)").limit(10000),
   ]);
+  const { data: waiting } = await supabase.from("listening_lessons").select("level").eq("status", "review").limit(2000);
+  const waitBy = new Map<string, number>();
+  for (const w of waiting ?? []) waitBy.set(w.level as string, (waitBy.get(w.level as string) ?? 0) + 1);
   const s = data as S | null;
   const byLesson = new Map<number, { title: string; sum: number; n: number }>();
   for (const a of hard ?? []) {
@@ -31,8 +35,23 @@ export default async function Admin() {
         <h2 className="mb-1 font-extrabold">Built-in lessons</h2>
         <p className="muted text-sm">Listening Academy ships {BUILTIN_LESSONS.length} original lessons with synthetic voices (A1 to C2, plus a 40-question IELTS-style test). Installing them again updates the text and audio but keeps students&apos; results. You become the owner, and the quality checklist is ticked in your name.</p>
         <ActionForm action={installBuiltIn} submit="Install or update built-in lessons" reset={false}>
-          <label className="mt-2 flex items-center gap-2 text-sm"><input type="checkbox" name="publish" defaultChecked /> Publish them now</label>
+          <label className="mt-2 flex items-center gap-2 text-sm"><input type="checkbox" name="publish" defaultChecked /> Publish the reviewed ones now</label>
+          <p className="muted mt-1 text-xs">New lessons written with AI help always go to &quot;Under review&quot; first. Nothing new is shown to students until you publish it below.</p>
         </ActionForm>
+      </section>
+      <section className="la-card">
+        <h2 className="mb-1 font-extrabold">Under review: {waiting?.length ?? 0} lessons</h2>
+        <p className="muted text-sm">These lessons were written with AI help and use synthetic voices. Open them in the <Link className="link" href="/listening/teach">Teacher studio</Link>, listen and check the answers. Publishing ticks the quality checklist in your name.</p>
+        <div className="mt-3 flex flex-wrap gap-2">
+          {LEVELS.map((lv) => (
+            <ActionForm key={lv} action={publishReviewed} submit={`Publish ${lv} (${waitBy.get(lv) ?? 0})`} reset={false}>
+              <input type="hidden" name="level" value={lv} />
+            </ActionForm>
+          ))}
+          <ActionForm action={publishReviewed} submit={`Publish all (${waiting?.length ?? 0})`} reset={false}>
+            <input type="hidden" name="level" value="" />
+          </ActionForm>
+        </div>
       </section>
       <section className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
         {[["Registered users", s?.users], ["Students", s?.students], ["Active students (7 days)", s?.active_students], ["Published lessons", `${s?.published ?? 0} / ${s?.lessons ?? 0}`], ["Listening attempts", s?.attempts], ["Learning minutes", s?.minutes]].map(([k, v]) => (

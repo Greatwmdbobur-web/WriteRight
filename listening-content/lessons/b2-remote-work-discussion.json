@@ -1,0 +1,105 @@
+{
+ "slug": "b2-remote-work-discussion",
+ "title": "Office or Home? A Team Decides",
+ "summary": "A team leader and two colleagues talk honestly about remote and office work before writing a new hybrid policy. Listen for opinions, concessions and the final compromise.",
+ "level": "B2", "content_type": "conversation", "accent": "mixed", "difficulty": 3, "featured": false,
+ "categories": ["business-english", "conversations"],
+ "speakers": [
+  {"id": "A", "name": "Laura", "role": "Team leader", "voice": "bf_emma", "accent": "british"},
+  {"id": "B", "name": "Marcus", "role": "Account manager", "voice": "am_michael", "accent": "american"},
+  {"id": "C", "name": "Nadia", "role": "Junior designer, joined six months ago", "voice": "af_bella", "accent": "american"}
+ ],
+ "settings": {"transcript": "after", "exam_max_plays": 2, "exam_allow_pause": false},
+ "pre_listening": {
+  "intro": "You will hear three colleagues at a small agency. Their team leader, Laura, wants their views before she writes a new policy on working from home.",
+  "warmup": ["Would you prefer to work or study from home, in an office or a mix of both? Why?", "What can people learn in an office that is hard to learn online?"],
+  "prediction": ["Who do you think will want more office days: the experienced colleague or the new one? Why?"],
+  "tips": ["Listen for phrases that show agreement with conditions: \"as long as\", \"I can live with\", \"on one condition\"."]
+ },
+ "lines": [
+  {"s": "A", "t": "Right, thanks for staying on, both of you. I need your honest views before I write the new policy. As you know, our lease on this floor ends in March, and management wants to know how much office space we actually need."},
+  {"s": "B", "t": "Well, you know where I stand. Since we started working from home, I've got back about two hours a day. My commute was an hour each way, on a good day."},
+  {"s": "C", "t": "Two hours? I hadn't realised it was that bad."},
+  {"s": "B", "t": "And honestly, my work hasn't suffered. If anything, I get more done at home. Nobody stops by my desk to chat about the weekend when I'm trying to finish a proposal."},
+  {"s": "A", "t": "I don't doubt that, Marcus. Your numbers have been great. Nadia, you joined in the middle of all this. How has it been for you?"},
+  {"s": "C", "t": "Mixed, to be honest. I like the flexibility, but I've been here six months and there are people in this company I've only ever seen as a small square on a screen."},
+  {"s": "C", "t": "When I started, I didn't know who to ask about anything, and I didn't want to send a message for every tiny question. So I just guessed, and sometimes I guessed wrong."},
+  {"s": "B", "t": "That's fair. I suppose I learned most of my job by overhearing people. You know, listening to how senior colleagues handled difficult clients on the phone."},
+  {"s": "C", "t": "Exactly. You can't overhear anything on a video call. Everything is scheduled. There's no space for those accidental conversations."},
+  {"s": "A", "t": "That's what worries me too. Our best ideas used to come from random chats in the kitchen. Last year we produced fewer new campaign ideas than in any year I can remember, though I can't prove the two things are connected."},
+  {"s": "B", "t": "With respect, Laura, that could be the market. Clients were cutting their budgets all year."},
+  {"s": "A", "t": "Could be. I'm not jumping to conclusions. But I don't want to go back to five days in the office either. That would be a step backwards, and frankly we'd lose good people."},
+  {"s": "B", "t": "You'd lose at least one."},
+  {"s": "A", "t": "Point taken. So here's what I'm thinking. Two anchor days a week, Tuesday and Thursday, when the whole team is in. The rest of the week, people work wherever they work best."},
+  {"s": "C", "t": "I'd be happy with that. Could we use the anchor days for the collaborative stuff, though? There's no point coming in just to sit on video calls with headphones on."},
+  {"s": "A", "t": "Absolutely. Meetings, workshops, training. Focused work stays at home."},
+  {"s": "B", "t": "I can live with two days, as long as they're fixed. What I can't stand is the vague come in when it makes sense approach. Then nobody knows who'll be there, and you travel an hour to an empty office."},
+  {"s": "A", "t": "Agreed. Fixed days. And I'd suggest we pair new starters with a buddy who comes in on the same days, so nobody's left to guess the way Nadia did."},
+  {"s": "C", "t": "I wish I'd had that."},
+  {"s": "B", "t": "One more thing. If we're giving up desks, can we get proper meeting rooms? At the moment there's one, and it's always booked."},
+  {"s": "A", "t": "That's the plan. Fewer desks, more rooms. Let's try it for three months, then run an anonymous survey and see whether it's working."},
+  {"s": "B", "t": "Fine by me. Though I'm warning you now, if the trains are as bad as they were, I'll be the one complaining in the survey."},
+  {"s": "A", "t": "I'd expect nothing less."}
+ ],
+ "questions": [
+  {"type": "matching_speakers", "prompt": "Who says or suggests each thing? Choose Laura (L), Marcus (M) or Nadia (N).",
+   "data": {"items": [
+     {"id": "1", "text": "Working from home has made me more productive."},
+     {"id": "2", "text": "Being new and working remotely made it hard to know who to ask."},
+     {"id": "3", "text": "A fall in creative ideas might have a different cause."},
+     {"id": "4", "text": "A full return to the office would make staff leave."},
+     {"id": "5", "text": "Office days should be used for working together, not for working alone."},
+     {"id": "6", "text": "New employees should have a partner who is in the office on the same days."}],
+    "options": [{"id": "L", "text": "Laura"}, {"id": "M", "text": "Marcus"}, {"id": "N", "text": "Nadia"}]},
+   "answer": {"items": {"1": ["M"], "2": ["N"], "3": ["M"], "4": ["L"], "5": ["N"], "6": ["L"]}},
+   "explanation": "1: Marcus: \"If anything, I get more done at home.\" 2: Nadia: \"I didn't know who to ask about anything.\" 3: Marcus answers Laura's point about fewer ideas with \"that could be the market\". Laura only says she \"can't prove\" a link; she does not offer another cause. 4: Laura: \"frankly we'd lose good people.\" Marcus's reply supports this, but Laura is the one who says it. 5: Nadia suggests using anchor days \"for the collaborative stuff\"; Laura then agrees. 6: Laura: \"pair new starters with a buddy who comes in on the same days.\""},
+  {"type": "multiple_choice", "prompt": "Why does Laura mention the lease at the start?",
+   "data": {"options": [
+     {"id": "a", "text": "The company is moving to a cheaper building in another area."},
+     {"id": "b", "text": "The company has to decide how much office space it really needs."},
+     {"id": "c", "text": "The rent is going up, so staff must come in more often."},
+     {"id": "d", "text": "Management has already decided to close the office."}]},
+   "answer": {"items": {"q": ["b"]}},
+   "explanation": "Laura: \"our lease on this floor ends in March, and management wants to know how much office space we actually need.\" Nothing is said about moving, higher rent or a decision to close."},
+  {"type": "multiple_choice", "prompt": "What is Marcus most strongly against?",
+   "data": {"options": [
+     {"id": "a", "text": "Coming into the office on any day of the week."},
+     {"id": "b", "text": "A system where people come in whenever they want, with no fixed days."},
+     {"id": "c", "text": "Replacing desks with meeting rooms."},
+     {"id": "d", "text": "Asking the team for feedback in a survey."}]},
+   "answer": {"items": {"q": ["b"]}},
+   "explanation": "Marcus: \"What I can't stand is the vague come in when it makes sense approach.\" He accepts two fixed days (\"I can live with two days\"), he asks for more meeting rooms himself, and he agrees to the survey (\"Fine by me\")."},
+  {"type": "speaker_attitude", "prompt": "Choose the attitude or function that best describes each remark.",
+   "data": {"items": [
+     {"id": "1", "text": "Laura, about the drop in ideas: \"I'm not jumping to conclusions.\""},
+     {"id": "2", "text": "Marcus: \"You'd lose at least one.\""},
+     {"id": "3", "text": "Nadia, about the buddy idea: \"I wish I'd had that.\""},
+     {"id": "4", "text": "Laura, at the very end: \"I'd expect nothing less.\""}],
+    "options": [{"id": "caution", "text": "caution"}, {"id": "warning", "text": "a half-joking warning"}, {"id": "regret", "text": "regret"}, {"id": "humour", "text": "gentle teasing"}, {"id": "anger", "text": "anger"}]},
+   "answer": {"items": {"1": ["caution"], "2": ["warning"], "3": ["regret"], "4": ["humour"]}},
+   "explanation": "1: Laura admits she \"can't prove the two things are connected\", so she is being careful. 2: Marcus means that he himself might leave if everyone had to return five days a week; Laura replies \"Point taken\". 3: \"I wish I'd had that\" shows Nadia is sorry she had no buddy when she started. 4: Marcus says he will complain in the survey and Laura teases him in a friendly way. Nobody sounds angry."},
+  {"type": "short_answer", "prompt": "Answer the questions. Write NO MORE THAN THREE WORDS.",
+   "data": {"max_words": 3, "items": [
+     {"id": "1", "text": "Which days will be the team's anchor days?"},
+     {"id": "2", "text": "How long will the new plan be tried before it is reviewed?"},
+     {"id": "3", "text": "How will the team give feedback on the plan?"}]},
+   "answer": {"items": {"1": ["Tuesday and Thursday", "Tuesdays and Thursdays", "Tue and Thu"], "2": ["three months", "3 months", "for three months", "for 3 months"], "3": ["anonymous survey", "an anonymous survey", "a survey", "survey", "in a survey", "in an anonymous survey"]}},
+   "explanation": "Laura: \"Two anchor days a week, Tuesday and Thursday\" and \"Let's try it for three months, then run an anonymous survey.\""}
+ ],
+ "vocab": [
+  {"word": "commute", "pos": "noun", "ipa": "/kəˈmjuːt/", "definition": "the journey you make to work and back every day", "uzbek": "ishga borib-kelish yo'li", "example": "My commute was an hour each way.", "collocations": ["a long commute", "the daily commute"], "cefr": "B1", "approved": true},
+  {"word": "flexibility", "pos": "noun", "ipa": "/ˌfleksəˈbɪləti/", "definition": "the freedom to change when, where or how you do something", "uzbek": "moslashuvchanlik, erkinlik", "example": "I like the flexibility of working from home.", "collocations": ["more flexibility", "flexibility to choose"], "cefr": "B2", "approved": true},
+  {"word": "overhear", "pos": "verb", "ipa": "/ˌəʊvəˈhɪə/", "definition": "to hear what other people are saying without them talking to you", "uzbek": "tasodifan eshitib qolmoq", "example": "I learned most of my job by overhearing people.", "collocations": ["overhear a conversation", "happen to overhear"], "cefr": "B2", "approved": true},
+  {"word": "jump to conclusions", "pos": "idiom", "ipa": "/dʒʌmp tə kənˈkluːʒnz/", "definition": "to decide something is true too quickly, without enough evidence", "uzbek": "shoshilib xulosa chiqarmoq", "example": "I'm not jumping to conclusions.", "collocations": ["don't jump to conclusions", "be quick to jump to conclusions"], "cefr": "B2", "approved": true},
+  {"word": "collaborative", "pos": "adjective", "ipa": "/kəˈlæbərətɪv/", "definition": "done by people working together", "uzbek": "hamkorlikdagi, birgalikdagi", "example": "Could we use the anchor days for the collaborative stuff?", "collocations": ["collaborative work", "a collaborative project"], "cefr": "C1", "approved": true},
+  {"word": "lease", "pos": "noun", "ipa": "/liːs/", "definition": "a legal agreement to rent a building or space for a period of time", "uzbek": "ijara shartnomasi", "example": "Our lease on this floor ends in March.", "collocations": ["sign a lease", "the lease ends"], "cefr": "B2", "approved": true},
+  {"word": "anonymous", "pos": "adjective", "ipa": "/əˈnɒnɪməs/", "definition": "done without giving your name", "uzbek": "anonim, ism ko'rsatilmagan", "example": "Let's run an anonymous survey.", "collocations": ["an anonymous survey", "remain anonymous"], "cefr": "B2", "approved": true},
+  {"word": "point taken", "pos": "phrase", "ipa": "/pɔɪnt ˈteɪkən/", "definition": "said to show you understand and accept what someone has said", "uzbek": "fikringiz tushunarli, qabul qilindi", "example": "Point taken. So here's what I'm thinking.", "collocations": [], "cefr": "B2", "approved": true}
+ ],
+ "post_listening": {
+  "discussion": ["Whose situation do you understand best: Marcus's or Nadia's? Why?", "Is a fixed two-day plan fair for everyone in a team? Who might it not suit?"],
+  "speaking": ["Role-play: you are Laura. Explain the new hybrid plan to a colleague who was not at the meeting."],
+  "writing": "Write an email (130–160 words) from Laura to the whole team explaining the new plan and the reasons for it.",
+  "critical": ["Laura notices fewer new ideas last year. Why is it difficult to prove that remote work caused this?"]
+ }
+}

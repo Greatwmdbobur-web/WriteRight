@@ -1,0 +1,607 @@
+{
+ "slug": "c2-documentary-measuring-time",
+ "title": "Documentary: From Shadows to Atoms",
+ "summary": "A documentary on how people measured time, from sundials and water clocks to the pendulum, the sea clock and the atomic clock, with a museum curator who questions some of the familiar stories.",
+ "level": "C2",
+ "content_type": "documentary",
+ "accent": "mixed",
+ "difficulty": 5,
+ "featured": false,
+ "categories": [
+  "science-technology",
+  "history",
+  "documentaries"
+ ],
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Narrator",
+   "role": "Documentary narrator",
+   "voice": "bf_emma",
+   "accent": "british"
+  },
+  {
+   "id": "B",
+   "name": "Marcus Bell",
+   "role": "Curator of a museum of timekeeping",
+   "voice": "am_adam",
+   "accent": "american"
+  }
+ ],
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "pre_listening": {
+  "intro": "This is a radio documentary about the history of timekeeping. A narrator tells the story in order, and a museum curator adds comments, qualifications and the occasional correction to popular versions of the story.",
+  "warmup": [
+   "How often do you check the time in a normal day, and on what?",
+   "How do you think people knew the time before clocks existed?"
+  ],
+  "prediction": [
+   "Which inventions do you expect the documentary to mention, and in what order?"
+  ],
+  "tips": [
+   "Dates are spoken as words, for example \"sixteen fifty-six\". Write them as numbers in your notes.",
+   "Listen for the curator's hedges and corrections: \"I'd be cautious about\", \"there's some truth in that\"."
+  ]
+ },
+ "lines": [
+  {
+   "section": "Part 1: Shadows and water"
+  },
+  {
+   "s": "A",
+   "t": "For most of human history, nobody needed to know the time to the minute. The sun rose, it climbed, it sank, and that was, broadly speaking, enough. This is the story of how that changed, and of how we finally stopped trusting the sky and handed the job to atoms."
+  },
+  {
+   "s": "A",
+   "t": "In Egypt, more than three thousand years ago, people were already using shadow clocks, and sundials spread across the ancient world. But a sundial measures something rather different from what we mean by an hour."
+  },
+  {
+   "s": "B",
+   "t": "In many ancient societies, daylight was divided into twelve parts, whatever the season. So a summer hour was considerably longer than a winter hour. Historians call these temporal hours. To a Roman, an hour was not a fixed quantity but a fraction of a day that stretched and shrank through the year."
+  },
+  {
+   "s": "A",
+   "t": "Sundials were useless at night and not much use under cloud. The water clock offered a way round that. Water dripped from one vessel into another at a roughly steady rate, and marks on the side showed how much time had passed. The Greeks called it a clepsydra, which means, rather charmingly, water thief."
+  },
+  {
+   "s": "B",
+   "t": "And water clocks became extraordinarily sophisticated. In twelve hundred and six, the engineer al-Jazari, completed a book describing elaborate water clocks with moving figures and musicians. These were not crude devices. But they all shared a limitation. Water flows faster or slower as the temperature changes, and as the level in the vessel falls."
+  },
+  {
+   "section": "Part 2: The tick"
+  },
+  {
+   "s": "A",
+   "t": "The decisive break came in Europe, towards the end of the thirteenth century, with the mechanical clock. Its power came from a falling weight. The real problem was how to stop that weight from simply crashing to the floor."
+  },
+  {
+   "s": "B",
+   "t": "The answer was the escapement, and it's one of the cleverest ideas in engineering. An escapement lets the stored energy escape in small, regular steps rather than all at once. Every tick you hear from a mechanical clock is the escapement doing its job."
+  },
+  {
+   "s": "B",
+   "t": "Those early clocks were wildly inaccurate. They might drift by a quarter of an hour in a day. But they struck the hours for the whole town, and the hours they struck were equal, summer and winter alike."
+  },
+  {
+   "s": "A",
+   "t": "That shift from seasonal to equal hours is easy to overlook, yet it quietly reorganised daily life. Work, prayer and trade began to follow the clock in the tower rather than the sun in the sky."
+  },
+  {
+   "s": "A",
+   "t": "Accuracy took another leap in sixteen fifty-six, when the Dutch scientist Christiaan Huygens built the first pendulum clock, building on Galileo's earlier observation that a swinging pendulum keeps a remarkably regular rhythm. In good clocks, errors fell from many minutes a day to well under one."
+  },
+  {
+   "section": "Part 3: Time and place"
+  },
+  {
+   "s": "B",
+   "t": "At sea, latitude was fairly easy to find. Longitude was the killer. The trick is that the Earth turns through fifteen degrees every hour. So if you know the exact time at your home port, and you can see that it's noon where you are, the difference tells you how far east or west you've travelled. The catch is that you need a clock that keeps near perfect time on a rolling, damp ship, for months."
+  },
+  {
+   "s": "A",
+   "t": "In seventeen fourteen, the British government offered a substantial prize for a practical solution. Over the following decades, a largely self-taught carpenter and clockmaker, John Harrison, built a series of sea clocks. His fourth, a large watch, performed remarkably well on a voyage to Jamaica in the seventeen sixties."
+  },
+  {
+   "s": "B",
+   "t": "Harrison's story is often told as a lone genius against the establishment, and there's some truth in that. But I'd be cautious about the fairy-tale version. The rival method, based on astronomy, also worked, and for a long time the two were used side by side. Progress rarely has a single hero."
+  },
+  {
+   "section": "Part 4: One time for everyone"
+  },
+  {
+   "s": "A",
+   "t": "Even on land, time was local. Until the nineteenth century, each town set its clocks by its own noon, so Bristol ran about ten minutes behind London. The railways changed that, because a timetable is meaningless if every station keeps a different time."
+  },
+  {
+   "s": "B",
+   "t": "So in the eighteen forties, British railway companies adopted London time across their networks, and in eighteen eighty Greenwich Mean Time became the legal standard throughout Great Britain. Four years later, at a conference in Washington, delegates chose the meridian through Greenwich as the starting point for longitude worldwide."
+  },
+  {
+   "section": "Part 5: Crystals and atoms"
+  },
+  {
+   "s": "A",
+   "t": "In nineteen twenty-seven came the first quartz clock, whose crystal vibrates at a very stable frequency when an electric current passes through it. By the late nineteen sixties, quartz had reached the wristwatch."
+  },
+  {
+   "s": "B",
+   "t": "But the real revolution was atomic. In nineteen fifty-five, Louis Essen and Jack Parry at the National Physical Laboratory in Britain built the first practical caesium clock. Caesium atoms absorb and give off radiation at an extremely precise frequency, and, crucially, every caesium atom is identical. You can't say that of any crystal or pendulum."
+  },
+  {
+   "s": "A",
+   "t": "In nineteen sixty-seven, the second itself was redefined. It is no longer a fraction of the Earth's day. It is the duration of nine billion, one hundred and ninety-two million, six hundred and thirty-one thousand, seven hundred and seventy cycles of the radiation from a caesium atom."
+  },
+  {
+   "s": "B",
+   "t": "Which leads to a rather lovely irony. For thousands of years, the turning Earth was the standard against which every clock was judged. Now the Earth is the one that fails the test. Its rotation is very slightly irregular, so since nineteen seventy-two, leap seconds have occasionally been added to keep atomic time in step with the sky."
+  },
+  {
+   "s": "A",
+   "t": "Leap seconds have caused so much trouble for computer networks that in twenty twenty-two the international measurement body voted to stop adding them by twenty thirty-five."
+  },
+  {
+   "s": "B",
+   "t": "People sometimes ask me whether all this precision is excessive. I'd say it's invisible rather than excessive. Every time your phone finds your location, you're relying on it. We've simply stopped noticing, the way a medieval town stopped noticing the bell in the tower."
+  },
+  {
+   "s": "A",
+   "t": "From shadows to atoms, then. We measure time far more accurately, but we have also changed our minds about what time is. It is no longer something we read from the heavens, but something we define and agree on."
+  }
+ ],
+ "questions": [
+  {
+   "type": "multiple_choice",
+   "prompt": "What does the curator say about \"temporal hours\"?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "They were used only in ancient Egypt."
+     },
+     {
+      "id": "b",
+      "text": "Their length changed with the seasons."
+     },
+     {
+      "id": "c",
+      "text": "They could only be measured with water clocks."
+     },
+     {
+      "id": "d",
+      "text": "They divided the whole day and night into twelve equal parts."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"Daylight was divided into twelve parts, whatever the season. So a summer hour was considerably longer than a winter hour. Historians call these temporal hours.\" Option d is wrong because only daylight was divided, and the parts were not equal across the year. Egypt (a) is mentioned for shadow clocks, and his example is a Roman."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "According to the curator, what limitation did even the most elaborate water clocks share?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "They stopped working at night."
+     },
+     {
+      "id": "b",
+      "text": "Their rate of flow was affected by temperature and by the falling water level."
+     },
+     {
+      "id": "c",
+      "text": "They were too crude to show anything more than the hour."
+     },
+     {
+      "id": "d",
+      "text": "They needed a large tower to hold the machinery."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"They all shared a limitation. Water flows faster or slower as the temperature changes, and as the level in the vessel falls.\" Option a was the weakness of sundials, which water clocks solved. He says \"These were not crude devices\", so c is wrong. Nothing is said about towers for water clocks (d); the tower is where mechanical clocks struck the hours."
+  },
+  {
+   "type": "ordering",
+   "prompt": "Put these developments in the order in which they happened, according to the documentary.",
+   "data": {
+    "events": [
+     {
+      "id": "a",
+      "text": "Huygens builds the first pendulum clock."
+     },
+     {
+      "id": "b",
+      "text": "Al-Jazari completes his book on water clocks."
+     },
+     {
+      "id": "c",
+      "text": "The first practical caesium clock is built."
+     },
+     {
+      "id": "d",
+      "text": "Mechanical clocks appear in Europe."
+     },
+     {
+      "id": "e",
+      "text": "Greenwich Mean Time becomes the legal standard in Great Britain."
+     },
+     {
+      "id": "f",
+      "text": "The British government offers a prize for finding longitude."
+     },
+     {
+      "id": "g",
+      "text": "The first quartz clock is built."
+     }
+    ]
+   },
+   "answer": {
+    "order": [
+     "b",
+     "d",
+     "a",
+     "f",
+     "e",
+     "g",
+     "c"
+    ]
+   },
+   "explanation": "Al-Jazari: \"twelve hundred and six\". Mechanical clocks: \"towards the end of the thirteenth century\". Huygens: \"sixteen fifty-six\". The prize: \"seventeen fourteen\". Greenwich Mean Time: \"eighteen eighty\". Quartz: \"nineteen twenty-seven\". Caesium clock: \"nineteen fifty-five\"."
+  },
+  {
+   "type": "note_completion",
+   "prompt": "Complete the notes. Write ONE WORD for each answer.",
+   "data": {
+    "title": "Key ideas in timekeeping",
+    "max_words": 1,
+    "text": "Water clock: Greek name [[1]], meaning water thief\nEscapement: releases stored energy in small, regular [[2]]\nLongitude: the Earth turns through fifteen [[3]] every hour\nQuartz: the crystal vibrates when an electric [[4]] passes through it\nSince 1967: the second is defined by radiation from a [[5]] atom"
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "clepsydra"
+     ],
+     "2": [
+      "steps"
+     ],
+     "3": [
+      "degrees"
+     ],
+     "4": [
+      "current"
+     ],
+     "5": [
+      "caesium",
+      "cesium"
+     ]
+    }
+   },
+   "explanation": "\"The Greeks called it a clepsydra\"; \"lets the stored energy escape in small, regular steps\"; \"the Earth turns through fifteen degrees every hour\"; \"when an electric current passes through it\"; \"cycles of the radiation from a caesium atom\" (American spelling: cesium)."
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Do the statements agree with the information in the documentary? Choose True, False or Not Given.",
+   "data": {
+    "mode": "tfng",
+    "statements": [
+     {
+      "id": "1",
+      "text": "The first mechanical clocks were driven by a falling weight."
+     },
+     {
+      "id": "2",
+      "text": "John Harrison was trained as an astronomer."
+     },
+     {
+      "id": "3",
+      "text": "According to the curator, the astronomical method of finding longitude did not work in practice."
+     },
+     {
+      "id": "4",
+      "text": "Before standard time, clocks in Bristol were ahead of clocks in London."
+     },
+     {
+      "id": "5",
+      "text": "Harrison was paid the full prize money during his lifetime."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "T"
+     ],
+     "2": [
+      "F"
+     ],
+     "3": [
+      "F"
+     ],
+     "4": [
+      "F"
+     ],
+     "5": [
+      "NG"
+     ]
+    }
+   },
+   "explanation": "1: \"Its power came from a falling weight.\" 2: he was \"a largely self-taught carpenter and clockmaker\"; astronomy was the rival method. 3: \"The rival method, based on astronomy, also worked.\" 4: \"Bristol ran about ten minutes behind London.\" 5: the documentary never says whether or when Harrison was paid."
+  },
+  {
+   "type": "number_recognition",
+   "prompt": "Write the numbers you hear in figures.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "Cycles of caesium radiation that define one second:"
+     },
+     {
+      "id": "2",
+      "text": "Year since which leap seconds have been added:"
+     },
+     {
+      "id": "3",
+      "text": "Year by which leap seconds should stop being added:"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "9192631770",
+      "9,192,631,770",
+      "9 192 631 770"
+     ],
+     "2": [
+      "1972"
+     ],
+     "3": [
+      "2035"
+     ]
+    }
+   },
+   "explanation": "1: \"nine billion, one hundred and ninety-two million, six hundred and thirty-one thousand, seven hundred and seventy cycles\". 2: \"since nineteen seventy-two, leap seconds have occasionally been added\". 3: \"voted to stop adding them by twenty thirty-five\". Do not confuse 3 with twenty twenty-two, the year of the vote."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "What is the curator's view of the popular story about John Harrison?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "He thinks it is entirely untrue."
+     },
+     {
+      "id": "b",
+      "text": "He accepts part of it but warns that it simplifies how progress actually happened."
+     },
+     {
+      "id": "c",
+      "text": "He believes the astronomers deserved the prize more than Harrison."
+     },
+     {
+      "id": "d",
+      "text": "He says Harrison's clocks were less accurate than reported."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"There's some truth in that. But I'd be cautious about the fairy-tale version... the two were used side by side. Progress rarely has a single hero.\" He concedes part of the story, so a is wrong; he never judges who deserved the prize (c) or questions the clocks' accuracy (d)."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "What is the \"rather lovely irony\" that the curator describes?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Atomic clocks are less useful in daily life than sundials were."
+     },
+     {
+      "id": "b",
+      "text": "The Earth, once the standard for judging clocks, now falls short of the standard set by atoms."
+     },
+     {
+      "id": "c",
+      "text": "Leap seconds make atomic clocks less accurate than quartz clocks."
+     },
+     {
+      "id": "d",
+      "text": "Medieval towns cared more about exact time than people do today."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"For thousands of years, the turning Earth was the standard against which every clock was judged. Now the Earth is the one that fails the test.\" Leap seconds keep atomic time in step with the sky; they do not make clocks less accurate (c)."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "When people ask whether modern precision is excessive, what does the curator suggest?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "It is excessive, but it does no harm."
+     },
+     {
+      "id": "b",
+      "text": "People depend on it constantly without being aware of it."
+     },
+     {
+      "id": "c",
+      "text": "Only scientists really benefit from it."
+     },
+     {
+      "id": "d",
+      "text": "It will soon become as old-fashioned as the town bell."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"I'd say it's invisible rather than excessive... you're relying on it. We've simply stopped noticing.\" He rejects the word excessive (a). He gives an everyday example, the phone, so c is wrong, and the town bell is a comparison about not noticing, not a prediction (d)."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "decisive",
+   "pos": "adjective",
+   "ipa": "/dɪˈsaɪsɪv/",
+   "definition": "very important in deciding the final result of something",
+   "uzbek": "hal qiluvchi",
+   "example": "The decisive break came in Europe with the mechanical clock.",
+   "collocations": [
+    "a decisive moment",
+    "play a decisive role"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "sophisticated",
+   "pos": "adjective",
+   "ipa": "/səˈfɪstɪkeɪtɪd/",
+   "definition": "cleverly designed and complicated",
+   "uzbek": "murakkab, puxta ishlangan",
+   "example": "Water clocks became extraordinarily sophisticated.",
+   "collocations": [
+    "a sophisticated device",
+    "highly sophisticated"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "drift",
+   "pos": "verb",
+   "ipa": "/drɪft/",
+   "definition": "to move slowly away from the correct position or value",
+   "uzbek": "asta-sekin og'ib ketmoq",
+   "example": "Early clocks might drift by a quarter of an hour in a day.",
+   "collocations": [
+    "drift apart",
+    "drift away from"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "overlook",
+   "pos": "verb",
+   "ipa": "/ˌəʊvəˈlʊk/",
+   "definition": "to fail to notice or consider something",
+   "uzbek": "e'tibordan chetda qoldirmoq",
+   "example": "That shift from seasonal to equal hours is easy to overlook.",
+   "collocations": [
+    "easy to overlook",
+    "overlook a detail"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "substantial",
+   "pos": "adjective",
+   "ipa": "/səbˈstænʃl/",
+   "definition": "large in amount, size or value",
+   "uzbek": "katta, salmoqli",
+   "example": "The British government offered a substantial prize.",
+   "collocations": [
+    "a substantial amount",
+    "substantial evidence"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "in step with",
+   "pos": "idiom",
+   "ipa": "",
+   "definition": "moving or changing at the same rate as something else",
+   "uzbek": "hamqadam, mos holda",
+   "example": "Leap seconds keep atomic time in step with the sky.",
+   "collocations": [
+    "keep in step with",
+    "out of step with"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "excessive",
+   "pos": "adjective",
+   "ipa": "/ɪkˈsesɪv/",
+   "definition": "more than is necessary or reasonable",
+   "uzbek": "haddan tashqari, ortiqcha",
+   "example": "People ask whether all this precision is excessive.",
+   "collocations": [
+    "excessive force",
+    "excessive use of"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "redefine",
+   "pos": "verb",
+   "ipa": "/ˌriːdɪˈfaɪn/",
+   "definition": "to change the official meaning or definition of something",
+   "uzbek": "qayta ta'riflamoq",
+   "example": "In nineteen sixty-seven, the second itself was redefined.",
+   "collocations": [
+    "redefine a term",
+    "redefine the role of"
+   ],
+   "cefr": "C1",
+   "approved": true
+  }
+ ],
+ "post_listening": {
+  "discussion": [
+   "Which invention in the documentary changed ordinary people's lives the most? Why?",
+   "Would your life be different if every town still kept its own local time?"
+  ],
+  "speaking": [
+   "Explain to a partner, in under two minutes, why an accurate clock helped sailors find their longitude."
+  ],
+  "writing": "Write a 250-word paragraph explaining how the meaning of an hour changed from ancient sundials to the atomic second.",
+  "critical": [
+   "The curator says that \"progress rarely has a single hero\". Think of another invention that is usually credited to one person. Why do such stories become popular?"
+  ]
+ }
+}

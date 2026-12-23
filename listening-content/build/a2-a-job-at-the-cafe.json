@@ -1,0 +1,603 @@
+{
+ "slug": "a2-a-job-at-the-cafe",
+ "title": "A Job at the Café",
+ "summary": "Ravi has an interview for a weekend job in a café. Listen to the manager's questions and his answers.",
+ "level": "A2",
+ "content_type": "interview",
+ "accent": "british",
+ "categories": [
+  "business-english",
+  "everyday-english",
+  "british-english"
+ ],
+ "pre_listening": {
+  "intro": "Ravi is a college student. He wants a weekend job as a café assistant. Grace, the manager, interviews him.",
+  "warmup": [
+   "Have you ever had a job interview? How did you feel?",
+   "What does a café assistant do?"
+  ],
+  "prediction": [
+   "What questions will the manager ask Ravi? Write two."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Would you like to work in a café? Why or why not?",
+   "Is it a good idea for students to have a weekend job?"
+  ],
+  "speaking": [
+   "Role-play a job interview for a shop or café. Student A is the manager, Student B is the applicant."
+  ],
+  "writing": "Write a short email (60–80 words) to a café manager. Say why you want a weekend job and when you can work."
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 2,
+ "duration_band": "short",
+ "duration_sec": 144,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Grace",
+   "role": "Café manager",
+   "accent": "british"
+  },
+  {
+   "id": "B",
+   "name": "Ravi",
+   "role": "Job applicant",
+   "accent": "british"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/a2-a-job-at-the-cafe.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 5.89,
+   "speaker": "A"
+  },
+  {
+   "start": 6.94,
+   "end": 10.23,
+   "speaker": "B"
+  },
+  {
+   "start": 11.28,
+   "end": 17.95,
+   "speaker": "A"
+  },
+  {
+   "start": 19.0,
+   "end": 25.64,
+   "speaker": "B"
+  },
+  {
+   "start": 26.69,
+   "end": 29.97,
+   "speaker": "A"
+  },
+  {
+   "start": 31.02,
+   "end": 38.11,
+   "speaker": "B"
+  },
+  {
+   "start": 39.16,
+   "end": 41.42,
+   "speaker": "A"
+  },
+  {
+   "start": 42.47,
+   "end": 47.67,
+   "speaker": "B"
+  },
+  {
+   "start": 48.72,
+   "end": 52.78,
+   "speaker": "A"
+  },
+  {
+   "start": 53.83,
+   "end": 60.48,
+   "speaker": "B"
+  },
+  {
+   "start": 61.53,
+   "end": 65.8,
+   "speaker": "A"
+  },
+  {
+   "start": 66.85,
+   "end": 68.53,
+   "speaker": "B"
+  },
+  {
+   "start": 69.58,
+   "end": 75.41,
+   "speaker": "A"
+  },
+  {
+   "start": 76.46,
+   "end": 85.52,
+   "speaker": "B"
+  },
+  {
+   "start": 86.57,
+   "end": 96.71,
+   "speaker": "A"
+  },
+  {
+   "start": 97.76,
+   "end": 105.52,
+   "speaker": "B"
+  },
+  {
+   "start": 106.57,
+   "end": 112.53,
+   "speaker": "A"
+  },
+  {
+   "start": 113.58,
+   "end": 116.97,
+   "speaker": "B"
+  },
+  {
+   "start": 118.02,
+   "end": 121.03,
+   "speaker": "A"
+  },
+  {
+   "start": 122.08,
+   "end": 125.0,
+   "speaker": "B"
+  },
+  {
+   "start": 126.05,
+   "end": 132.13,
+   "speaker": "A"
+  },
+  {
+   "start": 133.18,
+   "end": 136.93,
+   "speaker": "B"
+  },
+  {
+   "start": 137.98,
+   "end": 143.44,
+   "speaker": "A"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 5.89,
+   "speaker": "A",
+   "text": "Hi, you must be Ravi. I'm Grace, the manager. Please sit down."
+  },
+  {
+   "start": 6.94,
+   "end": 10.23,
+   "speaker": "B",
+   "text": "Thank you. Nice to meet you."
+  },
+  {
+   "start": 11.28,
+   "end": 17.95,
+   "speaker": "A",
+   "text": "So, you'd like to work here as a café assistant. Tell me a little about yourself."
+  },
+  {
+   "start": 19.0,
+   "end": 25.64,
+   "speaker": "B",
+   "text": "Well, I'm nineteen, and I'm a student at the college. I study business."
+  },
+  {
+   "start": 26.69,
+   "end": 29.97,
+   "speaker": "A",
+   "text": "Have you worked in a café before?"
+  },
+  {
+   "start": 31.02,
+   "end": 38.11,
+   "speaker": "B",
+   "text": "Not in a café, no. But last summer I worked in a supermarket for three months."
+  },
+  {
+   "start": 39.16,
+   "end": 41.42,
+   "speaker": "A",
+   "text": "What did you do there?"
+  },
+  {
+   "start": 42.47,
+   "end": 47.67,
+   "speaker": "B",
+   "text": "I worked on the till, and I helped customers find things."
+  },
+  {
+   "start": 48.72,
+   "end": 52.78,
+   "speaker": "A",
+   "text": "Good, so you can use a till. Can you make coffee?"
+  },
+  {
+   "start": 53.83,
+   "end": 60.48,
+   "speaker": "B",
+   "text": "I can make simple coffee at home, but I can't use a big coffee machine yet."
+  },
+  {
+   "start": 61.53,
+   "end": 65.8,
+   "speaker": "A",
+   "text": "Don't worry. We give everyone two days of training."
+  },
+  {
+   "start": 66.85,
+   "end": 68.53,
+   "speaker": "B",
+   "text": "That's great."
+  },
+  {
+   "start": 69.58,
+   "end": 75.41,
+   "speaker": "A",
+   "text": "This job is for weekends. Can you work on Saturdays and Sundays?"
+  },
+  {
+   "start": 76.46,
+   "end": 85.52,
+   "speaker": "B",
+   "text": "Saturdays are fine. On Sundays I can only work in the afternoon, because I play football in the morning."
+  },
+  {
+   "start": 86.57,
+   "end": 96.71,
+   "speaker": "A",
+   "text": "That's OK. Our Sunday shift starts at twelve. Now, the café gets very busy at lunchtime. How do you feel about that?"
+  },
+  {
+   "start": 97.76,
+   "end": 105.52,
+   "speaker": "B",
+   "text": "I like being busy. In the supermarket, Saturdays were always crazy, but I enjoyed it."
+  },
+  {
+   "start": 106.57,
+   "end": 112.53,
+   "speaker": "A",
+   "text": "Excellent. The pay is eleven pounds fifty an hour, and you get a free lunch."
+  },
+  {
+   "start": 113.58,
+   "end": 116.97,
+   "speaker": "B",
+   "text": "A free lunch? Even better."
+  },
+  {
+   "start": 118.02,
+   "end": 121.03,
+   "speaker": "A",
+   "text": "Do you have any questions for me?"
+  },
+  {
+   "start": 122.08,
+   "end": 125.0,
+   "speaker": "B",
+   "text": "Yes. What do I need to wear?"
+  },
+  {
+   "start": 126.05,
+   "end": 132.13,
+   "speaker": "A",
+   "text": "Black trousers and comfortable shoes. We give you the T-shirt and the apron."
+  },
+  {
+   "start": 133.18,
+   "end": 136.93,
+   "speaker": "B",
+   "text": "Perfect. When can I know your answer?"
+  },
+  {
+   "start": 137.98,
+   "end": 143.44,
+   "speaker": "A",
+   "text": "I'm going to call you on Wednesday. It was nice to meet you, Ravi."
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "type": "multiple_choice",
+   "prompt": "Where did Ravi work last summer?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "In a café"
+     },
+     {
+      "id": "b",
+      "text": "In a supermarket"
+     },
+     {
+      "id": "c",
+      "text": "At the college"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"Not in a café, no. But last summer I worked in a supermarket for three months.\" He studies at the college; he didn't work there."
+  },
+  {
+   "type": "short_answer",
+   "prompt": "Answer the questions. Write NO MORE THAN TWO WORDS or A NUMBER.",
+   "data": {
+    "max_words": 2,
+    "items": [
+     {
+      "id": "1",
+      "text": "How old is Ravi?"
+     },
+     {
+      "id": "2",
+      "text": "What subject does Ravi study?"
+     },
+     {
+      "id": "3",
+      "text": "What does Ravi do on Sunday mornings?"
+     },
+     {
+      "id": "4",
+      "text": "How much is the pay for one hour?"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "nineteen",
+      "19"
+     ],
+     "2": [
+      "business"
+     ],
+     "3": [
+      "plays football",
+      "football",
+      "play football"
+     ],
+     "4": [
+      "eleven pounds fifty",
+      "£11.50",
+      "11.50",
+      "11,50",
+      "£11.5"
+     ]
+    }
+   },
+   "explanation": "1: \"I'm nineteen\". 2: \"I study business.\" 3: \"I play football in the morning.\" 4: \"The pay is eleven pounds fifty an hour.\""
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Are these sentences true or false?",
+   "data": {
+    "mode": "tf",
+    "statements": [
+     {
+      "id": "1",
+      "text": "Ravi can use a big coffee machine."
+     },
+     {
+      "id": "2",
+      "text": "New workers get two days of training."
+     },
+     {
+      "id": "3",
+      "text": "The Sunday shift starts at twelve."
+     },
+     {
+      "id": "4",
+      "text": "Ravi has to buy a T-shirt for work."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "F"
+     ],
+     "2": [
+      "T"
+     ],
+     "3": [
+      "T"
+     ],
+     "4": [
+      "F"
+     ]
+    }
+   },
+   "explanation": "1: False. \"I can't use a big coffee machine yet.\" 2: \"We give everyone two days of training.\" 3: \"Our Sunday shift starts at twelve.\" 4: False. \"We give you the T-shirt and the apron.\" He only needs black trousers and comfortable shoes."
+  },
+  {
+   "type": "speaker_attitude",
+   "prompt": "How do they feel? Choose the best word for each person.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "Ravi, about working when the café is very busy"
+     },
+     {
+      "id": "2",
+      "text": "Grace, after Ravi's answer about busy times"
+     }
+    ],
+    "options": [
+     {
+      "id": "worried",
+      "text": "worried"
+     },
+     {
+      "id": "happy",
+      "text": "happy"
+     },
+     {
+      "id": "bored",
+      "text": "bored"
+     },
+     {
+      "id": "impressed",
+      "text": "impressed"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "happy"
+     ],
+     "2": [
+      "impressed"
+     ]
+    }
+   },
+   "explanation": "1: Ravi says \"I like being busy\" and \"I enjoyed it\", so busy times make him happy, not worried. 2: Grace answers \"Excellent.\", so she is impressed by his answer. Nobody is bored."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "When is Grace going to call Ravi?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "On Saturday"
+     },
+     {
+      "id": "b",
+      "text": "On Sunday"
+     },
+     {
+      "id": "c",
+      "text": "On Wednesday"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "c"
+     ]
+    }
+   },
+   "explanation": "Grace says \"I'm going to call you on Wednesday.\" Saturday and Sunday are the days of the job."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "till",
+   "pos": "noun",
+   "ipa": "/tɪl/",
+   "definition": "the machine in a shop where you pay and where the money is kept",
+   "uzbek": "kassa apparati",
+   "example": "I worked on the till.",
+   "collocations": [
+    "work on the till",
+    "pay at the till"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "customer",
+   "pos": "noun",
+   "ipa": "/ˈkʌstəmə/",
+   "definition": "a person who buys things in a shop or café",
+   "uzbek": "xaridor, mijoz",
+   "example": "I helped customers find things.",
+   "collocations": [
+    "help a customer",
+    "happy customers"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "training",
+   "pos": "noun",
+   "ipa": "/ˈtreɪnɪŋ/",
+   "definition": "teaching people the skills for a job",
+   "uzbek": "o'qitish, tayyorgarlik",
+   "example": "We give everyone two days of training.",
+   "collocations": [
+    "job training",
+    "get training"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "shift",
+   "pos": "noun",
+   "ipa": "/ʃɪft/",
+   "definition": "the hours when a person works",
+   "uzbek": "smena",
+   "example": "Our Sunday shift starts at twelve.",
+   "collocations": [
+    "morning shift",
+    "work a shift"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "pay",
+   "pos": "noun",
+   "ipa": "/peɪ/",
+   "definition": "the money you get for work",
+   "uzbek": "ish haqi, maosh",
+   "example": "The pay is eleven pounds fifty an hour.",
+   "collocations": [
+    "good pay",
+    "pay an hour"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "apron",
+   "pos": "noun",
+   "ipa": "/ˈeɪprən/",
+   "definition": "a piece of clothing you wear over your clothes to keep them clean",
+   "uzbek": "fartuk",
+   "example": "We give you the T-shirt and the apron.",
+   "collocations": [
+    "wear an apron",
+    "kitchen apron"
+   ],
+   "cefr": "B1",
+   "approved": true
+  }
+ ]
+}

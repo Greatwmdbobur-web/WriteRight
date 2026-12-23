@@ -1,0 +1,81 @@
+{
+ "slug": "a2-calling-the-dentist",
+ "title": "Calling the Dentist",
+ "summary": "Tom has a toothache and phones his dentist's surgery. Listen as he makes an appointment and then changes it.",
+ "level": "A2", "content_type": "conversation", "accent": "british", "difficulty": 2, "featured": false,
+ "categories": ["health-lifestyle", "everyday-english", "conversations"],
+ "speakers": [
+  {"id": "A", "name": "Sarah", "role": "Receptionist at a dental practice", "voice": "bf_lily", "accent": "british"},
+  {"id": "B", "name": "Tom Price", "role": "Patient", "voice": "bm_daniel", "accent": "british"}
+ ],
+ "settings": {"transcript": "after", "exam_max_plays": 2, "exam_allow_pause": false},
+ "pre_listening": {
+  "intro": "Tom has a bad toothache. He calls the Riverside Dental Practice to make an appointment. Listen carefully: the first time is not the final time.",
+  "warmup": ["When did you last visit a dentist?", "How do you make an appointment with a doctor in your town: by phone, online or in person?"],
+  "prediction": ["What information will the receptionist ask Tom for? Think of three things."],
+  "tips": ["People sometimes change their plans in a conversation. Listen for words like \"wait\", \"sorry\" and \"what about\"."]
+ },
+ "lines": [
+  {"s": "A", "t": "Good morning, Riverside Dental Practice. Sarah speaking. How can I help?"},
+  {"s": "B", "t": "Hello. My name's Tom Price. I'd like to make an appointment with the dentist, please."},
+  {"s": "A", "t": "Of course. Are you a patient here already?"},
+  {"s": "B", "t": "Yes, I am. I came last year for a check-up."},
+  {"s": "A", "t": "Can you spell your surname for me?"},
+  {"s": "B", "t": "Yes, it's P, R, I, C, E."},
+  {"s": "A", "t": "Thank you, Mr Price. And what's the problem?"},
+  {"s": "B", "t": "I've got a bad toothache. It started on Saturday, and it's getting worse."},
+  {"s": "A", "t": "Oh dear. Is it at the top or the bottom?"},
+  {"s": "B", "t": "At the bottom, on the left side. It hurts when I drink something cold."},
+  {"s": "A", "t": "OK. Doctor Khan has a free appointment tomorrow, Wednesday, at ten forty-five."},
+  {"s": "B", "t": "Hmm, I start work at nine. Is there anything later in the day?"},
+  {"s": "A", "t": "Let me look. There's one at four fifteen tomorrow afternoon, with Doctor Wilson."},
+  {"s": "B", "t": "Four fifteen is perfect. I finish work at half past three."},
+  {"s": "A", "t": "Great. So that's Wednesday at four fifteen with Doctor Wilson."},
+  {"s": "B", "t": "Oh, wait. I'm sorry. I've just remembered. I have a meeting at four on Wednesday."},
+  {"s": "A", "t": "No problem. What about Thursday? Doctor Wilson is free at five o'clock."},
+  {"s": "B", "t": "Thursday at five is fine. Thank you."},
+  {"s": "A", "t": "Good. Please arrive ten minutes early. Is your phone number still oh seven nine eight four, two two six, five one three?"},
+  {"s": "B", "t": "No, it's changed. It's oh seven nine eight four, three three one, seven two oh."},
+  {"s": "A", "t": "Thanks, I've changed it. The appointment costs twenty-five pounds. If you need to cancel, please call us one day before."},
+  {"s": "B", "t": "OK. Can I take something for the pain tonight?"},
+  {"s": "A", "t": "You can take normal painkillers from the chemist. But don't eat very hot or very cold food."},
+  {"s": "B", "t": "Thanks very much. See you on Thursday."}
+ ],
+ "questions": [
+  {"type": "note_completion", "prompt": "Complete the appointment card. Write ONE or TWO WORDS or A NUMBER for each answer.",
+   "data": {"title": "Riverside Dental Practice – Appointment Card", "max_words": 2,
+            "text": "Patient: Tom [[1]]\nProblem: toothache, bottom, [[2]] side\nDay: [[3]]\nTime: [[4]]\nDentist: Doctor [[5]]\nCost: £[[6]]"},
+   "answer": {"items": {"1": ["Price"], "2": ["left"], "3": ["Thursday"], "4": ["five o'clock", "5:00", "5.00", "5", "five", "5 pm", "5pm", "17:00"], "5": ["Wilson"], "6": ["twenty-five", "25", "twenty five", "25.00"]}},
+   "explanation": "Tom spells \"P, R, I, C, E\". The pain is \"At the bottom, on the left side\". The final appointment is \"Thursday\" because \"Doctor Wilson is free at five o'clock\". \"The appointment costs twenty-five pounds.\" Doctor Khan and Wednesday were only the first ideas."},
+  {"type": "multiple_choice", "prompt": "Why can't Tom go to the dentist on Wednesday at four fifteen?",
+   "data": {"options": [{"id": "a", "text": "He starts work at nine."}, {"id": "b", "text": "He has a meeting."}, {"id": "c", "text": "Doctor Wilson is busy."}]},
+   "answer": {"items": {"q": ["b"]}},
+   "explanation": "Tom says \"I've just remembered. I have a meeting at four on Wednesday.\" Starting work at nine was the problem with the ten forty-five appointment, not the four fifteen one. Doctor Wilson is free."},
+  {"type": "true_false_not_given", "prompt": "Are these sentences true or false?",
+   "data": {"mode": "tf", "statements": [
+     {"id": "1", "text": "Tom's toothache started on Saturday."},
+     {"id": "2", "text": "The tooth hurts when Tom drinks something hot."},
+     {"id": "3", "text": "Tom's phone number is the same as before."},
+     {"id": "4", "text": "Tom must arrive ten minutes early."},
+     {"id": "5", "text": "Tom is a new patient at the practice."}]},
+   "answer": {"items": {"1": ["T"], "2": ["F"], "3": ["F"], "4": ["T"], "5": ["F"]}},
+   "explanation": "1: \"It started on Saturday.\" 2: \"It hurts when I drink something cold.\" 3: \"No, it's changed.\" 4: \"Please arrive ten minutes early.\" 5: He is not new: \"I came last year for a check-up.\""},
+  {"type": "number_recognition", "prompt": "Listen for the numbers. Write times like 6:45 and the phone number with digits.",
+   "data": {"items": [{"id": "1", "text": "Doctor Khan's free appointment is at"}, {"id": "2", "text": "Tom finishes work at"}, {"id": "3", "text": "Tom's new phone number is"}]},
+   "answer": {"items": {"1": ["10:45", "10.45", "ten forty-five", "ten forty five"], "2": ["3:30", "3.30", "15:30", "half past three"], "3": ["07984331720", "07984 331 720", "07984 331720", "0798 4331 720"]}},
+   "explanation": "\"Doctor Khan has a free appointment tomorrow, Wednesday, at ten forty-five.\" \"I finish work at half past three.\" The new number is \"oh seven nine eight four, three three one, seven two oh\". The old number, 07984 226 513, is wrong now."}
+ ],
+ "vocab": [
+  {"word": "appointment", "pos": "noun", "ipa": "/əˈpɔɪntmənt/", "definition": "a fixed time to meet someone, for example a doctor or dentist", "uzbek": "qabul (belgilangan uchrashuv vaqti)", "example": "I'd like to make an appointment with the dentist, please.", "collocations": ["make an appointment", "cancel an appointment"], "cefr": "A2", "approved": true},
+  {"word": "toothache", "pos": "noun", "ipa": "/ˈtuːθeɪk/", "definition": "a pain in a tooth", "uzbek": "tish og'rig'i", "example": "I've got a bad toothache.", "collocations": ["have a toothache", "a bad toothache"], "cefr": "A2", "approved": true},
+  {"word": "check-up", "pos": "noun", "ipa": "/ˈtʃek ʌp/", "definition": "a visit to a doctor or dentist to see if you are healthy", "uzbek": "tibbiy ko'rik", "example": "I came last year for a check-up.", "collocations": ["go for a check-up", "a dental check-up"], "cefr": "B1", "approved": true},
+  {"word": "hurt", "pos": "verb", "ipa": "/hɜːt/", "definition": "to feel pain, or to cause pain", "uzbek": "og'rimoq", "example": "It hurts when I drink something cold.", "collocations": ["my tooth hurts", "it hurts a lot"], "cefr": "A2", "approved": true},
+  {"word": "cancel", "pos": "verb", "ipa": "/ˈkænsl/", "definition": "to say that something you planned will not happen", "uzbek": "bekor qilmoq", "example": "If you need to cancel, please call us one day before.", "collocations": ["cancel an appointment", "cancel a meeting"], "cefr": "A2", "approved": true},
+  {"word": "painkiller", "pos": "noun", "ipa": "/ˈpeɪnkɪlə/", "definition": "a medicine that makes pain go away", "uzbek": "og'riq qoldiruvchi dori", "example": "You can take normal painkillers from the chemist.", "collocations": ["take a painkiller", "strong painkillers"], "cefr": "B1", "approved": true}
+ ],
+ "post_listening": {
+  "discussion": ["Do you prefer to make appointments by phone or online? Why?", "What can people do to keep their teeth healthy?"],
+  "speaking": ["Role-play: Student A is a receptionist, Student B wants an appointment. Student B changes the time once."],
+  "writing": "Write a short message (40–60 words) to a dentist's receptionist. Say you can't come to your appointment and ask for a new day and time."
+ }
+}

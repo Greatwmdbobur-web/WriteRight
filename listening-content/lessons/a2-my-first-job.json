@@ -1,0 +1,75 @@
+{
+ "slug": "a2-my-first-job",
+ "title": "My First Job",
+ "summary": "On a radio programme about work, hotel manager Rosa remembers her first summer job in an ice cream shop by the sea.",
+ "level": "A2", "content_type": "interview", "accent": "mixed", "difficulty": 2, "featured": false,
+ "categories": ["business-english", "interviews"],
+ "speakers": [
+  {"id": "A", "name": "Mark", "role": "Radio presenter", "voice": "am_adam", "accent": "american"},
+  {"id": "B", "name": "Rosa", "role": "Hotel manager", "voice": "bf_lily", "accent": "british"}
+ ],
+ "settings": {"transcript": "after", "exam_max_plays": 2, "exam_allow_pause": false},
+ "pre_listening": {
+  "intro": "Mark presents a radio programme called Work Stories. Today he talks to Rosa about her very first job.",
+  "warmup": ["Have you ever had a job? What was it?", "What summer jobs can students do in your town?"],
+  "prediction": ["Rosa worked in an ice cream shop. What do you think was difficult about the job?"]
+ },
+ "lines": [
+  {"s": "A", "t": "Welcome to Work Stories. Today I'm talking to Rosa. She's a hotel manager now, but we're talking about her first job. Hi, Rosa."},
+  {"s": "B", "t": "Hi, Mark. Thanks for having me."},
+  {"s": "A", "t": "So, what was your first job?"},
+  {"s": "B", "t": "I worked in an ice cream shop for one summer. I was sixteen. The shop was next to the beach in my home town."},
+  {"s": "A", "t": "That sounds like fun! How many days did you work?"},
+  {"s": "B", "t": "Five days a week, from Tuesday to Saturday. I started at ten and finished at six."},
+  {"s": "A", "t": "How did you feel on your first day?"},
+  {"s": "B", "t": "Oh, I was very nervous. There were twenty flavours, and I couldn't remember them all. And the customers were always in a hurry."},
+  {"s": "A", "t": "What was your boss like?"},
+  {"s": "B", "t": "Her name was Mrs Grant. She was quite strict. We couldn't use our phones at work, for example. But she was kind, and she taught me a lot."},
+  {"s": "A", "t": "Do you have a funny story from that summer?"},
+  {"s": "B", "t": "Yes. One hot day, I dropped a big strawberry ice cream on a man's new white shoe. I wanted to disappear! My face was as red as the ice cream."},
+  {"s": "A", "t": "Oh no! What did he do?"},
+  {"s": "B", "t": "He just laughed. He said, don't worry, it's only a shoe. Then he bought two more ice creams."},
+  {"s": "A", "t": "What did you do with your money?"},
+  {"s": "B", "t": "I saved it all, and at the end of the summer I bought a bicycle. I rode it to school for three years."},
+  {"s": "A", "t": "And what did you learn from the job?"},
+  {"s": "B", "t": "I learned how to talk to people, and how to stay calm when it's busy. I use those things every day in my hotel. So I'm really thankful to Mrs Grant."},
+  {"s": "A", "t": "Rosa, thank you so much."}
+ ],
+ "questions": [
+  {"type": "sentence_completion", "prompt": "Complete the sentences. Write ONE WORD or A NUMBER for each answer.",
+   "data": {"max_words": 1, "text": "Rosa was [[1]] years old when she got her first job.\nThe ice cream shop was next to the [[2]].\nThe shop sold [[3]] flavours of ice cream.\nWith her money, Rosa bought a [[4]]."},
+   "answer": {"items": {"1": ["sixteen", "16"], "2": ["beach"], "3": ["twenty", "20"], "4": ["bicycle", "bike"]}},
+   "explanation": "\"I was sixteen.\" / \"The shop was next to the beach\" / \"There were twenty flavours\" / \"at the end of the summer I bought a bicycle.\""},
+  {"type": "speaker_attitude", "prompt": "How did Rosa feel? Choose the best word for each situation.",
+   "data": {"items": [{"id": "1", "text": "on her first day at work"}, {"id": "2", "text": "when she dropped the ice cream on the man's shoe"}, {"id": "3", "text": "about Mrs Grant today"}],
+            "options": [{"id": "nervous", "text": "nervous"}, {"id": "bored", "text": "bored"}, {"id": "embarrassed", "text": "embarrassed"}, {"id": "thankful", "text": "thankful"}, {"id": "angry", "text": "angry"}]},
+   "answer": {"items": {"1": ["nervous"], "2": ["embarrassed"], "3": ["thankful"]}},
+   "explanation": "1: \"I was very nervous.\" 2: \"I wanted to disappear! My face was as red as the ice cream\" shows she was embarrassed. 3: \"I'm really thankful to Mrs Grant.\" She never says the job was boring, and nobody was angry."},
+  {"type": "true_false_not_given", "prompt": "Are these sentences true or false?",
+   "data": {"mode": "tf", "statements": [
+     {"id": "1", "text": "Rosa worked on Mondays."},
+     {"id": "2", "text": "Mrs Grant didn't let workers use their phones."},
+     {"id": "3", "text": "The man with the white shoe was very angry."},
+     {"id": "4", "text": "Rosa used the bicycle for three years."}]},
+   "answer": {"items": {"1": ["F"], "2": ["T"], "3": ["F"], "4": ["T"]}},
+   "explanation": "1: she worked \"from Tuesday to Saturday\". 2: \"We couldn't use our phones at work.\" 3: \"He just laughed\" and bought two more ice creams. 4: \"I rode it to school for three years.\""},
+  {"type": "multiple_choice", "prompt": "What does Rosa say she learned from the job?",
+   "data": {"options": [{"id": "a", "text": "how to make ice cream"}, {"id": "b", "text": "how to talk to people and stay calm"}, {"id": "c", "text": "how to manage a hotel"}]},
+   "answer": {"items": {"q": ["b"]}},
+   "explanation": "\"I learned how to talk to people, and how to stay calm when it's busy.\" She uses these skills in her hotel now, but she didn't learn to manage a hotel in the shop. She sold ice cream; she didn't say she made it."}
+ ],
+ "vocab": [
+  {"word": "flavour", "pos": "noun", "definition": "the special taste of a food, for example strawberry or chocolate", "uzbek": "ta'm (xil)", "example": "There were twenty flavours.", "ipa": "/ˈfleɪvə/", "collocations": ["my favourite flavour", "strawberry flavour"], "cefr": "B1", "approved": true},
+  {"word": "nervous", "pos": "adjective", "definition": "a little afraid or worried", "uzbek": "hayajonlangan, xavotirli", "example": "I was very nervous on my first day.", "ipa": "/ˈnɜːvəs/", "collocations": ["feel nervous", "nervous about"], "cefr": "A2", "approved": true},
+  {"word": "in a hurry", "pos": "phrase", "definition": "wanting to do something quickly", "uzbek": "shoshib, shoshilib", "example": "The customers were always in a hurry.", "ipa": "/ɪn ə ˈhʌri/", "collocations": ["be in a hurry"], "cefr": "A2", "approved": true},
+  {"word": "strict", "pos": "adjective", "definition": "making people follow rules", "uzbek": "qattiqqo'l, talabchan", "example": "She was quite strict.", "ipa": "/strɪkt/", "collocations": ["a strict teacher", "strict rules"], "cefr": "B1", "approved": true},
+  {"word": "drop", "pos": "verb", "definition": "to let something fall by accident", "uzbek": "tushirib yubormoq", "example": "I dropped a big strawberry ice cream on a man's shoe.", "ipa": "/drɒp/", "collocations": ["drop a glass", "drop something on the floor"], "cefr": "A2", "approved": true},
+  {"word": "save", "pos": "verb", "definition": "to keep money so you can use it later", "uzbek": "pul yig'moq, tejamoq", "example": "I saved it all.", "ipa": "/seɪv/", "collocations": ["save money", "save for a bicycle"], "cefr": "A2", "approved": true},
+  {"word": "calm", "pos": "adjective", "definition": "quiet and not worried or excited", "uzbek": "xotirjam, sokin", "example": "I learned how to stay calm when it's busy.", "ipa": "/kɑːm/", "collocations": ["stay calm", "keep calm"], "cefr": "B1", "approved": true}
+ ],
+ "post_listening": {
+  "discussion": ["Is it a good idea for students to work in the summer? Why or why not?", "What can you learn from a first job?"],
+  "speaking": ["Interview a partner about a first job (or a job they want). Ask: Where? How many days? What was difficult?"],
+  "writing": "Write 60–80 words about a job you had or a job you would like to do in the summer. Say what you did (or want to do) and what you learned."
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "slug": "a1-weekend-plans",
+ "title": "Weekend Plans",
+ "summary": "Tom and Zara plan their Saturday and Sunday. Listen for days, times and plans.",
+ "level": "A1", "content_type": "conversation", "accent": "british", "difficulty": 1, "featured": false,
+ "categories": ["conversations", "everyday-english", "british-english"],
+ "speakers": [
+  {"id": "A", "name": "Tom", "role": "Friend", "voice": "bm_lewis", "accent": "british"},
+  {"id": "B", "name": "Zara", "role": "Friend", "voice": "bf_isabella", "accent": "british"}
+ ],
+ "settings": {"transcript": "after", "exam_max_plays": 2, "exam_allow_pause": false},
+ "pre_listening": {
+  "intro": "Tom and Zara are friends. They talk about their plans for the weekend.",
+  "warmup": ["What do you do on Saturday?", "Do you go to the cinema at the weekend?"],
+  "prediction": ["What can two friends do together at the weekend?"]
+ },
+ "lines": [
+  {"s": "A", "t": "Hi, Zara. Are you free this weekend?"},
+  {"s": "B", "t": "Hi, Tom. I'm free on Saturday afternoon."},
+  {"s": "B", "t": "On Saturday morning, I have a piano lesson."},
+  {"s": "A", "t": "What time does it finish?"},
+  {"s": "B", "t": "At twelve o'clock."},
+  {"s": "A", "t": "OK. Let's play tennis on Saturday afternoon."},
+  {"s": "B", "t": "Good idea! What time?"},
+  {"s": "A", "t": "At three o'clock, at the sports centre."},
+  {"s": "B", "t": "Great. And what about Sunday?"},
+  {"s": "A", "t": "On Sunday morning, I visit my grandmother."},
+  {"s": "A", "t": "She lives near the river."},
+  {"s": "B", "t": "That's nice. Are you free on Sunday evening?"},
+  {"s": "A", "t": "Yes, I am. Why?"},
+  {"s": "B", "t": "There's a new film at the cinema. It's a funny film."},
+  {"s": "A", "t": "Cool. What time does it start?"},
+  {"s": "B", "t": "At seven o'clock. The tickets are eight pounds."},
+  {"s": "A", "t": "That's fine. Let's meet at the cinema at half past six."},
+  {"s": "B", "t": "OK. And let's have pizza after the film!"},
+  {"s": "A", "t": "Yes! See you on Saturday, Zara."},
+  {"s": "B", "t": "See you, Tom!"}
+ ],
+ "questions": [
+  {"type": "matching_headings", "prompt": "What is the plan for each time? Choose the best answer. There is one extra answer.",
+   "data": {"items": [{"id": "1", "text": "Saturday morning (Zara)"}, {"id": "2", "text": "Saturday afternoon"}, {"id": "3", "text": "Sunday morning (Tom)"}, {"id": "4", "text": "Sunday evening"}],
+    "options": [{"id": "a", "text": "play tennis"}, {"id": "b", "text": "go swimming"}, {"id": "c", "text": "a piano lesson"}, {"id": "d", "text": "watch a film"}, {"id": "e", "text": "visit a grandmother"}]},
+   "answer": {"items": {"1": ["c"], "2": ["a"], "3": ["e"], "4": ["d"]}},
+   "explanation": "Zara: \"On Saturday morning, I have a piano lesson.\" Tom: \"Let's play tennis on Saturday afternoon.\" Tom: \"On Sunday morning, I visit my grandmother.\" On Sunday evening they go to the cinema for \"a new film\". Nobody talks about swimming."},
+  {"type": "number_recognition", "prompt": "Listen for the numbers. Write them as numbers, for example 4:15 or £5.",
+   "data": {"items": [
+     {"id": "1", "text": "Zara's piano lesson finishes at ... o'clock."},
+     {"id": "2", "text": "They play tennis at ... o'clock."},
+     {"id": "3", "text": "The film starts at ... o'clock."},
+     {"id": "4", "text": "A cinema ticket costs £"},
+     {"id": "5", "text": "They meet at the cinema at (time)"}]},
+   "answer": {"items": {"1": ["12", "12:00", "twelve"], "2": ["3", "3:00", "three", "15:00"], "3": ["7", "7:00", "seven", "19:00"], "4": ["8", "£8", "8.00", "eight", "eight pounds"], "5": ["6:30", "6.30", "18:30", "half past six"]}},
+   "explanation": "\"At twelve o'clock.\" / \"At three o'clock, at the sports centre.\" / \"At seven o'clock. The tickets are eight pounds.\" / \"Let's meet at the cinema at half past six.\" Half past six is 6:30."},
+  {"type": "true_false_not_given", "prompt": "Are these sentences true or false?",
+   "data": {"mode": "tf", "statements": [
+     {"id": "1", "text": "Tom and Zara play tennis at the sports centre."},
+     {"id": "2", "text": "Tom's grandmother lives near the sea."},
+     {"id": "3", "text": "The new film is funny."}]},
+   "answer": {"items": {"1": ["T"], "2": ["F"], "3": ["T"]}},
+   "explanation": "1: \"At three o'clock, at the sports centre.\" 2: \"She lives near the river\", not the sea. 3: \"It's a funny film.\""}
+ ],
+ "vocab": [
+  {"word": "free", "pos": "adjective", "ipa": "/friː/", "definition": "not busy; with no plans", "uzbek": "bo'sh (vaqti bor)", "example": "Are you free this weekend?", "collocations": ["free time", "free on Saturday"], "cefr": "A1", "approved": true},
+  {"word": "weekend", "pos": "noun", "ipa": "/ˌwiːkˈend/", "definition": "Saturday and Sunday", "uzbek": "dam olish kunlari", "example": "Are you free this weekend?", "collocations": ["this weekend", "at the weekend"], "cefr": "A1", "approved": true},
+  {"word": "lesson", "pos": "noun", "ipa": "/ˈlesn/", "definition": "a time when a teacher teaches you something", "uzbek": "dars", "example": "On Saturday morning, I have a piano lesson.", "collocations": ["a piano lesson", "have a lesson"], "cefr": "A1", "approved": true},
+  {"word": "idea", "pos": "noun", "ipa": "/aɪˈdɪə/", "definition": "a plan or thought you have", "uzbek": "fikr, g'oya", "example": "Good idea! What time?", "collocations": ["good idea", "have an idea"], "cefr": "A1", "approved": true},
+  {"word": "cinema", "pos": "noun", "ipa": "/ˈsɪnəmə/", "definition": "a place where you watch films", "uzbek": "kinoteatr", "example": "There's a new film at the cinema.", "collocations": ["go to the cinema", "at the cinema"], "cefr": "A1", "approved": true},
+  {"word": "ticket", "pos": "noun", "ipa": "/ˈtɪkɪt/", "definition": "a small paper or card that you buy to go in somewhere", "uzbek": "chipta", "example": "The tickets are eight pounds.", "collocations": ["buy a ticket", "cinema ticket"], "cefr": "A1", "approved": true}
+ ],
+ "post_listening": {
+  "discussion": ["What are your plans for this weekend?", "Do you like funny films?"],
+  "speaking": ["Work with a partner. Plan your weekend together. Say what, when and where."],
+  "writing": "Write 4–5 sentences about your plans for Saturday and Sunday. Use times, for example at three o'clock."
+ }
+}

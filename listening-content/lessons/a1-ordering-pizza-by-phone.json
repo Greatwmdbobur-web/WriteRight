@@ -1,0 +1,78 @@
+{
+ "slug": "a1-ordering-pizza-by-phone",
+ "title": "Ordering Pizza by Phone",
+ "summary": "Nora phones a pizza shop and orders dinner for her family. Listen for the order, her address, her phone number and the price.",
+ "level": "A1", "content_type": "conversation", "accent": "american", "difficulty": 2, "featured": false,
+ "categories": ["everyday-english", "conversations", "american-english"],
+ "speakers": [
+  {"id": "A", "name": "Tony", "role": "Pizza shop worker", "voice": "am_echo", "accent": "american"},
+  {"id": "B", "name": "Nora", "role": "Customer", "voice": "af_kore", "accent": "american"}
+ ],
+ "settings": {"transcript": "after", "exam_max_plays": 2, "exam_allow_pause": false},
+ "pre_listening": {
+  "intro": "Nora phones a pizza shop. She wants pizza for dinner.",
+  "warmup": ["Do you order food by phone or on an app?", "What is your favorite pizza?"],
+  "prediction": ["What information does the pizza shop need? Make a list: name, address..."],
+  "tips": ["Phone numbers are said one number at a time: five, five, five."]
+ },
+ "lines": [
+  {"s": "A", "t": "Hello, Tony's Pizza. How can I help you?"},
+  {"s": "B", "t": "Hi. I'd like to order a pizza for delivery, please."},
+  {"s": "A", "t": "Sure. What pizza would you like?"},
+  {"s": "B", "t": "A cheese and tomato pizza, please."},
+  {"s": "A", "t": "What size? Small, medium or large?"},
+  {"s": "B", "t": "Large, please. There are four of us."},
+  {"s": "A", "t": "OK, one large cheese and tomato. Anything else?"},
+  {"s": "B", "t": "Yes. Can I have a small chicken pizza too?"},
+  {"s": "A", "t": "Sure. And drinks?"},
+  {"s": "B", "t": "Two bottles of water, please."},
+  {"s": "A", "t": "OK. What's your name, please?"},
+  {"s": "B", "t": "Nora Diaz. That's D, I, A, Z."},
+  {"s": "A", "t": "Thank you. And your address?"},
+  {"s": "B", "t": "Twenty-six Lake Street."},
+  {"s": "A", "t": "Twenty-six Lake Street. And your phone number?"},
+  {"s": "B", "t": "It's five five five, three one eight, four two seven zero."},
+  {"s": "A", "t": "Great. The large pizza is fourteen dollars, the small one is eight dollars, and the water is two dollars. That's twenty-four dollars."},
+  {"s": "B", "t": "Can I pay by card at the door?"},
+  {"s": "A", "t": "Yes, you can."},
+  {"s": "B", "t": "How long does it take?"},
+  {"s": "A", "t": "About thirty minutes."},
+  {"s": "B", "t": "Great. Thank you."},
+  {"s": "A", "t": "Thank you, Nora. Enjoy your dinner!"}
+ ],
+ "questions": [
+  {"type": "note_completion", "prompt": "Complete the order form. Write ONE WORD for each answer.",
+   "data": {"title": "Tony's Pizza – Delivery Order", "max_words": 1, "text": "Name: Nora [[1]]\nLarge pizza: cheese and [[2]]\nSmall pizza: [[3]]\nDrinks: two bottles of [[4]]\nAddress: 26 [[5]] Street"},
+   "answer": {"items": {"1": ["Diaz"], "2": ["tomato"], "3": ["chicken"], "4": ["water"], "5": ["Lake"]}},
+   "explanation": "\"Nora Diaz. That's D, I, A, Z.\" / \"A cheese and tomato pizza\" / \"a small chicken pizza\" / \"Two bottles of water\" / \"Twenty-six Lake Street.\""},
+  {"type": "number_recognition", "prompt": "Listen for the numbers. Write them as numbers.",
+   "data": {"items": [
+     {"id": "1", "text": "Phone number: 555 318"},
+     {"id": "2", "text": "Total price: $"},
+     {"id": "3", "text": "The pizza comes in about ... minutes."}]},
+   "answer": {"items": {"1": ["4270", "4 2 7 0", "four two seven zero"], "2": ["24", "24.00", "$24", "twenty-four", "twenty four"], "3": ["30", "thirty"]}},
+   "explanation": "\"five five five, three one eight, four two seven zero.\" / Fourteen dollars plus eight dollars plus two dollars: \"That's twenty-four dollars.\" / \"About thirty minutes.\""},
+  {"type": "multiple_choice", "prompt": "How is Nora going to pay?",
+   "data": {"options": [{"id": "a", "text": "by card on the phone"}, {"id": "b", "text": "by card at the door"}, {"id": "c", "text": "with cash at the door"}]},
+   "answer": {"items": {"q": ["b"]}},
+   "explanation": "\"Can I pay by card at the door?\" \"Yes, you can.\" She does not pay on the phone, and she does not talk about cash."},
+  {"type": "true_false_not_given", "prompt": "Are these sentences true or false?",
+   "data": {"mode": "tf", "statements": [
+     {"id": "1", "text": "Nora wants to go to the shop and get the pizza."},
+     {"id": "2", "text": "There are four people for dinner."}]},
+   "answer": {"items": {"1": ["F"], "2": ["T"]}},
+   "explanation": "1: \"I'd like to order a pizza for delivery\", so the pizza comes to her house. 2: \"There are four of us.\""}
+ ],
+ "vocab": [
+  {"word": "order", "pos": "verb", "ipa": "/ˈɔːrdər/", "definition": "to ask for food or other things that you want to buy", "uzbek": "buyurtma bermoq", "example": "I'd like to order a pizza.", "collocations": ["order a pizza", "order food"], "cefr": "A1", "approved": true},
+  {"word": "delivery", "pos": "noun", "ipa": "/dɪˈlɪvəri/", "definition": "bringing food or things to a person's home", "uzbek": "yetkazib berish", "example": "I'd like to order a pizza for delivery.", "collocations": ["home delivery", "free delivery"], "cefr": "A2", "approved": true},
+  {"word": "size", "pos": "noun", "ipa": "/saɪz/", "definition": "how big or small something is", "uzbek": "o'lcham", "example": "What size? Small, medium or large?", "collocations": ["what size", "a large size"], "cefr": "A1", "approved": true},
+  {"word": "medium", "pos": "adjective", "ipa": "/ˈmiːdiəm/", "definition": "not big and not small", "uzbek": "o'rtacha", "example": "Small, medium or large?", "collocations": ["medium size", "a medium pizza"], "cefr": "A2", "approved": true},
+  {"word": "bottle", "pos": "noun", "ipa": "/ˈbɑːtl/", "definition": "a glass or plastic container for drinks", "uzbek": "shisha, butilka", "example": "Two bottles of water, please.", "collocations": ["a bottle of water", "a plastic bottle"], "cefr": "A1", "approved": true}
+ ],
+ "post_listening": {
+  "discussion": ["Do you like ordering food for delivery? Why?", "What food do people in your town often order?"],
+  "speaking": ["Work with a partner. Phone a food shop and order dinner. Give your name, address and phone number."],
+  "writing": "Write a short order for dinner (30–40 words): the food, the size, the drinks and your address."
+ }
+}

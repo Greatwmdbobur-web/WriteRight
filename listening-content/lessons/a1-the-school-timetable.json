@@ -1,0 +1,83 @@
+{
+ "slug": "a1-the-school-timetable",
+ "title": "Mia's New Timetable",
+ "summary": "Mia and her dad look at her new school timetable. Listen for the days, the lessons and the times.",
+ "level": "A1", "content_type": "conversation", "accent": "american", "difficulty": 1, "featured": false,
+ "categories": ["education", "conversations", "american-english"],
+ "speakers": [
+  {"id": "A", "name": "Dad", "role": "Mia's father", "voice": "am_eric", "accent": "american"},
+  {"id": "B", "name": "Mia", "role": "Schoolgirl", "voice": "af_nova", "accent": "american"}
+ ],
+ "settings": {"transcript": "after", "exam_max_plays": 2, "exam_allow_pause": false},
+ "pre_listening": {
+  "intro": "Mia has a new timetable for school. She talks about it with her dad.",
+  "warmup": ["What lessons did you have at school?", "What was your favorite school subject?"],
+  "prediction": ["What things do children take to school for sport or music?"]
+ },
+ "lines": [
+  {"s": "A", "t": "Mia, let's look at your new timetable."},
+  {"s": "B", "t": "OK, Dad. Here it is."},
+  {"s": "A", "t": "So, school starts at eight thirty every day."},
+  {"s": "B", "t": "Yes. And on Monday I have math and English."},
+  {"s": "A", "t": "Anything in the afternoon?"},
+  {"s": "B", "t": "Art! I love art. It's my favorite lesson."},
+  {"s": "A", "t": "Good. What about Tuesday?"},
+  {"s": "B", "t": "On Tuesday I have science and music. I need my guitar on Tuesday."},
+  {"s": "A", "t": "OK. And Wednesday?"},
+  {"s": "B", "t": "Wednesday is sport day. I have swimming in the morning."},
+  {"s": "A", "t": "So you need your swimsuit and a towel."},
+  {"s": "B", "t": "Yes. And history in the afternoon."},
+  {"s": "A", "t": "What's on Thursday?"},
+  {"s": "B", "t": "Math again, and computers. We have computers in room nine."},
+  {"s": "A", "t": "And Friday?"},
+  {"s": "B", "t": "On Friday I have geography and a spelling test in English."},
+  {"s": "A", "t": "A test? Are you worried?"},
+  {"s": "B", "t": "No. Our new English teacher is very nice. His name is Mister Brown."},
+  {"s": "A", "t": "That's good. And Friday is a short day, right?"},
+  {"s": "B", "t": "Yes! School finishes at one o'clock on Friday."},
+  {"s": "A", "t": "Great. Then we can have lunch together."}
+ ],
+ "questions": [
+  {"type": "matching_information", "prompt": "Which day does Mia have each thing? Use each day once. There is one extra thing.",
+   "data": {"items": [
+     {"id": "1", "text": "Monday"},
+     {"id": "2", "text": "Tuesday"},
+     {"id": "3", "text": "Wednesday"},
+     {"id": "4", "text": "Thursday"},
+     {"id": "5", "text": "Friday"}],
+    "options": [{"id": "a", "text": "art"}, {"id": "b", "text": "music"}, {"id": "c", "text": "swimming"}, {"id": "d", "text": "computers"}, {"id": "e", "text": "a spelling test"}, {"id": "f", "text": "dance"}]},
+   "answer": {"items": {"1": ["a"], "2": ["b"], "3": ["c"], "4": ["d"], "5": ["e"]}},
+   "explanation": "Monday: \"Art! I love art.\" Tuesday: \"science and music\". Wednesday: \"I have swimming in the morning.\" Thursday: \"Math again, and computers.\" Friday: \"geography and a spelling test in English.\" Mia never talks about dance."},
+  {"type": "multiple_choice", "prompt": "What does Mia need on Wednesday?",
+   "data": {"options": [{"id": "a", "text": "her guitar"}, {"id": "b", "text": "a swimsuit and a towel"}, {"id": "c", "text": "her computer"}]},
+   "answer": {"items": {"q": ["b"]}},
+   "explanation": "Dad says \"So you need your swimsuit and a towel\" and Mia says \"Yes.\" She needs her guitar on Tuesday, not Wednesday."},
+  {"type": "number_recognition", "prompt": "Listen for the numbers. Write them as numbers, for example 7:15.",
+   "data": {"items": [
+     {"id": "1", "text": "School starts at"},
+     {"id": "2", "text": "On Friday, school finishes at"},
+     {"id": "3", "text": "The computer lesson is in room"}]},
+   "answer": {"items": {"1": ["8:30", "8.30", "eight thirty"], "2": ["1:00", "1", "1.00", "one", "13:00"], "3": ["9", "nine"]}},
+   "explanation": "\"school starts at eight thirty every day.\" / \"School finishes at one o'clock on Friday.\" / \"We have computers in room nine.\""},
+  {"type": "true_false_not_given", "prompt": "Are these sentences true or false?",
+   "data": {"mode": "tf", "statements": [
+     {"id": "1", "text": "Art is Mia's favorite lesson."},
+     {"id": "2", "text": "Mia's new English teacher is a woman."},
+     {"id": "3", "text": "Mia is worried about the test."}]},
+   "answer": {"items": {"1": ["T"], "2": ["F"], "3": ["F"]}},
+   "explanation": "1: \"It's my favorite lesson.\" 2: \"His name is Mister Brown.\" The teacher is a man. 3: \"Are you worried?\" \"No.\""}
+ ],
+ "vocab": [
+  {"word": "timetable", "pos": "noun", "ipa": "/ˈtaɪmteɪbl/", "definition": "a list of lessons with the days and times", "uzbek": "dars jadvali", "example": "Let's look at your new timetable.", "collocations": ["school timetable", "a new timetable"], "cefr": "A2", "approved": true},
+  {"word": "subject", "pos": "noun", "ipa": "/ˈsʌbdʒɪkt/", "definition": "something you learn at school, for example math or history", "uzbek": "fan, o'quv predmeti", "example": "Art is Mia's favorite subject.", "collocations": ["a school subject", "my favorite subject"], "cefr": "A1", "approved": true},
+  {"word": "favorite", "pos": "adjective", "ipa": "/ˈfeɪvərɪt/", "definition": "liked more than all the others", "uzbek": "eng yoqtirgan, sevimli", "example": "It's my favorite lesson.", "collocations": ["my favorite lesson", "favorite food"], "cefr": "A1", "approved": true},
+  {"word": "towel", "pos": "noun", "ipa": "/ˈtaʊəl/", "definition": "a piece of soft cloth to make your body dry", "uzbek": "sochiq", "example": "You need your swimsuit and a towel.", "collocations": ["a big towel", "a beach towel"], "cefr": "A2", "approved": true},
+  {"word": "test", "pos": "noun", "ipa": "/test/", "definition": "a set of questions to check what you know", "uzbek": "test, sinov", "example": "I have a spelling test in English.", "collocations": ["have a test", "a spelling test"], "cefr": "A1", "approved": true},
+  {"word": "worried", "pos": "adjective", "ipa": "/ˈwɜːrid/", "definition": "thinking that something bad may happen", "uzbek": "xavotirda, tashvishlangan", "example": "A test? Are you worried?", "collocations": ["worried about", "a little worried"], "cefr": "A2", "approved": true}
+ ],
+ "post_listening": {
+  "discussion": ["Which day of the week is your busiest?", "What subject do you like most? Why?"],
+  "speaking": ["Tell a partner about your timetable. Say what you have on each day."],
+  "writing": "Write your timetable for one week, then write 4 sentences about it. Example: On Monday I have..."
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "slug": "b2-the-shrinking-aral-sea",
+ "title": "The Shrinking Aral Sea",
+ "summary": "A short documentary on how the Aral Sea lost most of its water after its rivers were used for irrigation, what this meant for people in the region, and how the northern part has partly recovered.",
+ "level": "B2", "content_type": "documentary", "accent": "british", "difficulty": 4, "featured": false,
+ "categories": ["geography", "nature-environment", "documentaries"],
+ "speakers": [
+  {"id": "A", "name": "Narrator", "role": "Documentary narrator", "voice": "bm_george", "accent": "british"},
+  {"id": "B", "name": "Malika Rashidova", "role": "Water scientist (fictional), grew up near Moynaq", "voice": "bf_isabella", "accent": "british"}
+ ],
+ "settings": {"transcript": "after", "exam_max_plays": 2, "exam_allow_pause": false},
+ "pre_listening": {
+  "intro": "You will hear a short documentary about the Aral Sea, on the border of Kazakhstan and Uzbekistan. A narrator tells the story, and a water scientist, a fictional character, adds her own view.",
+  "warmup": ["What do you already know about the Aral Sea?", "Why do farmers in Central Asia need so much water?"],
+  "prediction": ["The documentary has four parts: a sea in the desert, water for cotton, the human cost, and a partial recovery. What do you expect to hear in each part?"],
+  "tips": ["Listen for time expressions such as \"from the nineteen sixties\", \"by the late nineteen eighties\" and \"later\". They help with the ordering task."]
+ },
+ "lines": [
+  {"section": "Part 1: A sea in the desert"},
+  {"s": "A", "t": "On older maps of Central Asia, between Kazakhstan and Uzbekistan, there is a large blue shape. It is the Aral Sea, and in the middle of the twentieth century it was one of the four largest lakes on Earth."},
+  {"s": "A", "t": "Fishing boats worked its waters, and towns along its shores canned fish that were sent across the Soviet Union."},
+  {"s": "A", "t": "The sea had no outlet to the ocean. It was fed mainly by two great rivers, the Amu Darya from the south and the Syr Darya from the north-east, which carry melted snow and ice down from the mountains. Their water balanced what the sea lost through evaporation in the hot, dry climate."},
+  {"section": "Part 2: Water for cotton"},
+  {"s": "A", "t": "From the nineteen sixties, Soviet planners decided to use these rivers on a massive scale to irrigate the desert, mainly to grow cotton. Thousands of kilometres of canals were dug. Many of them were unlined, so a great deal of water simply soaked into the sand or evaporated before it reached the fields."},
+  {"s": "B", "t": "The logic was quite simple. Water was seen as wasted if it reached the sea instead of the fields. Cotton brought money. For some planners, a smaller sea was an acceptable price."},
+  {"s": "A", "t": "With far less river water arriving, the sea began to fall, slowly at first, then quickly. By the late nineteen eighties, it had split into two separate bodies of water: a small northern sea in Kazakhstan, and a much larger southern sea. Later, the southern sea itself divided, and its eastern part has at times dried out almost completely."},
+  {"section": "Part 3: The human cost"},
+  {"s": "B", "t": "My grandfather worked on a fishing boat out of Moynaq. When he was young, the water came right up to the town. Now, if you visit, you see rusting ships sitting on the sand, and the shore is many tens of kilometres away."},
+  {"s": "A", "t": "As the water retreated and became saltier, most of the native fish disappeared, and the fishing industry collapsed. Thousands of jobs were lost. The exposed seabed, a new desert now often called the Aralkum, became a source of dust storms."},
+  {"s": "A", "t": "The wind picks up salt, along with residues of fertilisers and pesticides that once ran off the fields, and carries them across the region."},
+  {"s": "B", "t": "Doctors in the area have long linked this dust, and poor drinking water, to breathing problems and other illnesses, although it's difficult to separate the many causes. The local climate changed too. Without a large body of water to soften it, summers have become hotter and drier, and winters colder."},
+  {"section": "Part 4: A partial recovery"},
+  {"s": "A", "t": "But the story does not end entirely in loss. In two thousand and five, Kazakhstan completed the Kokaral Dam, with support from the World Bank. The dam keeps the water of the Syr Darya in the small northern sea, instead of letting it flow south and disappear."},
+  {"s": "B", "t": "The northern sea responded faster than many experts expected. The water level rose, the water became less salty, and fish returned. Fishing communities that had almost given up have started working again. It isn't the old sea, but it's alive."},
+  {"s": "A", "t": "For the much larger southern sea, the picture is different. Few scientists believe it can be restored in our lifetime. Instead, the work there focuses on limiting the damage, for example by planting a tough desert shrub called saxaul on the dry seabed to hold the sand in place."},
+  {"s": "B", "t": "I think the Aral teaches us something uncomfortable. The damage didn't come from one terrible decision. It came from thousands of reasonable-looking decisions to take a little more water. And the north shows that when water is managed carefully, nature can come back."}
+ ],
+ "questions": [
+  {"type": "note_completion", "prompt": "Complete the notes. Write NO MORE THAN TWO WORDS for each answer.",
+   "data": {"title": "The Aral Sea – documentary notes", "max_words": 2,
+    "text": "Main rivers feeding the sea: the Amu Darya and the [[1]]\nFrom the 1960s, river water used mainly to grow [[2]]\nProblem with many canals: water soaked into the [[3]] or evaporated\nLate 1980s: sea split into a small northern sea and a larger [[4]] sea\nName now used for the dry seabed desert: the [[5]]\nNorthern sea saved by the Kokaral [[6]], completed in 2005\nPlant used to hold the sand on the dry seabed: [[7]]"},
+   "answer": {"items": {"1": ["Syr Darya", "Sirdaryo", "Syrdarya"], "2": ["cotton"], "3": ["sand"], "4": ["southern"], "5": ["Aralkum", "Aral Kum", "Aralqum"], "6": ["Dam"], "7": ["saxaul", "saksovul"]}},
+   "explanation": "\"the Amu Darya from the south and the Syr Darya from the north-east\"; \"to irrigate the desert, mainly to grow cotton\"; \"water simply soaked into the sand\"; \"a small northern sea in Kazakhstan, and a much larger southern sea\"; \"a new desert now often called the Aralkum\"; \"Kazakhstan completed the Kokaral Dam\"; \"a tough desert shrub called saxaul\"."},
+  {"type": "true_false_not_given", "prompt": "Do the statements agree with the information in the documentary? Choose True, False or Not Given.",
+   "data": {"statements": [
+     {"id": "1", "text": "The Aral Sea was connected to the ocean."},
+     {"id": "2", "text": "Some planners accepted a smaller sea as the cost of growing cotton."},
+     {"id": "3", "text": "Moynaq was the largest fishing port in the Soviet Union."},
+     {"id": "4", "text": "Doctors have shown that dust is the only cause of illness in the region."},
+     {"id": "5", "text": "The northern sea recovered more quickly than many experts had predicted."},
+     {"id": "6", "text": "Most scientists expect the southern sea to return to its old size within a few decades."}]},
+   "answer": {"items": {"1": ["F"], "2": ["T"], "3": ["NG"], "4": ["F"], "5": ["T"], "6": ["F"]}},
+   "explanation": "1: \"The sea had no outlet to the ocean.\" 2: \"For some planners, a smaller sea was an acceptable price.\" 3: Moynaq is described as the town where the grandfather's boat worked, but its size compared with other ports is never mentioned. 4: Doctors \"linked\" the dust and poor water to illness, \"although it's difficult to separate the many causes\", so dust is not the only cause. 5: \"The northern sea responded faster than many experts expected.\" 6: \"Few scientists believe it can be restored in our lifetime.\""},
+  {"type": "ordering", "prompt": "Put these events in the order in which they happened.",
+   "data": {"events": [
+     {"id": "c", "text": "The sea divided into a northern and a southern part."},
+     {"id": "a", "text": "Towns on the shore canned fish for the whole Soviet Union."},
+     {"id": "e", "text": "Fish came back to the northern sea."},
+     {"id": "b", "text": "Large-scale irrigation of the desert began."},
+     {"id": "d", "text": "Kazakhstan finished building a dam."}]},
+   "answer": {"order": ["a", "b", "c", "d", "e"]},
+   "explanation": "In the middle of the twentieth century towns \"canned fish that were sent across the Soviet Union\". Irrigation started \"from the nineteen sixties\". The sea split \"by the late nineteen eighties\". The Kokaral Dam was completed \"in two thousand and five\", and after that \"fish returned\"."},
+  {"type": "multiple_choice", "prompt": "According to the documentary, why have summers near the Aral Sea become hotter and winters colder?",
+   "data": {"options": [
+     {"id": "a", "text": "Dust storms block sunlight in winter and trap heat in summer."},
+     {"id": "b", "text": "There is no longer a large body of water to make temperatures milder."},
+     {"id": "c", "text": "The new canals have changed the direction of the wind."},
+     {"id": "d", "text": "Global changes in climate are stronger in Central Asia than elsewhere."}]},
+   "answer": {"items": {"q": ["b"]}},
+   "explanation": "\"Without a large body of water to soften it, summers have become hotter and drier, and winters colder.\" Dust storms are mentioned, but not as the cause of the temperature change; the wind and global climate are not given as reasons."},
+  {"type": "multiple_choice", "prompt": "What is the main lesson Malika Rashidova draws at the end?",
+   "data": {"options": [
+     {"id": "a", "text": "One terrible decision by planners destroyed the sea."},
+     {"id": "b", "text": "The damage came from many small decisions, and careful water management can bring nature back."},
+     {"id": "c", "text": "Building dams is the only way to save lakes in dry regions."},
+     {"id": "d", "text": "Cotton should no longer be grown anywhere in Central Asia."}]},
+   "answer": {"items": {"q": ["b"]}},
+   "explanation": "She says the damage \"didn't come from one terrible decision\" but from \"thousands of reasonable-looking decisions to take a little more water\", and that \"when water is managed carefully, nature can come back\". Option a says the opposite. She does not say dams are the only way or that cotton should be banned."}
+ ],
+ "vocab": [
+  {"word": "irrigate", "pos": "verb", "ipa": "/ˈɪrɪɡeɪt/", "definition": "to bring water to land so that crops can grow", "uzbek": "sug'ormoq", "example": "Planners decided to use these rivers to irrigate the desert.", "collocations": ["irrigate fields", "irrigated land"], "cefr": "B2", "approved": true},
+  {"word": "evaporation", "pos": "noun", "ipa": "/ɪˌvæpəˈreɪʃn/", "definition": "the process of water turning into gas and going into the air", "uzbek": "bug'lanish", "example": "The sea lost water through evaporation in the hot, dry climate.", "collocations": ["water lost through evaporation", "high evaporation"], "cefr": "B2", "approved": true},
+  {"word": "outlet", "pos": "noun", "ipa": "/ˈaʊtlet/", "definition": "a way for water to flow out of a place", "uzbek": "suv oqib chiqadigan yo'l, chiqish joyi", "example": "The sea had no outlet to the ocean.", "collocations": ["no outlet", "an outlet to the sea"], "cefr": "B2", "approved": true},
+  {"word": "retreat", "pos": "verb", "ipa": "/rɪˈtriːt/", "definition": "to move back, away from where it was before", "uzbek": "chekinmoq, orqaga surilmoq", "example": "As the water retreated, it became saltier.", "collocations": ["the water retreated", "glaciers retreat"], "cefr": "B2", "approved": true},
+  {"word": "collapse", "pos": "verb", "ipa": "/kəˈlæps/", "definition": "to fail suddenly and completely", "uzbek": "barbod bo'lmoq, inqirozga uchramoq", "example": "The fishing industry collapsed.", "collocations": ["the economy collapsed", "an industry collapses"], "cefr": "B2", "approved": true},
+  {"word": "seabed", "pos": "noun", "ipa": "/ˈsiːbed/", "definition": "the ground at the bottom of a sea", "uzbek": "dengiz tubi", "example": "The exposed seabed became a source of dust storms.", "collocations": ["the dry seabed", "the exposed seabed"], "cefr": "B2", "approved": true},
+  {"word": "residue", "pos": "noun", "ipa": "/ˈrezɪdjuː/", "definition": "a small amount of a substance that remains after a process", "uzbek": "qoldiq", "example": "The wind picks up residues of fertilisers and pesticides.", "collocations": ["chemical residues", "pesticide residue"], "cefr": "C1", "approved": true},
+  {"word": "restore", "pos": "verb", "ipa": "/rɪˈstɔː/", "definition": "to bring something back to its earlier, good condition", "uzbek": "tiklamoq, avvalgi holiga keltirmoq", "example": "Few scientists believe it can be restored in our lifetime.", "collocations": ["restore a lake", "fully restored"], "cefr": "B2", "approved": true}
+ ],
+ "post_listening": {
+  "discussion": ["Why do you think the planners in the 1960s made the decisions they did?", "What can people in your town or region do to use water more carefully?"],
+  "speaking": ["In two minutes, explain to a partner why the northern sea recovered but the southern sea did not."],
+  "writing": "Write a short article (150–180 words) for a student magazine: \"The Aral Sea: what went wrong and what is being done\".",
+  "critical": ["The scientist says the damage came from \"reasonable-looking decisions\". Can you think of another environmental problem that grew in the same way?"]
+ }
+}

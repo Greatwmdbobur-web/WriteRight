@@ -1,0 +1,362 @@
+{
+ "slug": "a2-the-school-trip",
+ "title": "The School Trip",
+ "summary": "Mr Hughes tells his class about a trip to a science museum: the date, the meeting place and what to bring.",
+ "level": "A2",
+ "content_type": "monologue",
+ "accent": "british",
+ "difficulty": 2,
+ "featured": false,
+ "categories": [
+  "education",
+  "everyday-english",
+  "british-english"
+ ],
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Mr Hughes",
+   "role": "Teacher",
+   "voice": "bm_george",
+   "accent": "british"
+  }
+ ],
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "pre_listening": {
+  "intro": "A teacher gives his class information about a school trip. Imagine you are in the class and take notes.",
+  "warmup": [
+   "Did you go on school trips? Where did you go?",
+   "What do you usually take on a day trip?"
+  ],
+  "prediction": [
+   "What information does a teacher usually give before a trip?"
+  ],
+  "tips": [
+   "Write numbers and times quickly. Check them when you hear them a second time."
+  ]
+ },
+ "lines": [
+  {
+   "s": "A",
+   "t": "OK, everyone, quiet please. I want to tell you about our class trip."
+  },
+  {
+   "s": "A",
+   "t": "On Thursday the twelfth of May, we're going to visit the Riverside Science Museum."
+  },
+  {
+   "s": "A",
+   "t": "We're going to travel by coach. Please meet in the school car park, not at the front gate."
+  },
+  {
+   "s": "A",
+   "t": "The coach leaves at half past eight, so please arrive at quarter past eight. We can't wait for anyone who is late."
+  },
+  {
+   "s": "A",
+   "t": "The journey takes about one hour."
+  },
+  {
+   "s": "A",
+   "t": "At the museum, we're going to watch a show about the planets, and then you're going to work in small groups."
+  },
+  {
+   "s": "A",
+   "t": "In the afternoon, there's a workshop about robots. That's my favourite part."
+  },
+  {
+   "s": "A",
+   "t": "So, what do you need to bring? First, a packed lunch and a bottle of water. There's a café at the museum, but it's quite expensive."
+  },
+  {
+   "s": "A",
+   "t": "Second, bring a notebook and a pen, because you're going to answer some questions about the visit."
+  },
+  {
+   "s": "A",
+   "t": "And please wear comfortable shoes. We're going to walk a lot."
+  },
+  {
+   "s": "A",
+   "t": "Don't bring a lot of money. Five pounds is enough for the gift shop."
+  },
+  {
+   "s": "A",
+   "t": "The trip costs twelve pounds. Please give the money and the letter from your parents to Mrs Clark in the school office before Friday."
+  },
+  {
+   "s": "A",
+   "t": "We're going to come back to school at about four o'clock, and your parents can collect you from the car park."
+  },
+  {
+   "s": "A",
+   "t": "Oh, and one more thing. You can use your phones on the coach, but not in the museum."
+  },
+  {
+   "s": "A",
+   "t": "Any questions? No? Good."
+  }
+ ],
+ "questions": [
+  {
+   "type": "note_completion",
+   "prompt": "Complete the notes about the trip. Write NO MORE THAN THREE WORDS or A NUMBER.",
+   "data": {
+    "title": "Class trip",
+    "max_words": 3,
+    "text": "Date: Thursday [[1]] May\nPlace: the Riverside [[2]] Museum\nMeet in: the school [[3]]\nArrive at: [[4]]\nCost of the trip: £[[5]]"
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "twelfth",
+      "12",
+      "12th"
+     ],
+     "2": [
+      "Science"
+     ],
+     "3": [
+      "car park",
+      "carpark",
+      "parking lot"
+     ],
+     "4": [
+      "quarter past eight",
+      "8:15",
+      "8.15",
+      "a quarter past eight"
+     ],
+     "5": [
+      "twelve",
+      "12"
+     ]
+    }
+   },
+   "explanation": "\"On Thursday the twelfth of May, we're going to visit the Riverside Science Museum.\" \"Please meet in the school car park, not at the front gate.\" \"please arrive at quarter past eight\" (the coach leaves at half past eight). \"The trip costs twelve pounds.\""
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "What does the teacher tell students to bring or wear? Choose THREE.",
+   "data": {
+    "multi": true,
+    "pick": 3,
+    "options": [
+     {
+      "id": "a",
+      "text": "a packed lunch"
+     },
+     {
+      "id": "b",
+      "text": "money for the museum café"
+     },
+     {
+      "id": "c",
+      "text": "a notebook"
+     },
+     {
+      "id": "d",
+      "text": "comfortable shoes"
+     },
+     {
+      "id": "e",
+      "text": "a camera"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "a",
+      "c",
+      "d"
+     ]
+    }
+   },
+   "explanation": "He says \"a packed lunch and a bottle of water\", \"bring a notebook and a pen\" and \"please wear comfortable shoes\". The café is \"quite expensive\", so they should bring lunch, not café money. He doesn't mention a camera."
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Are these sentences true or false?",
+   "data": {
+    "mode": "tf",
+    "statements": [
+     {
+      "id": "1",
+      "text": "The coach leaves at quarter past eight."
+     },
+     {
+      "id": "2",
+      "text": "The robot workshop is in the afternoon."
+     },
+     {
+      "id": "3",
+      "text": "Students can use their phones in the museum."
+     },
+     {
+      "id": "4",
+      "text": "Students give the money to Mrs Clark."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "F"
+     ],
+     "2": [
+      "T"
+     ],
+     "3": [
+      "F"
+     ],
+     "4": [
+      "T"
+     ]
+    }
+   },
+   "explanation": "1: False. \"The coach leaves at half past eight\"; students arrive at quarter past eight. 2: \"In the afternoon, there's a workshop about robots.\" 3: False. Phones are OK \"on the coach, but not in the museum.\" 4: \"give the money and the letter from your parents to Mrs Clark in the school office\"."
+  },
+  {
+   "type": "number_recognition",
+   "prompt": "Write a number for each answer.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "The journey takes about ... hour(s)."
+     },
+     {
+      "id": "2",
+      "text": "Students need only £ ... for the gift shop."
+     },
+     {
+      "id": "3",
+      "text": "They are going to come back at about ... o'clock."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "1",
+      "one"
+     ],
+     "2": [
+      "5",
+      "five",
+      "£5",
+      "5.00"
+     ],
+     "3": [
+      "4",
+      "four",
+      "4:00",
+      "16:00"
+     ]
+    }
+   },
+   "explanation": "\"The journey takes about one hour.\" \"Five pounds is enough for the gift shop.\" \"We're going to come back to school at about four o'clock.\""
+  }
+ ],
+ "vocab": [
+  {
+   "word": "trip",
+   "pos": "noun",
+   "ipa": "/trɪp/",
+   "definition": "a short journey to a place and back again",
+   "uzbek": "sayohat, ekskursiya",
+   "example": "I want to tell you about our class trip.",
+   "collocations": [
+    "school trip",
+    "go on a trip"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "coach",
+   "pos": "noun",
+   "ipa": "/kəʊtʃ/",
+   "definition": "a comfortable bus for long journeys",
+   "uzbek": "avtobus (shaharlararo)",
+   "example": "We're going to travel by coach.",
+   "collocations": [
+    "travel by coach",
+    "coach trip"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "packed lunch",
+   "pos": "noun",
+   "ipa": "/ˌpækt ˈlʌntʃ/",
+   "definition": "food that you bring from home to eat at lunchtime",
+   "uzbek": "uydan olingan tushlik",
+   "example": "Bring a packed lunch and a bottle of water.",
+   "collocations": [
+    "bring a packed lunch",
+    "make a packed lunch"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "workshop",
+   "pos": "noun",
+   "ipa": "/ˈwɜːkʃɒp/",
+   "definition": "a lesson where people learn by doing things",
+   "uzbek": "amaliy mashg'ulot",
+   "example": "There's a workshop about robots.",
+   "collocations": [
+    "a workshop about",
+    "go to a workshop"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "comfortable",
+   "pos": "adjective",
+   "ipa": "/ˈkʌmftəbəl/",
+   "definition": "nice to wear or use; not hurting",
+   "uzbek": "qulay",
+   "example": "Please wear comfortable shoes.",
+   "collocations": [
+    "comfortable shoes",
+    "feel comfortable"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "collect",
+   "pos": "verb",
+   "ipa": "/kəˈlekt/",
+   "definition": "to go to a place and take someone or something away",
+   "uzbek": "olib ketmoq",
+   "example": "Your parents can collect you from the car park.",
+   "collocations": [
+    "collect children from school",
+    "collect a parcel"
+   ],
+   "cefr": "A2",
+   "approved": true
+  }
+ ],
+ "post_listening": {
+  "discussion": [
+   "Which part of this trip would you enjoy most? Why?",
+   "Why do schools have rules like 'no phones in the museum'?"
+  ],
+  "speaking": [
+   "You are a teacher. Tell your partner about a class trip: where, when, the meeting place and what to bring."
+  ],
+  "writing": "Write a short letter to parents (60–80 words) about a class trip. Give the date, the place, the cost and what to bring."
+ }
+}

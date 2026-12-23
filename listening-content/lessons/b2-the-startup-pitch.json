@@ -1,0 +1,514 @@
+{
+ "slug": "b2-the-startup-pitch",
+ "title": "The Startup Pitch",
+ "summary": "Two young founders pitch their repair app to an experienced investor, who asks hard questions about their numbers, their competition and the price of her money.",
+ "level": "B2",
+ "content_type": "conversation",
+ "accent": "mixed",
+ "difficulty": 3,
+ "featured": false,
+ "categories": [
+  "business-english",
+  "conversations",
+  "international-accents"
+ ],
+ "speakers": [
+  {
+   "id": "N",
+   "name": "Nadia Hassan",
+   "role": "Co-founder of Mendabout",
+   "voice": "af_nova",
+   "accent": "american"
+  },
+  {
+   "id": "R",
+   "name": "Ravi Mehta",
+   "role": "Co-founder of Mendabout",
+   "voice": "am_liam",
+   "accent": "american"
+  },
+  {
+   "id": "P",
+   "name": "Patricia Lowell",
+   "role": "Investor",
+   "voice": "bf_alice",
+   "accent": "british"
+  }
+ ],
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "pre_listening": {
+  "intro": "You will hear two founders of a small company pitching their app to an investor in the UK. The investor wants to buy part of the company, but only on her terms.",
+  "warmup": [
+   "What do you usually do with things that break, such as headphones or a lamp?",
+   "If you were an investor, what would you want to know before giving money to a new company?"
+  ],
+  "prediction": [
+   "Will the investor accept the founders' offer, refuse it, or suggest something different? Guess, then listen."
+  ],
+  "tips": [
+   "Numbers come quickly in a pitch. Write them down as figures while you listen, then check what each number refers to."
+  ]
+ },
+ "lines": [
+  {
+   "s": "P",
+   "t": "Good afternoon. You've got ten minutes, and then I'll ask questions. Go ahead whenever you're ready."
+  },
+  {
+   "s": "N",
+   "t": "Thank you. I'm Nadia Hassan, and this is my co-founder, Ravi Mehta. Let me start with a question. How many people do you know with a drawer full of broken things? A lamp, headphones, a toaster that just stopped working."
+  },
+  {
+   "s": "P",
+   "t": "Most people, I imagine. Myself included."
+  },
+  {
+   "s": "N",
+   "t": "Exactly. And most of those things could be fixed for a few pounds. But people don't know who to ask, so the item sits in a drawer, and eventually they throw it away and buy a new one."
+  },
+  {
+   "s": "N",
+   "t": "Our app, Mendabout, solves that. You take a photo of the broken item, describe the problem, and local repairers send you a price within a few hours."
+  },
+  {
+   "s": "R",
+   "t": "On the other side, we're helping repairers. A lot of them are skilled people, retired electricians, tailors, bike mechanics, who work from home and have no real way of finding customers. We give them a steady flow of small jobs."
+  },
+  {
+   "s": "P",
+   "t": "How do you make money?"
+  },
+  {
+   "s": "R",
+   "t": "We take a twelve per cent commission on every completed repair. The customer pays through the app, and we pay the repairer once the customer confirms they're happy."
+  },
+  {
+   "s": "P",
+   "t": "And where are you now? Numbers, please."
+  },
+  {
+   "s": "N",
+   "t": "We launched eight months ago in two areas of Manchester. We have eleven thousand registered users and about three hundred and forty active repairers. Last month we completed just over two thousand repairs."
+  },
+  {
+   "s": "P",
+   "t": "Registered users isn't the number I care about. How many of those eleven thousand have actually paid for a repair?"
+  },
+  {
+   "s": "N",
+   "t": "That's fair. Around four thousand have completed at least one repair, and roughly a third of those have come back for a second."
+  },
+  {
+   "s": "P",
+   "t": "Hmm. The repeat rate is lower than I'd like. Why don't more people come back?"
+  },
+  {
+   "s": "R",
+   "t": "Honestly, most people don't break things every month. A lot of customers use us once, are very happy, and then simply don't need us for a while."
+  },
+  {
+   "s": "R",
+   "t": "That's why we're adding maintenance reminders, for bikes, for instance, and we're partnering with a furniture shop so that their customers can book repairs directly."
+  },
+  {
+   "s": "P",
+   "t": "All right. What are you asking for?"
+  },
+  {
+   "s": "N",
+   "t": "We're looking for two hundred and fifty thousand pounds for fifteen per cent of the company. The money would let us expand to three more cities and hire two more developers."
+  },
+  {
+   "s": "P",
+   "t": "Here's my worry. Your idea is good, but it's easy to copy. A big online marketplace could add a repair button tomorrow. What stops them?"
+  },
+  {
+   "s": "R",
+   "t": "Our repairers. We check every single one, we visit their workshops, and we have a rating system that customers trust. That network took us eight months to build, and it's very local. A big company could copy the app in a week, but not the relationships."
+  },
+  {
+   "s": "P",
+   "t": "I like that answer, though I'm not fully convinced. And I think fifteen per cent is optimistic at this stage."
+  },
+  {
+   "s": "P",
+   "t": "I'd be interested, but at twenty per cent, and with one condition. I want to see the repeat rate improve before you open in any new city."
+  },
+  {
+   "s": "N",
+   "t": "Could we have some time to discuss it?"
+  },
+  {
+   "s": "P",
+   "t": "Of course. Take the weekend. You've clearly thought hard about this, and I like that you didn't pretend the numbers were better than they are."
+  },
+  {
+   "s": "R",
+   "t": "Thank you. We'll be in touch on Monday."
+  }
+ ],
+ "questions": [
+  {
+   "type": "number_recognition",
+   "prompt": "Write the numbers you hear. You can use figures.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "Mendabout's commission on each completed repair"
+     },
+     {
+      "id": "2",
+      "text": "number of registered users"
+     },
+     {
+      "id": "3",
+      "text": "number of active repairers"
+     },
+     {
+      "id": "4",
+      "text": "amount of money the founders ask for (in pounds)"
+     },
+     {
+      "id": "5",
+      "text": "share of the company the investor wants"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "12%",
+      "12",
+      "12 per cent",
+      "twelve per cent",
+      "twelve"
+     ],
+     "2": [
+      "11,000",
+      "11000",
+      "11 000",
+      "eleven thousand"
+     ],
+     "3": [
+      "340",
+      "three hundred and forty"
+     ],
+     "4": [
+      "250,000",
+      "250000",
+      "£250,000",
+      "£250000",
+      "250 000",
+      "two hundred and fifty thousand"
+     ],
+     "5": [
+      "20%",
+      "20",
+      "20 per cent",
+      "twenty per cent",
+      "twenty"
+     ]
+    }
+   },
+   "explanation": "1: \"We take a twelve per cent commission.\" 2: \"eleven thousand registered users\". 3: \"about three hundred and forty active repairers\". 4: \"two hundred and fifty thousand pounds for fifteen per cent\". 5: Patricia: \"I'd be interested, but at twenty per cent.\" Fifteen per cent is what the founders offer, not what she wants."
+  },
+  {
+   "type": "multiple_matching",
+   "prompt": "Who says or does this? Choose Nadia (N), Ravi (R) or Patricia (P).",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "describes the problem of broken things kept in drawers"
+     },
+     {
+      "id": "2",
+      "text": "explains how the company earns money"
+     },
+     {
+      "id": "3",
+      "text": "says one figure is less important than it sounds"
+     },
+     {
+      "id": "4",
+      "text": "argues that local relationships are hard to copy"
+     },
+     {
+      "id": "5",
+      "text": "asks for time to think about the offer"
+     },
+     {
+      "id": "6",
+      "text": "sets a condition before the company grows"
+     }
+    ],
+    "options": [
+     {
+      "id": "N",
+      "text": "Nadia"
+     },
+     {
+      "id": "R",
+      "text": "Ravi"
+     },
+     {
+      "id": "P",
+      "text": "Patricia"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "N"
+     ],
+     "2": [
+      "R"
+     ],
+     "3": [
+      "P"
+     ],
+     "4": [
+      "R"
+     ],
+     "5": [
+      "N"
+     ],
+     "6": [
+      "P"
+     ]
+    }
+   },
+   "explanation": "1: Nadia: \"How many people do you know with a drawer full of broken things?\" 2: Ravi: \"We take a twelve per cent commission on every completed repair.\" 3: Patricia: \"Registered users isn't the number I care about.\" 4: Ravi: \"A big company could copy the app in a week, but not the relationships.\" 5: Nadia: \"Could we have some time to discuss it?\" 6: Patricia: \"I want to see the repeat rate improve before you open in any new city.\""
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "Why does Patricia ask how many users have actually paid for a repair?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "She thinks people who only register do not show the real value of the business."
+     },
+     {
+      "id": "b",
+      "text": "She believes the founders have invented their figures."
+     },
+     {
+      "id": "c",
+      "text": "She wants to calculate the repairers' income."
+     },
+     {
+      "id": "d",
+      "text": "She thinks eleven thousand users is too many to manage."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "a"
+     ]
+    }
+   },
+   "explanation": "\"Registered users isn't the number I care about. How many... have actually paid for a repair?\" She wants paying customers, not sign-ups. At the end she praises them because they \"didn't pretend the numbers were better than they are\", so she does not think the figures are invented."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "How does Ravi explain the low number of returning customers?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Many customers were unhappy with their first repair."
+     },
+     {
+      "id": "b",
+      "text": "Most people simply do not need repairs very often."
+     },
+     {
+      "id": "c",
+      "text": "Repairs through the app are too expensive."
+     },
+     {
+      "id": "d",
+      "text": "The app is difficult to use a second time."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"most people don't break things every month. A lot of customers use us once, are very happy, and then simply don't need us for a while.\" He says customers are \"very happy\", so a is wrong."
+  },
+  {
+   "type": "short_answer",
+   "prompt": "Answer the questions. Write NO MORE THAN THREE WORDS.",
+   "data": {
+    "max_words": 3,
+    "items": [
+     {
+      "id": "1",
+      "text": "In which city did Mendabout launch?"
+     },
+     {
+      "id": "2",
+      "text": "What kind of business is Mendabout partnering with?"
+     },
+     {
+      "id": "3",
+      "text": "Apart from expanding to new cities, what will the money pay for?"
+     },
+     {
+      "id": "4",
+      "text": "On which day will the founders give their answer?"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "Manchester"
+     ],
+     "2": [
+      "a furniture shop",
+      "furniture shop",
+      "furniture store"
+     ],
+     "3": [
+      "two more developers",
+      "more developers",
+      "developers"
+     ],
+     "4": [
+      "Monday",
+      "on Monday"
+     ]
+    }
+   },
+   "explanation": "1: \"We launched eight months ago in two areas of Manchester.\" 2: \"we're partnering with a furniture shop\". 3: \"expand to three more cities and hire two more developers\". 4: \"We'll be in touch on Monday.\""
+  }
+ ],
+ "vocab": [
+  {
+   "word": "co-founder",
+   "pos": "noun",
+   "ipa": "/ˌkəʊ ˈfaʊndə(r)/",
+   "definition": "one of two or more people who start a company together",
+   "uzbek": "hammuassis",
+   "example": "This is my co-founder, Ravi Mehta.",
+   "collocations": [
+    "a co-founder of",
+    "fellow co-founder"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "commission",
+   "pos": "noun",
+   "ipa": "/kəˈmɪʃn/",
+   "definition": "money a business takes as a percentage of each sale",
+   "uzbek": "komissiya, vositachilik haqi",
+   "example": "We take a twelve per cent commission on every completed repair.",
+   "collocations": [
+    "take a commission",
+    "earn commission"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "steady",
+   "pos": "adjective",
+   "ipa": "/ˈstedi/",
+   "definition": "continuing in a regular way without stopping",
+   "uzbek": "barqaror, muntazam",
+   "example": "We give them a steady flow of small jobs.",
+   "collocations": [
+    "a steady flow",
+    "steady income"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "repeat rate",
+   "pos": "noun",
+   "ipa": "/rɪˈpiːt reɪt/",
+   "definition": "the share of customers who come back and buy again",
+   "uzbek": "qayta xarid qiluvchilar ulushi",
+   "example": "The repeat rate is lower than I'd like.",
+   "collocations": [
+    "improve the repeat rate",
+    "a high repeat rate"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "maintenance",
+   "pos": "noun",
+   "ipa": "/ˈmeɪntənəns/",
+   "definition": "work done to keep something in good condition",
+   "uzbek": "texnik xizmat ko'rsatish",
+   "example": "We're adding maintenance reminders for bikes.",
+   "collocations": [
+    "regular maintenance",
+    "maintenance costs"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "optimistic",
+   "pos": "adjective",
+   "ipa": "/ˌɒptɪˈmɪstɪk/",
+   "definition": "expecting things to be better or more successful than they may be",
+   "uzbek": "nekbin, haddan ortiq umidvor",
+   "example": "I think fifteen per cent is optimistic at this stage.",
+   "collocations": [
+    "a bit optimistic",
+    "overly optimistic"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "expand",
+   "pos": "verb",
+   "ipa": "/ɪkˈspænd/",
+   "definition": "to grow bigger, for example by opening in new places",
+   "uzbek": "kengaymoq, faoliyatni kengaytirmoq",
+   "example": "The money would let us expand to three more cities.",
+   "collocations": [
+    "expand into",
+    "expand quickly"
+   ],
+   "cefr": "B2",
+   "approved": true
+  }
+ ],
+ "post_listening": {
+  "discussion": [
+   "Should Nadia and Ravi accept twenty per cent? What are the risks of saying yes and of saying no?",
+   "Would an app like Mendabout work in your city? Who would the repairers be?"
+  ],
+  "speaking": [
+   "In pairs, pitch an idea for a small local business in one minute. Your partner plays the investor and asks two hard questions."
+  ],
+  "writing": "Write an email (150-180 words) from Nadia to Patricia on Monday, accepting or rejecting her offer and explaining why.",
+  "critical": [
+   "Patricia says she likes that the founders \"didn't pretend the numbers were better than they are\". Why might honesty matter so much to an investor?"
+  ]
+ }
+}

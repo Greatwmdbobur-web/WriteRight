@@ -1,0 +1,517 @@
+{
+ "slug": "a1-asking-the-way",
+ "title": "Asking the Way",
+ "summary": "A visitor asks a man in the street for the post office and a bank. Listen for directions and places.",
+ "level": "A1",
+ "content_type": "conversation",
+ "accent": "american",
+ "categories": [
+  "travel",
+  "conversations",
+  "american-english"
+ ],
+ "pre_listening": {
+  "intro": "Lily is new in a town. She asks a man the way to the post office and a bank.",
+  "warmup": [
+   "Where is the post office in your town?",
+   "Do you ask people for directions, or do you use your phone?"
+  ],
+  "prediction": [
+   "Which words do we use for directions? For example: turn left, ..."
+  ],
+  "tips": [
+   "Draw a small map while you listen."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Is it easy to find places in your town?",
+   "What is near your home: a park, a bank or a shop?"
+  ],
+  "speaking": [
+   "Work with a partner. Ask the way from your university to a shop or a bank. Use straight on, turn left and opposite."
+  ],
+  "writing": "Write 4 sentences: tell a visitor the way from your home to the nearest shop."
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 1,
+ "duration_band": "short",
+ "duration_sec": 93,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Lily",
+   "role": "Visitor",
+   "accent": "american"
+  },
+  {
+   "id": "B",
+   "name": "Sam",
+   "role": "Man in the street",
+   "accent": "american"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/a1-asking-the-way.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 4.16,
+   "speaker": "A"
+  },
+  {
+   "start": 5.41,
+   "end": 7.7,
+   "speaker": "B"
+  },
+  {
+   "start": 8.95,
+   "end": 11.46,
+   "speaker": "A"
+  },
+  {
+   "start": 12.71,
+   "end": 16.34,
+   "speaker": "B"
+  },
+  {
+   "start": 17.34,
+   "end": 20.16,
+   "speaker": "B"
+  },
+  {
+   "start": 21.16,
+   "end": 24.36,
+   "speaker": "B"
+  },
+  {
+   "start": 25.36,
+   "end": 28.68,
+   "speaker": "B"
+  },
+  {
+   "start": 29.93,
+   "end": 34.8,
+   "speaker": "A"
+  },
+  {
+   "start": 35.8,
+   "end": 37.01,
+   "speaker": "A"
+  },
+  {
+   "start": 38.26,
+   "end": 43.32,
+   "speaker": "B"
+  },
+  {
+   "start": 44.57,
+   "end": 48.69,
+   "speaker": "A"
+  },
+  {
+   "start": 49.94,
+   "end": 53.29,
+   "speaker": "B"
+  },
+  {
+   "start": 54.29,
+   "end": 58.53,
+   "speaker": "B"
+  },
+  {
+   "start": 59.53,
+   "end": 65.46,
+   "speaker": "B"
+  },
+  {
+   "start": 66.71,
+   "end": 69.61,
+   "speaker": "A"
+  },
+  {
+   "start": 70.86,
+   "end": 75.75,
+   "speaker": "B"
+  },
+  {
+   "start": 77.0,
+   "end": 80.35,
+   "speaker": "A"
+  },
+  {
+   "start": 81.6,
+   "end": 84.54,
+   "speaker": "B"
+  },
+  {
+   "start": 85.79,
+   "end": 87.52,
+   "speaker": "A"
+  },
+  {
+   "start": 88.77,
+   "end": 91.99,
+   "speaker": "B"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 4.16,
+   "speaker": "A",
+   "text": "Excuse me. Can you help me, please?"
+  },
+  {
+   "start": 5.41,
+   "end": 7.7,
+   "speaker": "B",
+   "text": "Sure. What do you need?"
+  },
+  {
+   "start": 8.95,
+   "end": 11.46,
+   "speaker": "A",
+   "text": "I'm looking for the post office."
+  },
+  {
+   "start": 12.71,
+   "end": 16.34,
+   "speaker": "B",
+   "text": "OK. Go straight on, down this street."
+  },
+  {
+   "start": 17.34,
+   "end": 20.16,
+   "speaker": "B",
+   "text": "Then turn left at the park."
+  },
+  {
+   "start": 21.16,
+   "end": 24.36,
+   "speaker": "B",
+   "text": "The post office is on the right."
+  },
+  {
+   "start": 25.36,
+   "end": 28.68,
+   "speaker": "B",
+   "text": "It's next to a big supermarket."
+  },
+  {
+   "start": 29.93,
+   "end": 34.8,
+   "speaker": "A",
+   "text": "Straight on, left at the park, on the right. Thank you."
+  },
+  {
+   "start": 35.8,
+   "end": 37.01,
+   "speaker": "A",
+   "text": "Is it far?"
+  },
+  {
+   "start": 38.26,
+   "end": 43.32,
+   "speaker": "B",
+   "text": "No, it isn't. It's about five minutes on foot."
+  },
+  {
+   "start": 44.57,
+   "end": 48.69,
+   "speaker": "A",
+   "text": "Great. Oh, and is there a bank near here?"
+  },
+  {
+   "start": 49.94,
+   "end": 53.29,
+   "speaker": "B",
+   "text": "Yes, there is. There are two banks."
+  },
+  {
+   "start": 54.29,
+   "end": 58.53,
+   "speaker": "B",
+   "text": "The City Bank is opposite the post office."
+  },
+  {
+   "start": 59.53,
+   "end": 65.46,
+   "speaker": "B",
+   "text": "And the Green Bank is on Main Street, near the train station."
+  },
+  {
+   "start": 66.71,
+   "end": 69.61,
+   "speaker": "A",
+   "text": "Which bank is open on Saturday?"
+  },
+  {
+   "start": 70.86,
+   "end": 75.75,
+   "speaker": "B",
+   "text": "The City Bank. It's open on Saturday morning."
+  },
+  {
+   "start": 77.0,
+   "end": 80.35,
+   "speaker": "A",
+   "text": "And what time does the post office close?"
+  },
+  {
+   "start": 81.6,
+   "end": 84.54,
+   "speaker": "B",
+   "text": "It closes at five thirty."
+  },
+  {
+   "start": 85.79,
+   "end": 87.52,
+   "speaker": "A",
+   "text": "Thank you very much."
+  },
+  {
+   "start": 88.77,
+   "end": 91.99,
+   "speaker": "B",
+   "text": "You're welcome. Have a nice day!"
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "type": "multiple_choice",
+   "prompt": "Where does Lily turn left?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "At the park"
+     },
+     {
+      "id": "b",
+      "text": "At the supermarket"
+     },
+     {
+      "id": "c",
+      "text": "At the train station"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "a"
+     ]
+    }
+   },
+   "explanation": "Sam says: \"Then turn left at the park.\" The supermarket is next to the post office, and the station is near the Green Bank."
+  },
+  {
+   "type": "matching_information",
+   "prompt": "Where are these places? Use each answer once. There is one extra answer.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "the post office"
+     },
+     {
+      "id": "2",
+      "text": "the City Bank"
+     },
+     {
+      "id": "3",
+      "text": "the Green Bank"
+     }
+    ],
+    "options": [
+     {
+      "id": "a",
+      "text": "near the train station"
+     },
+     {
+      "id": "b",
+      "text": "next to a big supermarket"
+     },
+     {
+      "id": "c",
+      "text": "behind the park"
+     },
+     {
+      "id": "d",
+      "text": "opposite the post office"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "b"
+     ],
+     "2": [
+      "d"
+     ],
+     "3": [
+      "a"
+     ]
+    }
+   },
+   "explanation": "\"It's next to a big supermarket.\" / \"The City Bank is opposite the post office.\" / \"The Green Bank is on Main Street, near the train station.\" Nobody says \"behind the park\"."
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Are these sentences true or false?",
+   "data": {
+    "mode": "tf",
+    "statements": [
+     {
+      "id": "1",
+      "text": "The post office is far."
+     },
+     {
+      "id": "2",
+      "text": "There are two banks near here."
+     },
+     {
+      "id": "3",
+      "text": "The City Bank is open on Saturday morning."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "F"
+     ],
+     "2": [
+      "T"
+     ],
+     "3": [
+      "T"
+     ]
+    }
+   },
+   "explanation": "1: \"Is it far?\" \"No, it isn't.\" 2: \"There are two banks.\" 3: \"The City Bank. It's open on Saturday morning.\""
+  },
+  {
+   "type": "sentence_completion",
+   "prompt": "Complete the sentences. Write ONE WORD or A NUMBER for each answer.",
+   "data": {
+    "max_words": 1,
+    "text": "The post office is about [[1]] minutes on foot.\nThe post office closes at five [[2]]."
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "five",
+      "5"
+     ],
+     "2": [
+      "thirty",
+      "30"
+     ]
+    }
+   },
+   "explanation": "\"It's about five minutes on foot.\" / \"It closes at five thirty.\""
+  }
+ ],
+ "vocab": [
+  {
+   "word": "straight on",
+   "pos": "phrase",
+   "ipa": "/streɪt ɒn/",
+   "definition": "forward, without turning",
+   "uzbek": "to'g'riga",
+   "example": "Go straight on, down this street.",
+   "collocations": [
+    "go straight on",
+    "walk straight on"
+   ],
+   "cefr": "A1",
+   "approved": true
+  },
+  {
+   "word": "turn left",
+   "pos": "phrase",
+   "ipa": "/tɜːn left/",
+   "definition": "change direction to the left side",
+   "uzbek": "chapga burilmoq",
+   "example": "Then turn left at the park.",
+   "collocations": [
+    "turn left at",
+    "turn right"
+   ],
+   "cefr": "A1",
+   "approved": true
+  },
+  {
+   "word": "opposite",
+   "pos": "preposition",
+   "ipa": "/ˈɒpəzɪt/",
+   "definition": "on the other side of a street, facing something",
+   "uzbek": "qarshisida, ro'parasida",
+   "example": "The City Bank is opposite the post office.",
+   "collocations": [
+    "opposite the bank",
+    "just opposite"
+   ],
+   "cefr": "A1",
+   "approved": true
+  },
+  {
+   "word": "next to",
+   "pos": "preposition",
+   "ipa": "/ˈnekst tə/",
+   "definition": "very near, at the side of",
+   "uzbek": "yonida",
+   "example": "It's next to a big supermarket.",
+   "collocations": [
+    "next to the park",
+    "right next to"
+   ],
+   "cefr": "A1",
+   "approved": true
+  },
+  {
+   "word": "far",
+   "pos": "adjective",
+   "ipa": "/fɑː/",
+   "definition": "a long way from here",
+   "uzbek": "uzoq",
+   "example": "Is it far?",
+   "collocations": [
+    "not far",
+    "far from"
+   ],
+   "cefr": "A1",
+   "approved": true
+  },
+  {
+   "word": "on foot",
+   "pos": "phrase",
+   "ipa": "/ɒn fʊt/",
+   "definition": "walking",
+   "uzbek": "piyoda",
+   "example": "It's about five minutes on foot.",
+   "collocations": [
+    "go on foot",
+    "ten minutes on foot"
+   ],
+   "cefr": "A1",
+   "approved": true
+  }
+ ]
+}

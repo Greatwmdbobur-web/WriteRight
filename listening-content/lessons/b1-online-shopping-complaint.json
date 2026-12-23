@@ -1,0 +1,77 @@
+{
+ "slug": "b1-online-shopping-complaint",
+ "title": "The Wrong Backpack",
+ "summary": "Oliver ordered a grey laptop backpack online, but a pink children's backpack arrived. He phones customer service to sort it out before a work trip.",
+ "level": "B1", "content_type": "conversation", "accent": "mixed", "difficulty": 3, "featured": false,
+ "categories": ["everyday-english", "conversations"],
+ "speakers": [
+  {"id": "P", "name": "Priya", "role": "Customer service adviser", "voice": "af_kore", "accent": "american"},
+  {"id": "O", "name": "Oliver Grant", "role": "Customer", "voice": "bm_george", "accent": "british"}
+ ],
+ "settings": {"transcript": "after", "exam_max_plays": 2, "exam_allow_pause": false},
+ "pre_listening": {
+  "intro": "You will hear a phone call between a customer and an online shop. The shop is fictional.",
+  "warmup": ["Do you buy things online? Has anything ever gone wrong with an order?", "What can a shop do when a customer gets the wrong item?"],
+  "prediction": ["The customer received the wrong item. What two choices do you think the shop will offer him?"],
+  "tips": ["Customer service calls often include numbers, dates and times. Write them down as you hear them."]
+ },
+ "lines": [
+  {"s": "P", "t": "Good morning, you're through to ShopLine customer service. My name's Priya. How can I help?"},
+  {"s": "O", "t": "Hi, Priya. I'm calling because I received the wrong item yesterday. I ordered a grey laptop backpack, and what arrived is a small pink backpack for children. It has a unicorn on it."},
+  {"s": "P", "t": "Oh dear, I'm so sorry about that. Let me look into it. Can I have your order number, please?"},
+  {"s": "O", "t": "Yes, it's K, R, seven four five two nine."},
+  {"s": "P", "t": "K, R, seven four five two nine. And can you confirm your name and delivery address?"},
+  {"s": "O", "t": "Oliver Grant, twelve Elm Court."},
+  {"s": "P", "t": "Thank you, Mister Grant. Yes, I can see it. A grey laptop backpack, forty-four pounds ninety-nine. It looks like there was a mix-up in our warehouse. So, there are two options. I can give you a full refund, or I can send you the correct backpack."},
+  {"s": "O", "t": "I'd prefer the backpack, really. I need it for a work trip next Monday. Will it arrive in time?"},
+  {"s": "P", "t": "Let me check. Yes, it's in stock. I'll send it by express delivery at no extra cost, so it should arrive on Thursday."},
+  {"s": "O", "t": "Great. And what do I do with the pink one? To be honest, my niece might like it."},
+  {"s": "P", "t": "I'm afraid we do need it back. A courier will collect it from your home on Friday, between nine and one. You don't need to pay anything. Just put it in the original bag, and we'll email you a label."},
+  {"s": "O", "t": "Friday's a bit difficult. I'll be at work. Could they come on Saturday instead?"},
+  {"s": "P", "t": "Saturday is possible, yes, between ten and two. I'll change that for you."},
+  {"s": "O", "t": "Perfect. Thanks."},
+  {"s": "P", "t": "And because of the trouble, I'm adding a discount code to your account. It gives you fifteen per cent off your next order."},
+  {"s": "O", "t": "That's very kind. Thank you, Priya. You've been really helpful."},
+  {"s": "P", "t": "You're welcome. Is there anything else I can help you with today?"},
+  {"s": "O", "t": "No, that's everything. Bye."}
+ ],
+ "questions": [
+  {"type": "number_recognition", "prompt": "Write the order number, the price and the discount.",
+   "data": {"items": [
+     {"id": "1", "text": "Order number:"},
+     {"id": "2", "text": "Price of the grey backpack:"},
+     {"id": "3", "text": "Discount on the next order:"}]},
+   "answer": {"items": {"1": ["KR74529", "KR 74529", "KR-74529", "K R 7 4 5 2 9"], "2": ["£44.99", "44.99", "forty-four pounds ninety-nine", "44 pounds 99"], "3": ["15%", "15 per cent", "15 percent", "fifteen per cent", "fifteen percent"]}},
+   "explanation": "\"K, R, seven four five two nine\" (Priya repeats it). / \"forty-four pounds ninety-nine\" / \"fifteen per cent off your next order\"."},
+  {"type": "note_completion", "prompt": "Complete Priya's notes. Write ONE WORD for each answer.",
+   "data": {"title": "Complaint record: Oliver Grant", "max_words": 1, "text": "Item received by mistake: pink children's [[1]]\nCustomer needs the correct item for a work [[2]]\nReplacement sent by [[3]] delivery\nExpected arrival: [[4]]\nCourier collection of wrong item: [[5]], between 10 and 2"},
+   "answer": {"items": {"1": ["backpack"], "2": ["trip"], "3": ["express"], "4": ["Thursday"], "5": ["Saturday"]}},
+   "explanation": "\"a small pink backpack for children\" / \"I need it for a work trip next Monday\" / \"I'll send it by express delivery\" / \"it should arrive on Thursday\" / Priya first offers Friday, but Oliver will be at work, so it changes to \"Saturday... between ten and two\"."},
+  {"type": "multiple_choice", "prompt": "Why does Oliver choose a replacement and not a refund?",
+   "data": {"options": [{"id": "a", "text": "He needs the backpack for a trip soon."}, {"id": "b", "text": "A refund would take too long."}, {"id": "c", "text": "He wants to give the pink backpack to his niece."}]},
+   "answer": {"items": {"q": ["a"]}},
+   "explanation": "\"I'd prefer the backpack, really. I need it for a work trip next Monday.\" Nobody says how long a refund takes (b). He jokes that his niece might like the pink one, but Priya says they need it back, and this is not why he chooses the replacement (c)."},
+  {"type": "true_false_not_given", "prompt": "Do these statements agree with the phone call? Choose True, False or Not Given.",
+   "data": {"mode": "tfng", "statements": [
+     {"id": "1", "text": "Priya thinks the mistake happened in the company's warehouse."},
+     {"id": "2", "text": "Oliver must pay for the courier."},
+     {"id": "3", "text": "Oliver is allowed to keep the pink backpack."},
+     {"id": "4", "text": "Oliver has ordered from ShopLine many times before."}]},
+   "answer": {"items": {"1": ["T"], "2": ["F"], "3": ["F"], "4": ["NG"]}},
+   "explanation": "1: \"It looks like there was a mix-up in our warehouse.\" 2: \"You don't need to pay anything.\" 3: \"I'm afraid we do need it back.\" 4: Nothing is said about his past orders."}
+ ],
+ "vocab": [
+  {"word": "mix-up", "pos": "noun", "definition": "a mistake in which one thing is confused with another", "uzbek": "chalkashlik, adashtirish", "example": "It looks like there was a mix-up in our warehouse.", "ipa": "/ˈmɪks ʌp/", "collocations": ["a mix-up with", "a small mix-up"], "cefr": "B2", "approved": true},
+  {"word": "warehouse", "pos": "noun", "definition": "a large building where goods are stored before they are sent to shops or customers", "uzbek": "ombor", "example": "There was a mix-up in our warehouse.", "ipa": "/ˈweəhaʊs/", "collocations": ["a warehouse worker", "in the warehouse"], "cefr": "B1", "approved": true},
+  {"word": "refund", "pos": "noun", "definition": "money that is given back to you when you return something", "uzbek": "pulni qaytarish", "example": "I can give you a full refund.", "ipa": "/ˈriːfʌnd/", "collocations": ["a full refund", "ask for a refund"], "cefr": "B1", "approved": true},
+  {"word": "in stock", "pos": "phrase", "definition": "available in a shop and ready to sell", "uzbek": "mavjud, sotuvda bor", "example": "Yes, it's in stock.", "ipa": "/ɪn ˈstɒk/", "collocations": ["in stock", "out of stock"], "cefr": "B1", "approved": true},
+  {"word": "courier", "pos": "noun", "definition": "a person or company that delivers and collects packages", "uzbek": "kuryer", "example": "A courier will collect it from your home on Friday.", "ipa": "/ˈkʊriə/", "collocations": ["send by courier", "a courier company"], "cefr": "B2", "approved": true},
+  {"word": "discount", "pos": "noun", "definition": "money taken off the usual price", "uzbek": "chegirma", "example": "I'm adding a discount code to your account.", "ipa": "/ˈdɪskaʊnt/", "collocations": ["a discount code", "get a discount"], "cefr": "B1", "approved": true}
+ ],
+ "post_listening": {
+  "discussion": ["Was Priya good at her job? What did she do well?", "Do you prefer a refund or a replacement when something goes wrong? Why?"],
+  "speaking": ["Role-play a phone call to a shop. One student received the wrong item; the other works in customer service. Agree on a solution."],
+  "writing": "Write a short complaint email (100-120 words) to an online shop about a wrong or broken item. Say what you ordered, what arrived and what you want.",
+  "critical": ["Priya gives Oliver a discount code \"because of the trouble\". Why do companies do this? Is it only to be kind?"]
+ }
+}

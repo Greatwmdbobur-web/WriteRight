@@ -1,0 +1,70 @@
+{
+ "slug": "b1-why-do-we-dream",
+ "title": "Why Do We Dream?",
+ "summary": "A short talk on what happens in the brain when we dream, and four different ideas about why we dream at all.",
+ "level": "B1", "content_type": "monologue", "accent": "british", "difficulty": 3, "featured": false,
+ "categories": ["psychology", "interesting-facts", "british-english"],
+ "speakers": [
+  {"id": "A", "name": "Owen Clarke", "role": "Psychology lecturer", "voice": "bm_fable", "accent": "british"}
+ ],
+ "settings": {"transcript": "after", "exam_max_plays": 2, "exam_allow_pause": false},
+ "pre_listening": {
+  "intro": "You will hear a short public talk about dreams. The speaker explains some well-known theories, but he is careful to say that scientists are not sure.",
+  "warmup": ["Do you usually remember your dreams? What was the last dream you remember?", "Do people in your family believe that dreams have a meaning?"],
+  "prediction": ["Why do you think people dream? Write one idea before you listen."],
+  "tips": ["The speaker uses signposts like \"first\", \"a second theory\", \"a third idea\" and \"the fourth theory\". Use them to follow the structure of the talk."]
+ },
+ "lines": [
+  {"s": "A", "t": "Good afternoon. Every night, most of us spend around two hours dreaming, even if we don't remember a thing in the morning. So why do we dream? The honest answer is that scientists don't know for sure. But there are several interesting theories, and today I'll tell you about four of them."},
+  {"s": "A", "t": "First, some background. Most of our longest and most vivid dreams happen during a stage of sleep called REM, which stands for rapid eye movement. During REM sleep, our eyes move quickly under our eyelids, and our brain is almost as active as when we're awake."},
+  {"s": "A", "t": "Interestingly, most of our muscles are relaxed and can't move, which probably stops us from acting out our dreams."},
+  {"s": "A", "t": "The oldest theory I'll mention comes from Sigmund Freud, more than a hundred years ago. He believed that dreams show our hidden wishes, things we want but don't admit, even to ourselves. Few scientists accept this idea today, partly because it's very hard to test. But it was hugely influential."},
+  {"s": "A", "t": "A second theory says that dreaming is connected to memory. During sleep, the brain seems to sort through the day's experiences, keeping some and letting others go. Dreams might be a side effect of that sorting. This could explain why our dreams often mix recent events with old memories."},
+  {"s": "A", "t": "A third idea is that dreams are a kind of practice. In many dreams, something bad happens. We're chased, or we're late, or we fall. Some researchers suggest that dreaming about danger lets us rehearse what to do, safely."},
+  {"s": "A", "t": "And the fourth theory is perhaps the least romantic. It says that during REM sleep, the brain produces fairly random signals, and the thinking part of the brain tries to make a story out of them. In this view, dreams might not have a special purpose at all."},
+  {"s": "A", "t": "So which theory is right? Possibly more than one. Dreams may do different jobs, and many researchers think they're also connected to how we handle our emotions."},
+  {"s": "A", "t": "One last tip. If you want to remember your dreams, keep a notebook next to your bed and write them down as soon as you wake up. Most dreams disappear from memory within minutes."}
+ ],
+ "questions": [
+  {"type": "matching_headings", "prompt": "Match each theory to the best summary. There is one extra summary.",
+   "data": {"items": [
+     {"id": "1", "text": "Theory 1 (Freud)"},
+     {"id": "2", "text": "Theory 2"},
+     {"id": "3", "text": "Theory 3"},
+     {"id": "4", "text": "Theory 4"}],
+    "options": [{"id": "a", "text": "Dreams reveal secret desires."}, {"id": "b", "text": "Dreams come from organising experiences."}, {"id": "c", "text": "Dreams prepare us for difficult situations."}, {"id": "d", "text": "Dreams are the brain explaining random activity."}, {"id": "e", "text": "Dreams can tell us about the future."}]},
+   "answer": {"items": {"1": ["a"], "2": ["b"], "3": ["c"], "4": ["d"]}},
+   "explanation": "1: \"dreams show our hidden wishes\". 2: \"the brain seems to sort through the day's experiences\". 3: \"dreaming about danger lets us rehearse what to do\". 4: \"the brain produces fairly random signals, and the thinking part of the brain tries to make a story out of them\". The speaker never says dreams predict the future (e)."},
+  {"type": "true_false_not_given", "prompt": "Do these statements agree with the talk? Choose True, False or Not Given.",
+   "data": {"mode": "tfng", "statements": [
+     {"id": "1", "text": "During REM sleep, the brain is much less active than when we are awake."},
+     {"id": "2", "text": "Most scientists today agree with Freud's theory."},
+     {"id": "3", "text": "One problem with Freud's idea is that it is difficult to test."},
+     {"id": "4", "text": "Children dream more than adults."},
+     {"id": "5", "text": "The speaker is sure which theory is correct."}]},
+   "answer": {"items": {"1": ["F"], "2": ["F"], "3": ["T"], "4": ["NG"], "5": ["F"]}},
+   "explanation": "1: \"our brain is almost as active as when we're awake\". 2: \"Few scientists accept this idea today\". 3: \"partly because it's very hard to test\". 4: Children are not mentioned. 5: \"So which theory is right? Possibly more than one.\" He is not sure."},
+  {"type": "sentence_completion", "prompt": "Complete the sentences. Write ONE WORD for each answer.",
+   "data": {"max_words": 1, "text": "REM stands for rapid eye [[1]].\nDuring REM sleep, most of our muscles are [[2]].\nOur dreams often mix recent events with old [[3]].\nTo remember your dreams, keep a [[4]] next to your bed."},
+   "answer": {"items": {"1": ["movement"], "2": ["relaxed"], "3": ["memories"], "4": ["notebook"]}},
+   "explanation": "\"REM, which stands for rapid eye movement\" / \"most of our muscles are relaxed and can't move\" / \"mix recent events with old memories\" / \"keep a notebook next to your bed\"."},
+  {"type": "multiple_choice", "prompt": "What does the speaker say about the fourth theory?",
+   "data": {"options": [{"id": "a", "text": "It is the most popular theory today."}, {"id": "b", "text": "It suggests that dreams may have no real purpose."}, {"id": "c", "text": "It explains why we have bad dreams."}]},
+   "answer": {"items": {"q": ["b"]}},
+   "explanation": "\"In this view, dreams might not have a special purpose at all.\" He calls it \"the least romantic\", not the most popular (a). Bad dreams are part of the third theory, not the fourth (c)."}
+ ],
+ "vocab": [
+  {"word": "vivid", "pos": "adjective", "definition": "very clear and bright, like real life", "uzbek": "yorqin, aniq", "example": "Most of our longest and most vivid dreams happen during REM sleep.", "ipa": "/ˈvɪvɪd/", "collocations": ["a vivid dream", "a vivid memory"], "cefr": "B2", "approved": true},
+  {"word": "theory", "pos": "noun", "definition": "an idea that tries to explain why something happens", "uzbek": "nazariya", "example": "There are several interesting theories.", "ipa": "/ˈθɪəri/", "collocations": ["a theory about", "test a theory"], "cefr": "B1", "approved": true},
+  {"word": "admit", "pos": "verb", "definition": "to agree that something is true, often when you do not want to", "uzbek": "tan olmoq", "example": "Things we want but don't admit, even to ourselves.", "ipa": "/ədˈmɪt/", "collocations": ["admit something to someone", "admit that"], "cefr": "B1", "approved": true},
+  {"word": "influential", "pos": "adjective", "definition": "having a strong effect on how people think or act", "uzbek": "ta'sirli, nufuzli", "example": "But it was hugely influential.", "ipa": "/ˌɪnfluˈenʃl/", "collocations": ["hugely influential", "an influential idea"], "cefr": "B2", "approved": true},
+  {"word": "side effect", "pos": "noun", "definition": "a result that happens in addition to the main one", "uzbek": "qo'shimcha (yon) ta'sir", "example": "Dreams might be a side effect of that sorting.", "ipa": "/ˈsaɪd ɪfekt/", "collocations": ["a side effect of", "an unexpected side effect"], "cefr": "B2", "approved": true},
+  {"word": "rehearse", "pos": "verb", "definition": "to practise something before you really do it", "uzbek": "mashq qilmoq, oldindan takrorlamoq", "example": "Dreaming about danger lets us rehearse what to do.", "ipa": "/rɪˈhɜːs/", "collocations": ["rehearse a speech", "rehearse what to say"], "cefr": "B2", "approved": true}
+ ],
+ "post_listening": {
+  "discussion": ["Which of the four theories sounds most convincing to you? Why?", "Do you think dreams can help us solve problems from our daily life?"],
+  "speaking": ["Describe a dream you remember (or invent one). Your partner chooses which theory explains it best and says why."],
+  "writing": "Keep a dream notebook for three days. Then write a short paragraph (80-100 words) about what you noticed.",
+  "critical": ["The speaker says scientists \"don't know for sure\". Why is it difficult to study dreams scientifically?"]
+ }
+}

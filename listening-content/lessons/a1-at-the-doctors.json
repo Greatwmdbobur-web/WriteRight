@@ -1,0 +1,69 @@
+{
+ "slug": "a1-at-the-doctors",
+ "title": "At the Doctor's",
+ "summary": "Ben feels ill and visits the doctor. Listen for his problems and the doctor's advice.",
+ "level": "A1", "content_type": "conversation", "accent": "american", "difficulty": 2, "featured": false,
+ "categories": ["health-lifestyle", "conversations", "american-english"],
+ "speakers": [
+  {"id": "A", "name": "Doctor Kim", "role": "Doctor", "voice": "af_bella", "accent": "american"},
+  {"id": "B", "name": "Ben", "role": "Patient", "voice": "am_michael", "accent": "american"}
+ ],
+ "settings": {"transcript": "after", "exam_max_plays": 2, "exam_allow_pause": false},
+ "pre_listening": {
+  "intro": "Ben doesn't feel well. He talks to a doctor.",
+  "warmup": ["What do you do when you have a cold?", "Do you drink tea with lemon when you are ill?"],
+  "prediction": ["What advice does a doctor give for a cold? Make a list: rest, drink water..."]
+ },
+ "lines": [
+  {"s": "A", "t": "Good afternoon. Please sit down. What's the problem?"},
+  {"s": "B", "t": "Hello, Doctor. I don't feel well. I have a headache."},
+  {"s": "A", "t": "Oh dear. Do you have a cold too?"},
+  {"s": "B", "t": "Yes, I think so. I have a sore throat, and I'm very tired."},
+  {"s": "A", "t": "Do you have a temperature?"},
+  {"s": "B", "t": "I don't know."},
+  {"s": "A", "t": "Let me check. Yes, it's thirty-eight degrees. That's a little high."},
+  {"s": "B", "t": "Is it bad?"},
+  {"s": "A", "t": "No, don't worry. It's a cold. It's very common in winter."},
+  {"s": "B", "t": "What can I do?"},
+  {"s": "A", "t": "Stay at home for two days. Drink a lot of water and hot tea with lemon."},
+  {"s": "B", "t": "Can I go to work tomorrow?"},
+  {"s": "A", "t": "No, not tomorrow. Rest at home and sleep a lot."},
+  {"s": "B", "t": "OK. Can I take something for my headache?"},
+  {"s": "A", "t": "Yes. Take one of these tablets three times a day, after food."},
+  {"s": "B", "t": "Three times a day, after food. OK."},
+  {"s": "A", "t": "And don't drink coffee this week."},
+  {"s": "B", "t": "No coffee? Oh no!"},
+  {"s": "A", "t": "Sorry! Come back on Friday if you don't feel better."},
+  {"s": "B", "t": "Thank you, Doctor. Goodbye."}
+ ],
+ "questions": [
+  {"type": "multiple_choice", "prompt": "Which TWO problems does Ben have?",
+   "data": {"multi": true, "pick": 2, "options": [{"id": "a", "text": "a headache"}, {"id": "b", "text": "a stomach ache"}, {"id": "c", "text": "a sore throat"}, {"id": "d", "text": "a bad leg"}]},
+   "answer": {"items": {"q": ["a", "c"]}},
+   "explanation": "Ben says \"I have a headache\" and \"I have a sore throat\". He does not talk about his stomach or his leg."},
+  {"type": "note_completion", "prompt": "Complete the doctor's notes. Write ONE WORD or A NUMBER for each answer.",
+   "data": {"title": "Patient: Ben", "max_words": 1, "text": "Temperature: [[1]] degrees\nStay at home for [[2]] days\nDrink water and hot tea with [[3]]\nTablets: three times a day, after [[4]]\nNo [[5]] this week\nCome back on [[6]] if not better"},
+   "answer": {"items": {"1": ["thirty-eight", "38", "thirty eight"], "2": ["two", "2"], "3": ["lemon"], "4": ["food"], "5": ["coffee"], "6": ["Friday"]}},
+   "explanation": "\"it's thirty-eight degrees\" / \"Stay at home for two days. Drink a lot of water and hot tea with lemon.\" / \"three times a day, after food\" / \"don't drink coffee this week\" / \"Come back on Friday if you don't feel better.\""},
+  {"type": "true_false_not_given", "prompt": "Are these sentences true or false?",
+   "data": {"mode": "tf", "statements": [
+     {"id": "1", "text": "The doctor checks Ben's temperature."},
+     {"id": "2", "text": "The doctor says Ben has a cold."},
+     {"id": "3", "text": "Ben can go to work tomorrow."}]},
+   "answer": {"items": {"1": ["T"], "2": ["T"], "3": ["F"]}},
+   "explanation": "1: \"Let me check. Yes, it's thirty-eight degrees.\" 2: \"It's a cold.\" 3: \"Can I go to work tomorrow?\" \"No, not tomorrow.\""}
+ ],
+ "vocab": [
+  {"word": "headache", "pos": "noun", "ipa": "/ˈhedeɪk/", "definition": "a pain in your head", "uzbek": "bosh og'rig'i", "example": "I have a headache.", "collocations": ["have a headache", "a bad headache"], "cefr": "A1", "approved": true},
+  {"word": "cold", "pos": "noun", "ipa": "/koʊld/", "definition": "a common illness; you have a sore throat and feel tired", "uzbek": "shamollash", "example": "It's a cold. It's very common in winter.", "collocations": ["have a cold", "catch a cold"], "cefr": "A1", "approved": true},
+  {"word": "sore throat", "pos": "noun", "ipa": "/ˌsɔːr ˈθroʊt/", "definition": "a pain in your throat when you eat or speak", "uzbek": "tomoq og'rig'i", "example": "I have a sore throat.", "collocations": ["have a sore throat", "a bad sore throat"], "cefr": "A2", "approved": true},
+  {"word": "temperature", "pos": "noun", "ipa": "/ˈtemprətʃər/", "definition": "how hot your body is; a high temperature means you are ill", "uzbek": "harorat", "example": "Do you have a temperature?", "collocations": ["have a temperature", "a high temperature"], "cefr": "A2", "approved": true},
+  {"word": "rest", "pos": "verb", "ipa": "/rest/", "definition": "to stop working and relax or sleep", "uzbek": "dam olmoq", "example": "Rest at home and sleep a lot.", "collocations": ["rest at home", "rest for a day"], "cefr": "A2", "approved": true},
+  {"word": "tablet", "pos": "noun", "ipa": "/ˈtæblət/", "definition": "a small hard piece of medicine that you swallow", "uzbek": "tabletka, dori", "example": "Take one of these tablets three times a day.", "collocations": ["take a tablet", "two tablets a day"], "cefr": "A2", "approved": true}
+ ],
+ "post_listening": {
+  "discussion": ["What do you eat or drink when you have a cold?", "Do you go to the doctor when you have a cold?"],
+  "speaking": ["Work with a partner. One person is the doctor and one is the patient. Talk about the problem and the advice."],
+  "writing": "Write 4–5 sentences of advice for a friend with a cold. Use: Stay..., Drink..., Don't..."
+ }
+}

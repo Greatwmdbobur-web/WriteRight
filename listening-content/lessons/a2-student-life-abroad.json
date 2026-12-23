@@ -1,0 +1,394 @@
+{
+ "slug": "a2-student-life-abroad",
+ "title": "Student Life Abroad",
+ "summary": "Jasur from Samarkand studies computer science in Seoul. He talks about language, food, friends and his plans.",
+ "level": "A2",
+ "content_type": "interview",
+ "accent": "american",
+ "difficulty": 2,
+ "featured": false,
+ "categories": [
+  "education",
+  "interviews",
+  "american-english"
+ ],
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Olivia",
+   "role": "Student radio host",
+   "voice": "af_alloy",
+   "accent": "american"
+  },
+  {
+   "id": "B",
+   "name": "Jasur",
+   "role": "Student from Uzbekistan",
+   "voice": "am_adam",
+   "accent": "american"
+  }
+ ],
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "pre_listening": {
+  "intro": "Olivia hosts a show on a university radio station in Seoul. Today she interviews Jasur, a student from Uzbekistan.",
+  "warmup": [
+   "Would you like to study in another country? Which one?",
+   "What can be difficult for students who study abroad?"
+  ],
+  "prediction": [
+   "What problems do you think Jasur had at the beginning?"
+  ]
+ },
+ "lines": [
+  {
+   "s": "A",
+   "t": "Welcome to Campus Voices. Today I'm talking to Jasur. He's from Uzbekistan, and he's studying here in Seoul. Hi, Jasur."
+  },
+  {
+   "s": "B",
+   "t": "Hi, Olivia. Thanks for inviting me."
+  },
+  {
+   "s": "A",
+   "t": "Where exactly are you from?"
+  },
+  {
+   "s": "B",
+   "t": "I'm from Samarkand. It's an old city with beautiful blue buildings."
+  },
+  {
+   "s": "A",
+   "t": "And what are you studying?"
+  },
+  {
+   "s": "B",
+   "t": "Computer science. I'm in my second year now."
+  },
+  {
+   "s": "A",
+   "t": "Why did you choose Korea?"
+  },
+  {
+   "s": "B",
+   "t": "Well, my cousin studied here, and he told me great things about it. Also, the universities here are very good for technology."
+  },
+  {
+   "s": "A",
+   "t": "Was it difficult at the beginning?"
+  },
+  {
+   "s": "B",
+   "t": "Yes, very. The language was the biggest problem. I studied Korean for six months before my course started, but people spoke so fast."
+  },
+  {
+   "s": "A",
+   "t": "And now?"
+  },
+  {
+   "s": "B",
+   "t": "Now it's much easier. I can talk with my classmates, and I understand most of my lectures."
+  },
+  {
+   "s": "A",
+   "t": "Where do you live?"
+  },
+  {
+   "s": "B",
+   "t": "In the student dormitory. I share a room with a student from Vietnam. He's really friendly, and we cook together on weekends."
+  },
+  {
+   "s": "A",
+   "t": "Do you like Korean food?"
+  },
+  {
+   "s": "B",
+   "t": "I love it, but it's spicier than Uzbek food. At first, I drank a lot of water. Sometimes I miss my mother's plov, so I cook it for my friends."
+  },
+  {
+   "s": "A",
+   "t": "What advice do you have for students who want to study abroad?"
+  },
+  {
+   "s": "B",
+   "t": "Learn the language before you go, and don't stay in your room. Join clubs. I joined the football club, and I made a lot of friends there."
+  },
+  {
+   "s": "A",
+   "t": "Great advice. Do you want to stay in Korea after you graduate?"
+  },
+  {
+   "s": "B",
+   "t": "Maybe for two or three years, to get work experience. But then I want to go back to Uzbekistan and start my own company."
+  },
+  {
+   "s": "A",
+   "t": "Good luck, Jasur. Thanks for talking to us."
+  }
+ ],
+ "questions": [
+  {
+   "type": "multiple_choice",
+   "prompt": "Why did Jasur choose to study in Korea?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "His cousin told him good things about it."
+     },
+     {
+      "id": "b",
+      "text": "Studying there is cheap."
+     },
+     {
+      "id": "c",
+      "text": "His parents work in Seoul."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "a"
+     ]
+    }
+   },
+   "explanation": "\"my cousin studied here, and he told me great things about it. Also, the universities here are very good for technology.\" He doesn't talk about the price or his parents' work."
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Are these sentences true or false?",
+   "data": {
+    "mode": "tf",
+    "statements": [
+     {
+      "id": "1",
+      "text": "Jasur is in his first year."
+     },
+     {
+      "id": "2",
+      "text": "Jasur studied Korean before his course started."
+     },
+     {
+      "id": "3",
+      "text": "Jasur's roommate is from Japan."
+     },
+     {
+      "id": "4",
+      "text": "Korean food is spicier than Uzbek food."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "F"
+     ],
+     "2": [
+      "T"
+     ],
+     "3": [
+      "F"
+     ],
+     "4": [
+      "T"
+     ]
+    }
+   },
+   "explanation": "1: False. \"I'm in my second year now.\" 2: \"I studied Korean for six months before my course started\". 3: False. \"I share a room with a student from Vietnam.\" 4: \"it's spicier than Uzbek food.\""
+  },
+  {
+   "type": "summary_completion",
+   "prompt": "Complete the summary with words from the box. There are more words than gaps.",
+   "data": {
+    "max_words": 1,
+    "word_bank": [
+     "blue",
+     "green",
+     "language",
+     "food",
+     "football",
+     "chess",
+     "company",
+     "school"
+    ],
+    "text": "Jasur comes from Samarkand, an old city with beautiful [[1]] buildings.\nAt the beginning, the biggest problem for him was the [[2]].\nHe made a lot of friends at the [[3]] club.\nIn the future, he wants to start his own [[4]] in Uzbekistan."
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "blue"
+     ],
+     "2": [
+      "language"
+     ],
+     "3": [
+      "football"
+     ],
+     "4": [
+      "company"
+     ]
+    }
+   },
+   "explanation": "\"an old city with beautiful blue buildings.\" \"The language was the biggest problem.\" Food was spicy, but it was not the biggest problem. \"I joined the football club, and I made a lot of friends there.\" \"start my own company.\" He doesn't talk about a school of his own."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "What advice does Jasur give? Choose TWO.",
+   "data": {
+    "multi": true,
+    "pick": 2,
+    "options": [
+     {
+      "id": "a",
+      "text": "Learn the language before you go."
+     },
+     {
+      "id": "b",
+      "text": "Take a lot of food from home."
+     },
+     {
+      "id": "c",
+      "text": "Join clubs."
+     },
+     {
+      "id": "d",
+      "text": "Live alone, not in a dormitory."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "a",
+      "c"
+     ]
+    }
+   },
+   "explanation": "\"Learn the language before you go, and don't stay in your room. Join clubs.\" He cooks plov for friends, but he doesn't say to take food from home. He lives happily in a dormitory with a roommate."
+  },
+  {
+   "type": "short_answer",
+   "prompt": "Answer the question. Write NO MORE THAN THREE WORDS.",
+   "data": {
+    "max_words": 3,
+    "items": [
+     {
+      "id": "1",
+      "text": "How long does Jasur want to stay in Korea after he graduates?"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "two or three years",
+      "2 or 3 years",
+      "2-3 years",
+      "two to three years"
+     ]
+    }
+   },
+   "explanation": "\"Maybe for two or three years, to get work experience.\""
+  }
+ ],
+ "vocab": [
+  {
+   "word": "abroad",
+   "pos": "adverb",
+   "ipa": "/əˈbrɔːd/",
+   "definition": "in or to another country",
+   "uzbek": "chet elda, xorijda",
+   "example": "What advice do you have for students who want to study abroad?",
+   "collocations": [
+    "study abroad",
+    "live abroad"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "dormitory",
+   "pos": "noun",
+   "ipa": "/ˈdɔːrmətɔːri/",
+   "definition": "a building where university students live",
+   "uzbek": "talabalar yotoqxonasi",
+   "example": "I live in the student dormitory.",
+   "collocations": [
+    "student dormitory",
+    "live in a dormitory"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "share",
+   "pos": "verb",
+   "ipa": "/ʃer/",
+   "definition": "to have or use something together with another person",
+   "uzbek": "baham ko'rmoq, birga foydalanmoq",
+   "example": "I share a room with a student from Vietnam.",
+   "collocations": [
+    "share a room",
+    "share an apartment"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "spicy",
+   "pos": "adjective",
+   "ipa": "/ˈspaɪsi/",
+   "definition": "with a strong hot taste",
+   "uzbek": "achchiq (ziravorli)",
+   "example": "Korean food is spicier than Uzbek food.",
+   "collocations": [
+    "spicy food",
+    "too spicy"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "graduate",
+   "pos": "verb",
+   "ipa": "/ˈɡrædʒueɪt/",
+   "definition": "to finish your studies at a university",
+   "uzbek": "o'qishni bitirmoq",
+   "example": "Do you want to stay in Korea after you graduate?",
+   "collocations": [
+    "graduate from university",
+    "after you graduate"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "work experience",
+   "pos": "noun",
+   "ipa": "/ˈwɜːrk ɪkˌspɪriəns/",
+   "definition": "time that you spend working, so you learn about a job",
+   "uzbek": "ish tajribasi",
+   "example": "I want to get work experience.",
+   "collocations": [
+    "get work experience",
+    "useful work experience"
+   ],
+   "cefr": "B1",
+   "approved": true
+  }
+ ],
+ "post_listening": {
+  "discussion": [
+   "Is Jasur's advice good? What advice would you add?",
+   "What would you miss most if you studied abroad?"
+  ],
+  "speaking": [
+   "Interview a partner: Where would you like to study abroad? What would you study? What would be difficult?"
+  ],
+  "writing": "Write an email (70–90 words) to a friend about your first week at a university in another country."
+ }
+}

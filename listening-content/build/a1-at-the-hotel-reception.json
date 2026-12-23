@@ -1,0 +1,547 @@
+{
+ "slug": "a1-at-the-hotel-reception",
+ "title": "At the Hotel Reception",
+ "summary": "Clara checks in at a small hotel. Listen for her name, her room number and the breakfast time.",
+ "level": "A1",
+ "content_type": "conversation",
+ "accent": "british",
+ "categories": [
+  "travel",
+  "conversations",
+  "british-english"
+ ],
+ "pre_listening": {
+  "intro": "Clara arrives at a hotel in the evening. She talks to the receptionist.",
+  "warmup": [
+   "Do you like staying in hotels?",
+   "What questions do you ask at a hotel?"
+  ],
+  "prediction": [
+   "What numbers do you think you will hear? A room number? A time?"
+  ],
+  "tips": [
+   "Listen carefully when Clara spells her name. Write each letter."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "What is important for you in a hotel: breakfast, free internet or a big room?",
+   "How do you spell your name in English?"
+  ],
+  "speaking": [
+   "Work with a partner. One person is the receptionist, one is the guest. Check in, spell your name and ask about breakfast."
+  ],
+  "writing": "Write a short message (30–40 words) to a friend about your hotel: room number, floor and breakfast time."
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 1,
+ "duration_band": "short",
+ "duration_sec": 106,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Mark",
+   "role": "Receptionist",
+   "accent": "british"
+  },
+  {
+   "id": "B",
+   "name": "Clara",
+   "role": "Hotel guest",
+   "accent": "british"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/a1-at-the-hotel-reception.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 5.02,
+   "speaker": "A"
+  },
+  {
+   "start": 6.27,
+   "end": 10.23,
+   "speaker": "B"
+  },
+  {
+   "start": 11.48,
+   "end": 14.73,
+   "speaker": "A"
+  },
+  {
+   "start": 15.98,
+   "end": 18.15,
+   "speaker": "B"
+  },
+  {
+   "start": 19.4,
+   "end": 21.98,
+   "speaker": "A"
+  },
+  {
+   "start": 23.23,
+   "end": 26.28,
+   "speaker": "B"
+  },
+  {
+   "start": 27.53,
+   "end": 33.64,
+   "speaker": "A"
+  },
+  {
+   "start": 34.89,
+   "end": 36.7,
+   "speaker": "B"
+  },
+  {
+   "start": 37.95,
+   "end": 44.43,
+   "speaker": "A"
+  },
+  {
+   "start": 45.68,
+   "end": 49.84,
+   "speaker": "B"
+  },
+  {
+   "start": 51.09,
+   "end": 55.72,
+   "speaker": "A"
+  },
+  {
+   "start": 56.97,
+   "end": 60.09,
+   "speaker": "B"
+  },
+  {
+   "start": 61.34,
+   "end": 66.31,
+   "speaker": "A"
+  },
+  {
+   "start": 67.56,
+   "end": 70.57,
+   "speaker": "B"
+  },
+  {
+   "start": 71.82,
+   "end": 76.17,
+   "speaker": "A"
+  },
+  {
+   "start": 77.42,
+   "end": 80.75,
+   "speaker": "B"
+  },
+  {
+   "start": 82.0,
+   "end": 85.33,
+   "speaker": "A"
+  },
+  {
+   "start": 86.58,
+   "end": 91.29,
+   "speaker": "B"
+  },
+  {
+   "start": 92.54,
+   "end": 96.4,
+   "speaker": "A"
+  },
+  {
+   "start": 97.4,
+   "end": 101.58,
+   "speaker": "A"
+  },
+  {
+   "start": 102.83,
+   "end": 105.22,
+   "speaker": "B"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 5.02,
+   "speaker": "A",
+   "text": "Good evening. Welcome to the Park Hotel."
+  },
+  {
+   "start": 6.27,
+   "end": 10.23,
+   "speaker": "B",
+   "text": "Good evening. I have a room for two nights."
+  },
+  {
+   "start": 11.48,
+   "end": 14.73,
+   "speaker": "A",
+   "text": "Lovely. What's your name, please?"
+  },
+  {
+   "start": 15.98,
+   "end": 18.15,
+   "speaker": "B",
+   "text": "Clara Benson."
+  },
+  {
+   "start": 19.4,
+   "end": 21.98,
+   "speaker": "A",
+   "text": "How do you spell Benson?"
+  },
+  {
+   "start": 23.23,
+   "end": 26.28,
+   "speaker": "B",
+   "text": "B, E, N, S, O, N."
+  },
+  {
+   "start": 27.53,
+   "end": 33.64,
+   "speaker": "A",
+   "text": "Thank you. Yes, here it is. A single room for two nights."
+  },
+  {
+   "start": 34.89,
+   "end": 36.7,
+   "speaker": "B",
+   "text": "That's right."
+  },
+  {
+   "start": 37.95,
+   "end": 44.43,
+   "speaker": "A",
+   "text": "Your room is two hundred and fourteen. It's on the second floor."
+  },
+  {
+   "start": 45.68,
+   "end": 49.84,
+   "speaker": "B",
+   "text": "Two hundred and fourteen. Is there a lift?"
+  },
+  {
+   "start": 51.09,
+   "end": 55.72,
+   "speaker": "A",
+   "text": "Yes, there is. The lift is on your left."
+  },
+  {
+   "start": 56.97,
+   "end": 60.09,
+   "speaker": "B",
+   "text": "Great. What time is breakfast?"
+  },
+  {
+   "start": 61.34,
+   "end": 66.31,
+   "speaker": "A",
+   "text": "Breakfast is from seven o'clock to ten o'clock."
+  },
+  {
+   "start": 67.56,
+   "end": 70.57,
+   "speaker": "B",
+   "text": "And where is the restaurant?"
+  },
+  {
+   "start": 71.82,
+   "end": 76.17,
+   "speaker": "A",
+   "text": "It's on the ground floor, next to the garden."
+  },
+  {
+   "start": 77.42,
+   "end": 80.75,
+   "speaker": "B",
+   "text": "Thank you. Is the internet free?"
+  },
+  {
+   "start": 82.0,
+   "end": 85.33,
+   "speaker": "A",
+   "text": "Yes, it's free in every room."
+  },
+  {
+   "start": 86.58,
+   "end": 91.29,
+   "speaker": "B",
+   "text": "Good. I leave on Friday. What time is check-out?"
+  },
+  {
+   "start": 92.54,
+   "end": 96.4,
+   "speaker": "A",
+   "text": "Check-out is at eleven o'clock."
+  },
+  {
+   "start": 97.4,
+   "end": 101.58,
+   "speaker": "A",
+   "text": "Here is your key. Enjoy your stay."
+  },
+  {
+   "start": 102.83,
+   "end": 105.22,
+   "speaker": "B",
+   "text": "Thank you very much."
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "type": "note_completion",
+   "prompt": "Complete the hotel card. Write ONE WORD for each answer.",
+   "data": {
+    "title": "Park Hotel – Guest Card",
+    "max_words": 1,
+    "text": "Guest name: Clara [[1]]\nRoom type: [[2]] room\nNumber of nights: [[3]]\nFloor: the [[4]] floor"
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "Benson"
+     ],
+     "2": [
+      "single"
+     ],
+     "3": [
+      "two",
+      "2"
+     ],
+     "4": [
+      "second",
+      "2nd"
+     ]
+    }
+   },
+   "explanation": "Clara spells \"B, E, N, S, O, N\". The receptionist says \"A single room for two nights\" and \"It's on the second floor.\""
+  },
+  {
+   "type": "number_recognition",
+   "prompt": "Listen for the numbers and times. Write them as numbers, for example 305 or 8:00.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "Room number:"
+     },
+     {
+      "id": "2",
+      "text": "Breakfast starts at"
+     },
+     {
+      "id": "3",
+      "text": "Breakfast ends at"
+     },
+     {
+      "id": "4",
+      "text": "Check-out time:"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "214",
+      "two hundred and fourteen"
+     ],
+     "2": [
+      "7:00",
+      "7",
+      "7.00",
+      "seven"
+     ],
+     "3": [
+      "10:00",
+      "10",
+      "10.00",
+      "ten"
+     ],
+     "4": [
+      "11:00",
+      "11",
+      "11.00",
+      "eleven"
+     ]
+    }
+   },
+   "explanation": "\"Your room is two hundred and fourteen.\" \"Breakfast is from seven o'clock to ten o'clock.\" \"Check-out is at eleven o'clock.\""
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "Where is the restaurant?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "On the ground floor, next to the garden"
+     },
+     {
+      "id": "b",
+      "text": "On the second floor, next to Clara's room"
+     },
+     {
+      "id": "c",
+      "text": "On the ground floor, next to the lift"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "a"
+     ]
+    }
+   },
+   "explanation": "The receptionist says: \"It's on the ground floor, next to the garden.\" The second floor is where Clara's room is, and the lift is \"on your left\", not next to the restaurant."
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Are these sentences true or false?",
+   "data": {
+    "mode": "tf",
+    "statements": [
+     {
+      "id": "1",
+      "text": "There is a lift in the hotel."
+     },
+     {
+      "id": "2",
+      "text": "Clara must pay for the internet."
+     },
+     {
+      "id": "3",
+      "text": "Clara leaves the hotel on Friday."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "T"
+     ],
+     "2": [
+      "F"
+     ],
+     "3": [
+      "T"
+     ]
+    }
+   },
+   "explanation": "1: \"Is there a lift?\" \"Yes, there is.\" 2: False. The internet is \"free in every room\". 3: Clara says \"I leave on Friday.\""
+  }
+ ],
+ "vocab": [
+  {
+   "word": "reception",
+   "pos": "noun",
+   "ipa": "/rɪˈsepʃn/",
+   "definition": "the place in a hotel where you arrive and get your key",
+   "uzbek": "qabulxona (resepshn)",
+   "example": "Clara talks to the man at reception.",
+   "collocations": [
+    "hotel reception",
+    "at reception"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "spell",
+   "pos": "verb",
+   "ipa": "/spel/",
+   "definition": "to say the letters of a word one by one",
+   "uzbek": "harflab aytmoq",
+   "example": "How do you spell Benson?",
+   "collocations": [
+    "spell your name",
+    "how do you spell"
+   ],
+   "cefr": "A1",
+   "approved": true
+  },
+  {
+   "word": "floor",
+   "pos": "noun",
+   "ipa": "/flɔː/",
+   "definition": "one level of a building",
+   "uzbek": "qavat",
+   "example": "It's on the second floor.",
+   "collocations": [
+    "the second floor",
+    "the ground floor"
+   ],
+   "cefr": "A1",
+   "approved": true
+  },
+  {
+   "word": "ground floor",
+   "pos": "noun",
+   "ipa": "/ˌɡraʊnd ˈflɔː/",
+   "definition": "the floor of a building at the same level as the street (British English)",
+   "uzbek": "birinchi qavat",
+   "example": "The restaurant is on the ground floor.",
+   "collocations": [
+    "on the ground floor"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "lift",
+   "pos": "noun",
+   "ipa": "/lɪft/",
+   "definition": "a small room that moves up and down in a building (American English: elevator)",
+   "uzbek": "lift",
+   "example": "The lift is on your left.",
+   "collocations": [
+    "take the lift",
+    "in the lift"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "check-out",
+   "pos": "noun",
+   "ipa": "/ˈtʃek aʊt/",
+   "definition": "the time when you must leave your hotel room",
+   "uzbek": "mehmonxonadan chiqish vaqti",
+   "example": "Check-out is at eleven o'clock.",
+   "collocations": [
+    "check-out time",
+    "late check-out"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "key",
+   "pos": "noun",
+   "ipa": "/kiː/",
+   "definition": "a small thing that opens a door",
+   "uzbek": "kalit",
+   "example": "Here is your key.",
+   "collocations": [
+    "room key",
+    "lose your key"
+   ],
+   "cefr": "A1",
+   "approved": true
+  }
+ ]
+}

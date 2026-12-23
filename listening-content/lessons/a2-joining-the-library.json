@@ -1,0 +1,397 @@
+{
+ "slug": "a2-joining-the-library",
+ "title": "Joining the Library",
+ "summary": "Tom is a new student. He gets his library card and learns the library rules.",
+ "level": "A2",
+ "content_type": "conversation",
+ "accent": "british",
+ "difficulty": 2,
+ "featured": false,
+ "categories": [
+  "education",
+  "everyday-english",
+  "british-english"
+ ],
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Helen",
+   "role": "Librarian",
+   "voice": "bf_emma",
+   "accent": "british"
+  },
+  {
+   "id": "B",
+   "name": "Tom",
+   "role": "New student",
+   "voice": "bm_lewis",
+   "accent": "british"
+  }
+ ],
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "pre_listening": {
+  "intro": "Tom is a new university student. He wants to join the library. The librarian fills in a form and tells him the rules.",
+  "warmup": [
+   "Do you have a library card? Which library is it for?",
+   "What rules do libraries usually have?"
+  ],
+  "prediction": [
+   "What information will the librarian ask for on the form?"
+  ],
+  "tips": [
+   "Listen carefully when a name is spelled letter by letter.",
+   "The rules have numbers in them: how many books, how many weeks, how much money."
+  ]
+ },
+ "lines": [
+  {
+   "s": "A",
+   "t": "Good afternoon. Can I help you?"
+  },
+  {
+   "s": "B",
+   "t": "Hi. I'd like to join the library, please. I'm a new student here."
+  },
+  {
+   "s": "A",
+   "t": "Great. I just need to fill in this form. What's your full name?"
+  },
+  {
+   "s": "B",
+   "t": "Tom Fairley."
+  },
+  {
+   "s": "A",
+   "t": "Can you spell your surname, please?"
+  },
+  {
+   "s": "B",
+   "t": "Yes. F, A, I, R, L, E, Y."
+  },
+  {
+   "s": "A",
+   "t": "Thanks. And what's your date of birth?"
+  },
+  {
+   "s": "B",
+   "t": "The fourteenth of March, two thousand and five."
+  },
+  {
+   "s": "A",
+   "t": "What are you studying?"
+  },
+  {
+   "s": "B",
+   "t": "History. I'm in my first year."
+  },
+  {
+   "s": "A",
+   "t": "Lovely. Now, let me tell you the rules. You can borrow six books at a time."
+  },
+  {
+   "s": "B",
+   "t": "Six? I thought it was five."
+  },
+  {
+   "s": "A",
+   "t": "It was five last year, but now it's six. You can keep them for three weeks."
+  },
+  {
+   "s": "B",
+   "t": "What happens if I bring them back late?"
+  },
+  {
+   "s": "A",
+   "t": "You pay twenty pence for each day. So please bring them back on time."
+  },
+  {
+   "s": "B",
+   "t": "OK. Can I eat in the library?"
+  },
+  {
+   "s": "A",
+   "t": "No food, I'm afraid. But you can drink water. And your phone must be on silent."
+  },
+  {
+   "s": "B",
+   "t": "Is there a quiet room for studying?"
+  },
+  {
+   "s": "A",
+   "t": "Yes, on the second floor. The ground floor is for group work."
+  },
+  {
+   "s": "B",
+   "t": "And when is the library open?"
+  },
+  {
+   "s": "A",
+   "t": "Monday to Friday, from eight in the morning until ten at night. On Saturdays we close at five, and we're closed on Sundays."
+  },
+  {
+   "s": "B",
+   "t": "Perfect. When can I get my card?"
+  },
+  {
+   "s": "A",
+   "t": "Right now. I just need a photo. Please look at the camera. Thank you. Here's your library card."
+  },
+  {
+   "s": "B",
+   "t": "Thank you very much."
+  }
+ ],
+ "questions": [
+  {
+   "type": "note_completion",
+   "prompt": "Complete the library form. Write ONE WORD or A NUMBER for each answer.",
+   "data": {
+    "title": "City University Library – New Member Form",
+    "max_words": 1,
+    "text": "Surname: [[1]]\nDate of birth: [[2]] March 2005\nSubject: [[3]]\nYear of study: [[4]] year"
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "Fairley"
+     ],
+     "2": [
+      "fourteenth",
+      "14",
+      "14th"
+     ],
+     "3": [
+      "History"
+     ],
+     "4": [
+      "first",
+      "1st",
+      "1"
+     ]
+    }
+   },
+   "explanation": "Tom spells his surname \"F, A, I, R, L, E, Y\". His birthday is \"The fourteenth of March, two thousand and five\". He says \"History. I'm in my first year.\""
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Are these sentences about the library rules true or false?",
+   "data": {
+    "mode": "tf",
+    "statements": [
+     {
+      "id": "1",
+      "text": "Students can borrow five books at a time."
+     },
+     {
+      "id": "2",
+      "text": "Students can keep books for three weeks."
+     },
+     {
+      "id": "3",
+      "text": "Students can drink water in the library."
+     },
+     {
+      "id": "4",
+      "text": "The quiet room is on the ground floor."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "F"
+     ],
+     "2": [
+      "T"
+     ],
+     "3": [
+      "T"
+     ],
+     "4": [
+      "F"
+     ]
+    }
+   },
+   "explanation": "1: False. Tom thinks it is five, but Helen says \"It was five last year, but now it's six.\" 2: True: \"You can keep them for three weeks.\" 3: True: \"No food, I'm afraid. But you can drink water.\" 4: False. The quiet room is \"on the second floor\"; \"The ground floor is for group work.\""
+  },
+  {
+   "type": "number_recognition",
+   "prompt": "Listen for the numbers. Write a number, for example 20p or 6:00.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "If a book is late, you pay ... for each day."
+     },
+     {
+      "id": "2",
+      "text": "From Monday to Friday, the library closes at ... at night."
+     },
+     {
+      "id": "3",
+      "text": "On Saturdays, the library closes at ..."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "20p",
+      "20",
+      "twenty pence",
+      "£0.20",
+      "0.20",
+      "20 pence"
+     ],
+     "2": [
+      "10",
+      "10:00",
+      "10.00",
+      "22:00",
+      "10pm",
+      "10 pm",
+      "ten"
+     ],
+     "3": [
+      "5",
+      "5:00",
+      "5.00",
+      "17:00",
+      "5pm",
+      "5 pm",
+      "five"
+     ]
+    }
+   },
+   "explanation": "\"You pay twenty pence for each day.\" The library is open \"from eight in the morning until ten at night\". \"On Saturdays we close at five.\""
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "What does Helen need before she gives Tom his card?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "His passport"
+     },
+     {
+      "id": "b",
+      "text": "A photo"
+     },
+     {
+      "id": "c",
+      "text": "Some money"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "Helen says \"I just need a photo. Please look at the camera.\" She doesn't ask for a passport or money."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "join",
+   "pos": "verb",
+   "ipa": "/dʒɔɪn/",
+   "definition": "to become a member of a club, library or group",
+   "uzbek": "a'zo bo'lmoq",
+   "example": "I'd like to join the library, please.",
+   "collocations": [
+    "join a club",
+    "join the library"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "fill in",
+   "pos": "phrasal verb",
+   "ipa": "/fɪl ɪn/",
+   "definition": "to write information in the spaces on a form",
+   "uzbek": "to'ldirmoq",
+   "example": "I just need to fill in this form.",
+   "collocations": [
+    "fill in a form",
+    "fill in your details"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "borrow",
+   "pos": "verb",
+   "ipa": "/ˈbɒrəʊ/",
+   "definition": "to take something and give it back later",
+   "uzbek": "qarzga olmoq, vaqtincha olmoq",
+   "example": "You can borrow six books at a time.",
+   "collocations": [
+    "borrow a book",
+    "borrow money"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "at a time",
+   "pos": "phrase",
+   "ipa": "/ət ə taɪm/",
+   "definition": "together, on one occasion",
+   "uzbek": "bir vaqtda, bir martada",
+   "example": "You can borrow six books at a time.",
+   "collocations": [
+    "one at a time",
+    "two at a time"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "on time",
+   "pos": "phrase",
+   "ipa": "/ɒn taɪm/",
+   "definition": "not late; at the correct time",
+   "uzbek": "o'z vaqtida",
+   "example": "Please bring them back on time.",
+   "collocations": [
+    "arrive on time",
+    "bring something back on time"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "silent",
+   "pos": "adjective",
+   "ipa": "/ˈsaɪlənt/",
+   "definition": "with no sound",
+   "uzbek": "ovozsiz, jim",
+   "example": "Your phone must be on silent.",
+   "collocations": [
+    "on silent",
+    "keep silent"
+   ],
+   "cefr": "A2",
+   "approved": true
+  }
+ ],
+ "post_listening": {
+  "discussion": [
+   "Which library rule do you think is the most important? Why?",
+   "Do you prefer to study in a library or at home?"
+  ],
+  "speaking": [
+   "Role-play: Student A is a librarian, Student B wants to join. Ask for name, spelling, date of birth and subject, then explain three rules."
+  ],
+  "writing": "Write a short notice (40–60 words) with five rules for your university library."
+ }
+}

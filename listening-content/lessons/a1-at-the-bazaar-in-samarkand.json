@@ -1,0 +1,84 @@
+{
+ "slug": "a1-at-the-bazaar-in-samarkand",
+ "title": "At the Bazaar in Samarkand",
+ "summary": "Emily, a tourist, buys bread, grapes and a silk scarf at a bazaar in Samarkand. Listen for the prices.",
+ "level": "A1", "content_type": "conversation", "accent": "mixed", "difficulty": 2, "featured": false,
+ "categories": ["culture-traditions", "travel", "conversations"],
+ "speakers": [
+  {"id": "A", "name": "Emily", "role": "Tourist", "voice": "af_heart", "accent": "american"},
+  {"id": "B", "name": "Rustam", "role": "Seller at the bazaar", "voice": "bm_fable", "accent": "british"}
+ ],
+ "settings": {"transcript": "after", "exam_max_plays": 2, "exam_allow_pause": false},
+ "pre_listening": {
+  "intro": "Emily is a tourist in Samarkand. She is at a big bazaar. She talks to a seller, Rustam.",
+  "warmup": ["What can you buy at a bazaar in your town?", "Do you ask for a lower price at a bazaar?"],
+  "prediction": ["What do tourists buy at a bazaar in Uzbekistan?"],
+  "tips": ["Prices in Uzbekistan are in som. Listen for thousand: five thousand, fifteen thousand."]
+ },
+ "lines": [
+  {"s": "B", "t": "Hello! Welcome! Please, come and look."},
+  {"s": "A", "t": "Hello! This bread looks beautiful. What is it?"},
+  {"s": "B", "t": "This is Samarkand non. It's our famous round bread."},
+  {"s": "A", "t": "How much is it?"},
+  {"s": "B", "t": "One non is five thousand som."},
+  {"s": "A", "t": "I'd like two, please."},
+  {"s": "B", "t": "Two non. That's ten thousand som."},
+  {"s": "A", "t": "And what are these? Are they grapes?"},
+  {"s": "B", "t": "Yes, green grapes. Try one!"},
+  {"s": "A", "t": "Mmm, they're very sweet. One kilo, please."},
+  {"s": "B", "t": "One kilo of grapes is fifteen thousand som."},
+  {"s": "A", "t": "OK. And I'd like a scarf. Do you sell scarves?"},
+  {"s": "B", "t": "Yes! Look, these are silk scarves."},
+  {"s": "A", "t": "The blue one is lovely. How much is it?"},
+  {"s": "B", "t": "The blue scarf is eighty thousand som."},
+  {"s": "A", "t": "Eighty thousand? Hmm. Is sixty thousand OK?"},
+  {"s": "B", "t": "Seventy thousand. That's a good price."},
+  {"s": "A", "t": "OK, seventy thousand."},
+  {"s": "B", "t": "Thank you! So, ten thousand for the bread, fifteen thousand for the grapes and seventy thousand for the scarf. That's ninety-five thousand som."},
+  {"s": "A", "t": "Here you are. One hundred thousand."},
+  {"s": "B", "t": "And here's five thousand change. Thank you! Come again!"},
+  {"s": "A", "t": "Thank you. Goodbye!"}
+ ],
+ "questions": [
+  {"type": "number_recognition", "prompt": "How much is it? Write the numbers, for example 3,000 or 3000.",
+   "data": {"items": [
+     {"id": "1", "text": "One non costs ... som."},
+     {"id": "2", "text": "One kilo of grapes costs ... som."},
+     {"id": "3", "text": "Emily pays ... som for the scarf."},
+     {"id": "4", "text": "Emily gets ... som change."}]},
+   "answer": {"items": {"1": ["5000", "5,000", "5 000", "five thousand"], "2": ["15000", "15,000", "15 000", "fifteen thousand"], "3": ["70000", "70,000", "70 000", "seventy thousand"], "4": ["5000", "5,000", "5 000", "five thousand"]}},
+   "explanation": "\"One non is five thousand som.\" / \"One kilo of grapes is fifteen thousand som.\" The scarf is first eighty thousand, Emily asks for sixty, and they agree on \"seventy thousand\". She pays one hundred thousand, so \"here's five thousand change\"."},
+  {"type": "multiple_choice", "prompt": "What colour is the scarf Emily buys?",
+   "data": {"options": [{"id": "a", "text": "red"}, {"id": "b", "text": "green"}, {"id": "c", "text": "blue"}]},
+   "answer": {"items": {"q": ["c"]}},
+   "explanation": "\"The blue one is lovely.\" The grapes are green, not the scarf."},
+  {"type": "true_false_not_given", "prompt": "Are these sentences true or false?",
+   "data": {"mode": "tf", "statements": [
+     {"id": "1", "text": "Samarkand non is round."},
+     {"id": "2", "text": "Emily buys one non."},
+     {"id": "3", "text": "The grapes are sweet."}]},
+   "answer": {"items": {"1": ["T"], "2": ["F"], "3": ["T"]}},
+   "explanation": "1: \"It's our famous round bread.\" 2: \"I'd like two, please.\" 3: \"they're very sweet.\""},
+  {"type": "ordering", "prompt": "Put Emily's actions in the correct order.",
+   "data": {"events": [
+     {"id": "a", "text": "She tries a grape."},
+     {"id": "b", "text": "She asks about the bread."},
+     {"id": "c", "text": "She pays one hundred thousand som."},
+     {"id": "d", "text": "She asks for a lower price for the scarf."}]},
+   "answer": {"order": ["b", "a", "d", "c"]},
+   "explanation": "First \"This bread looks beautiful. What is it?\", then Rustam says \"Try one!\" and she says \"they're very sweet\". Then \"Is sixty thousand OK?\" for the scarf, and at the end \"Here you are. One hundred thousand.\""}
+ ],
+ "vocab": [
+  {"word": "bazaar", "pos": "noun", "ipa": "/bəˈzɑː/", "definition": "a big market with many small shops and tables", "uzbek": "bozor", "example": "Emily is at a big bazaar in Samarkand.", "collocations": ["go to the bazaar", "a busy bazaar"], "cefr": "A2", "approved": true},
+  {"word": "famous", "pos": "adjective", "ipa": "/ˈfeɪməs/", "definition": "known by many people", "uzbek": "mashhur", "example": "It's our famous round bread.", "collocations": ["very famous", "famous for"], "cefr": "A1", "approved": true},
+  {"word": "round", "pos": "adjective", "ipa": "/raʊnd/", "definition": "with the shape of a circle", "uzbek": "dumaloq", "example": "It's our famous round bread.", "collocations": ["round bread", "a round table"], "cefr": "A1", "approved": true},
+  {"word": "sweet", "pos": "adjective", "ipa": "/swiːt/", "definition": "with a taste like sugar", "uzbek": "shirin", "example": "Mmm, they're very sweet.", "collocations": ["very sweet", "sweet fruit"], "cefr": "A1", "approved": true},
+  {"word": "scarf", "pos": "noun", "ipa": "/skɑːf/", "definition": "a long piece of cloth you wear around your neck or head", "uzbek": "ro'mol, sharf", "example": "These are silk scarves.", "collocations": ["a silk scarf", "wear a scarf"], "cefr": "A2", "approved": true},
+  {"word": "price", "pos": "noun", "ipa": "/praɪs/", "definition": "how much money you pay for something", "uzbek": "narx", "example": "Seventy thousand. That's a good price.", "collocations": ["a good price", "a low price"], "cefr": "A1", "approved": true}
+ ],
+ "post_listening": {
+  "discussion": ["What is your favourite thing to buy at a bazaar?", "Is it OK to ask for a lower price in a shop? In a bazaar?"],
+  "speaking": ["Work with a partner. One person is a seller and one is a tourist. Buy two things and ask for a good price."],
+  "writing": "Write 4–5 sentences about a bazaar in your town: what you can buy there and how much it costs."
+ }
+}

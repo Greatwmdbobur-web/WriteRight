@@ -1,0 +1,70 @@
+{
+ "slug": "b1-recycling-on-campus",
+ "title": "Clean Campus: A Recycling Plan",
+ "summary": "A student union officer explains a new recycling project at her university: coloured bins, coffee cups, a free swap shop and a competition between buildings.",
+ "level": "B1", "content_type": "monologue", "accent": "british", "difficulty": 3, "featured": false,
+ "categories": ["nature-environment", "education", "british-english"],
+ "speakers": [
+  {"id": "A", "name": "Freya Collins", "role": "Student union environment officer", "voice": "bf_isabella", "accent": "british"}
+ ],
+ "settings": {"transcript": "after", "exam_max_plays": 2, "exam_allow_pause": false},
+ "pre_listening": {
+  "intro": "You will hear a short talk at a student meeting. The speaker is introducing a recycling project at her university.",
+  "warmup": ["Does your university or school recycle paper and plastic?", "What do students throw away most often?"],
+  "prediction": ["What do you think the project will ask students to do? Guess two things."],
+  "tips": ["Before you listen, read the notes and decide what kind of word is missing in each gap: a number, a day, or a thing."]
+ },
+ "lines": [
+  {"s": "A", "t": "Good afternoon, everyone, and thanks for coming. My name's Freya Collins, and I'm the environment officer at the student union. I'm here to tell you about Clean Campus, our new recycling project, which starts on Monday the third of February."},
+  {"s": "A", "t": "First, a bit of background. Last term, a group of volunteers looked inside the rubbish bins in the library and the main canteen. Yes, it was as unpleasant as it sounds. We found that around half of what people threw away could have been recycled. Most of it was paper, plastic bottles and coffee cups."},
+  {"s": "A", "t": "So, what's changing? From Monday, you'll see new bins in every building, in three colours. Blue bins are for paper and cardboard. Green bins are for plastic bottles and cans. And grey bins are for general waste, which means everything else. Please don't put food in the blue or green bins. Even a little food can make a whole bag impossible to recycle."},
+  {"s": "A", "t": "Now, coffee cups. A lot of people think paper coffee cups go in the paper bin. Actually, most of them have a thin plastic layer inside, so they can't go with normal paper. We're putting special collection points next to the three cafés on campus. Better still, bring your own cup. From Monday, the cafés will give you twenty pence off every hot drink if you bring a reusable cup."},
+  {"s": "A", "t": "We're also starting a swap shop in room one oh four of the student union building. It's open every Wednesday from twelve until two. You can bring things you don't need any more, like books, lamps or kitchen equipment, and take something that someone else has left. Everything is free. It's especially useful at the end of the year, when lots of students move out and throw away perfectly good things."},
+  {"s": "A", "t": "How will we know if this works? Every month, our volunteers will weigh the recycling from each building, and we'll put the results on the union website. The building that recycles the most by the end of the year wins money for a party. A small test in two buildings last year was very encouraging, so we're hopeful."},
+  {"s": "A", "t": "Finally, we need more volunteers. You only need to give one hour a week, and it looks great on your CV. If you're interested, come and talk to me after this meeting, or sign up at the union reception. Thanks very much for listening."}
+ ],
+ "questions": [
+  {"type": "note_completion", "prompt": "Complete the notes. Write ONE WORD or A NUMBER for each answer.",
+   "data": {"title": "Clean Campus – recycling project", "max_words": 1, "text": "Start date: Monday [[1]] February\nBlue bins: paper and [[2]]\nGreen bins: plastic bottles and [[3]]\nDo not put [[4]] in the blue or green bins\nSwap shop: room [[5]], student union building\nOpen: Wednesdays, 12 until [[6]]"},
+   "answer": {"items": {"1": ["third", "3rd", "3"], "2": ["cardboard"], "3": ["cans"], "4": ["food"], "5": ["104", "one oh four", "one hundred and four"], "6": ["two", "2", "2:00", "2pm", "2 pm"]}},
+   "explanation": "\"Monday the third of February\" / \"Blue bins are for paper and cardboard\" / \"Green bins are for plastic bottles and cans\" / \"Please don't put food in the blue or green bins\" / \"room one oh four\" / \"from twelve until two\"."},
+  {"type": "number_recognition", "prompt": "Listen for the numbers. Write each answer as a number.",
+   "data": {"items": [
+     {"id": "1", "text": "Discount on a hot drink with your own cup (pence):"},
+     {"id": "2", "text": "Number of cafés on campus:"},
+     {"id": "3", "text": "Hours a week a volunteer needs to give:"}]},
+   "answer": {"items": {"1": ["20", "20p", "twenty", "twenty pence"], "2": ["3", "three"], "3": ["1", "one"]}},
+   "explanation": "\"twenty pence off every hot drink\" / \"the three cafés on campus\" / \"You only need to give one hour a week\"."},
+  {"type": "multiple_choice", "prompt": "What did the volunteers find out last term?",
+   "data": {"options": [{"id": "a", "text": "Most of the rubbish was food."}, {"id": "b", "text": "About half of the rubbish could have been recycled."}, {"id": "c", "text": "The library recycled more than the canteen."}]},
+   "answer": {"items": {"q": ["b"]}},
+   "explanation": "\"around half of what people threw away could have been recycled. Most of it was paper, plastic bottles and coffee cups.\" Food is mentioned only as a problem for recycling bags, and the library and canteen are not compared."},
+  {"type": "multiple_choice", "prompt": "Why can't most paper coffee cups go in the paper bin?",
+   "data": {"options": [{"id": "a", "text": "They are usually dirty with coffee."}, {"id": "b", "text": "They have plastic inside them."}, {"id": "c", "text": "The cafés want to wash and use them again."}]},
+   "answer": {"items": {"q": ["b"]}},
+   "explanation": "\"most of them have a thin plastic layer inside, so they can't go with normal paper.\" Dirt is not the reason given, and the cafés do not reuse paper cups; they give a discount for reusable cups."},
+  {"type": "matching_information", "prompt": "Match each part of the project with the correct information. There are two extra options.",
+   "data": {"items": [
+     {"id": "1", "text": "the swap shop"},
+     {"id": "2", "text": "the monthly results"},
+     {"id": "3", "text": "the prize"},
+     {"id": "4", "text": "volunteering"}],
+    "options": [{"id": "a", "text": "will appear on a website"}, {"id": "b", "text": "costs nothing to use"}, {"id": "c", "text": "is money for a celebration"}, {"id": "d", "text": "can help when you apply for jobs"}, {"id": "e", "text": "is paid work"}, {"id": "f", "text": "happens only in the library"}]},
+   "answer": {"items": {"1": ["b"], "2": ["a"], "3": ["c"], "4": ["d"]}},
+   "explanation": "Swap shop: \"Everything is free.\" Results: \"we'll put the results on the union website.\" Prize: the building \"wins money for a party.\" Volunteering: \"it looks great on your CV\". Volunteering is not paid, and the library was only where the bins were checked last term."}
+ ],
+ "vocab": [
+  {"word": "recycle", "pos": "verb", "definition": "to treat used things so that they can be used again", "uzbek": "qayta ishlamoq", "example": "Around half of what people threw away could have been recycled.", "ipa": "/ˌriːˈsaɪkl/", "collocations": ["recycle paper", "recycle plastic bottles"], "cefr": "B1", "approved": true},
+  {"word": "cardboard", "pos": "noun", "definition": "thick, stiff paper used to make boxes", "uzbek": "karton", "example": "Blue bins are for paper and cardboard.", "ipa": "/ˈkɑːdbɔːd/", "collocations": ["a cardboard box", "flatten cardboard"], "cefr": "B1", "approved": true},
+  {"word": "layer", "pos": "noun", "definition": "a thin covering of something on or inside something else", "uzbek": "qatlam", "example": "Most cups have a thin plastic layer inside.", "ipa": "/ˈleɪə/", "collocations": ["a thin layer", "a layer of plastic"], "cefr": "B1", "approved": true},
+  {"word": "reusable", "pos": "adjective", "definition": "that can be used again many times", "uzbek": "qayta ishlatiladigan", "example": "The cafés give you twenty pence off if you bring a reusable cup.", "ipa": "/ˌriːˈjuːzəbl/", "collocations": ["a reusable cup", "reusable bags"], "cefr": "B2", "approved": true},
+  {"word": "weigh", "pos": "verb", "definition": "to measure how heavy something is", "uzbek": "tortmoq, og'irligini o'lchamoq", "example": "Volunteers will weigh the recycling from each building.", "ipa": "/weɪ/", "collocations": ["weigh something", "weigh a bag"], "cefr": "B1", "approved": true},
+  {"word": "encouraging", "pos": "adjective", "definition": "giving you hope that something will be successful", "uzbek": "umid beruvchi, ruhlantiruvchi", "example": "A small test last year was very encouraging.", "ipa": "/ɪnˈkʌrɪdʒɪŋ/", "collocations": ["encouraging results", "very encouraging"], "cefr": "B2", "approved": true}
+ ],
+ "post_listening": {
+  "discussion": ["Which part of the Clean Campus project would work best at your university? Why?", "Would a twenty pence discount make you bring your own cup?"],
+  "speaking": ["Give a one-minute talk to your group about one simple way students could waste less."],
+  "writing": "Write an email (80-100 words) to your student union suggesting one new idea for a greener campus.",
+  "critical": ["The winning building gets money for a party. Is a competition a good way to change people's habits? What could go wrong?"]
+ }
+}

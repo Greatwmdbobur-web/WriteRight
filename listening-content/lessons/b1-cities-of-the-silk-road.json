@@ -1,0 +1,89 @@
+{
+ "slug": "b1-cities-of-the-silk-road",
+ "title": "Cities of the Silk Road",
+ "summary": "A short documentary about the old trade routes between China and the Mediterranean: what people traded, where travellers slept, and why Samarkand and Bukhara became so important.",
+ "level": "B1", "content_type": "documentary", "accent": "british", "difficulty": 3, "featured": false,
+ "categories": ["history", "documentaries", "culture-traditions"],
+ "speakers": [
+  {"id": "N", "name": "Narrator", "role": "Documentary narrator", "voice": "bm_george", "accent": "british"},
+  {"id": "K", "name": "Nodira Karimova", "role": "Historian", "voice": "bf_isabella", "accent": "british"}
+ ],
+ "settings": {"transcript": "after", "exam_max_plays": 2, "exam_allow_pause": false},
+ "pre_listening": {
+  "intro": "Listen to part of a documentary about the Silk Road. A narrator and a historian explain how trade connected cities across Asia and Europe.",
+  "warmup": ["What do you already know about the Silk Road?", "Have you visited Samarkand or Bukhara? What did you see there?"],
+  "prediction": ["Apart from silk, what other things do you think travelled along the Silk Road?"],
+  "tips": ["The documentary has five parts. Listen for the main idea of each part.", "Numbers like centuries are said in words: the eighth century, the twelfth century."]
+ },
+ "lines": [
+  {"section": "Part 1"},
+  {"s": "N", "t": "For more than a thousand years, merchants carried goods across Asia, between China in the east and the Mediterranean Sea in the west. Today we call these routes the Silk Road."},
+  {"s": "K", "t": "People are often surprised to learn that nobody at the time used that name. A German geographer invented it in the nineteenth century. And it wasn't one road. It was a huge network of routes, across deserts, mountains and grasslands."},
+  {"s": "N", "t": "Very few traders travelled the whole way. Goods usually passed from merchant to merchant, and city to city, and the price went up at every step."},
+  {"section": "Part 2"},
+  {"s": "K", "t": "Silk went west, of course, and paper. But many things went east too, like glass, silver and wool. China also wanted the strong, fast horses of the Fergana Valley."},
+  {"s": "N", "t": "And it wasn't only goods. Ideas, religions, languages and inventions travelled with the merchants. By around the eighth century, people in Samarkand were making paper, and Samarkand paper became famous across the Islamic world."},
+  {"section": "Part 3"},
+  {"s": "N", "t": "Travellers moved in caravans of camels, often covering only thirty or forty kilometres a day. At night they needed a safe place to stop."},
+  {"s": "K", "t": "That place was the caravanserai. Imagine a large building with thick walls and a single big gate. Inside there was an open courtyard for the animals, and small rooms around it for the people. Caravanserais were often built about a day's journey apart, so a caravan could reach the next one before dark."},
+  {"section": "Part 4"},
+  {"s": "N", "t": "Some cities on the routes grew rich and powerful. One of the oldest is Samarkand. Its merchants, the Sogdians, were famous traders, and their language was used along the routes for centuries."},
+  {"s": "K", "t": "In the fourteenth century, Timur made Samarkand his capital and brought craftsmen from many lands to build it. Later, his grandson Ulugh Beg, who was also a great astronomer, built the first of the three madrasas on the Registan square."},
+  {"s": "N", "t": "About two hundred and seventy kilometres to the west lies Bukhara, a city of trade and also of learning. The great doctor and thinker Ibn Sina was born near Bukhara."},
+  {"s": "K", "t": "Visitors still walk through Bukhara's trading domes, covered markets built where streets crossed. And the Kalyan Minaret, almost fifty metres tall, has stood there since the twelfth century."},
+  {"section": "Part 5"},
+  {"s": "N", "t": "From the fifteenth and sixteenth centuries, more and more goods travelled by sea, which was often cheaper, and the old land routes became less important."},
+  {"s": "K", "t": "But the cities didn't disappear. Today the historic centres of Samarkand and Bukhara are UNESCO World Heritage Sites, and travellers are coming back, not for silk this time, but for the history."}
+ ],
+ "questions": [
+  {"type": "matching_headings", "prompt": "Choose the best heading for each part of the documentary. There are two extra headings.",
+   "data": {"items": [
+    {"id": "p1", "text": "Part 1"}, {"id": "p2", "text": "Part 2"}, {"id": "p3", "text": "Part 3"}, {"id": "p4", "text": "Part 4"}, {"id": "p5", "text": "Part 5"}],
+    "options": [
+     {"id": "a", "text": "Why the land routes lost their importance"},
+     {"id": "b", "text": "More than silk: what moved between east and west"},
+     {"id": "c", "text": "A name, and a network rather than one road"},
+     {"id": "d", "text": "Two great cities of trade and learning"},
+     {"id": "e", "text": "Dangers on the road: thieves and storms"},
+     {"id": "f", "text": "Where travellers spent the night"},
+     {"id": "g", "text": "How silk is made"}]},
+   "answer": {"items": {"p1": ["c"], "p2": ["b"], "p3": ["f"], "p4": ["d"], "p5": ["a"]}},
+   "explanation": "Part 1 explains the name and says \"it wasn't one road\". Part 2 lists glass, silver, wool, horses, ideas and paper. Part 3 describes the caravanserai. Part 4 is about Samarkand and Bukhara. Part 5 explains that goods \"travelled by sea\", so the land routes became less important. Thieves, storms and silk production are not discussed."},
+  {"type": "summary_completion", "prompt": "Complete the summary with words from the box. There are more words than gaps.",
+   "data": {"word_bank": ["courtyard", "horses", "paper", "camels", "gate", "minaret", "astronomer", "geographer", "sea", "market"],
+    "text": "The name Silk Road was invented by a German [[1]].\nChina wanted the fast [[2]] of the Fergana Valley.\nSamarkand became famous for its [[3]].\nA caravanserai had one big [[4]] and an open [[5]] for the animals.\nUlugh Beg was a ruler and also an [[6]].\nLater, goods often travelled by [[7]] because it was cheaper."},
+   "answer": {"items": {"1": ["geographer"], "2": ["horses"], "3": ["paper"], "4": ["gate"], "5": ["courtyard"], "6": ["astronomer"], "7": ["sea"]}},
+   "explanation": "\"A German geographer invented it\" / \"the strong, fast horses of the Fergana Valley\" / \"Samarkand paper became famous\" / \"a single big gate\" and \"an open courtyard for the animals\" / \"who was also a great astronomer\" / \"more and more goods travelled by sea, which was often cheaper\". Camels, minaret and market are in the documentary but don't fit these gaps."},
+  {"type": "multiple_choice", "prompt": "What does the narrator say about the merchants?",
+   "data": {"options": [
+    {"id": "a", "text": "Most of them travelled from China to the Mediterranean."},
+    {"id": "b", "text": "Goods usually changed hands many times on the way."},
+    {"id": "c", "text": "Prices stayed the same along the whole route."}]},
+   "answer": {"items": {"q": ["b"]}},
+   "explanation": "\"Very few traders travelled the whole way. Goods usually passed from merchant to merchant, and city to city.\" Option a is the opposite, and the price \"went up at every step\", so c is wrong."},
+  {"type": "true_false_not_given", "prompt": "True, False or Not Given?",
+   "data": {"mode": "tfng", "statements": [
+    {"id": "1", "text": "Caravans usually travelled more than one hundred kilometres a day."},
+    {"id": "2", "text": "The Sogdians came from the area around Samarkand."},
+    {"id": "3", "text": "Timur built all three madrasas on the Registan square."},
+    {"id": "4", "text": "Ibn Sina was born near Bukhara."},
+    {"id": "5", "text": "Most tourists in Bukhara today come from Europe."}]},
+   "answer": {"items": {"1": ["F"], "2": ["T"], "3": ["F"], "4": ["T"], "5": ["NG"]}},
+   "explanation": "1: \"often covering only thirty or forty kilometres a day\". 2: Samarkand's \"merchants, the Sogdians, were famous traders\". 3: his grandson Ulugh Beg \"built the first of the three madrasas\", not Timur. 4: \"Ibn Sina was born near Bukhara.\" 5: the documentary says travellers are coming back but doesn't say where they come from."}
+ ],
+ "vocab": [
+  {"word": "merchant", "pos": "noun", "definition": "a person who buys and sells goods, especially in large amounts", "uzbek": "savdogar", "example": "Goods usually passed from merchant to merchant.", "ipa": "/ˈmɜːtʃənt/", "collocations": ["a rich merchant", "merchant ship"], "cefr": "B2", "approved": true},
+  {"word": "goods", "pos": "noun", "definition": "things that are made to be sold", "uzbek": "mollar, tovarlar", "example": "Merchants carried goods across Asia.", "ipa": "/ɡʊdz/", "collocations": ["carry goods", "trade goods"], "cefr": "B1", "approved": true},
+  {"word": "network", "pos": "noun", "definition": "a large system of lines, roads or people that are connected", "uzbek": "tarmoq", "example": "It was a huge network of routes.", "ipa": "/ˈnetwɜːk/", "collocations": ["a network of routes", "a transport network"], "cefr": "B1", "approved": true},
+  {"word": "caravan", "pos": "noun", "definition": "a group of people and animals travelling together, especially across a desert", "uzbek": "karvon", "example": "Travellers moved in caravans of camels.", "ipa": "/ˈkærəvæn/", "collocations": ["a camel caravan", "a trade caravan"], "cefr": "B2", "approved": true},
+  {"word": "courtyard", "pos": "noun", "definition": "an open space with walls or buildings around it", "uzbek": "hovli", "example": "Inside there was an open courtyard for the animals.", "ipa": "/ˈkɔːtjɑːd/", "collocations": ["an open courtyard", "in the courtyard"], "cefr": "B2", "approved": true},
+  {"word": "craftsman", "pos": "noun", "definition": "a skilled person who makes things by hand", "uzbek": "hunarmand, usta", "example": "Timur brought craftsmen from many lands.", "ipa": "/ˈkrɑːftsmən/", "collocations": ["a skilled craftsman", "local craftsmen"], "cefr": "B2", "approved": true},
+  {"word": "historic", "pos": "adjective", "definition": "important in history", "uzbek": "tarixiy", "example": "The historic centres of Samarkand and Bukhara are World Heritage Sites.", "ipa": "/hɪˈstɒrɪk/", "collocations": ["historic centre", "historic building"], "cefr": "B1", "approved": true}
+ ],
+ "post_listening": {
+  "discussion": ["Which information in the documentary was new for you?", "Why do you think ideas and religions travelled together with goods?"],
+  "speaking": ["Imagine you are a tour guide in Samarkand or Bukhara. Tell a partner about one place you would show visitors and why."],
+  "writing": "Write a short paragraph (100-120 words) explaining what a caravanserai was and why travellers needed it.",
+  "critical": ["The historian says the Silk Road was not one road. Why do you think a simple name became so popular anyway?"]
+ }
+}

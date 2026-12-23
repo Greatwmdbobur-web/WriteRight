@@ -1,0 +1,94 @@
+{
+ "slug": "b2-electric-buses-news-feature",
+ "title": "Larkhaven Goes Electric",
+ "summary": "A TV news feature about a fictional American city replacing its diesel buses with electric ones. A driver and a local critic give very different views on the change.",
+ "level": "B2", "content_type": "news", "accent": "american", "difficulty": 3, "featured": false,
+ "categories": ["news", "science-technology", "american-english"],
+ "speakers": [
+  {"id": "A", "name": "Dana Brooks", "role": "News presenter", "voice": "af_nova", "accent": "american"},
+  {"id": "B", "name": "Miguel Santos", "role": "Reporter", "voice": "am_echo", "accent": "american"},
+  {"id": "C", "name": "Tanya Reed", "role": "Bus driver", "voice": "af_kore", "accent": "american"},
+  {"id": "D", "name": "Frank Doyle", "role": "Hardware store owner and member of a taxpayers' group", "voice": "am_adam", "accent": "american"}
+ ],
+ "settings": {"transcript": "after", "exam_max_plays": 2, "exam_allow_pause": false},
+ "pre_listening": {
+  "intro": "You will hear a news feature from a local TV channel. The city of Larkhaven is fictional.",
+  "warmup": ["What kind of buses are used in your city? Are they comfortable and clean?", "Who should pay for cleaner public transport: the city, passengers or the government?"],
+  "prediction": ["What problems might a city have when it switches to electric buses?"],
+  "tips": ["News reports use a lot of numbers. Write them down quickly as digits while you listen."]
+ },
+ "lines": [
+  {"s": "A", "t": "Good evening. Starting next month, every bus on Route Nine in Larkhaven will run on electricity, as the city moves toward its goal of a fully electric fleet by twenty thirty. Supporters say it means cleaner air and quieter streets. Critics say the price tag is far too high. Our reporter Miguel Santos spent a day on the new buses."},
+  {"s": "B", "t": "It's six fifteen in the morning at the Eastgate depot, and the only sound is the hum of the chargers. Forty of the city's one hundred and twenty buses are now electric, and they've been plugged in here all night. Tanya Reed has been driving buses in Larkhaven for nineteen years."},
+  {"s": "C", "t": "The first thing everybody notices is the quiet. With the old diesel buses, you'd feel the engine shaking through the seat all day. By the end of a shift my back was killing me and my ears were ringing. Now I get home and I actually have energy left."},
+  {"s": "B", "t": "Passengers have noticed too. But the switch hasn't been entirely smooth. Last winter, during a week of freezing temperatures, several buses ran low on battery before the end of their routes."},
+  {"s": "C", "t": "That was a learning curve, for sure. Heating the bus uses a lot of power. We had a couple of days when buses had to come back to the depot early, and people were left waiting in the cold. Not our finest hour."},
+  {"s": "B", "t": "The city says it has solved the problem by adding fast chargers at both ends of the longest routes, so buses can top up for ten minutes while the driver takes a break. But the real debate is about money. Each electric bus costs the city roughly twice as much as a diesel one."},
+  {"s": "B", "t": "Frank Doyle runs a hardware store on Main Street and belongs to a local taxpayers' group."},
+  {"s": "D", "t": "Look, I'm not against clean air. Who is? But this city has potholes you could lose a car in, and the library just cut its opening hours. Spending this kind of money on brand new buses, when the old ones still run, feels like the wrong priority to me."},
+  {"s": "B", "t": "City transport officials argue that the higher price is only half the story. Electricity is cheaper than diesel, and electric buses have fewer moving parts, so they need less maintenance."},
+  {"s": "B", "t": "Over the twelve-year life of a bus, they say, the savings on fuel and repairs should cover most of the extra cost. Independent experts point out, though, that this depends heavily on future energy prices and on how long the batteries last."},
+  {"s": "D", "t": "Should cover most of the cost. I've heard promises like that before. I'll believe it when I see the numbers."},
+  {"s": "B", "t": "Still, on the street, the change is hard to miss. Outside an elementary school on Route Nine, parents told me the air at the bus stop feels cleaner, although the city hasn't yet published any measurements to confirm that. It plans to install air quality monitors at ten bus stops this spring."},
+  {"s": "B", "t": "Back at the depot, Tanya Reed has her own way of measuring success."},
+  {"s": "C", "t": "The kids wave at the bus now. They never used to do that. I don't know if it's the bus or me, but I'll take it."},
+  {"s": "B", "t": "For Larkhaven, the real test will come over the next few winters, and when the bill for the next forty buses arrives. Miguel Santos, Channel Seven News."}
+ ],
+ "questions": [
+  {"type": "number_recognition", "prompt": "Listen for the numbers. Write each answer as a number, for example 35.",
+   "data": {"items": [
+     {"id": "1", "text": "The year by which the city wants a fully electric fleet:"},
+     {"id": "2", "text": "The total number of buses in the city:"},
+     {"id": "3", "text": "The number of years Tanya has been a bus driver:"},
+     {"id": "4", "text": "How many minutes buses can charge at the fast chargers:"},
+     {"id": "5", "text": "The expected life of a bus, in years:"}]},
+   "answer": {"items": {"1": ["2030", "twenty thirty"], "2": ["120", "one hundred and twenty", "a hundred and twenty"], "3": ["19", "nineteen"], "4": ["10", "ten"], "5": ["12", "twelve"]}},
+   "explanation": "\"a fully electric fleet by twenty thirty\"; \"Forty of the city's one hundred and twenty buses\" (40 is the number of electric buses, not the total); \"driving buses in Larkhaven for nineteen years\"; \"top up for ten minutes\"; \"the twelve-year life of a bus\"."},
+  {"type": "true_false_not_given", "prompt": "Do the statements agree with the report? Choose True, False or Not Given.",
+   "data": {"statements": [
+     {"id": "1", "text": "Most of Larkhaven's buses are already electric."},
+     {"id": "2", "text": "Cold weather forced some buses to return to the depot early."},
+     {"id": "3", "text": "Frank Doyle's main objection is that electric buses are not really clean."},
+     {"id": "4", "text": "Independent experts say the savings depend on energy prices and battery life."},
+     {"id": "5", "text": "The city has already proved that the air near the school is cleaner."},
+     {"id": "6", "text": "Tanya Reed is planning to retire soon."}]},
+   "answer": {"items": {"1": ["F"], "2": ["T"], "3": ["F"], "4": ["T"], "5": ["F"], "6": ["NG"]}},
+   "explanation": "1: Only forty out of one hundred and twenty are electric, so not most. 2: \"buses had to come back to the depot early\". 3: Frank says \"I'm not against clean air\"; his objection is that the spending is \"the wrong priority\". 4: \"this depends heavily on future energy prices and on how long the batteries last.\" 5: \"the city hasn't yet published any measurements to confirm that.\" 6: Her plans for the future are never mentioned."},
+  {"type": "multiple_choice", "prompt": "How has the city dealt with the winter battery problem?",
+   "data": {"options": [
+     {"id": "a", "text": "By turning off the heating on buses in very cold weather."},
+     {"id": "b", "text": "By using diesel buses on the longest routes in winter."},
+     {"id": "c", "text": "By putting fast chargers at both ends of the longest routes."},
+     {"id": "d", "text": "By buying buses with bigger batteries."}]},
+   "answer": {"items": {"q": ["c"]}},
+   "explanation": "\"by adding fast chargers at both ends of the longest routes, so buses can top up for ten minutes while the driver takes a break.\" Heating is mentioned as the cause of the problem, not something that was turned off."},
+  {"type": "speaker_attitude", "prompt": "What does each speaker show with these words? Choose the best answer.",
+   "data": {"items": [
+     {"id": "1", "text": "Frank: \"I'll believe it when I see the numbers.\""},
+     {"id": "2", "text": "Tanya, about the winter problems: \"Not our finest hour.\""},
+     {"id": "3", "text": "Tanya, about the children waving: \"I'll take it.\""}],
+    "options": [{"id": "doubt", "text": "doubt about a claim"}, {"id": "admission", "text": "admitting that something went badly"}, {"id": "pleasure", "text": "quiet pleasure"}, {"id": "anger", "text": "anger at the city"}, {"id": "fear", "text": "fear about the future"}]},
+   "answer": {"items": {"1": ["doubt"], "2": ["admission"], "3": ["pleasure"]}},
+   "explanation": "1: Frank has \"heard promises like that before\", so he doubts the officials' claim about savings. 2: \"Not our finest hour\" is an informal way of admitting a failure, after people \"were left waiting in the cold\". 3: She is happy about the children waving, even if she is not sure why: \"I don't know if it's the bus or me, but I'll take it.\""},
+  {"type": "gap_fill", "prompt": "Complete the sentences. Write ONE WORD for each answer.",
+   "data": {"max_words": 1,
+    "text": "After a shift on the diesel buses, Tanya's ears were [[1]].\nIn winter, heating the bus uses a lot of [[2]].\nFrank thinks the new buses are the wrong [[3]] for the city.\nElectric buses have fewer moving parts, so they need less [[4]]."},
+   "answer": {"items": {"1": ["ringing"], "2": ["power", "energy"], "3": ["priority"], "4": ["maintenance"]}},
+   "explanation": "\"my ears were ringing\"; \"Heating the bus uses a lot of power\"; \"feels like the wrong priority to me\"; \"fewer moving parts, so they need less maintenance\"."}
+ ],
+ "vocab": [
+  {"word": "fleet", "pos": "noun", "ipa": "/fliːt/", "definition": "all the buses, cars or ships that one organization owns", "uzbek": "transport parki (avtobuslar, mashinalar to'plami)", "example": "The city wants a fully electric fleet by twenty thirty.", "collocations": ["a bus fleet", "a fleet of vehicles"], "cefr": "B2", "approved": true},
+  {"word": "price tag", "pos": "noun", "ipa": "/ˈpraɪs tæɡ/", "definition": "the cost of something, especially when it is high", "uzbek": "narxi, qiymati", "example": "Critics say the price tag is far too high.", "collocations": ["a huge price tag", "come with a price tag"], "cefr": "B2", "approved": true},
+  {"word": "learning curve", "pos": "noun", "ipa": "/ˈlɜːnɪŋ kɜːv/", "definition": "the time and mistakes needed to learn how to do something new", "uzbek": "yangi narsani o'rganish jarayoni (qiyinchiliklari bilan)", "example": "That was a learning curve, for sure.", "collocations": ["a steep learning curve", "part of the learning curve"], "cefr": "C1", "approved": true},
+  {"word": "top up", "pos": "phrasal verb", "ipa": "/tɒp ˈʌp/", "definition": "to add more of something so that it is full again", "uzbek": "to'ldirib olmoq (zaryadni, hisobni)", "example": "Buses can top up for ten minutes while the driver takes a break.", "collocations": ["top up a battery", "top up your phone"], "cefr": "B2", "approved": true},
+  {"word": "maintenance", "pos": "noun", "ipa": "/ˈmeɪntənəns/", "definition": "the work of keeping a machine or building in good condition", "uzbek": "texnik xizmat ko'rsatish, ta'mirlash", "example": "Electric buses need less maintenance.", "collocations": ["regular maintenance", "maintenance costs"], "cefr": "B2", "approved": true},
+  {"word": "priority", "pos": "noun", "ipa": "/praɪˈɒrəti/", "definition": "something that is more important than other things and should be done first", "uzbek": "ustuvor vazifa, birinchi navbatdagi ish", "example": "It feels like the wrong priority to me.", "collocations": ["a top priority", "the wrong priority"], "cefr": "B2", "approved": true},
+  {"word": "not someone's finest hour", "pos": "idiom", "ipa": "/nɒt ˈfaɪnɪst ˈaʊə/", "definition": "a time when someone did not do well", "uzbek": "eng yaxshi damlari emas, muvaffaqiyatsiz payt", "example": "People were left waiting in the cold. Not our finest hour.", "collocations": [], "cefr": "C1", "approved": true}
+ ],
+ "post_listening": {
+  "discussion": ["Do you agree with Frank that the money should be spent on other things first? Why or why not?", "Would electric buses work well in your city? Think about the climate and the distances."],
+  "speaking": ["Role-play a short TV interview: one student is a city official, the other is Frank Doyle."],
+  "writing": "Write a letter (130–160 words) to the mayor of Larkhaven either supporting or opposing the plan to buy forty more electric buses.",
+  "critical": ["The officials say the savings \"should\" cover most of the cost. Why do the independent experts think this is uncertain?"]
+ }
+}

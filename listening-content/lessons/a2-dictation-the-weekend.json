@@ -1,0 +1,64 @@
+{
+ "slug": "a2-dictation-the-weekend",
+ "title": "Dictation: My Weekend",
+ "summary": "Laura talks about her quiet weekend. Listen, then write six sentences exactly as you hear them.",
+ "level": "A2", "content_type": "dictation", "accent": "british", "difficulty": 2, "featured": false,
+ "categories": ["everyday-english", "british-english"],
+ "speakers": [
+  {"id": "A", "name": "Laura", "role": "Student", "voice": "bf_isabella", "accent": "british", "speed": 0.95}
+ ],
+ "settings": {"transcript": "after", "exam_max_plays": 3, "exam_allow_pause": true},
+ "pre_listening": {
+  "intro": "First listen to the whole story. Then write each sentence. In Practice mode you can play each sentence as many times as you need.",
+  "warmup": ["What did you do last weekend?", "Do you prefer a busy weekend or a quiet weekend?"],
+  "tips": ["Most verbs in this story are in the past simple. Listen for the -ed ending: talked, stayed, cleaned.", "Some past verbs are irregular: woke, went, sat, came, brought.", "Capital letters and commas don't change your score, but full words do."]
+ },
+ "lines": [
+  {"s": "A", "t": "Last weekend was quiet, but I really enjoyed it."},
+  {"s": "A", "t": "On Saturday morning I woke up late, at about ten o'clock."},
+  {"s": "A", "t": "I had a big breakfast with eggs, bread and fresh tomatoes."},
+  {"s": "A", "t": "After that, I phoned my sister and we talked for an hour."},
+  {"s": "A", "t": "In the afternoon it was sunny, so I went to the park."},
+  {"s": "A", "t": "I sat under a tree and read a book about Japan."},
+  {"s": "A", "t": "In the evening, my friends came to my flat for dinner."},
+  {"s": "A", "t": "I cooked pasta, and they brought a chocolate cake."},
+  {"s": "A", "t": "We played cards and laughed a lot until midnight."},
+  {"s": "A", "t": "On Sunday it rained all day, so I stayed at home."},
+  {"s": "A", "t": "I cleaned the kitchen and watched an old film."},
+  {"s": "A", "t": "Next weekend I'm going to visit my grandparents in the country."}
+ ],
+ "questions": [
+  {"type": "dictation", "prompt": "Sentence 1: write what you hear.", "line": 1, "points": 2,
+   "explanation": "\"Woke up\" is the past of \"wake up\". Listen for \"at about ten o'clock\"."},
+  {"type": "dictation", "prompt": "Sentence 2: write what you hear.", "line": 3, "points": 2,
+   "explanation": "\"After that\" starts the sentence. \"Phoned\" and \"talked\" are regular past verbs; the -ed is short and quiet."},
+  {"type": "dictation", "prompt": "Sentence 3: write what you hear.", "line": 5, "points": 2,
+   "explanation": "\"Sat\" is the past of \"sit\". \"Read\" looks the same in the past but sounds like \"red\"."},
+  {"type": "dictation", "prompt": "Sentence 4: write what you hear.", "line": 7, "points": 2,
+   "explanation": "\"Brought\" is the past of \"bring\". Don't write \"bought\" (from \"buy\")."},
+  {"type": "dictation", "prompt": "Sentence 5: write what you hear.", "line": 9, "points": 2,
+   "explanation": "\"Rained all day\" and \"stayed at home\". \"So\" shows the result."},
+  {"type": "dictation", "prompt": "Sentence 6: write what you hear.", "line": 11, "points": 2,
+   "explanation": "\"I'm going to\" talks about a plan. \"In the country\" means outside the city, in a village or farm area."},
+  {"type": "multiple_choice", "prompt": "What did Laura do on Sunday?",
+   "data": {"options": [{"id": "a", "text": "She went to the park."}, {"id": "b", "text": "She stayed at home and cleaned the kitchen."}, {"id": "c", "text": "She visited her grandparents."}]},
+   "answer": {"items": {"q": ["b"]}},
+   "explanation": "\"On Sunday it rained all day, so I stayed at home. I cleaned the kitchen and watched an old film.\" The park was on Saturday, and the visit to her grandparents is next weekend."},
+  {"type": "short_answer", "prompt": "Answer the questions. Write NO MORE THAN TWO WORDS.",
+   "data": {"max_words": 2, "items": [{"id": "1", "text": "What did Laura cook for dinner?"}, {"id": "2", "text": "What game did Laura and her friends play?"}]},
+   "answer": {"items": {"1": ["pasta"], "2": ["cards"]}},
+   "explanation": "\"I cooked pasta\" / \"We played cards\". The chocolate cake came from her friends."}
+ ],
+ "vocab": [
+  {"word": "wake up", "pos": "phrasal verb", "ipa": "/weɪk ʌp/", "definition": "to stop sleeping (past: woke up)", "uzbek": "uyg'onmoq", "example": "On Saturday morning I woke up late.", "collocations": ["wake up early", "wake up late"], "cefr": "A1", "approved": true},
+  {"word": "fresh", "pos": "adjective", "ipa": "/freʃ/", "definition": "new and natural, not old or frozen (about food)", "uzbek": "yangi, toza (oziq-ovqat)", "example": "I had eggs, bread and fresh tomatoes.", "collocations": ["fresh fruit", "fresh bread"], "cefr": "A2", "approved": true},
+  {"word": "bring", "pos": "verb", "ipa": "/brɪŋ/", "definition": "to come to a place with something (past: brought)", "uzbek": "olib kelmoq", "example": "They brought a chocolate cake.", "collocations": ["bring a present", "bring food"], "cefr": "A2", "approved": true},
+  {"word": "laugh", "pos": "verb", "ipa": "/lɑːf/", "definition": "to make sounds that show you think something is funny", "uzbek": "kulmoq", "example": "We played cards and laughed a lot.", "collocations": ["laugh a lot", "laugh at a joke"], "cefr": "A2", "approved": true},
+  {"word": "in the country", "pos": "phrase", "ipa": "/ɪn ðə ˈkʌntri/", "definition": "outside towns and cities, where there are farms and villages", "uzbek": "qishloqda, shahar tashqarisida", "example": "I'm going to visit my grandparents in the country.", "collocations": ["live in the country", "a house in the country"], "cefr": "A2", "approved": true}
+ ],
+ "post_listening": {
+  "discussion": ["What is your perfect weekend?", "What do you do when it rains all day?"],
+  "speaking": ["Tell a partner about last weekend. Use at least five verbs in the past simple."],
+  "writing": "Write 6 sentences about your last weekend. Use: on Saturday, after that, in the evening, on Sunday."
+ }
+}

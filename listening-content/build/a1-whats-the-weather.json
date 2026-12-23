@@ -1,0 +1,538 @@
+{
+ "slug": "a1-whats-the-weather",
+ "title": "What's the Weather Like?",
+ "summary": "Listen to a short radio weather report for Tashkent, London, Moscow and Cairo.",
+ "level": "A1",
+ "content_type": "news",
+ "accent": "american",
+ "categories": [
+  "news",
+  "geography",
+  "american-english"
+ ],
+ "pre_listening": {
+  "intro": "This is a weather report on the radio. Kate talks about the weather in four cities today.",
+  "warmup": [
+   "What's the weather like today where you are?",
+   "Do you like cold weather or hot weather?"
+  ],
+  "prediction": [
+   "In December, which city is warmer: Moscow or Cairo?"
+  ],
+  "tips": [
+   "Listen for weather words: sunny, rain, snow, windy, cloudy.",
+   "Temperatures are numbers. Minus means below zero."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "What's your favourite weather? Why?",
+   "What do you wear when it's snowing?"
+  ],
+  "speaking": [
+   "Be a weather presenter. Give the weather for your town and two other cities."
+  ],
+  "writing": "Write a short weather report (4-5 sentences) for your town today and tomorrow."
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 1,
+ "duration_band": "short",
+ "duration_sec": 89,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Paul",
+   "role": "Radio presenter",
+   "accent": "american"
+  },
+  {
+   "id": "B",
+   "name": "Kate",
+   "role": "Weather presenter",
+   "accent": "american"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/a1-whats-the-weather.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 5.19,
+   "speaker": "A"
+  },
+  {
+   "start": 6.19,
+   "end": 9.43,
+   "speaker": "A"
+  },
+  {
+   "start": 10.68,
+   "end": 14.48,
+   "speaker": "B"
+  },
+  {
+   "start": 15.48,
+   "end": 18.91,
+   "speaker": "B"
+  },
+  {
+   "start": 19.91,
+   "end": 24.11,
+   "speaker": "B"
+  },
+  {
+   "start": 25.11,
+   "end": 29.59,
+   "speaker": "B"
+  },
+  {
+   "start": 30.59,
+   "end": 34.95,
+   "speaker": "B"
+  },
+  {
+   "start": 35.95,
+   "end": 39.25,
+   "speaker": "B"
+  },
+  {
+   "start": 40.25,
+   "end": 45.39,
+   "speaker": "B"
+  },
+  {
+   "start": 46.39,
+   "end": 50.75,
+   "speaker": "B"
+  },
+  {
+   "start": 51.75,
+   "end": 56.42,
+   "speaker": "B"
+  },
+  {
+   "start": 57.42,
+   "end": 60.11,
+   "speaker": "B"
+  },
+  {
+   "start": 61.11,
+   "end": 66.16,
+   "speaker": "B"
+  },
+  {
+   "start": 67.16,
+   "end": 71.13,
+   "speaker": "B"
+  },
+  {
+   "start": 72.13,
+   "end": 76.44,
+   "speaker": "B"
+  },
+  {
+   "start": 77.44,
+   "end": 79.25,
+   "speaker": "B"
+  },
+  {
+   "start": 80.5,
+   "end": 85.2,
+   "speaker": "A"
+  },
+  {
+   "start": 86.2,
+   "end": 88.39,
+   "speaker": "A"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 5.19,
+   "speaker": "A",
+   "text": "Good morning. It's eight o'clock, and this is Radio City."
+  },
+  {
+   "start": 6.19,
+   "end": 9.43,
+   "speaker": "A",
+   "text": "Now here's Kate with the weather. Kate?"
+  },
+  {
+   "start": 10.68,
+   "end": 14.48,
+   "speaker": "B",
+   "text": "Thank you, Paul. Good morning, everyone."
+  },
+  {
+   "start": 15.48,
+   "end": 18.91,
+   "speaker": "B",
+   "text": "Here is the weather for four cities today."
+  },
+  {
+   "start": 19.91,
+   "end": 24.11,
+   "speaker": "B",
+   "text": "First, Tashkent. It's cold, but it's sunny."
+  },
+  {
+   "start": 25.11,
+   "end": 29.59,
+   "speaker": "B",
+   "text": "The temperature is five degrees. There is no wind."
+  },
+  {
+   "start": 30.59,
+   "end": 34.95,
+   "speaker": "B",
+   "text": "Now London. It's raining in London this morning."
+  },
+  {
+   "start": 35.95,
+   "end": 39.25,
+   "speaker": "B",
+   "text": "It's eight degrees. Take an umbrella!"
+  },
+  {
+   "start": 40.25,
+   "end": 45.39,
+   "speaker": "B",
+   "text": "This afternoon, the rain stops, but it's windy and cloudy."
+  },
+  {
+   "start": 46.39,
+   "end": 50.75,
+   "speaker": "B",
+   "text": "Next, Moscow. It's very cold in Moscow."
+  },
+  {
+   "start": 51.75,
+   "end": 56.42,
+   "speaker": "B",
+   "text": "It's snowing, and the temperature is minus six degrees."
+  },
+  {
+   "start": 57.42,
+   "end": 60.11,
+   "speaker": "B",
+   "text": "Wear a warm hat and a scarf!"
+  },
+  {
+   "start": 61.11,
+   "end": 66.16,
+   "speaker": "B",
+   "text": "And finally, Cairo. It's warm and sunny in Cairo."
+  },
+  {
+   "start": 67.16,
+   "end": 71.13,
+   "speaker": "B",
+   "text": "It's twenty-two degrees. It's a lovely day."
+  },
+  {
+   "start": 72.13,
+   "end": 76.44,
+   "speaker": "B",
+   "text": "And tomorrow? Tomorrow it's sunny in London too."
+  },
+  {
+   "start": 77.44,
+   "end": 79.25,
+   "speaker": "B",
+   "text": "Back to you, Paul."
+  },
+  {
+   "start": 80.5,
+   "end": 85.2,
+   "speaker": "A",
+   "text": "Thank you, Kate. So, snow in Moscow and sun in Cairo."
+  },
+  {
+   "start": 86.2,
+   "end": 88.39,
+   "speaker": "A",
+   "text": "And now, the news."
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "type": "matching_headings",
+   "prompt": "What is the weather in each city this morning? Choose the best answer. There is one extra answer.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "Tashkent"
+     },
+     {
+      "id": "2",
+      "text": "London"
+     },
+     {
+      "id": "3",
+      "text": "Moscow"
+     },
+     {
+      "id": "4",
+      "text": "Cairo"
+     }
+    ],
+    "options": [
+     {
+      "id": "a",
+      "text": "cold and sunny"
+     },
+     {
+      "id": "b",
+      "text": "raining"
+     },
+     {
+      "id": "c",
+      "text": "snowing"
+     },
+     {
+      "id": "d",
+      "text": "warm and sunny"
+     },
+     {
+      "id": "e",
+      "text": "foggy"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "a"
+     ],
+     "2": [
+      "b"
+     ],
+     "3": [
+      "c"
+     ],
+     "4": [
+      "d"
+     ]
+    }
+   },
+   "explanation": "Tashkent: \"It's cold, but it's sunny.\" London: \"It's raining in London this morning.\" Moscow: \"It's snowing.\" Cairo: \"It's warm and sunny in Cairo.\" Kate does not talk about fog."
+  },
+  {
+   "type": "number_recognition",
+   "prompt": "Write the temperatures as numbers, for example 3 or -2.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "Tashkent"
+     },
+     {
+      "id": "2",
+      "text": "London"
+     },
+     {
+      "id": "3",
+      "text": "Moscow"
+     },
+     {
+      "id": "4",
+      "text": "Cairo"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "5",
+      "five",
+      "5°"
+     ],
+     "2": [
+      "8",
+      "eight",
+      "8°"
+     ],
+     "3": [
+      "-6",
+      "minus 6",
+      "minus six",
+      "−6",
+      "-6°"
+     ],
+     "4": [
+      "22",
+      "twenty-two",
+      "twenty two",
+      "22°"
+     ]
+    }
+   },
+   "explanation": "\"The temperature is five degrees\" (Tashkent), \"It's eight degrees\" (London), \"minus six degrees\" (Moscow), \"It's twenty-two degrees\" (Cairo)."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "In which city does Kate say \"Take an umbrella\"?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Tashkent"
+     },
+     {
+      "id": "b",
+      "text": "London"
+     },
+     {
+      "id": "c",
+      "text": "Moscow"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "Kate says: \"It's raining in London this morning. It's eight degrees. Take an umbrella!\" For Moscow she says to wear a warm hat and a scarf."
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Are these sentences true or false?",
+   "data": {
+    "mode": "tf",
+    "statements": [
+     {
+      "id": "1",
+      "text": "It's windy in Tashkent today."
+     },
+     {
+      "id": "2",
+      "text": "This afternoon, it's windy in London."
+     },
+     {
+      "id": "3",
+      "text": "Tomorrow, it's raining in London."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "F"
+     ],
+     "2": [
+      "T"
+     ],
+     "3": [
+      "F"
+     ]
+    }
+   },
+   "explanation": "1: In Tashkent \"There is no wind.\" 2: \"This afternoon, the rain stops, but it's windy and cloudy.\" 3: \"Tomorrow it's sunny in London too.\""
+  }
+ ],
+ "vocab": [
+  {
+   "word": "weather",
+   "pos": "noun",
+   "ipa": "/ˈweðə/",
+   "definition": "how hot, cold, sunny or rainy it is outside",
+   "uzbek": "ob-havo",
+   "example": "Now here's Kate with the weather.",
+   "collocations": [
+    "the weather today",
+    "good weather"
+   ],
+   "cefr": "A1",
+   "approved": true
+  },
+  {
+   "word": "temperature",
+   "pos": "noun",
+   "ipa": "/ˈtemprətʃə/",
+   "definition": "how hot or cold something is, in degrees",
+   "uzbek": "harorat",
+   "example": "The temperature is five degrees.",
+   "collocations": [
+    "the temperature is",
+    "high temperature"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "degree",
+   "pos": "noun",
+   "ipa": "/dɪˈɡriː/",
+   "definition": "a unit for measuring temperature",
+   "uzbek": "daraja (gradus)",
+   "example": "It's twenty-two degrees.",
+   "collocations": [
+    "five degrees",
+    "minus six degrees"
+   ],
+   "cefr": "A1",
+   "approved": true
+  },
+  {
+   "word": "umbrella",
+   "pos": "noun",
+   "ipa": "/ʌmˈbrelə/",
+   "definition": "a thing you hold over your head when it rains",
+   "uzbek": "soyabon",
+   "example": "Take an umbrella!",
+   "collocations": [
+    "take an umbrella",
+    "open an umbrella"
+   ],
+   "cefr": "A1",
+   "approved": true
+  },
+  {
+   "word": "windy",
+   "pos": "adjective",
+   "ipa": "/ˈwɪndi/",
+   "definition": "with a lot of wind",
+   "uzbek": "shamolli",
+   "example": "The rain stops, but it's windy and cloudy.",
+   "collocations": [
+    "a windy day",
+    "very windy"
+   ],
+   "cefr": "A1",
+   "approved": true
+  },
+  {
+   "word": "cloudy",
+   "pos": "adjective",
+   "ipa": "/ˈklaʊdi/",
+   "definition": "with a lot of clouds in the sky",
+   "uzbek": "bulutli",
+   "example": "It's windy and cloudy.",
+   "collocations": [
+    "a cloudy day",
+    "cloudy and cold"
+   ],
+   "cefr": "A1",
+   "approved": true
+  }
+ ]
+}

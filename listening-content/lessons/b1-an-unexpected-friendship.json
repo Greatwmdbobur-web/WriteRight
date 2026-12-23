@@ -1,0 +1,86 @@
+{
+ "slug": "b1-an-unexpected-friendship",
+ "title": "The Man Downstairs",
+ "summary": "Fifteen-year-old Maya thinks her old neighbour hates everyone. One rainy evening, a lost key changes everything for both of them.",
+ "level": "B1", "content_type": "story", "accent": "british", "difficulty": 3, "featured": false,
+ "categories": ["short-stories", "british-english"],
+ "speakers": [
+  {"id": "A", "name": "Narrator", "role": "Storyteller", "voice": "bm_lewis", "accent": "british"}
+ ],
+ "settings": {"transcript": "after", "exam_max_plays": 2, "exam_allow_pause": false},
+ "pre_listening": {
+  "intro": "Listen to a short story about a teenager and an old man who live in the same building.",
+  "warmup": ["Do you know your neighbours well? Who do you talk to most?", "What can young people and old people learn from each other?"],
+  "prediction": ["The story is called The Man Downstairs. Do you think the man is friendly at the start? Why?"]
+ },
+ "lines": [
+  {"s": "A", "t": "When Maya was fifteen, she and her mother moved into a small flat on the second floor of an old building."},
+  {"s": "A", "t": "The man in the flat below was called Mr Reid. He was eighty-one, he lived alone, and, as far as Maya could tell, he didn't like anybody."},
+  {"s": "A", "t": "In their first week, he knocked on their door twice to complain. The first time, it was about Maya's music. The second time, it was about her bike, which she had left in the hallway. Maya decided to stay away from him."},
+  {"pause": 1.0},
+  {"s": "A", "t": "Then, one rainy evening in November, everything changed. Maya came home from school and realised she had left her key inside. Her mother was working late and wouldn't be home until nine."},
+  {"s": "A", "t": "Maya sat on the stairs, cold and wet, feeling sorry for herself."},
+  {"s": "A", "t": "The door below opened. Mr Reid looked at her for a long moment. Then he said, \"Well, you can't sit there all night. Come in. I'll make some tea.\""},
+  {"s": "A", "t": "His flat was full of old radios. There were radios on the shelves, on the table, even on the floor. Mr Reid explained that he had repaired radios for forty years, and he still couldn't stop."},
+  {"s": "A", "t": "Maya was amazed. For her school science project, she had to build something electronic, and she had no idea where to start. She asked Mr Reid a question, then another, and soon they were both bent over a table full of wires."},
+  {"pause": 1.0},
+  {"s": "A", "t": "After that, Maya visited every Thursday after school. Mr Reid showed her how to build a simple radio from a kit. He was a patient teacher, although he complained loudly whenever she rushed."},
+  {"s": "A", "t": "One Thursday, Maya noticed a photo of a young woman on his shelf. \"That's my granddaughter, Ellen,\" he said. \"She lives in Canada. I haven't seen her face for three years. She sends emails, but I'm no good with computers.\""},
+  {"s": "A", "t": "So Maya decided it was her turn to teach. She showed him how to make video calls on a tablet."},
+  {"s": "A", "t": "The first call was a disaster. He held the tablet upside down, and he shouted, because he thought Canada was too far away to hear him. But by the third call, he was doing it alone."},
+  {"pause": 1.0},
+  {"s": "A", "t": "In March, Maya's radio won second prize at the school science fair. Mr Reid came to the fair in his best jacket. He didn't say much, but Maya heard him telling the head teacher that he had helped, just a little."},
+  {"s": "A", "t": "They still meet every Thursday. These days, they argue about music, and sometimes Ellen joins them on a video call from Canada."}
+ ],
+ "questions": [
+  {"type": "ordering", "prompt": "Put the events of the story in the correct order.",
+   "data": {"events": [
+     {"id": "a", "text": "Mr Reid complained about a bike in the hallway."},
+     {"id": "b", "text": "Maya could not get into her flat."},
+     {"id": "c", "text": "Maya started visiting Mr Reid once a week."},
+     {"id": "d", "text": "Maya taught Mr Reid to use a tablet."},
+     {"id": "e", "text": "Maya's radio won a prize."}]},
+   "answer": {"order": ["a", "b", "c", "d", "e"]},
+   "explanation": "The complaints were \"in their first week\". The lost key was \"one rainy evening in November\". \"After that, Maya visited every Thursday\". Later \"it was her turn to teach\" video calls. The prize came \"In March\"."},
+  {"type": "speaker_attitude", "prompt": "How did the characters feel? Choose the best word for each. There are two extra words.",
+   "data": {"items": [
+     {"id": "1", "text": "Mr Reid, about Maya's music in the first week"},
+     {"id": "2", "text": "Maya, sitting on the stairs"},
+     {"id": "3", "text": "Maya, when she saw the room full of radios"},
+     {"id": "4", "text": "Mr Reid, at the science fair"}],
+    "options": [{"id": "annoyed", "text": "annoyed"}, {"id": "miserable", "text": "miserable"}, {"id": "amazed", "text": "amazed"}, {"id": "proud", "text": "proud"}, {"id": "jealous", "text": "jealous"}, {"id": "bored", "text": "bored"}]},
+   "answer": {"items": {"1": ["annoyed"], "2": ["miserable"], "3": ["amazed"], "4": ["proud"]}},
+   "explanation": "1: he \"knocked on their door twice to complain\". 2: she was \"cold and wet, feeling sorry for herself\". 3: \"Maya was amazed.\" 4: he wore \"his best jacket\" and told the head teacher he had helped, which suggests he was proud. Nobody is jealous or bored."},
+  {"type": "true_false_not_given", "prompt": "Do these statements agree with the story? Choose True, False or Not Given.",
+   "data": {"mode": "tfng", "statements": [
+     {"id": "1", "text": "Maya's mother was at work when Maya got locked out."},
+     {"id": "2", "text": "Mr Reid used to repair radios as his job."},
+     {"id": "3", "text": "Mr Reid stayed calm when Maya worked too quickly."},
+     {"id": "4", "text": "Ellen visited her grandfather last year."},
+     {"id": "5", "text": "Maya wants to study electronics at university."}]},
+   "answer": {"items": {"1": ["T"], "2": ["T"], "3": ["F"], "4": ["F"], "5": ["NG"]}},
+   "explanation": "1: \"Her mother was working late\". 2: \"he had repaired radios for forty years\". 3: \"he complained loudly whenever she rushed\". 4: \"I haven't seen her face for three years\", so she did not visit last year. 5: the story never mentions Maya's university plans."},
+  {"type": "multiple_choice", "prompt": "Why did the first video call go badly?",
+   "data": {"options": [{"id": "a", "text": "The internet connection stopped working."}, {"id": "b", "text": "Mr Reid held the tablet the wrong way and spoke too loudly."}, {"id": "c", "text": "Ellen did not answer the call."}]},
+   "answer": {"items": {"q": ["b"]}},
+   "explanation": "\"He held the tablet upside down, and he shouted, because he thought Canada was too far away to hear him.\" Nothing is said about the internet, and Ellen is not said to miss the call."},
+  {"type": "multiple_choice", "prompt": "What does the end of the story tell us?",
+   "data": {"options": [{"id": "a", "text": "Maya and Mr Reid never disagree now."}, {"id": "b", "text": "Their friendship continues, and Ellen is sometimes part of it."}, {"id": "c", "text": "Maya has stopped building radios."}]},
+   "answer": {"items": {"q": ["b"]}},
+   "explanation": "\"They still meet every Thursday\" and \"sometimes Ellen joins them on a video call\". Option a is wrong because \"they argue about music\". The story does not say Maya stopped building radios."}
+ ],
+ "vocab": [
+  {"word": "complain", "pos": "verb", "definition": "to say that you are unhappy or annoyed about something", "uzbek": "shikoyat qilmoq", "example": "He knocked on their door twice to complain.", "ipa": "/kəmˈpleɪn/", "collocations": ["complain about something", "complain loudly"], "cefr": "B1", "approved": true},
+  {"word": "feel sorry for yourself", "pos": "phrase", "definition": "to feel sad and think that your situation is unfair", "uzbek": "o'zini ayamoq, o'z holiga achinmoq", "example": "Maya sat on the stairs, feeling sorry for herself.", "ipa": "/fiːl ˈsɒri fə jɔːˈself/", "collocations": ["stop feeling sorry for yourself", "feel sorry for someone"], "cefr": "B1", "approved": true},
+  {"word": "repair", "pos": "verb", "definition": "to fix something that is broken", "uzbek": "ta'mirlamoq, tuzatmoq", "example": "He had repaired radios for forty years.", "ipa": "/rɪˈpeə/", "collocations": ["repair a radio", "repair something"], "cefr": "B1", "approved": true},
+  {"word": "patient", "pos": "adjective", "definition": "able to wait or explain calmly without getting angry", "uzbek": "sabrli", "example": "He was a patient teacher.", "ipa": "/ˈpeɪʃnt/", "collocations": ["a patient teacher", "be patient with someone"], "cefr": "B1", "approved": true},
+  {"word": "rush", "pos": "verb", "definition": "to do something too quickly", "uzbek": "shoshilmoq", "example": "He complained loudly whenever she rushed.", "ipa": "/rʌʃ/", "collocations": ["rush a job", "don't rush"], "cefr": "B1", "approved": true},
+  {"word": "disaster", "pos": "noun", "definition": "something that goes completely wrong", "uzbek": "falokat, butunlay muvaffaqiyatsizlik", "example": "The first call was a disaster.", "ipa": "/dɪˈzɑːstə/", "collocations": ["a complete disaster", "end in disaster"], "cefr": "B1", "approved": true}
+ ],
+ "post_listening": {
+  "discussion": ["Why do you think Mr Reid was unfriendly at the start?", "What did Maya and Mr Reid give each other?"],
+  "speaking": ["Tell a partner about an older person who taught you something useful."],
+  "writing": "Write the story of the rainy evening from Mr Reid's point of view (100-120 words).",
+  "critical": ["Maya decided to stay away from Mr Reid after his complaints. Was that fair? What first impressions can be wrong?"]
+ }
+}

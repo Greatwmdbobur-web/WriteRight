@@ -1,0 +1,84 @@
+{
+ "slug": "b1-phones-in-the-classroom",
+ "title": "Phones in Class: Yes or No?",
+ "summary": "On a school radio show, a teacher and a student debate whether phones should be allowed in lessons. Each gives reasons, and in the end they find some agreement.",
+ "level": "B1", "content_type": "debate", "accent": "mixed", "difficulty": 3, "featured": false,
+ "categories": ["education", "debates"],
+ "speakers": [
+  {"id": "H", "name": "Amira", "role": "Student radio host", "voice": "af_river", "accent": "american"},
+  {"id": "B", "name": "Mr Bennett", "role": "History teacher", "voice": "bm_george", "accent": "british"},
+  {"id": "L", "name": "Layla", "role": "Student, final year", "voice": "af_jessica", "accent": "american"}
+ ],
+ "settings": {"transcript": "after", "exam_max_plays": 2, "exam_allow_pause": false},
+ "pre_listening": {
+  "intro": "You will hear a debate on an international school's radio show, The Big Question. The school is thinking about a new rule for mobile phones.",
+  "warmup": ["Can you use your phone during lessons at your university? What are the rules?", "How do you use your phone for studying?"],
+  "prediction": ["What reasons do you think the teacher will give? And the student?"],
+  "tips": ["Listen for phrases that show opinion and disagreement, like \"I see your point, but\" and \"that's not fair\"."]
+ },
+ "lines": [
+  {"s": "H", "t": "Welcome to The Big Question. Next term, the school may ask all students to hand in their phones at the start of every lesson. Today, history teacher Mister Bennett and final-year student Layla are here to discuss it. Mister Bennett, you support the new rule. Why?"},
+  {"s": "B", "t": "Simply because phones take students' attention away from learning. I see it every day. A phone buzzes, and suddenly half the class is looking under the desk. Even when students don't touch them, I think just having the phone nearby makes it harder to concentrate."},
+  {"s": "H", "t": "Layla, what do you think?"},
+  {"s": "L", "t": "I see his point, but I think the rule goes too far. We use our phones for learning all the time. I check words in an online dictionary, I take photos of the board so I can listen instead of copying, and some teachers use quiz apps in class. If phones are collected, all of that stops."},
+  {"s": "B", "t": "But be honest, Layla. How often is a student really checking a dictionary, and how often are they checking messages?"},
+  {"s": "L", "t": "Sometimes it's messages, I admit. But that's a reason to teach us self-control, not to take our phones away. Next year most of us will be at university, and nobody there will collect our phones."},
+  {"s": "H", "t": "That's an interesting argument. Mister Bennett?"},
+  {"s": "B", "t": "Well, I'd say school is exactly the place to build good habits first. And there's another problem. Some students have been taking photos of classmates and sharing them online without asking. That's not fair on anyone."},
+  {"s": "L", "t": "I completely agree that's wrong. But it's a small number of students, and the school already has rules about it. Punishing everyone isn't the answer."},
+  {"s": "H", "t": "Is there any middle way here?"},
+  {"s": "B", "t": "Possibly. I could accept phones staying in students' bags, switched to silent, and coming out only when the teacher says so."},
+  {"s": "L", "t": "That's much more reasonable. I'd be happy with that, as long as teachers actually let us use them for learning sometimes."},
+  {"s": "B", "t": "Deal. Though I'm keeping my right to say no in history."},
+  {"s": "H", "t": "Well, there you have it. Send us your views, and we'll share them with the head teacher next week."}
+ ],
+ "questions": [
+  {"type": "matching_speakers", "prompt": "Who makes each point? Choose Mr Bennett (B) or Layla (L).",
+   "data": {"items": [
+     {"id": "1", "text": "Having a phone close by can make it hard to focus."},
+     {"id": "2", "text": "Students will need to control themselves at university."},
+     {"id": "3", "text": "Taking pictures of the board helps students listen."},
+     {"id": "4", "text": "Some students share photos of others without permission."},
+     {"id": "5", "text": "It is wrong to punish everyone for what a few students do."}],
+    "options": [{"id": "B", "text": "Mr Bennett"}, {"id": "L", "text": "Layla"}]},
+   "answer": {"items": {"1": ["B"], "2": ["L"], "3": ["L"], "4": ["B"], "5": ["L"]}},
+   "explanation": "Mr Bennett: \"just having the phone nearby makes it harder to concentrate\" and \"Some students have been taking photos of classmates and sharing them online without asking.\" Layla: \"nobody there will collect our phones\", \"I take photos of the board so I can listen instead of copying\" and \"Punishing everyone isn't the answer.\""},
+  {"type": "multiple_choice", "prompt": "What does Layla admit?",
+   "data": {"options": [{"id": "a", "text": "She never uses her phone for learning."}, {"id": "b", "text": "Students sometimes look at messages in class."}, {"id": "c", "text": "The school has no rules about photos."}]},
+   "answer": {"items": {"q": ["b"]}},
+   "explanation": "\"Sometimes it's messages, I admit.\" She says she uses her phone for learning \"all the time\", and she says \"the school already has rules about it\", so a and c are wrong."},
+  {"type": "speaker_attitude", "prompt": "How do the speakers feel? Choose the best answer. There is one extra answer.",
+   "data": {"items": [
+     {"id": "1", "text": "Layla, about the plan to collect phones"},
+     {"id": "2", "text": "Mr Bennett, about Layla's claim that she uses her phone for learning"},
+     {"id": "3", "text": "Layla, about Mr Bennett's final suggestion"},
+     {"id": "4", "text": "Amira, about Layla's university argument"}],
+    "options": [{"id": "excessive", "text": "thinks it goes too far"}, {"id": "doubtful", "text": "doubtful"}, {"id": "satisfied", "text": "satisfied"}, {"id": "interested", "text": "interested"}, {"id": "confused", "text": "confused"}]},
+   "answer": {"items": {"1": ["excessive"], "2": ["doubtful"], "3": ["satisfied"], "4": ["interested"]}},
+   "explanation": "1: \"I think the rule goes too far.\" 2: \"But be honest, Layla. How often is a student really checking a dictionary?\" 3: \"That's much more reasonable. I'd be happy with that.\" 4: Amira says \"That's an interesting argument.\" Nobody says they are confused."},
+  {"type": "summary_completion", "prompt": "Complete the summary of the compromise with words from the box. There are more words than gaps.",
+   "data": {"max_words": 1, "text": "Phones can stay in students' [[1]].\nThey must be switched to [[2]].\nStudents can use them only when the [[3]] says so.\nLayla wants teachers to allow phones for [[4]] sometimes.",
+    "word_bank": ["bags", "desks", "silent", "off", "teacher", "student", "learning", "music"]},
+   "answer": {"items": {"1": ["bags"], "2": ["silent"], "3": ["teacher"], "4": ["learning"]}},
+   "explanation": "Mr Bennett: \"phones staying in students' bags, switched to silent, and coming out only when the teacher says so.\" Layla: \"as long as teachers actually let us use them for learning sometimes.\" Phones are not switched off, and they are not on desks."},
+  {"type": "multiple_choice", "prompt": "What does Mr Bennett mean when he says \"I'm keeping my right to say no in history\"?",
+   "data": {"options": [{"id": "a", "text": "He will never allow phones in any lesson."}, {"id": "b", "text": "He accepts the compromise, but he may not allow phones in his own lessons."}, {"id": "c", "text": "He thinks history students use phones more than others."}]},
+   "answer": {"items": {"q": ["b"]}},
+   "explanation": "He says \"Deal\", so he accepts the middle way. But as the history teacher he can still say no in his own lessons, because phones come out \"only when the teacher says so\". He does not compare history students with others."}
+ ],
+ "vocab": [
+  {"word": "hand in", "pos": "phrasal verb", "definition": "to give something to a person in charge", "uzbek": "topshirmoq", "example": "Students may have to hand in their phones.", "ipa": "/hænd ɪn/", "collocations": ["hand in homework", "hand in your phone"], "cefr": "B1", "approved": true},
+  {"word": "concentrate", "pos": "verb", "definition": "to give all your attention to something", "uzbek": "diqqatni jamlamoq", "example": "Having the phone nearby makes it harder to concentrate.", "ipa": "/ˈkɒnsəntreɪt/", "collocations": ["concentrate on something", "find it hard to concentrate"], "cefr": "B1", "approved": true},
+  {"word": "go too far", "pos": "phrase", "definition": "to do more than is reasonable or acceptable", "uzbek": "haddan oshmoq", "example": "I think the rule goes too far.", "ipa": "/ɡəʊ tuː fɑː/", "collocations": ["the rule goes too far", "take something too far"], "cefr": "B2", "approved": true},
+  {"word": "self-control", "pos": "noun", "definition": "the ability to stop yourself doing things you want to do", "uzbek": "o'zini tuta bilish", "example": "That's a reason to teach us self-control.", "ipa": "/ˌself kənˈtrəʊl/", "collocations": ["show self-control", "lack self-control"], "cefr": "B2", "approved": true},
+  {"word": "punish", "pos": "verb", "definition": "to make someone suffer because they did something wrong", "uzbek": "jazolamoq", "example": "Punishing everyone isn't the answer.", "ipa": "/ˈpʌnɪʃ/", "collocations": ["punish someone for something", "be punished"], "cefr": "B1", "approved": true},
+  {"word": "reasonable", "pos": "adjective", "definition": "fair and sensible", "uzbek": "oqilona, mantiqli", "example": "That's much more reasonable.", "ipa": "/ˈriːzənəbəl/", "collocations": ["a reasonable idea", "seem reasonable"], "cefr": "B1", "approved": true},
+  {"word": "middle way", "pos": "noun", "definition": "a solution between two opposite ideas", "uzbek": "o'rta yo'l, murosali yechim", "example": "Is there any middle way here?", "ipa": "/ˌmɪdəl ˈweɪ/", "collocations": ["find a middle way", "a sensible middle way"], "cefr": "B2", "approved": true}
+ ],
+ "post_listening": {
+  "discussion": ["Who do you agree with more, Mr Bennett or Layla? Why?", "Is the final compromise a good idea for university classes too?"],
+  "speaking": ["In pairs, debate another school rule, for example a dress code or homework at weekends. One person is for it, one is against. Try to find a middle way."],
+  "writing": "Write a short opinion paragraph (100–120 words): Should phones be allowed in class? Give two reasons and one example.",
+  "critical": ["Layla says punishing everyone for a few students' actions is unfair. Can you think of a situation where a rule for everyone is still the best solution?"]
+ }
+}

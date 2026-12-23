@@ -1,0 +1,539 @@
+{
+ "slug": "a1-weekend-plans",
+ "title": "Weekend Plans",
+ "summary": "Tom and Zara plan their Saturday and Sunday. Listen for days, times and plans.",
+ "level": "A1",
+ "content_type": "conversation",
+ "accent": "british",
+ "categories": [
+  "conversations",
+  "everyday-english",
+  "british-english"
+ ],
+ "pre_listening": {
+  "intro": "Tom and Zara are friends. They talk about their plans for the weekend.",
+  "warmup": [
+   "What do you do on Saturday?",
+   "Do you go to the cinema at the weekend?"
+  ],
+  "prediction": [
+   "What can two friends do together at the weekend?"
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "What are your plans for this weekend?",
+   "Do you like funny films?"
+  ],
+  "speaking": [
+   "Work with a partner. Plan your weekend together. Say what, when and where."
+  ],
+  "writing": "Write 4–5 sentences about your plans for Saturday and Sunday. Use times, for example at three o'clock."
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 1,
+ "duration_band": "short",
+ "duration_sec": 98,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Tom",
+   "role": "Friend",
+   "accent": "british"
+  },
+  {
+   "id": "B",
+   "name": "Zara",
+   "role": "Friend",
+   "accent": "british"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/a1-weekend-plans.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 4.72,
+   "speaker": "A"
+  },
+  {
+   "start": 5.97,
+   "end": 10.15,
+   "speaker": "B"
+  },
+  {
+   "start": 11.15,
+   "end": 15.33,
+   "speaker": "B"
+  },
+  {
+   "start": 16.58,
+   "end": 19.01,
+   "speaker": "A"
+  },
+  {
+   "start": 20.26,
+   "end": 23.08,
+   "speaker": "B"
+  },
+  {
+   "start": 24.33,
+   "end": 29.49,
+   "speaker": "A"
+  },
+  {
+   "start": 30.74,
+   "end": 33.36,
+   "speaker": "B"
+  },
+  {
+   "start": 34.61,
+   "end": 38.48,
+   "speaker": "A"
+  },
+  {
+   "start": 39.73,
+   "end": 42.8,
+   "speaker": "B"
+  },
+  {
+   "start": 44.05,
+   "end": 48.51,
+   "speaker": "A"
+  },
+  {
+   "start": 49.51,
+   "end": 52.0,
+   "speaker": "A"
+  },
+  {
+   "start": 53.25,
+   "end": 57.37,
+   "speaker": "B"
+  },
+  {
+   "start": 58.62,
+   "end": 61.2,
+   "speaker": "A"
+  },
+  {
+   "start": 62.45,
+   "end": 67.19,
+   "speaker": "B"
+  },
+  {
+   "start": 68.44,
+   "end": 71.45,
+   "speaker": "A"
+  },
+  {
+   "start": 72.7,
+   "end": 77.09,
+   "speaker": "B"
+  },
+  {
+   "start": 78.34,
+   "end": 83.78,
+   "speaker": "A"
+  },
+  {
+   "start": 85.03,
+   "end": 89.19,
+   "speaker": "B"
+  },
+  {
+   "start": 90.44,
+   "end": 93.98,
+   "speaker": "A"
+  },
+  {
+   "start": 95.23,
+   "end": 97.15,
+   "speaker": "B"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 4.72,
+   "speaker": "A",
+   "text": "Hi, Zara. Are you free this weekend?"
+  },
+  {
+   "start": 5.97,
+   "end": 10.15,
+   "speaker": "B",
+   "text": "Hi, Tom. I'm free on Saturday afternoon."
+  },
+  {
+   "start": 11.15,
+   "end": 15.33,
+   "speaker": "B",
+   "text": "On Saturday morning, I have a piano lesson."
+  },
+  {
+   "start": 16.58,
+   "end": 19.01,
+   "speaker": "A",
+   "text": "What time does it finish?"
+  },
+  {
+   "start": 20.26,
+   "end": 23.08,
+   "speaker": "B",
+   "text": "At twelve o'clock."
+  },
+  {
+   "start": 24.33,
+   "end": 29.49,
+   "speaker": "A",
+   "text": "OK. Let's play tennis on Saturday afternoon."
+  },
+  {
+   "start": 30.74,
+   "end": 33.36,
+   "speaker": "B",
+   "text": "Good idea! What time?"
+  },
+  {
+   "start": 34.61,
+   "end": 38.48,
+   "speaker": "A",
+   "text": "At three o'clock, at the sports centre."
+  },
+  {
+   "start": 39.73,
+   "end": 42.8,
+   "speaker": "B",
+   "text": "Great. And what about Sunday?"
+  },
+  {
+   "start": 44.05,
+   "end": 48.51,
+   "speaker": "A",
+   "text": "On Sunday morning, I visit my grandmother."
+  },
+  {
+   "start": 49.51,
+   "end": 52.0,
+   "speaker": "A",
+   "text": "She lives near the river."
+  },
+  {
+   "start": 53.25,
+   "end": 57.37,
+   "speaker": "B",
+   "text": "That's nice. Are you free on Sunday evening?"
+  },
+  {
+   "start": 58.62,
+   "end": 61.2,
+   "speaker": "A",
+   "text": "Yes, I am. Why?"
+  },
+  {
+   "start": 62.45,
+   "end": 67.19,
+   "speaker": "B",
+   "text": "There's a new film at the cinema. It's a funny film."
+  },
+  {
+   "start": 68.44,
+   "end": 71.45,
+   "speaker": "A",
+   "text": "Cool. What time does it start?"
+  },
+  {
+   "start": 72.7,
+   "end": 77.09,
+   "speaker": "B",
+   "text": "At seven o'clock. The tickets are eight pounds."
+  },
+  {
+   "start": 78.34,
+   "end": 83.78,
+   "speaker": "A",
+   "text": "That's fine. Let's meet at the cinema at half past six."
+  },
+  {
+   "start": 85.03,
+   "end": 89.19,
+   "speaker": "B",
+   "text": "OK. And let's have pizza after the film!"
+  },
+  {
+   "start": 90.44,
+   "end": 93.98,
+   "speaker": "A",
+   "text": "Yes! See you on Saturday, Zara."
+  },
+  {
+   "start": 95.23,
+   "end": 97.15,
+   "speaker": "B",
+   "text": "See you, Tom!"
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "type": "matching_headings",
+   "prompt": "What is the plan for each time? Choose the best answer. There is one extra answer.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "Saturday morning (Zara)"
+     },
+     {
+      "id": "2",
+      "text": "Saturday afternoon"
+     },
+     {
+      "id": "3",
+      "text": "Sunday morning (Tom)"
+     },
+     {
+      "id": "4",
+      "text": "Sunday evening"
+     }
+    ],
+    "options": [
+     {
+      "id": "a",
+      "text": "play tennis"
+     },
+     {
+      "id": "b",
+      "text": "go swimming"
+     },
+     {
+      "id": "c",
+      "text": "a piano lesson"
+     },
+     {
+      "id": "d",
+      "text": "watch a film"
+     },
+     {
+      "id": "e",
+      "text": "visit a grandmother"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "c"
+     ],
+     "2": [
+      "a"
+     ],
+     "3": [
+      "e"
+     ],
+     "4": [
+      "d"
+     ]
+    }
+   },
+   "explanation": "Zara: \"On Saturday morning, I have a piano lesson.\" Tom: \"Let's play tennis on Saturday afternoon.\" Tom: \"On Sunday morning, I visit my grandmother.\" On Sunday evening they go to the cinema for \"a new film\". Nobody talks about swimming."
+  },
+  {
+   "type": "number_recognition",
+   "prompt": "Listen for the numbers. Write them as numbers, for example 4:15 or £5.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "Zara's piano lesson finishes at ... o'clock."
+     },
+     {
+      "id": "2",
+      "text": "They play tennis at ... o'clock."
+     },
+     {
+      "id": "3",
+      "text": "The film starts at ... o'clock."
+     },
+     {
+      "id": "4",
+      "text": "A cinema ticket costs £"
+     },
+     {
+      "id": "5",
+      "text": "They meet at the cinema at (time)"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "12",
+      "12:00",
+      "twelve"
+     ],
+     "2": [
+      "3",
+      "3:00",
+      "three",
+      "15:00"
+     ],
+     "3": [
+      "7",
+      "7:00",
+      "seven",
+      "19:00"
+     ],
+     "4": [
+      "8",
+      "£8",
+      "8.00",
+      "eight",
+      "eight pounds"
+     ],
+     "5": [
+      "6:30",
+      "6.30",
+      "18:30",
+      "half past six"
+     ]
+    }
+   },
+   "explanation": "\"At twelve o'clock.\" / \"At three o'clock, at the sports centre.\" / \"At seven o'clock. The tickets are eight pounds.\" / \"Let's meet at the cinema at half past six.\" Half past six is 6:30."
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Are these sentences true or false?",
+   "data": {
+    "mode": "tf",
+    "statements": [
+     {
+      "id": "1",
+      "text": "Tom and Zara play tennis at the sports centre."
+     },
+     {
+      "id": "2",
+      "text": "Tom's grandmother lives near the sea."
+     },
+     {
+      "id": "3",
+      "text": "The new film is funny."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "T"
+     ],
+     "2": [
+      "F"
+     ],
+     "3": [
+      "T"
+     ]
+    }
+   },
+   "explanation": "1: \"At three o'clock, at the sports centre.\" 2: \"She lives near the river\", not the sea. 3: \"It's a funny film.\""
+  }
+ ],
+ "vocab": [
+  {
+   "word": "free",
+   "pos": "adjective",
+   "ipa": "/friː/",
+   "definition": "not busy; with no plans",
+   "uzbek": "bo'sh (vaqti bor)",
+   "example": "Are you free this weekend?",
+   "collocations": [
+    "free time",
+    "free on Saturday"
+   ],
+   "cefr": "A1",
+   "approved": true
+  },
+  {
+   "word": "weekend",
+   "pos": "noun",
+   "ipa": "/ˌwiːkˈend/",
+   "definition": "Saturday and Sunday",
+   "uzbek": "dam olish kunlari",
+   "example": "Are you free this weekend?",
+   "collocations": [
+    "this weekend",
+    "at the weekend"
+   ],
+   "cefr": "A1",
+   "approved": true
+  },
+  {
+   "word": "lesson",
+   "pos": "noun",
+   "ipa": "/ˈlesn/",
+   "definition": "a time when a teacher teaches you something",
+   "uzbek": "dars",
+   "example": "On Saturday morning, I have a piano lesson.",
+   "collocations": [
+    "a piano lesson",
+    "have a lesson"
+   ],
+   "cefr": "A1",
+   "approved": true
+  },
+  {
+   "word": "idea",
+   "pos": "noun",
+   "ipa": "/aɪˈdɪə/",
+   "definition": "a plan or thought you have",
+   "uzbek": "fikr, g'oya",
+   "example": "Good idea! What time?",
+   "collocations": [
+    "good idea",
+    "have an idea"
+   ],
+   "cefr": "A1",
+   "approved": true
+  },
+  {
+   "word": "cinema",
+   "pos": "noun",
+   "ipa": "/ˈsɪnəmə/",
+   "definition": "a place where you watch films",
+   "uzbek": "kinoteatr",
+   "example": "There's a new film at the cinema.",
+   "collocations": [
+    "go to the cinema",
+    "at the cinema"
+   ],
+   "cefr": "A1",
+   "approved": true
+  },
+  {
+   "word": "ticket",
+   "pos": "noun",
+   "ipa": "/ˈtɪkɪt/",
+   "definition": "a small paper or card that you buy to go in somewhere",
+   "uzbek": "chipta",
+   "example": "The tickets are eight pounds.",
+   "collocations": [
+    "buy a ticket",
+    "cinema ticket"
+   ],
+   "cefr": "A1",
+   "approved": true
+  }
+ ]
+}

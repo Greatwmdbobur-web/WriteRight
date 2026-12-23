@@ -1,0 +1,79 @@
+{
+ "slug": "a1-animals-at-the-zoo",
+ "title": "Five Animals at the Zoo",
+ "summary": "A zoo guide shows visitors five animals and gives simple facts about each one.",
+ "level": "A1", "content_type": "documentary", "accent": "british", "difficulty": 2, "featured": false,
+ "categories": ["nature-environment", "interesting-facts", "british-english"],
+ "speakers": [
+  {"id": "A", "name": "Harry", "role": "Zoo guide", "voice": "bm_daniel", "accent": "british"}
+ ],
+ "settings": {"transcript": "after", "exam_max_plays": 2, "exam_allow_pause": false},
+ "pre_listening": {
+  "intro": "Harry is a guide at Riverside Zoo. He tells a group of visitors about five animals.",
+  "warmup": ["What is your favourite animal?", "Is there a zoo in your city?"],
+  "prediction": ["Which five animals do you think Harry talks about?"],
+  "tips": ["Listen for the name of each animal. Then listen for one or two facts."]
+ },
+ "lines": [
+  {"s": "A", "t": "Hello, everyone, and welcome to Riverside Zoo."},
+  {"s": "A", "t": "My name is Harry. I'm your guide today."},
+  {"s": "A", "t": "Let's meet five animals."},
+  {"s": "A", "t": "First, here are the giraffes."},
+  {"s": "A", "t": "Giraffes are the tallest animals in the world."},
+  {"s": "A", "t": "They eat leaves from the top of trees."},
+  {"s": "A", "t": "They have very long tongues."},
+  {"s": "A", "t": "Next, the elephants. Look, they're very big!"},
+  {"s": "A", "t": "Elephants are the biggest animals on land."},
+  {"s": "A", "t": "They use their long trunk to drink water."},
+  {"s": "A", "t": "Now, here are the penguins."},
+  {"s": "A", "t": "Penguins are birds, but they can't fly."},
+  {"s": "A", "t": "They can swim very well, and they eat fish."},
+  {"s": "A", "t": "This is the kangaroo. Kangaroos come from Australia."},
+  {"s": "A", "t": "They can jump very far with their strong back legs."},
+  {"s": "A", "t": "A baby kangaroo lives in its mother's pouch."},
+  {"s": "A", "t": "A pouch is like a big pocket."},
+  {"s": "A", "t": "And last, the zebras."},
+  {"s": "A", "t": "Zebras have black and white stripes."},
+  {"s": "A", "t": "The stripes on every zebra are different."},
+  {"s": "A", "t": "Zebras eat grass for many hours every day."},
+  {"s": "A", "t": "Our café is next to the zebras. Enjoy your day!"}
+ ],
+ "questions": [
+  {"type": "matching_information", "prompt": "Which animal is it? Use each answer once. There is one extra answer.",
+   "data": {"items": [{"id": "1", "text": "the giraffe"}, {"id": "2", "text": "the penguin"}, {"id": "3", "text": "the kangaroo"}, {"id": "4", "text": "the zebra"}],
+    "options": [{"id": "a", "text": "comes from Australia"}, {"id": "b", "text": "eats leaves from the top of trees"}, {"id": "c", "text": "sleeps in the water"}, {"id": "d", "text": "is a bird, but it can't fly"}, {"id": "e", "text": "eats grass"}]},
+   "answer": {"items": {"1": ["b"], "2": ["d"], "3": ["a"], "4": ["e"]}},
+   "explanation": "Giraffes: \"They eat leaves from the top of trees.\" Penguins: \"Penguins are birds, but they can't fly.\" Kangaroos: \"Kangaroos come from Australia.\" Zebras: \"Zebras eat grass.\" Harry does not say any animal sleeps in the water."},
+  {"type": "true_false_not_given", "prompt": "Are these sentences true or false?",
+   "data": {"mode": "tf", "statements": [
+     {"id": "1", "text": "Elephants are the biggest animals on land."},
+     {"id": "2", "text": "Giraffes have very short tongues."},
+     {"id": "3", "text": "The café is next to the penguins."}]},
+   "answer": {"items": {"1": ["T"], "2": ["F"], "3": ["F"]}},
+   "explanation": "1: \"Elephants are the biggest animals on land.\" 2: \"They have very long tongues.\" 3: \"Our café is next to the zebras.\""},
+  {"type": "multiple_choice", "prompt": "What do elephants use their trunk for?",
+   "data": {"options": [{"id": "a", "text": "To drink water"}, {"id": "b", "text": "To jump"}, {"id": "c", "text": "To catch fish"}]},
+   "answer": {"items": {"q": ["a"]}},
+   "explanation": "\"They use their long trunk to drink water.\" Kangaroos jump, and penguins eat fish."},
+  {"type": "short_answer", "prompt": "Answer the questions. Write NO MORE THAN THREE WORDS.",
+   "data": {"max_words": 3, "items": [
+     {"id": "1", "text": "What is the name of the zoo?"},
+     {"id": "2", "text": "Where does a baby kangaroo live?"},
+     {"id": "3", "text": "What colour are a zebra's stripes?"}]},
+   "answer": {"items": {"1": ["Riverside", "Riverside Zoo"], "2": ["in its mother's pouch", "mother's pouch", "in a pouch", "pouch", "in its mother's pocket"], "3": ["black and white", "black, white", "white and black"]}},
+   "explanation": "\"Welcome to Riverside Zoo.\" / \"A baby kangaroo lives in its mother's pouch.\" / \"Zebras have black and white stripes.\""}
+ ],
+ "vocab": [
+  {"word": "zoo", "pos": "noun", "ipa": "/zuː/", "definition": "a place where people can see wild animals", "uzbek": "hayvonot bog'i", "example": "Welcome to Riverside Zoo.", "collocations": ["go to the zoo", "a zoo guide"], "cefr": "A1", "approved": true},
+  {"word": "tall", "pos": "adjective", "ipa": "/tɔːl/", "definition": "high from the bottom to the top", "uzbek": "baland bo'yli", "example": "Giraffes are the tallest animals in the world.", "collocations": ["very tall", "the tallest animal"], "cefr": "A1", "approved": true},
+  {"word": "leaf (leaves)", "pos": "noun", "ipa": "/liːf/", "definition": "a flat green part of a tree or plant", "uzbek": "barg (barglar)", "example": "They eat leaves from the top of trees.", "collocations": ["green leaves", "eat leaves"], "cefr": "A2", "approved": true},
+  {"word": "fly", "pos": "verb", "ipa": "/flaɪ/", "definition": "to move through the air", "uzbek": "uchmoq", "example": "Penguins are birds, but they can't fly.", "collocations": ["can't fly", "fly away"], "cefr": "A1", "approved": true},
+  {"word": "jump", "pos": "verb", "ipa": "/dʒʌmp/", "definition": "to push your body up into the air with your legs", "uzbek": "sakramoq", "example": "They can jump very far.", "collocations": ["jump very far", "jump high"], "cefr": "A1", "approved": true},
+  {"word": "stripe", "pos": "noun", "ipa": "/straɪp/", "definition": "a long thin line of colour", "uzbek": "yo'l-yo'l chiziq", "example": "Zebras have black and white stripes.", "collocations": ["black and white stripes", "a red stripe"], "cefr": "A2", "approved": true}
+ ],
+ "post_listening": {
+  "discussion": ["Which of the five animals do you like best? Why?", "Do you think zoos are good for animals?"],
+  "speaking": ["Choose an animal. Tell a partner two or three facts about it. Your partner guesses the animal."],
+  "writing": "Write 4–5 sentences about your favourite animal: what it looks like, where it lives and what it eats."
+ }
+}

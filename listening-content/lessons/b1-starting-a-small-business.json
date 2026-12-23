@@ -1,0 +1,90 @@
+{
+ "slug": "b1-starting-a-small-business",
+ "title": "From Kitchen to Bakery",
+ "summary": "Nadia left a bank job to bake bread. In this radio interview she explains how she tested her idea, paid for her shop and survived the first year.",
+ "level": "B1", "content_type": "interview", "accent": "mixed", "difficulty": 3, "featured": false,
+ "categories": ["business-english", "interviews"],
+ "speakers": [
+  {"id": "A", "name": "Tom", "role": "Radio presenter", "voice": "bm_george", "accent": "british"},
+  {"id": "B", "name": "Nadia Brooks", "role": "Bakery owner", "voice": "af_heart", "accent": "american"}
+ ],
+ "settings": {"transcript": "after", "exam_max_plays": 2, "exam_allow_pause": false},
+ "pre_listening": {
+  "intro": "You will hear an interview from a radio programme about people who start their own businesses. The guest owns a small bakery.",
+  "warmup": ["Would you like to have your own business one day? What kind?", "What problems do people have when they start a new business?"],
+  "prediction": ["How do you think a young person pays for a new shop? Guess two ways."],
+  "tips": ["Listen for the order of events: words like at first, then, after about a year and now help you."]
+ },
+ "lines": [
+  {"s": "A", "t": "Hello and welcome to Small Steps, the programme about people who start their own businesses. My guest today is Nadia Brooks. Two years ago she opened a bakery called Rise and Shine. Nadia, welcome."},
+  {"s": "B", "t": "Thanks, Tom. I'm a bit nervous. I'm better with bread than with microphones."},
+  {"s": "A", "t": "Don't worry. So, did you always want to be a baker?"},
+  {"s": "B", "t": "Not at all. I studied accounting at university, and then I worked in a bank for three years. The money was good, but I was bored. In the evenings I baked bread at home to relax, and I gave it to my neighbours."},
+  {"s": "A", "t": "And they liked it."},
+  {"s": "B", "t": "They loved it. Soon people were asking if they could pay for it. So at first I sold loaves from my kitchen on Saturdays. Then I got a small stall at the Sunday market."},
+  {"s": "A", "t": "When did you decide to open a real shop?"},
+  {"s": "B", "t": "After about a year at the market. Every Sunday I sold everything by ten o'clock, and people went home disappointed. That told me there was demand. So I wrote a careful business plan before I spoke to anyone about money."},
+  {"s": "A", "t": "How did you pay for it? Bakeries need expensive equipment."},
+  {"s": "B", "t": "They really do. The oven alone cost more than my car. I used my savings, and I got a small loan from a bank. My old bank, actually, which was a bit funny. My parents offered to help too, but I said no. I didn't want to lose their money if things went wrong."},
+  {"s": "A", "t": "What was the hardest part of the first year?"},
+  {"s": "B", "t": "The hours. I start work at four in the morning, six days a week, and in the first year I didn't take a single holiday. I made mistakes too. In my first month I baked far too much and had to give away about half of it."},
+  {"s": "A", "t": "So what did you change?"},
+  {"s": "B", "t": "I started keeping a notebook. Every day I write down what sells and what doesn't. Now I know that on rainy days people buy more cakes and fewer sandwiches. And at the end of each day, I give unsold bread to a local food bank, so nothing is wasted."},
+  {"s": "A", "t": "You have staff now, don't you?"},
+  {"s": "B", "t": "Yes, three people. Two bakers and someone who serves customers. Hiring was scary, but it changed my life. I can finally have a day off."},
+  {"s": "A", "t": "Last question. What advice would you give someone who wants to start a business?"},
+  {"s": "B", "t": "Start small and test your idea first. The market stall cost me almost nothing, and it showed me that people really wanted my bread. And don't be afraid to ask for help. Other shop owners on my street gave me great advice for free."},
+  {"s": "A", "t": "Nadia Brooks, thank you."},
+  {"s": "B", "t": "Thank you, Tom."}
+ ],
+ "questions": [
+  {"type": "ordering", "prompt": "Put the stages of Nadia's story in the correct order.",
+   "data": {"events": [
+     {"id": "a", "text": "She studied accounting."},
+     {"id": "b", "text": "She sold bread from her home on Saturdays."},
+     {"id": "c", "text": "She had a stall at a market."},
+     {"id": "d", "text": "She wrote a business plan."},
+     {"id": "e", "text": "She employed three people."}]},
+   "answer": {"order": ["a", "b", "c", "d", "e"]},
+   "explanation": "\"I studied accounting at university\", then \"at first I sold loaves from my kitchen on Saturdays. Then I got a small stall\". After a year at the market \"I wrote a careful business plan\". Staff came later: \"You have staff now\"."},
+  {"type": "multiple_choice", "prompt": "Why did Nadia decide to open a shop?",
+   "data": {"options": [{"id": "a", "text": "Her parents encouraged her to do it."}, {"id": "b", "text": "Her bread always sold out early at the market."}, {"id": "c", "text": "A bank offered her money for a business."}]},
+   "answer": {"items": {"q": ["b"]}},
+   "explanation": "\"Every Sunday I sold everything by ten o'clock, and people went home disappointed. That told me there was demand.\" Her parents offered money later, but she refused it, and she asked the bank for a loan; the bank did not offer first."},
+  {"type": "true_false_not_given", "prompt": "Do these statements agree with the interview? Choose True, False or Not Given.",
+   "data": {"mode": "tfng", "statements": [
+     {"id": "1", "text": "Nadia enjoyed her work at the bank."},
+     {"id": "2", "text": "Nadia's parents lent her some money for the bakery."},
+     {"id": "3", "text": "The oven was more expensive than Nadia's car."},
+     {"id": "4", "text": "Nadia wants to open a second bakery."},
+     {"id": "5", "text": "Nadia did not have any holidays in her first year."}]},
+   "answer": {"items": {"1": ["F"], "2": ["F"], "3": ["T"], "4": ["NG"], "5": ["T"]}},
+   "explanation": "1: \"The money was good, but I was bored.\" 2: \"My parents offered to help too, but I said no.\" 3: \"The oven alone cost more than my car.\" 4: She never talks about a second bakery. 5: \"I didn't take a single holiday.\""},
+  {"type": "short_answer", "prompt": "Answer the questions. Write NO MORE THAN THREE WORDS or A NUMBER.",
+   "data": {"max_words": 3, "items": [
+     {"id": "1", "text": "What time does Nadia start work?"},
+     {"id": "2", "text": "What do customers buy more of when it rains?"},
+     {"id": "3", "text": "Where does the bread that nobody buys go?"},
+     {"id": "4", "text": "How many people work for Nadia now?"}]},
+   "answer": {"items": {"1": ["four in the morning", "4 am", "4 a.m.", "4:00", "4", "four", "four o'clock"], "2": ["cakes", "cake"], "3": ["a local food bank", "local food bank", "food bank", "a food bank"], "4": ["three", "3"]}},
+   "explanation": "1: \"I start work at four in the morning\". 2: \"on rainy days people buy more cakes and fewer sandwiches\". 3: \"I give unsold bread to a local food bank\". 4: \"Yes, three people.\""},
+  {"type": "multiple_choice", "prompt": "What is Nadia's most important advice?",
+   "data": {"options": [{"id": "a", "text": "Borrow money from your family, not a bank."}, {"id": "b", "text": "Try your idea in a cheap way before you invest a lot."}, {"id": "c", "text": "Employ staff as soon as you open."}]},
+   "answer": {"items": {"q": ["b"]}},
+   "explanation": "\"Start small and test your idea first. The market stall cost me almost nothing.\" She refused her parents' money, and she says hiring came later and was scary."}
+ ],
+ "vocab": [
+  {"word": "stall", "pos": "noun", "definition": "a table or small shop in a market where things are sold", "uzbek": "rasta, savdo rastasi", "example": "Then I got a small stall at the Sunday market.", "ipa": "/stɔːl/", "collocations": ["a market stall", "run a stall"], "cefr": "B1", "approved": true},
+  {"word": "demand", "pos": "noun", "definition": "the wish of people to buy something", "uzbek": "talab (xaridorlar talabi)", "example": "That told me there was demand.", "ipa": "/dɪˈmɑːnd/", "collocations": ["high demand", "demand for something"], "cefr": "B2", "approved": true},
+  {"word": "savings", "pos": "noun", "definition": "money that you have kept and not spent", "uzbek": "jamg'arma, yig'ilgan pul", "example": "I used my savings.", "ipa": "/ˈseɪvɪŋz/", "collocations": ["use your savings", "life savings"], "cefr": "B1", "approved": true},
+  {"word": "loan", "pos": "noun", "definition": "money that you borrow and must pay back", "uzbek": "qarz, kredit", "example": "I got a small loan from a bank.", "ipa": "/ləʊn/", "collocations": ["get a loan", "pay back a loan"], "cefr": "B1", "approved": true},
+  {"word": "hire", "pos": "verb", "definition": "to give someone a job", "uzbek": "ishga yollamoq", "example": "Hiring was scary, but it changed my life.", "ipa": "/ˈhaɪə/", "collocations": ["hire staff", "hire someone to do something"], "cefr": "B1", "approved": true},
+  {"word": "waste", "pos": "verb", "definition": "to use something badly or throw it away when it is still useful", "uzbek": "isrof qilmoq, behuda sarflamoq", "example": "I give unsold bread to a food bank, so nothing is wasted.", "ipa": "/weɪst/", "collocations": ["waste food", "waste time"], "cefr": "B1", "approved": true}
+ ],
+ "post_listening": {
+  "discussion": ["Was Nadia right to say no to her parents' money? Why or why not?", "What small business would you like to start in your town?"],
+  "speaking": ["Explain your business idea to a partner in one minute. Your partner asks two questions about money and customers."],
+  "writing": "Write a short paragraph (80-100 words) about a cheap way to test a business idea before you open a shop.",
+  "critical": ["Nadia's notebook helped her waste less. What other information could a small business owner collect, and why?"]
+ }
+}

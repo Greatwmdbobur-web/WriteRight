@@ -1,0 +1,107 @@
+{
+ "slug": "c1-documentary-the-printing-revolution",
+ "title": "Documentary: The Printing Revolution",
+ "summary": "A history documentary about Gutenberg's printing press: what was really new about it, how fast it spread, and whether \"revolution\" is the right word for its effects.",
+ "level": "C1", "content_type": "documentary", "accent": "british", "difficulty": 4, "featured": false,
+ "categories": ["history", "documentaries"],
+ "speakers": [
+  {"id": "N", "name": "Narrator", "role": "Documentary narrator", "voice": "bm_george", "accent": "british"},
+  {"id": "H", "name": "Dr Clara Whitcombe", "role": "Book historian", "voice": "bf_isabella", "accent": "british"}
+ ],
+ "settings": {"transcript": "after", "exam_max_plays": 2, "exam_allow_pause": false},
+ "pre_listening": {
+  "intro": "This documentary tells the story of printing with movable type in fifteenth-century Europe, with comments from a book historian. Listen for dates, causes and effects, and for the historian's view on how sudden the change really was.",
+  "warmup": ["How were books made before printing machines existed?", "Which invention of the last thirty years has changed how information travels the most?"],
+  "prediction": ["The documentary says Gutenberg did not invent printing. What do you think he did invent?"],
+  "tips": ["Dates are spoken as words, for example \"fourteen fifty-five\". Write them as numbers.", "Notice when the historian disagrees slightly with the narrator: listen for \"I'd be careful with the word\"."]
+ },
+ "lines": [
+  {"s": "N", "t": "In a workshop in the German city of Mainz, around the middle of the fifteenth century, a goldsmith named Johannes Gutenberg was working on a project he hoped would make him rich."},
+  {"s": "N", "t": "It didn't, at least not for long. But it changed the way knowledge travelled across Europe, and eventually the world."},
+  {"s": "N", "t": "Before Gutenberg, books in Europe were copied by hand, mostly by trained scribes. A single large book could take months to produce, and every copy was slightly different, because every copyist made their own small mistakes."},
+  {"s": "N", "t": "It's important to say that Gutenberg did not invent printing. Woodblock printing had been used in East Asia for centuries. In China, in the eleventh century, a craftsman named Bi Sheng made movable characters from baked clay."},
+  {"s": "N", "t": "And in Korea, metal movable type was in use well before Gutenberg's time. The oldest surviving book printed that way dates from the thirteen seventies."},
+  {"s": "H", "t": "What's distinctive about Gutenberg is not one invention but a system. He developed a hand mould that allowed a worker to cast large numbers of identical metal letters quickly."},
+  {"s": "H", "t": "He found a metal mixture, mainly lead with tin and antimony, that melted at a low temperature and hardened fast. He used an oil-based ink that would stick to metal, and he adapted the kind of screw press that was already used for making wine and olive oil."},
+  {"s": "H", "t": "Put all of that together and you have something that could be scaled up. The alphabet helped too. A European printer needed a few dozen letters, plus capitals and punctuation. A printer working in Chinese needed thousands of different characters, which made movable type far less of an obvious advantage there."},
+  {"s": "N", "t": "Gutenberg's best-known work, a Latin Bible, was finished around fourteen fifty-five. Historians estimate that around one hundred and eighty copies were printed. Fewer than fifty survive today, and they are among the most valuable books in the world."},
+  {"s": "N", "t": "Gutenberg himself, however, fell into a legal dispute with a business partner who had lent him money, and he lost control of much of his workshop."},
+  {"s": "N", "t": "The technology spread with astonishing speed. Printers who had trained in Mainz moved to other cities, and by fifteen hundred, presses were operating in well over two hundred towns across Europe. Venice became one of the great centres of the trade."},
+  {"s": "N", "t": "In England, William Caxton set up a press at Westminster in fourteen seventy-six. Books printed before fifteen oh one are known today as incunabula, from a Latin word meaning cradle, because they come from the infancy of printing."},
+  {"s": "H", "t": "Price is the thing people tend to underestimate. A printed book was still not cheap, but as print runs grew, the cost of each copy fell. And print made new kinds of text possible: cheap pamphlets, posters, calendars, forms. In some ways, those small, cheap items matter more to the story than the grand Bibles."},
+  {"s": "N", "t": "Nowhere was that clearer than in the Protestant Reformation. When Martin Luther's criticisms of the church began to circulate in fifteen seventeen, printers quickly saw a market."},
+  {"s": "N", "t": "His short pamphlets, written in German rather than Latin, were reprinted again and again in many cities, and they reached readers far faster than any handwritten copy could."},
+  {"s": "N", "t": "Print also affected language itself. Printers wanted to sell books across wide regions, so they tended to favour forms of a language that many readers would understand. Over time, this helped to make spelling and grammar more standard, although that process took centuries."},
+  {"s": "H", "t": "For science, the key advantage was that every copy was the same. If an astronomer published a table of star positions, or an anatomist published a detailed diagram, readers in different countries were looking at exactly the same thing."},
+  {"s": "H", "t": "They could compare, check and send corrections. Knowledge could build on itself in a way that was much harder when every manuscript was a little different."},
+  {"s": "N", "t": "So, was it a revolution? Many historians would say yes. Others prefer a more cautious word."},
+  {"s": "H", "t": "I'd be careful with the word, frankly. Hand copying didn't stop overnight; scribes carried on working for decades. Most Europeans still couldn't read, so for many of them, print arrived through someone reading aloud."},
+  {"s": "H", "t": "And printing could spread errors and propaganda just as efficiently as it spread truth. I'd call it a revolution in slow motion. The effects were enormous, but they unfolded over generations, not years."},
+  {"s": "N", "t": "Perhaps that is the real lesson of Gutenberg's workshop. New technologies don't change the world on their own. They change it through the people, the markets and the arguments that grow up around them."}
+ ],
+ "questions": [
+  {"type": "ordering", "prompt": "Put these events in the order they happened.",
+   "data": {"events": [
+     {"id": "c", "text": "Gutenberg's Latin Bible is finished."},
+     {"id": "e", "text": "Luther's criticisms of the church begin to circulate in print."},
+     {"id": "a", "text": "Bi Sheng makes movable characters from baked clay."},
+     {"id": "d", "text": "Caxton sets up a press at Westminster."},
+     {"id": "b", "text": "The oldest surviving book printed with metal movable type is made in Korea."}]},
+   "answer": {"order": ["a", "b", "c", "d", "e"]},
+   "explanation": "Bi Sheng: \"in the eleventh century\". Korea: \"dates from the thirteen seventies\". The Bible: \"around fourteen fifty-five\". Caxton: \"in fourteen seventy-six\". Luther: \"in fifteen seventeen\"."},
+  {"type": "multiple_choice", "prompt": "According to the historian, what made Gutenberg's achievement distinctive?",
+   "data": {"options": [
+     {"id": "a", "text": "He was the first person to print with movable type."},
+     {"id": "b", "text": "He combined several techniques into a system that could grow."},
+     {"id": "c", "text": "He invented the screw press used for wine and olive oil."},
+     {"id": "d", "text": "He designed a new alphabet that was easier to print."}]},
+   "answer": {"items": {"q": ["b"]}},
+   "explanation": "\"What's distinctive about Gutenberg is not one invention but a system ... Put all of that together and you have something that could be scaled up.\" Movable type already existed in China and Korea (a). He \"adapted\" an existing press (c). The alphabet helped, but he did not design it (d)."},
+  {"type": "summary_completion", "prompt": "Complete the summary with words from the box. There are more words than gaps.",
+   "data": {"max_words": 1,
+            "text": "Gutenberg's letters were cast quickly using a hand [[1]].\nHis ink was [[2]]-based so that it would stick to metal.\nAfter Mainz, the city of [[3]] became one of the great centres of printing.\nEarly printed books are called [[4]], from a Latin word meaning [[5]].\nThe historian says cheap items such as [[6]] may matter more than the grand Bibles.",
+            "word_bank": ["mould", "chisel", "oil", "water", "Venice", "Westminster", "incunabula", "manuscripts", "cradle", "childhood", "pamphlets", "letters"]},
+   "answer": {"items": {"1": ["mould"], "2": ["oil"], "3": ["Venice"], "4": ["incunabula"], "5": ["cradle"], "6": ["pamphlets"]}},
+   "explanation": "1: \"a hand mould\". 2: \"an oil-based ink that would stick to metal\". 3: \"Venice became one of the great centres of the trade.\" Westminster is where Caxton set up one press. 4 and 5: \"known today as incunabula, from a Latin word meaning cradle\". 6: \"cheap pamphlets, posters, calendars, forms ... matter more to the story than the grand Bibles\". Manuscripts are handwritten books."},
+  {"type": "number_recognition", "prompt": "Write the numbers you hear.",
+   "data": {"items": [
+     {"id": "1", "text": "Approximate number of copies of Gutenberg's Bible that were printed:"},
+     {"id": "2", "text": "Number of copies that survive (fewer than):"},
+     {"id": "3", "text": "Number of European towns with presses by 1500 (well over):"},
+     {"id": "4", "text": "The year Caxton set up his press:"}]},
+   "answer": {"items": {"1": ["180", "one hundred and eighty", "a hundred and eighty"], "2": ["50", "fifty"], "3": ["200", "two hundred"], "4": ["1476", "fourteen seventy-six"]}},
+   "explanation": "\"around one hundred and eighty copies were printed. Fewer than fifty survive today\" / \"well over two hundred towns across Europe\" / \"in fourteen seventy-six\". Do not confuse 1476 with 1455, the year the Bible was finished."},
+  {"type": "true_false_not_given", "prompt": "Do these statements agree with the documentary? Choose True, False or Not Given.",
+   "data": {"mode": "tfng", "statements": [
+     {"id": "1", "text": "Gutenberg kept full control of his workshop for the rest of his life."},
+     {"id": "2", "text": "Movable type was less obviously useful for printing Chinese than for European languages."},
+     {"id": "3", "text": "Luther's pamphlets were written in Latin."},
+     {"id": "4", "text": "Gutenberg's Bible was the most expensive book of its time."},
+     {"id": "5", "text": "Most Europeans could read by the end of the fifteenth century."}]},
+   "answer": {"items": {"1": ["F"], "2": ["T"], "3": ["F"], "4": ["NG"], "5": ["F"]}},
+   "explanation": "1: \"he lost control of much of his workshop\". 2: thousands of characters \"made movable type far less of an obvious advantage there\". 3: \"written in German rather than Latin\". 4: the surviving copies are valuable today, but nothing is said about prices at the time. 5: \"Most Europeans still couldn't read.\""},
+  {"type": "multiple_choice", "prompt": "What does the historian mean when she calls printing \"a revolution in slow motion\"?",
+   "data": {"options": [
+     {"id": "a", "text": "Printing machines in the fifteenth century worked very slowly."},
+     {"id": "b", "text": "The changes were huge, but they took generations to happen."},
+     {"id": "c", "text": "Printing had little real effect on European society."},
+     {"id": "d", "text": "Printing spread more slowly than historians used to think."}]},
+   "answer": {"items": {"q": ["b"]}},
+   "explanation": "\"The effects were enormous, but they unfolded over generations, not years.\" She is talking about effects, not the speed of machines (a). She calls the effects \"enormous\", so c is wrong. The narrator says the technology itself \"spread with astonishing speed\", so d is wrong."}
+ ],
+ "vocab": [
+  {"word": "scribe", "pos": "noun", "ipa": "/skraɪb/", "definition": "a person whose job was to copy documents and books by hand", "uzbek": "kotib, xattot (qo'lyozma ko'chiruvchi)", "example": "Books in Europe were copied by hand, mostly by trained scribes.", "collocations": ["a trained scribe", "monastery scribes"], "cefr": "C1", "approved": true},
+  {"word": "distinctive", "pos": "adjective", "ipa": "/dɪˈstɪŋktɪv/", "definition": "special and different from others", "uzbek": "o'ziga xos", "example": "What's distinctive about Gutenberg is not one invention but a system.", "collocations": ["a distinctive feature", "distinctive style"], "cefr": "B2", "approved": true},
+  {"word": "scale up", "pos": "phrasal verb", "ipa": "/ˌskeɪl ˈʌp/", "definition": "to make something bigger or produce more of it", "uzbek": "kengaytirmoq, ko'lamini oshirmoq", "example": "You have something that could be scaled up.", "collocations": ["scale up production", "easy to scale up"], "cefr": "C1", "approved": true},
+  {"word": "infancy", "pos": "noun", "ipa": "/ˈɪnfənsi/", "definition": "the very early stage of something's development", "uzbek": "ilk davr, go'daklik bosqichi", "example": "They come from the infancy of printing.", "collocations": ["in its infancy", "still in its infancy"], "cefr": "C1", "approved": true},
+  {"word": "circulate", "pos": "verb", "ipa": "/ˈsɜːkjəleɪt/", "definition": "to pass from person to person or place to place", "uzbek": "tarqalmoq, aylanmoq", "example": "Luther's criticisms of the church began to circulate in fifteen seventeen.", "collocations": ["rumours circulate", "circulate widely"], "cefr": "C1", "approved": true},
+  {"word": "propaganda", "pos": "noun", "ipa": "/ˌprɒpəˈɡændə/", "definition": "information, often false or one-sided, used to make people support an idea", "uzbek": "tashviqot, targ'ibot", "example": "Printing could spread errors and propaganda just as efficiently as it spread truth.", "collocations": ["political propaganda", "a propaganda campaign"], "cefr": "C1", "approved": true},
+  {"word": "unfold", "pos": "verb", "ipa": "/ʌnˈfəʊld/", "definition": "to develop or happen gradually", "uzbek": "asta-sekin yuz bermoq, ochilib bormoq", "example": "The effects unfolded over generations, not years.", "collocations": ["events unfold", "slowly unfold"], "cefr": "C1", "approved": true}
+ ],
+ "post_listening": {
+  "discussion": ["The documentary says cheap pamphlets mattered more than grand Bibles. Which cheap forms of media matter most today?", "Printing could spread errors as efficiently as truth. How is that similar to the internet?"],
+  "speaking": ["Explain to a partner, in two minutes, why Gutenberg's work was a system rather than a single invention."],
+  "writing": "Write a 220-260 word paragraph comparing the printing press with the internet. Discuss one similarity and one difference in how each changed the spread of information.",
+  "critical": ["The historian prefers \"a revolution in slow motion\". When historians choose a word like \"revolution\", how does it shape the way we understand the past?"]
+ }
+}

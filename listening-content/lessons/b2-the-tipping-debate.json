@@ -1,0 +1,96 @@
+{
+ "slug": "b2-the-tipping-debate",
+ "title": "Debate: Should Tipping Be Replaced?",
+ "summary": "A restaurant owner who stopped tipping and a server who wants to keep it debate whether tips should be replaced by fair wages. Follow their arguments and the point where they agree.",
+ "level": "B2", "content_type": "debate", "accent": "mixed", "difficulty": 4, "featured": false,
+ "categories": ["culture-traditions", "debates", "business-english"],
+ "speakers": [
+  {"id": "A", "name": "Lucy Hart", "role": "Radio presenter", "voice": "bf_lily", "accent": "british"},
+  {"id": "B", "name": "Owen Marsh", "role": "Restaurant owner who stopped tipping", "voice": "am_onyx", "accent": "american"},
+  {"id": "C", "name": "Gabriela Ruiz", "role": "Restaurant server for eleven years", "voice": "af_river", "accent": "american"}
+ ],
+ "settings": {"transcript": "after", "exam_max_plays": 2, "exam_allow_pause": false},
+ "pre_listening": {
+  "intro": "You will hear a radio debate. The guests have unusual positions: the owner is against tipping, and the worker wants to keep it. Both guests are fictional.",
+  "warmup": ["Do people leave tips in cafés and restaurants in your country? How much?", "Is a tip a reward for good service or part of a worker's pay?"],
+  "prediction": ["Why might a server want to keep tipping? Why might an owner want to stop it?"],
+  "tips": ["Listen for phrases that show a speaker giving way a little: \"That's true, I won't deny it\", \"I'll accept that\"."]
+ },
+ "lines": [
+  {"s": "A", "t": "Good evening and welcome to Fair Question. Tonight we're asking: should tipping be replaced by fair wages? It matters a lot in countries where tips make up a big part of a waiter's income, and it confuses travellers who never know how much to leave."},
+  {"s": "A", "t": "My guests have rather surprising positions. Owen Marsh owns two restaurants and got rid of tipping three years ago. Gabriela Ruiz has worked as a server for eleven years, and she wants to keep it. Owen, why did you get rid of it?"},
+  {"s": "B", "t": "Mainly for fairness inside my own business. Under the old system, my servers out front could earn three times what my cooks earned, even though the cooks were working just as hard in a hot kitchen. Tips go to whoever carries the plate."},
+  {"s": "B", "t": "So I raised menu prices by about twenty per cent, removed tipping completely, and now everyone gets a proper wage, plus a share of the profits at the end of the year."},
+  {"s": "A", "t": "Gabriela, that sounds fair. Why are you against it?"},
+  {"s": "C", "t": "Because I've seen what happens to pay when tipping disappears. On a busy Friday night, I can make more in tips than I'd make in two days on a fixed wage. Good servers work hard for that. We remember your name, your allergies, the table you like."},
+  {"s": "C", "t": "Tips reward that effort. Take them away and you take away the reason to go the extra mile."},
+  {"s": "B", "t": "With respect, I'd question that. My staff haven't stopped caring about customers. In fact, our reviews say service has got better, because servers aren't competing for the best tables anymore. They help each other."},
+  {"s": "C", "t": "Your reviews, maybe. But you also lost staff, didn't you? I read that several of your best servers left in the first year."},
+  {"s": "B", "t": "That's true, I won't deny it. Four of our most experienced servers left, and it hurt. They could earn more elsewhere on a good night. But the people who stayed, and the people who joined, have stayed longer. Our staff turnover used to be terrible. Now it's much lower."},
+  {"s": "A", "t": "Let me bring in the customer's view. Many people say they like tipping because it gives them some control. If the service is poor, they leave less."},
+  {"s": "C", "t": "Exactly. It's the one moment when the customer gets to say how the evening went."},
+  {"s": "B", "t": "But is that really what tips measure? Studies in the United States have found that tips are only weakly linked to the quality of service. They're affected by the weather, the size of the bill, and, frankly, whether the customer likes the way the server looks. That's not a fair way to pay anyone's rent."},
+  {"s": "C", "t": "OK, I'll accept that tipping isn't perfect. Some customers are unfair, and some nights you work hard and get almost nothing. But the answer isn't to remove the reward. It's to guarantee a decent minimum wage and keep tips on top."},
+  {"s": "B", "t": "Now, that I could actually support as a law. A proper wage that doesn't depend on tips. Where we differ is whether tips should still be expected."},
+  {"s": "A", "t": "So you agree on more than I thought. A minimum wage that people can live on, regardless of tips."},
+  {"s": "C", "t": "Yes. As long as nobody takes away my Friday nights."},
+  {"s": "B", "t": "And as long as my cooks get their share."},
+  {"s": "A", "t": "Owen Marsh and Gabriela Ruiz, thank you both."}
+ ],
+ "questions": [
+  {"type": "multiple_matching", "prompt": "Which speaker or speakers make or accept each point? Choose ONE OR MORE speakers for each statement.",
+   "data": {"multi": true, "items": [
+     {"id": "1", "text": "Tipping creates unfair pay differences between the kitchen and the dining room."},
+     {"id": "2", "text": "Tips encourage servers to make an extra effort."},
+     {"id": "3", "text": "Some customers tip in an unfair way."},
+     {"id": "4", "text": "Workers should have a decent wage that does not depend on tips."},
+     {"id": "5", "text": "Losing experienced staff was painful."}],
+    "options": [{"id": "O", "text": "Owen"}, {"id": "G", "text": "Gabriela"}]},
+   "answer": {"items": {"1": ["O"], "2": ["G"], "3": ["O", "G"], "4": ["O", "G"], "5": ["O"]}},
+   "explanation": "1: Owen: servers \"could earn three times what my cooks earned\". 2: Gabriela: \"Take them away and you take away the reason to go the extra mile.\" 3: Owen says tips depend on things like how the server looks, and Gabriela accepts that \"Some customers are unfair\". 4: Gabriela wants \"a decent minimum wage\" and Owen says \"that I could actually support\". 5: Owen: \"Four of our most experienced servers left, and it hurt.\""},
+  {"type": "sentence_completion", "prompt": "Complete the sentences. Write NO MORE THAN THREE WORDS OR A NUMBER for each answer.",
+   "data": {"max_words": 3,
+    "text": "Owen raised his menu prices by about [[1]].\nGabriela has worked as a server for [[2]] years.\nAs well as a wage, Owen's staff receive a share of the [[3]].\nSince the change, Owen's staff [[4]] has become much lower."},
+   "answer": {"items": {"1": ["twenty per cent", "20 per cent", "20%", "twenty percent", "20 percent"], "2": ["eleven", "11"], "3": ["profits", "profit"], "4": ["turnover"]}},
+   "explanation": "\"I raised menu prices by about twenty per cent\"; \"has worked as a server for eleven years\"; \"plus a share of the profits at the end of the year\"; \"Our staff turnover used to be terrible. Now it's much lower.\""},
+  {"type": "multiple_choice", "prompt": "According to Owen, why has service improved in his restaurants?",
+   "data": {"options": [
+     {"id": "a", "text": "He has hired more experienced servers."},
+     {"id": "b", "text": "Servers no longer compete with each other, so they cooperate."},
+     {"id": "c", "text": "Customers now leave better reviews because prices are lower."},
+     {"id": "d", "text": "Servers earn more money than before on busy nights."}]},
+   "answer": {"items": {"q": ["b"]}},
+   "explanation": "\"servers aren't competing for the best tables anymore. They help each other.\" In fact he lost experienced servers, and his prices went up, not down."},
+  {"type": "speaker_attitude", "prompt": "What is the speaker doing in each case? Choose the best answer.",
+   "data": {"items": [
+     {"id": "1", "text": "Gabriela: \"Your reviews, maybe.\""},
+     {"id": "2", "text": "Owen: \"That's true, I won't deny it.\""},
+     {"id": "3", "text": "Owen: \"Now, that I could actually support as a law.\""}],
+    "options": [{"id": "doubt", "text": "doubting the other speaker's evidence"}, {"id": "concession", "text": "admitting a weak point in his own case"}, {"id": "agreement", "text": "agreeing with part of the other speaker's idea"}, {"id": "anger", "text": "losing his or her temper"}, {"id": "change", "text": "changing his or her mind completely"}]},
+   "answer": {"items": {"1": ["doubt"], "2": ["concession"], "3": ["agreement"]}},
+   "explanation": "1: Gabriela suggests his own reviews are not strong proof and moves to the staff he lost. 2: Owen admits that experienced servers left. 3: Owen supports a guaranteed wage but adds \"Where we differ is whether tips should still be expected\", so it is partial agreement, not a complete change of mind."},
+  {"type": "multiple_choice", "prompt": "What point does Owen make about studies of tipping?",
+   "data": {"options": [
+     {"id": "a", "text": "Customers in the United States tip more than in other countries."},
+     {"id": "b", "text": "Tips depend strongly on the quality of service."},
+     {"id": "c", "text": "Tips are affected by things that have little to do with service."},
+     {"id": "d", "text": "Most customers would prefer to pay higher menu prices."}]},
+   "answer": {"items": {"q": ["c"]}},
+   "explanation": "Owen: \"tips are only weakly linked to the quality of service. They're affected by the weather, the size of the bill\" and the server's looks. Option b is the opposite of what he says."}
+ ],
+ "vocab": [
+  {"word": "get rid of", "pos": "phrasal verb", "ipa": "/ɡet ˈrɪd əv/", "definition": "to remove or stop having something you do not want", "uzbek": "qutulmoq, bekor qilmoq", "example": "Owen got rid of tipping three years ago.", "collocations": ["get rid of a rule", "get rid of old things"], "cefr": "B1", "approved": true},
+  {"word": "go the extra mile", "pos": "idiom", "ipa": "/ɡəʊ ði ˈekstrə maɪl/", "definition": "to make more effort than is expected", "uzbek": "kutilganidan ham ko'proq harakat qilmoq", "example": "Take tips away and you take away the reason to go the extra mile.", "collocations": [], "cefr": "B2", "approved": true},
+  {"word": "with respect", "pos": "phrase", "ipa": "/wɪð rɪˈspekt/", "definition": "a polite way to start disagreeing with someone", "uzbek": "hurmat bilan (e'tiroz bildirishda)", "example": "With respect, I'd question that.", "collocations": ["with all due respect"], "cefr": "B2", "approved": true},
+  {"word": "turnover", "pos": "noun", "ipa": "/ˈtɜːnəʊvə/", "definition": "the rate at which workers leave a company and are replaced", "uzbek": "xodimlar almashinuvi (qo'nimsizligi)", "example": "Our staff turnover used to be terrible.", "collocations": ["staff turnover", "high turnover"], "cefr": "C1", "approved": true},
+  {"word": "guarantee", "pos": "verb", "ipa": "/ˌɡærənˈtiː/", "definition": "to promise that something will certainly happen or be provided", "uzbek": "kafolatlamoq", "example": "The answer is to guarantee a decent minimum wage.", "collocations": ["guarantee a wage", "guarantee success"], "cefr": "B2", "approved": true},
+  {"word": "decent", "pos": "adjective", "ipa": "/ˈdiːsnt/", "definition": "good enough or acceptable", "uzbek": "munosib, yetarli", "example": "Keep tips on top of a decent minimum wage.", "collocations": ["a decent wage", "a decent living"], "cefr": "B2", "approved": true},
+  {"word": "regardless of", "pos": "preposition", "ipa": "/rɪˈɡɑːdləs əv/", "definition": "without being affected by something", "uzbek": "...dan qat'i nazar", "example": "A minimum wage people can live on, regardless of tips.", "collocations": ["regardless of age", "regardless of the cost"], "cefr": "B2", "approved": true}
+ ],
+ "post_listening": {
+  "discussion": ["Who do you agree with more, Owen or Gabriela? Why?", "Should cooks and cleaners get a share of tips? How could this be organised fairly?"],
+  "speaking": ["Explain to a tourist how tipping works in your country, and whether you think it is fair."],
+  "writing": "Write an opinion paragraph (140–170 words): \"Tips should be replaced by higher wages.\" Do you agree or disagree?",
+  "critical": ["Owen says \"our reviews say service has got better\". Why might Gabriela think this is not strong evidence?"]
+ }
+}

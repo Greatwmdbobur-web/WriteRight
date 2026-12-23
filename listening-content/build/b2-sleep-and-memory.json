@@ -1,0 +1,577 @@
+{
+ "slug": "b2-sleep-and-memory",
+ "title": "Sleep On It: How Sleep Helps Memory",
+ "summary": "A sleep researcher gives a short talk to students during exam season about what may happen to memories at night, what the research can and cannot tell us, and how to revise more wisely.",
+ "level": "B2",
+ "content_type": "monologue",
+ "accent": "american",
+ "categories": [
+  "science-technology",
+  "health-lifestyle",
+  "education"
+ ],
+ "pre_listening": {
+  "intro": "You will hear a short talk given to university students during a wellbeing week. The speaker is careful not to claim more than the research shows.",
+  "warmup": [
+   "How many hours do you usually sleep before an exam?",
+   "Have you ever stayed up all night to study? How did you feel the next day?"
+  ],
+  "prediction": [
+   "Do you think sleep helps you remember things, or is it just rest for the body? Decide before you listen."
+  ],
+  "tips": [
+   "Listen for hedging language such as \"appears to\", \"seems to\" and \"some studies suggest\". It shows how sure the speaker is."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Which of the four pieces of advice would be easiest for you to follow? Which would be hardest?",
+   "Why do you think so many students still stay up all night before exams?"
+  ],
+  "speaking": [
+   "Explain to a partner, in your own words, what the speaker means by \"a kind of inbox\"."
+  ],
+  "writing": "Write a short revision plan (120–150 words) for the week before an important exam, using at least three ideas from the talk.",
+  "critical": [
+   "The speaker says many studies are small and use young, healthy volunteers. Why might this make it difficult to apply the results to everyone?"
+  ]
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 3,
+ "duration_band": "medium",
+ "duration_sec": 212,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Doctor Erin Walsh",
+   "role": "Sleep researcher giving a talk to students",
+   "accent": "american"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/b2-sleep-and-memory.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 11.95,
+   "speaker": "A"
+  },
+  {
+   "start": 12.35,
+   "end": 22.63,
+   "speaker": "A"
+  },
+  {
+   "start": 23.03,
+   "end": 42.34,
+   "speaker": "A"
+  },
+  {
+   "start": 42.74,
+   "end": 60.55,
+   "speaker": "A"
+  },
+  {
+   "start": 60.95,
+   "end": 77.02,
+   "speaker": "A"
+  },
+  {
+   "start": 77.42,
+   "end": 92.29,
+   "speaker": "A"
+  },
+  {
+   "start": 92.69,
+   "end": 102.14,
+   "speaker": "A"
+  },
+  {
+   "start": 102.54,
+   "end": 115.98,
+   "speaker": "A"
+  },
+  {
+   "start": 116.38,
+   "end": 129.09,
+   "speaker": "A"
+  },
+  {
+   "start": 129.49,
+   "end": 149.05,
+   "speaker": "A"
+  },
+  {
+   "start": 149.45,
+   "end": 160.57,
+   "speaker": "A"
+  },
+  {
+   "start": 160.97,
+   "end": 173.49,
+   "speaker": "A"
+  },
+  {
+   "start": 173.89,
+   "end": 187.52,
+   "speaker": "A"
+  },
+  {
+   "start": 187.92,
+   "end": 202.92,
+   "speaker": "A"
+  },
+  {
+   "start": 203.32,
+   "end": 210.79,
+   "speaker": "A"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 11.95,
+   "speaker": "A",
+   "text": "Good afternoon, everyone. It's exam season, so I'm going to guess that at least a few of you are planning an all-nighter some time in the next month. Maybe you've already done one this week."
+  },
+  {
+   "start": 12.35,
+   "end": 22.63,
+   "speaker": "A",
+   "text": "I'm not here to tell you off. I'm here to tell you what sleep researchers think is going on in your brain at night, and why that all-nighter might be costing you more than you realize."
+  },
+  {
+   "start": 23.03,
+   "end": 42.34,
+   "speaker": "A",
+   "text": "For a long time, people saw sleep as a kind of switch. The brain shut down, rested, and came back on in the morning. We now know that's not really the case. In some stages of sleep, parts of the brain are almost as active as when you're awake. And a lot of that activity seems to be connected to memory."
+  },
+  {
+   "start": 42.74,
+   "end": 60.55,
+   "speaker": "A",
+   "text": "Here's the basic idea, and I'll keep it simple. During the day, new information is stored only temporarily, in a small structure deep in the brain called the hippocampus. You can think of it as a kind of inbox. It fills up quickly, and it isn't a good place for long-term storage."
+  },
+  {
+   "start": 60.95,
+   "end": 77.02,
+   "speaker": "A",
+   "text": "During sleep, especially deep sleep, the brain appears to replay some of the day's experiences and gradually move them to the outer layer of the brain, the cortex, where they can be kept for much longer. Researchers call this process consolidation."
+  },
+  {
+   "start": 77.42,
+   "end": 92.29,
+   "speaker": "A",
+   "text": "The evidence comes from different kinds of studies. In some, people learn a list of word pairs in the evening, and then half of them sleep while the other half stay awake. When they're tested later, the group that slept usually remembers more."
+  },
+  {
+   "start": 92.69,
+   "end": 102.14,
+   "speaker": "A",
+   "text": "Interestingly, it's not only that they forget less. Sometimes they seem to understand the material better, as if sleep helped them spot a pattern they'd missed."
+  },
+  {
+   "start": 102.54,
+   "end": 115.98,
+   "speaker": "A",
+   "text": "Now, I want to be careful here. Sleep science is a fairly young field, and a lot of these studies are small, often done in labs with young, healthy volunteers. So we shouldn't claim more than the evidence shows."
+  },
+  {
+   "start": 116.38,
+   "end": 129.09,
+   "speaker": "A",
+   "text": "We can't say, for example, exactly how many hours of sleep you need to pass a particular exam. And sleep is not magic. It won't help you remember something you never really learned in the first place."
+  },
+  {
+   "start": 129.49,
+   "end": 149.05,
+   "speaker": "A",
+   "text": "But the general pattern is fairly consistent across many studies. Sleep after learning helps. And losing sleep before learning seems to make it harder to take in new information the next day. So if you stay up all night revising, you may be damaging both yesterday's memories and your ability to learn tomorrow."
+  },
+  {
+   "start": 149.45,
+   "end": 160.57,
+   "speaker": "A",
+   "text": "So what does this mean in practice? First, spread your revision out over several days rather than cramming it into one long night. That gives your brain several nights to do its work."
+  },
+  {
+   "start": 160.97,
+   "end": 173.49,
+   "speaker": "A",
+   "text": "Second, if you can, review the hardest material in the evening and then sleep on it. You don't have to go to bed straight away, but three hours of social media in between probably isn't ideal."
+  },
+  {
+   "start": 173.89,
+   "end": 187.52,
+   "speaker": "A",
+   "text": "Third, short naps may help. Some studies suggest that even a nap of about twenty minutes can improve memory for things you've just learned, although a long nap late in the day can make it harder to fall asleep at night."
+  },
+  {
+   "start": 187.92,
+   "end": 202.92,
+   "speaker": "A",
+   "text": "And finally, protect your sleep the night before the exam. I know the temptation is to keep going until three in the morning. But walking into an exam well rested is probably worth more than those last few hours of panic reading."
+  },
+  {
+   "start": 203.32,
+   "end": 210.79,
+   "speaker": "A",
+   "text": "OK, I'll stop there. I've got a few minutes for questions, and I promise not to be offended if anyone falls asleep."
+  }
+ ],
+ "sections": [
+  {
+   "title": "Part 1",
+   "start": 0.6,
+   "end": 42.34
+  },
+  {
+   "title": "Part 2",
+   "start": 42.34,
+   "end": 102.14
+  },
+  {
+   "title": "Part 3",
+   "start": 102.14,
+   "end": 149.05
+  },
+  {
+   "title": "Part 4",
+   "start": 149.05,
+   "end": 211.59
+  }
+ ],
+ "questions": [
+  {
+   "type": "matching_headings",
+   "prompt": "The talk has four parts. Choose the best heading for each part. There are two extra headings.",
+   "data": {
+    "items": [
+     {
+      "id": "p1",
+      "text": "Part 1"
+     },
+     {
+      "id": "p2",
+      "text": "Part 2"
+     },
+     {
+      "id": "p3",
+      "text": "Part 3"
+     },
+     {
+      "id": "p4",
+      "text": "Part 4"
+     }
+    ],
+    "options": [
+     {
+      "id": "a",
+      "text": "An old idea about the sleeping brain is challenged"
+     },
+     {
+      "id": "b",
+      "text": "How new memories may be moved and stored at night"
+     },
+     {
+      "id": "c",
+      "text": "What the research cannot tell us, and what it does show"
+     },
+     {
+      "id": "d",
+      "text": "Practical ways to revise with sleep in mind"
+     },
+     {
+      "id": "e",
+      "text": "Why some people need much less sleep than others"
+     },
+     {
+      "id": "f",
+      "text": "The dangers of taking sleeping pills before exams"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "p1": [
+      "a"
+     ],
+     "p2": [
+      "b"
+     ],
+     "p3": [
+      "c"
+     ],
+     "p4": [
+      "d"
+     ]
+    }
+   },
+   "explanation": "Part 1: people \"saw sleep as a kind of switch... We now know that's not really the case.\" Part 2 explains the hippocampus, the cortex and consolidation. Part 3 begins \"I want to be careful here\" and then gives the \"general pattern\". Part 4 begins \"So what does this mean in practice?\" Differences between people and sleeping pills are never discussed."
+  },
+  {
+   "type": "sentence_completion",
+   "prompt": "Complete the sentences. Write ONE WORD OR A NUMBER for each answer.",
+   "data": {
+    "max_words": 1,
+    "text": "The speaker compares the hippocampus to an [[1]].\nThe process of moving memories into long-term storage is called [[2]].\nLong-term memories are kept in the outer layer of the brain, the [[3]].\nA nap of about [[4]] minutes may improve memory for new material."
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "inbox"
+     ],
+     "2": [
+      "consolidation"
+     ],
+     "3": [
+      "cortex"
+     ],
+     "4": [
+      "twenty",
+      "20"
+     ]
+    }
+   },
+   "explanation": "\"You can think of it as a kind of inbox\"; \"Researchers call this process consolidation\"; \"the outer layer of the brain, the cortex\"; \"a nap of about twenty minutes can improve memory\"."
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Do the statements agree with the talk? Choose True, False or Not Given.",
+   "data": {
+    "statements": [
+     {
+      "id": "1",
+      "text": "The whole brain is equally inactive during every stage of sleep."
+     },
+     {
+      "id": "2",
+      "text": "In some studies, people who slept seemed to understand the material better, not just remember it."
+     },
+     {
+      "id": "3",
+      "text": "Most of the studies were carried out with older adults."
+     },
+     {
+      "id": "4",
+      "text": "A lack of sleep may make it harder to learn new things the following day."
+     },
+     {
+      "id": "5",
+      "text": "Students who take a nap every day get higher exam marks than those who don't."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "F"
+     ],
+     "2": [
+      "T"
+     ],
+     "3": [
+      "F"
+     ],
+     "4": [
+      "T"
+     ],
+     "5": [
+      "NG"
+     ]
+    }
+   },
+   "explanation": "1: \"In some stages of sleep, parts of the brain are almost as active as when you're awake.\" 2: \"Sometimes they seem to understand the material better.\" 3: The studies are \"often done in labs with young, healthy volunteers.\" 4: \"losing sleep before learning seems to make it harder to take in new information the next day.\" 5: She says short naps \"may help\" memory, but she says nothing about daily naps or exam marks."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "Why does the speaker say \"sleep is not magic\"?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Because most people sleep too little to get any benefit."
+     },
+     {
+      "id": "b",
+      "text": "Because sleep cannot strengthen information that was never properly learned."
+     },
+     {
+      "id": "c",
+      "text": "Because the research on sleep has been proved wrong."
+     },
+     {
+      "id": "d",
+      "text": "Because exam results depend mainly on intelligence."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"Sleep is not magic. It won't help you remember something you never really learned in the first place.\" She does not say the research is wrong; she says the general pattern is \"fairly consistent\"."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "Which best describes the speaker's attitude to the research on sleep and memory?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "She is sure that it proves exactly how much sleep students need."
+     },
+     {
+      "id": "b",
+      "text": "She thinks it is too weak to give students any advice."
+     },
+     {
+      "id": "c",
+      "text": "She is careful about the details but confident about the general pattern."
+     },
+     {
+      "id": "d",
+      "text": "She believes only studies outside laboratories are useful."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "c"
+     ]
+    }
+   },
+   "explanation": "She warns \"we shouldn't claim more than the evidence shows\" and \"we can't say exactly how many hours\", but adds \"the general pattern is fairly consistent across many studies\" and then gives practical advice. So a and b are both wrong, and d is never suggested."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "all-nighter",
+   "pos": "noun",
+   "ipa": "/ˌɔːlˈnaɪtə/",
+   "definition": "a night when you stay awake to study or work",
+   "uzbek": "tun bo'yi uxlamay o'qish yoki ishlash",
+   "example": "A few of you are planning an all-nighter.",
+   "collocations": [
+    "pull an all-nighter",
+    "do an all-nighter"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "tell someone off",
+   "pos": "phrasal verb",
+   "ipa": "/tel ˈsʌmwʌn ɒf/",
+   "definition": "to speak angrily to someone because they did something wrong",
+   "uzbek": "koyimoq, tanbeh bermoq",
+   "example": "I'm not here to tell you off.",
+   "collocations": [
+    "get told off",
+    "tell somebody off for something"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "temporarily",
+   "pos": "adverb",
+   "ipa": "/ˈtemprərəli/",
+   "definition": "for a short time only",
+   "uzbek": "vaqtincha",
+   "example": "New information is stored only temporarily.",
+   "collocations": [
+    "temporarily closed",
+    "stored temporarily"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "consolidation",
+   "pos": "noun",
+   "ipa": "/kənˌsɒlɪˈdeɪʃn/",
+   "definition": "the process of making something stronger and more lasting",
+   "uzbek": "mustahkamlash, mustahkamlanish",
+   "example": "Researchers call this process consolidation.",
+   "collocations": [
+    "memory consolidation",
+    "a period of consolidation"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "consistent",
+   "pos": "adjective",
+   "ipa": "/kənˈsɪstənt/",
+   "definition": "staying the same in different situations or studies",
+   "uzbek": "izchil, bir xil",
+   "example": "The general pattern is fairly consistent across many studies.",
+   "collocations": [
+    "consistent results",
+    "consistent with"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "cram",
+   "pos": "verb",
+   "ipa": "/kræm/",
+   "definition": "to study a lot in a very short time just before an exam",
+   "uzbek": "imtihon oldidan shoshilib yodlamoq",
+   "example": "Don't cram your revision into one long night.",
+   "collocations": [
+    "cram for an exam",
+    "cram something into"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "temptation",
+   "pos": "noun",
+   "ipa": "/tempˈteɪʃn/",
+   "definition": "a strong wish to do something, often something that is not wise",
+   "uzbek": "vasvasa, kuchli xohish",
+   "example": "The temptation is to keep going until three in the morning.",
+   "collocations": [
+    "resist the temptation",
+    "a strong temptation"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "well rested",
+   "pos": "adjective",
+   "ipa": "/wel ˈrestɪd/",
+   "definition": "having had enough sleep or rest",
+   "uzbek": "yaxshi dam olgan",
+   "example": "Walking into an exam well rested is worth more than panic reading.",
+   "collocations": [
+    "feel well rested",
+    "arrive well rested"
+   ],
+   "cefr": "B2",
+   "approved": true
+  }
+ ]
+}

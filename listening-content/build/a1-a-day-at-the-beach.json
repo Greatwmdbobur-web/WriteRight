@@ -1,0 +1,504 @@
+{
+ "slug": "a1-a-day-at-the-beach",
+ "title": "A Day at the Beach",
+ "summary": "Lucy and her family spend a hot Sunday at the beach. Listen for what they do, eat and find.",
+ "level": "A1",
+ "content_type": "story",
+ "accent": "british",
+ "categories": [
+  "short-stories",
+  "everyday-english",
+  "british-english"
+ ],
+ "pre_listening": {
+  "intro": "Lucy is ten years old. She tells us about a Sunday at the beach with her family.",
+  "warmup": [
+   "Do you like the beach or the mountains?",
+   "What do you eat on a hot day?"
+  ],
+  "prediction": [
+   "What can a family do at the beach? Make a list: swim, ..."
+  ],
+  "tips": [
+   "Listen for words like first, then and after lunch. They tell you the order."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Do you go to a beach, a lake or a river in summer?",
+   "What do you like to eat on a day out?"
+  ],
+  "speaking": [
+   "Tell a partner about a day out with your family. Where do you go? What do you do?"
+  ],
+  "writing": "Write 5 sentences about a day out with your family. Use first, then and after lunch."
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 1,
+ "duration_band": "short",
+ "duration_sec": 92,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Lucy",
+   "role": "Storyteller, ten years old",
+   "accent": "british"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/a1-a-day-at-the-beach.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 5.06,
+   "speaker": "A"
+  },
+  {
+   "start": 6.06,
+   "end": 9.56,
+   "speaker": "A"
+  },
+  {
+   "start": 10.56,
+   "end": 13.89,
+   "speaker": "A"
+  },
+  {
+   "start": 14.89,
+   "end": 18.62,
+   "speaker": "A"
+  },
+  {
+   "start": 19.62,
+   "end": 22.88,
+   "speaker": "A"
+  },
+  {
+   "start": 23.88,
+   "end": 27.94,
+   "speaker": "A"
+  },
+  {
+   "start": 28.94,
+   "end": 32.86,
+   "speaker": "A"
+  },
+  {
+   "start": 33.86,
+   "end": 37.06,
+   "speaker": "A"
+  },
+  {
+   "start": 38.06,
+   "end": 41.86,
+   "speaker": "A"
+  },
+  {
+   "start": 42.86,
+   "end": 45.97,
+   "speaker": "A"
+  },
+  {
+   "start": 46.97,
+   "end": 51.56,
+   "speaker": "A"
+  },
+  {
+   "start": 52.56,
+   "end": 56.68,
+   "speaker": "A"
+  },
+  {
+   "start": 57.68,
+   "end": 60.15,
+   "speaker": "A"
+  },
+  {
+   "start": 61.15,
+   "end": 64.31,
+   "speaker": "A"
+  },
+  {
+   "start": 65.31,
+   "end": 69.7,
+   "speaker": "A"
+  },
+  {
+   "start": 70.7,
+   "end": 73.97,
+   "speaker": "A"
+  },
+  {
+   "start": 74.97,
+   "end": 80.39,
+   "speaker": "A"
+  },
+  {
+   "start": 81.39,
+   "end": 84.27,
+   "speaker": "A"
+  },
+  {
+   "start": 85.27,
+   "end": 88.59,
+   "speaker": "A"
+  },
+  {
+   "start": 89.59,
+   "end": 91.66,
+   "speaker": "A"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 5.06,
+   "speaker": "A",
+   "text": "Hello. My name is Lucy, and I'm ten years old."
+  },
+  {
+   "start": 6.06,
+   "end": 9.56,
+   "speaker": "A",
+   "text": "Today is Sunday, and it's very hot."
+  },
+  {
+   "start": 10.56,
+   "end": 13.89,
+   "speaker": "A",
+   "text": "My family and I are at the beach."
+  },
+  {
+   "start": 14.89,
+   "end": 18.62,
+   "speaker": "A",
+   "text": "We go there by car. It takes one hour."
+  },
+  {
+   "start": 19.62,
+   "end": 22.88,
+   "speaker": "A",
+   "text": "My dad has a big blue umbrella."
+  },
+  {
+   "start": 23.88,
+   "end": 27.94,
+   "speaker": "A",
+   "text": "My mum has a bag with sandwiches and water."
+  },
+  {
+   "start": 28.94,
+   "end": 32.86,
+   "speaker": "A",
+   "text": "First, my brother Ben and I swim in the sea."
+  },
+  {
+   "start": 33.86,
+   "end": 37.06,
+   "speaker": "A",
+   "text": "The water is cold, but it's fun."
+  },
+  {
+   "start": 38.06,
+   "end": 41.86,
+   "speaker": "A",
+   "text": "Then we make a sandcastle. It's very big!"
+  },
+  {
+   "start": 42.86,
+   "end": 45.97,
+   "speaker": "A",
+   "text": "At one o'clock, we eat our lunch."
+  },
+  {
+   "start": 46.97,
+   "end": 51.56,
+   "speaker": "A",
+   "text": "We have cheese sandwiches, apples and orange juice."
+  },
+  {
+   "start": 52.56,
+   "end": 56.68,
+   "speaker": "A",
+   "text": "After lunch, Dad is sleeping under the umbrella."
+  },
+  {
+   "start": 57.68,
+   "end": 60.15,
+   "speaker": "A",
+   "text": "Mum is reading a book."
+  },
+  {
+   "start": 61.15,
+   "end": 64.31,
+   "speaker": "A",
+   "text": "Ben and I are looking for shells."
+  },
+  {
+   "start": 65.31,
+   "end": 69.7,
+   "speaker": "A",
+   "text": "I find seven white shells. Ben finds three."
+  },
+  {
+   "start": 70.7,
+   "end": 73.97,
+   "speaker": "A",
+   "text": "At four o'clock, we buy ice cream."
+  },
+  {
+   "start": 74.97,
+   "end": 80.39,
+   "speaker": "A",
+   "text": "My ice cream is chocolate. Ben's ice cream is strawberry."
+  },
+  {
+   "start": 81.39,
+   "end": 84.27,
+   "speaker": "A",
+   "text": "At six o'clock, we go home."
+  },
+  {
+   "start": 85.27,
+   "end": 88.59,
+   "speaker": "A",
+   "text": "We are tired, but we are very happy."
+  },
+  {
+   "start": 89.59,
+   "end": 91.66,
+   "speaker": "A",
+   "text": "I love the beach!"
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "type": "ordering",
+   "prompt": "Put Lucy's day in the correct order.",
+   "data": {
+    "events": [
+     {
+      "id": "a",
+      "text": "Lucy and Ben swim in the sea."
+     },
+     {
+      "id": "b",
+      "text": "The family eats lunch."
+     },
+     {
+      "id": "c",
+      "text": "They buy ice cream."
+     },
+     {
+      "id": "d",
+      "text": "Lucy and Ben make a sandcastle."
+     },
+     {
+      "id": "e",
+      "text": "Lucy and Ben look for shells."
+     }
+    ]
+   },
+   "answer": {
+    "order": [
+     "a",
+     "d",
+     "b",
+     "e",
+     "c"
+    ]
+   },
+   "explanation": "\"First, my brother Ben and I swim in the sea.\" \"Then we make a sandcastle.\" \"At one o'clock, we eat our lunch.\" After lunch \"Ben and I are looking for shells.\" \"At four o'clock, we buy ice cream.\""
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Are these sentences true or false?",
+   "data": {
+    "mode": "tf",
+    "statements": [
+     {
+      "id": "1",
+      "text": "It is cold today."
+     },
+     {
+      "id": "2",
+      "text": "The family goes to the beach by car."
+     },
+     {
+      "id": "3",
+      "text": "Dad reads a book after lunch."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "F"
+     ],
+     "2": [
+      "T"
+     ],
+     "3": [
+      "F"
+     ]
+    }
+   },
+   "explanation": "1: Lucy says \"it's very hot\". Only the sea water is cold. 2: \"We go there by car.\" 3: \"Dad is sleeping under the umbrella. Mum is reading a book.\" Mum reads, not Dad."
+  },
+  {
+   "type": "short_answer",
+   "prompt": "Answer the questions. Write ONE WORD or A NUMBER.",
+   "data": {
+    "max_words": 1,
+    "items": [
+     {
+      "id": "1",
+      "text": "How old is Lucy?"
+     },
+     {
+      "id": "2",
+      "text": "How many shells does Lucy find?"
+     },
+     {
+      "id": "3",
+      "text": "What flavour is Ben's ice cream?"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "10",
+      "ten"
+     ],
+     "2": [
+      "7",
+      "seven"
+     ],
+     "3": [
+      "strawberry"
+     ]
+    }
+   },
+   "explanation": "\"I'm ten years old.\" / \"I find seven white shells. Ben finds three.\" Three is Ben's number, not Lucy's. / \"Ben's ice cream is strawberry.\" Lucy's ice cream is chocolate."
+  },
+  {
+   "type": "gap_fill",
+   "prompt": "Complete the sentences with ONE word from the story.",
+   "data": {
+    "text": "Dad has a big blue [[1]].\nThe water in the sea is [[2]], but it's fun.",
+    "max_words": 1
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "umbrella"
+     ],
+     "2": [
+      "cold"
+     ]
+    }
+   },
+   "explanation": "\"My dad has a big blue umbrella.\" / \"The water is cold, but it's fun.\""
+  }
+ ],
+ "vocab": [
+  {
+   "word": "beach",
+   "pos": "noun",
+   "ipa": "/biːtʃ/",
+   "definition": "the land with sand next to the sea",
+   "uzbek": "plyaj, dengiz sohili",
+   "example": "My family and I are at the beach.",
+   "collocations": [
+    "at the beach",
+    "go to the beach"
+   ],
+   "cefr": "A1",
+   "approved": true
+  },
+  {
+   "word": "sea",
+   "pos": "noun",
+   "ipa": "/siː/",
+   "definition": "a very big area of salt water",
+   "uzbek": "dengiz",
+   "example": "Ben and I swim in the sea.",
+   "collocations": [
+    "swim in the sea",
+    "by the sea"
+   ],
+   "cefr": "A1",
+   "approved": true
+  },
+  {
+   "word": "umbrella",
+   "pos": "noun",
+   "ipa": "/ʌmˈbrelə/",
+   "definition": "a thing you hold or put up to stop the sun or rain",
+   "uzbek": "soyabon",
+   "example": "Dad is sleeping under the umbrella.",
+   "collocations": [
+    "under the umbrella",
+    "a beach umbrella"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "sandcastle",
+   "pos": "noun",
+   "ipa": "/ˈsændkɑːsl/",
+   "definition": "a small castle that children make from sand",
+   "uzbek": "qumdan yasalgan qasr",
+   "example": "Then we make a sandcastle.",
+   "collocations": [
+    "make a sandcastle",
+    "a big sandcastle"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "shell",
+   "pos": "noun",
+   "ipa": "/ʃel/",
+   "definition": "the hard outside part of a small sea animal; you find shells on the beach",
+   "uzbek": "chig'anoq",
+   "example": "I find seven white shells.",
+   "collocations": [
+    "look for shells",
+    "a white shell"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "tired",
+   "pos": "adjective",
+   "ipa": "/ˈtaɪəd/",
+   "definition": "wanting to rest or sleep",
+   "uzbek": "charchagan",
+   "example": "We are tired, but we are very happy.",
+   "collocations": [
+    "very tired",
+    "feel tired"
+   ],
+   "cefr": "A1",
+   "approved": true
+  }
+ ]
+}

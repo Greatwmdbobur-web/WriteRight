@@ -1,0 +1,76 @@
+{
+ "slug": "a2-the-city-museum-tour",
+ "title": "A Tour of the City Museum",
+ "summary": "A museum guide welcomes a group, explains the rules and describes three rooms. Listen for times, places and what you can see.",
+ "level": "A2", "content_type": "monologue", "accent": "british", "difficulty": 2, "featured": false,
+ "categories": ["history", "travel", "british-english"],
+ "speakers": [
+  {"id": "A", "name": "Peter", "role": "Museum guide", "voice": "bm_george", "accent": "british"}
+ ],
+ "settings": {"transcript": "after", "exam_max_plays": 2, "exam_allow_pause": false},
+ "pre_listening": {
+  "intro": "Peter is a guide at Westbridge City Museum. Before the tour, he tells the visitors the rules and the plan for the tour.",
+  "warmup": ["When did you last visit a museum? What did you see there?", "What rules do museums usually have?"],
+  "prediction": ["What objects do you think a city museum shows? Make a list of three."]
+ },
+ "lines": [
+  {"s": "A", "t": "Good morning, everyone, and welcome to Westbridge City Museum. My name's Peter, and I'm your guide today."},
+  {"s": "A", "t": "The tour takes about forty-five minutes, and it finishes here, at the front desk."},
+  {"s": "A", "t": "Before we start, here are a few rules."},
+  {"s": "A", "t": "Please don't touch the objects, and please don't eat or drink in the rooms."},
+  {"s": "A", "t": "You can take photos, but please don't use a flash."},
+  {"s": "A", "t": "Big bags must go in the lockers next to the toilets. The lockers are free."},
+  {"s": "A", "t": "Right, let's begin. Our first room is the Old Town Room, on the ground floor."},
+  {"s": "A", "t": "Here you can see a model of the city five hundred years ago. It was much smaller than today, with only one bridge."},
+  {"s": "A", "t": "Next, we're going upstairs to the first floor, to the River Room."},
+  {"s": "A", "t": "In the past, the river was very important for the city. Boats carried wool and fish to other towns."},
+  {"s": "A", "t": "There's an old wooden boat in the middle of the room. It's the biggest object in the museum."},
+  {"s": "A", "t": "After the River Room, we'll visit the Toy Room. Children usually love this room the most."},
+  {"s": "A", "t": "The toys are about one hundred years old. There are dolls, trains and a beautiful wooden horse."},
+  {"s": "A", "t": "At the end of the tour, you can visit the shop and the café on the ground floor."},
+  {"s": "A", "t": "The museum is open from nine thirty to five thirty, Tuesday to Sunday. It's closed on Mondays."},
+  {"s": "A", "t": "On Thursdays, we stay open later, until eight o'clock in the evening."},
+  {"s": "A", "t": "Oh, and one more thing. Entry to the museum is free for students, so bring your student card next time."},
+  {"s": "A", "t": "OK, follow me, please."}
+ ],
+ "questions": [
+  {"type": "matching_information", "prompt": "What can visitors see in each room? There is one extra answer.",
+   "data": {"items": [{"id": "1", "text": "the Old Town Room"}, {"id": "2", "text": "the River Room"}, {"id": "3", "text": "the Toy Room"}],
+            "options": [{"id": "a", "text": "a model of the city"}, {"id": "b", "text": "an old wooden boat"}, {"id": "c", "text": "a wooden horse"}, {"id": "d", "text": "old paintings of the river"}]},
+   "answer": {"items": {"1": ["a"], "2": ["b"], "3": ["c"]}},
+   "explanation": "Old Town Room: \"a model of the city five hundred years ago\". River Room: \"an old wooden boat in the middle of the room\". Toy Room: \"dolls, trains and a beautiful wooden horse\". Peter never talks about paintings."},
+  {"type": "true_false_not_given", "prompt": "Are these sentences true or false?",
+   "data": {"mode": "tf", "statements": [
+     {"id": "1", "text": "Visitors can take photos with a flash."},
+     {"id": "2", "text": "Visitors don't pay for the lockers."},
+     {"id": "3", "text": "The tour finishes in the café."},
+     {"id": "4", "text": "The River Room is on the first floor."}]},
+   "answer": {"items": {"1": ["F"], "2": ["T"], "3": ["F"], "4": ["T"]}},
+   "explanation": "1: \"You can take photos, but please don't use a flash.\" 2: \"The lockers are free.\" 3: The tour \"finishes here, at the front desk\"; visitors can go to the café after it. 4: \"we're going upstairs to the first floor, to the River Room\"."},
+  {"type": "number_recognition", "prompt": "Listen for the numbers. Write a number or a time, for example 7 or 6:15.",
+   "data": {"items": [{"id": "1", "text": "The tour takes about ... minutes."}, {"id": "2", "text": "The museum opens at"}, {"id": "3", "text": "On Thursdays the museum closes at"}, {"id": "4", "text": "The toys are about ... years old."}]},
+   "answer": {"items": {"1": ["45", "forty-five", "forty five"], "2": ["9:30", "9.30", "09:30", "nine thirty"], "3": ["8", "8:00", "8.00", "20:00", "8 pm", "8pm", "eight"], "4": ["100", "one hundred", "a hundred"]}},
+   "explanation": "\"about forty-five minutes\" / \"open from nine thirty to five thirty\" / \"On Thursdays, we stay open later, until eight o'clock in the evening\" / \"The toys are about one hundred years old.\" Five thirty is the closing time on other days."},
+  {"type": "sentence_completion", "prompt": "Complete the sentences. Write ONE WORD for each answer.",
+   "data": {"max_words": 1, "text": "Five hundred years ago, the city had only one [[1]].\nIn the past, boats carried wool and [[2]] to other towns.\nVisitors must put big bags in the [[3]].\nEntry to the museum is free for [[4]]."},
+   "answer": {"items": {"1": ["bridge"], "2": ["fish"], "3": ["lockers", "locker"], "4": ["students"]}},
+   "explanation": "\"with only one bridge\" / \"Boats carried wool and fish\" / \"Big bags must go in the lockers\" / \"Entry to the museum is free for students\"."},
+  {"type": "multiple_choice", "prompt": "On which day is the museum closed?",
+   "data": {"options": [{"id": "a", "text": "Sunday"}, {"id": "b", "text": "Monday"}, {"id": "c", "text": "Thursday"}]},
+   "answer": {"items": {"q": ["b"]}},
+   "explanation": "\"It's closed on Mondays.\" It is open \"Tuesday to Sunday\", and on Thursdays it stays open later."}
+ ],
+ "vocab": [
+  {"word": "guide", "pos": "noun", "ipa": "/ɡaɪd/", "definition": "a person who shows a place to visitors and tells them about it", "uzbek": "gid, yo'lboshchi", "example": "My name's Peter, and I'm your guide today.", "collocations": ["a tour guide", "a museum guide"], "cefr": "A2", "approved": true},
+  {"word": "object", "pos": "noun", "ipa": "/ˈɒbdʒɪkt/", "definition": "a thing that you can see and touch", "uzbek": "buyum, narsa", "example": "Please don't touch the objects.", "collocations": ["an old object", "the biggest object"], "cefr": "A2", "approved": true},
+  {"word": "locker", "pos": "noun", "ipa": "/ˈlɒkə/", "definition": "a small cupboard with a key where you can leave your things", "uzbek": "qulflanadigan javon (shkafcha)", "example": "Big bags must go in the lockers next to the toilets.", "collocations": ["leave your bag in a locker", "a free locker"], "cefr": "B1", "approved": true},
+  {"word": "ground floor", "pos": "noun", "ipa": "/ˌɡraʊnd ˈflɔː/", "definition": "the floor of a building at the same level as the street (American English: first floor)", "uzbek": "birinchi qavat (yer bilan bir sathda)", "example": "Our first room is the Old Town Room, on the ground floor.", "collocations": ["on the ground floor"], "cefr": "A2", "approved": true},
+  {"word": "wooden", "pos": "adjective", "ipa": "/ˈwʊdn/", "definition": "made of wood", "uzbek": "yog'ochdan yasalgan", "example": "There's an old wooden boat in the middle of the room.", "collocations": ["a wooden boat", "a wooden horse"], "cefr": "A2", "approved": true},
+  {"word": "entry", "pos": "noun", "ipa": "/ˈentri/", "definition": "the right to go into a place", "uzbek": "kirish (kirish huquqi)", "example": "Entry to the museum is free for students.", "collocations": ["free entry", "entry ticket"], "cefr": "B1", "approved": true}
+ ],
+ "post_listening": {
+  "discussion": ["Which room in this museum would you like to visit first? Why?", "Is there a museum in your city? What can visitors see there?"],
+  "speaking": ["You are a guide in a museum in your town. Welcome a group, give two rules and describe one room."],
+  "writing": "Write a short notice (40–60 words) for a museum: opening times, prices and three rules."
+ }
+}

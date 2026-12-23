@@ -1,0 +1,531 @@
+{
+ "slug": "a1-buying-a-train-ticket",
+ "title": "A Ticket to Brighton",
+ "summary": "Sara buys a train ticket at a station ticket office. Listen for the price, the time and the platform.",
+ "level": "A1",
+ "content_type": "conversation",
+ "accent": "british",
+ "categories": [
+  "travel",
+  "conversations",
+  "british-english"
+ ],
+ "pre_listening": {
+  "intro": "You are going to hear a woman at a train station. She buys a ticket.",
+  "warmup": [
+   "Do you often travel by train?",
+   "Where do you buy a train ticket in your city?"
+  ],
+  "prediction": [
+   "What questions do people ask at a ticket office? Make a list: What time...? How much...?"
+  ],
+  "tips": [
+   "Listen for numbers: prices, times and platforms.",
+   "Sara asks a question when she is not sure. Listen to the answer carefully."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Do you like travelling by train, bus or car? Why?",
+   "What do you take with you on a long journey?"
+  ],
+  "speaking": [
+   "Work with a partner. One person works at the ticket office. Buy a ticket to a city in your country. Ask about the price, the time and the platform."
+  ],
+  "writing": "Write 4–5 sentences about a train or bus journey you know: where you go, the time and the price."
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 1,
+ "duration_band": "short",
+ "duration_sec": 108,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Peter",
+   "role": "Ticket office worker",
+   "accent": "british"
+  },
+  {
+   "id": "B",
+   "name": "Sara",
+   "role": "Passenger",
+   "accent": "british"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/a1-buying-a-train-ticket.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 3.63,
+   "speaker": "A"
+  },
+  {
+   "start": 4.88,
+   "end": 8.95,
+   "speaker": "B"
+  },
+  {
+   "start": 10.2,
+   "end": 12.57,
+   "speaker": "A"
+  },
+  {
+   "start": 13.82,
+   "end": 17.62,
+   "speaker": "B"
+  },
+  {
+   "start": 18.87,
+   "end": 25.31,
+   "speaker": "A"
+  },
+  {
+   "start": 26.56,
+   "end": 30.72,
+   "speaker": "B"
+  },
+  {
+   "start": 31.97,
+   "end": 34.02,
+   "speaker": "A"
+  },
+  {
+   "start": 35.27,
+   "end": 38.75,
+   "speaker": "B"
+  },
+  {
+   "start": 40.0,
+   "end": 43.41,
+   "speaker": "A"
+  },
+  {
+   "start": 44.66,
+   "end": 48.05,
+   "speaker": "B"
+  },
+  {
+   "start": 49.3,
+   "end": 51.14,
+   "speaker": "A"
+  },
+  {
+   "start": 52.39,
+   "end": 55.03,
+   "speaker": "B"
+  },
+  {
+   "start": 56.28,
+   "end": 58.67,
+   "speaker": "A"
+  },
+  {
+   "start": 59.92,
+   "end": 62.59,
+   "speaker": "B"
+  },
+  {
+   "start": 63.84,
+   "end": 69.45,
+   "speaker": "A"
+  },
+  {
+   "start": 70.7,
+   "end": 75.22,
+   "speaker": "B"
+  },
+  {
+   "start": 76.47,
+   "end": 81.17,
+   "speaker": "A"
+  },
+  {
+   "start": 82.42,
+   "end": 87.62,
+   "speaker": "B"
+  },
+  {
+   "start": 88.87,
+   "end": 95.12,
+   "speaker": "A"
+  },
+  {
+   "start": 96.37,
+   "end": 100.51,
+   "speaker": "B"
+  },
+  {
+   "start": 101.76,
+   "end": 106.9,
+   "speaker": "A"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 3.63,
+   "speaker": "A",
+   "text": "Good morning. Can I help you?"
+  },
+  {
+   "start": 4.88,
+   "end": 8.95,
+   "speaker": "B",
+   "text": "Yes, please. A ticket to Brighton, please."
+  },
+  {
+   "start": 10.2,
+   "end": 12.57,
+   "speaker": "A",
+   "text": "Single or return?"
+  },
+  {
+   "start": 13.82,
+   "end": 17.62,
+   "speaker": "B",
+   "text": "Return, please. I'm coming back tonight."
+  },
+  {
+   "start": 18.87,
+   "end": 25.31,
+   "speaker": "A",
+   "text": "OK. One adult return to Brighton. That's twenty-four pounds."
+  },
+  {
+   "start": 26.56,
+   "end": 30.72,
+   "speaker": "B",
+   "text": "Twenty-four pounds. Can I pay by card?"
+  },
+  {
+   "start": 31.97,
+   "end": 34.02,
+   "speaker": "A",
+   "text": "Yes, of course."
+  },
+  {
+   "start": 35.27,
+   "end": 38.75,
+   "speaker": "B",
+   "text": "Thank you. What time is the next train?"
+  },
+  {
+   "start": 40.0,
+   "end": 43.41,
+   "speaker": "A",
+   "text": "The next train is at ten fifteen."
+  },
+  {
+   "start": 44.66,
+   "end": 48.05,
+   "speaker": "B",
+   "text": "Ten fifteen. And which platform?"
+  },
+  {
+   "start": 49.3,
+   "end": 51.14,
+   "speaker": "A",
+   "text": "Platform six."
+  },
+  {
+   "start": 52.39,
+   "end": 55.03,
+   "speaker": "B",
+   "text": "Sorry, six or seven?"
+  },
+  {
+   "start": 56.28,
+   "end": 58.67,
+   "speaker": "A",
+   "text": "Six. Platform six."
+  },
+  {
+   "start": 59.92,
+   "end": 62.59,
+   "speaker": "B",
+   "text": "How long is the journey?"
+  },
+  {
+   "start": 63.84,
+   "end": 69.45,
+   "speaker": "A",
+   "text": "It's about one hour. You arrive at quarter past eleven."
+  },
+  {
+   "start": 70.7,
+   "end": 75.22,
+   "speaker": "B",
+   "text": "Great. And what time is the last train back tonight?"
+  },
+  {
+   "start": 76.47,
+   "end": 81.17,
+   "speaker": "A",
+   "text": "The last train from Brighton is at ten thirty."
+  },
+  {
+   "start": 82.42,
+   "end": 87.62,
+   "speaker": "B",
+   "text": "Ten thirty. OK. Is there a café on the train?"
+  },
+  {
+   "start": 88.87,
+   "end": 95.12,
+   "speaker": "A",
+   "text": "No, there isn't. But there's a café next to platform two."
+  },
+  {
+   "start": 96.37,
+   "end": 100.51,
+   "speaker": "B",
+   "text": "Good. I want a coffee. Thank you very much."
+  },
+  {
+   "start": 101.76,
+   "end": 106.9,
+   "speaker": "A",
+   "text": "You're welcome. Here's your ticket. Have a good trip!"
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "type": "multiple_choice",
+   "prompt": "What ticket does Sara buy?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "A single ticket"
+     },
+     {
+      "id": "b",
+      "text": "A return ticket"
+     },
+     {
+      "id": "c",
+      "text": "A child's ticket"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "Sara says: \"Return, please. I'm coming back tonight.\" Peter says \"One adult return\", so it is not a single ticket or a child's ticket."
+  },
+  {
+   "type": "number_recognition",
+   "prompt": "Listen for the numbers. Write them as numbers, for example £5 or 9:45.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "The ticket costs £"
+     },
+     {
+      "id": "2",
+      "text": "The next train leaves at"
+     },
+     {
+      "id": "3",
+      "text": "The train leaves from platform"
+     },
+     {
+      "id": "4",
+      "text": "The last train back from Brighton is at"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "24",
+      "£24",
+      "24.00",
+      "twenty-four",
+      "twenty four"
+     ],
+     "2": [
+      "10:15",
+      "10.15",
+      "ten fifteen"
+     ],
+     "3": [
+      "6",
+      "six"
+     ],
+     "4": [
+      "10:30",
+      "10.30",
+      "ten thirty",
+      "22:30"
+     ]
+    }
+   },
+   "explanation": "\"That's twenty-four pounds.\" / \"The next train is at ten fifteen.\" / \"Six. Platform six.\" Sara asks \"six or seven?\", but the answer is six. / \"The last train from Brighton is at ten thirty.\""
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Are these sentences true or false?",
+   "data": {
+    "mode": "tf",
+    "statements": [
+     {
+      "id": "1",
+      "text": "Sara can pay by card."
+     },
+     {
+      "id": "2",
+      "text": "The journey is about two hours."
+     },
+     {
+      "id": "3",
+      "text": "There is a café on the train."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "T"
+     ],
+     "2": [
+      "F"
+     ],
+     "3": [
+      "F"
+     ]
+    }
+   },
+   "explanation": "1: \"Can I pay by card?\" \"Yes, of course.\" 2: \"It's about one hour.\" 3: \"Is there a café on the train?\" \"No, there isn't.\""
+  },
+  {
+   "type": "gap_fill",
+   "prompt": "Complete the sentences with ONE word from the conversation.",
+   "data": {
+    "text": "The train arrives in Brighton at quarter past [[1]].\nThere is a café next to platform [[2]].\nSara wants a [[3]].",
+    "max_words": 1
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "eleven",
+      "11"
+     ],
+     "2": [
+      "two",
+      "2"
+     ],
+     "3": [
+      "coffee"
+     ]
+    }
+   },
+   "explanation": "\"You arrive at quarter past eleven.\" / \"There's a café next to platform two.\" / \"I want a coffee.\""
+  }
+ ],
+ "vocab": [
+  {
+   "word": "ticket",
+   "pos": "noun",
+   "ipa": "/ˈtɪkɪt/",
+   "definition": "a small paper or card that shows you paid to travel",
+   "uzbek": "chipta",
+   "example": "A ticket to Brighton, please.",
+   "collocations": [
+    "buy a ticket",
+    "train ticket"
+   ],
+   "cefr": "A1",
+   "approved": true
+  },
+  {
+   "word": "single",
+   "pos": "adjective",
+   "ipa": "/ˈsɪŋɡl/",
+   "definition": "a ticket for going to a place, but not coming back",
+   "uzbek": "bir tomonga (chipta)",
+   "example": "Single or return?",
+   "collocations": [
+    "a single ticket",
+    "a single to London"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "return",
+   "pos": "noun",
+   "ipa": "/rɪˈtɜːn/",
+   "definition": "a ticket for going to a place and coming back",
+   "uzbek": "borib-kelish chiptasi",
+   "example": "One adult return to Brighton.",
+   "collocations": [
+    "a return ticket",
+    "an adult return"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "platform",
+   "pos": "noun",
+   "ipa": "/ˈplætfɔːm/",
+   "definition": "the place in a station where you get on a train",
+   "uzbek": "platforma, perron",
+   "example": "The train leaves from platform six.",
+   "collocations": [
+    "platform six",
+    "on the platform"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "journey",
+   "pos": "noun",
+   "ipa": "/ˈdʒɜːni/",
+   "definition": "travelling from one place to another",
+   "uzbek": "yo'l, safar",
+   "example": "How long is the journey?",
+   "collocations": [
+    "a long journey",
+    "a train journey"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "arrive",
+   "pos": "verb",
+   "ipa": "/əˈraɪv/",
+   "definition": "to get to a place",
+   "uzbek": "yetib kelmoq",
+   "example": "You arrive at quarter past eleven.",
+   "collocations": [
+    "arrive at the station",
+    "arrive late"
+   ],
+   "cefr": "A1",
+   "approved": true
+  }
+ ]
+}

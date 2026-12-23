@@ -1,0 +1,87 @@
+{
+ "slug": "b1-volunteering-at-the-animal-shelter",
+ "title": "Saturdays at the Animal Shelter",
+ "summary": "On a student radio show, Emily talks about volunteering at an animal shelter: the dirty jobs, the sad moments and the day an old dog finally found a home.",
+ "level": "B1", "content_type": "interview", "accent": "american", "difficulty": 3, "featured": false,
+ "categories": ["interviews", "nature-environment", "american-english"],
+ "speakers": [
+  {"id": "J", "name": "Jordan", "role": "Student radio host", "voice": "am_michael", "accent": "american"},
+  {"id": "E", "name": "Emily", "role": "Student volunteer", "voice": "af_bella", "accent": "american"}
+ ],
+ "settings": {"transcript": "after", "exam_max_plays": 2, "exam_allow_pause": false},
+ "pre_listening": {
+  "intro": "You will hear an interview on a university radio show called Campus Life. The guest volunteers at an animal shelter.",
+  "warmup": ["Have you ever done any volunteer work? What did you do?", "What happens to dogs and cats that have no home in your town?"],
+  "prediction": ["What jobs do you think volunteers do at an animal shelter? Make a list of three."]
+ },
+ "lines": [
+  {"s": "J", "t": "Welcome back to Campus Life. My guest today is Emily Carter, a second-year biology student who spends her Saturdays at the Greenfield Animal Shelter. Emily, thanks for coming in."},
+  {"s": "E", "t": "Thanks for having me, Jordan."},
+  {"s": "J", "t": "So, why did you start volunteering there?"},
+  {"s": "E", "t": "Honestly, I missed having animals around. I grew up with two dogs, but you can't keep pets in the dorms. A friend told me the shelter needed people, so I went along one weekend, and I've been going ever since."},
+  {"s": "J", "t": "What does a normal Saturday look like?"},
+  {"s": "E", "t": "I get there at eight. The first job is cleaning the dog kennels, which isn't glamorous at all. Then we walk the dogs, usually two at a time. After lunch I spend time with the cats, just sitting with them so they get used to people. And recently I've started taking photos of the animals for the shelter's website."},
+  {"s": "J", "t": "Why are the photos important?"},
+  {"s": "E", "t": "Because people choose a pet online first. A dark, blurry photo of a scared dog doesn't get anyone interested. A good photo can really change an animal's chances."},
+  {"s": "J", "t": "Did you need any training?"},
+  {"s": "E", "t": "Yes, there's a two-hour training session on your first day. And for the first month, new volunteers only clean and walk dogs. You don't work with the nervous animals until the staff know you."},
+  {"s": "J", "t": "What's the hardest part?"},
+  {"s": "E", "t": "Seeing animals wait a long time. Older dogs especially. People want puppies. We had a dog called Biscuit, a sweet old dog with a gray face, and he waited eleven months for a family."},
+  {"s": "J", "t": "Eleven months! Did he find one in the end?"},
+  {"s": "E", "t": "He did. A retired teacher came in looking for a quiet companion, and it was love at first sight. I'm not ashamed to say I cried when they left together."},
+  {"s": "J", "t": "Has volunteering changed you?"},
+  {"s": "E", "t": "Definitely. I've learned to be patient, and it's changed my plans. I used to want a job in a laboratory. Now I'm thinking seriously about becoming a vet."},
+  {"s": "J", "t": "Any advice for students who want to try it?"},
+  {"s": "E", "t": "Only do it if you can commit. The shelter asks for at least four hours a week for six months, because the animals need people they can trust. And if you can't volunteer, they always need old towels and blankets."}
+ ],
+ "questions": [
+  {"type": "note_completion", "prompt": "Complete the notes about volunteering at the shelter. Write ONE WORD or A NUMBER for each answer.",
+   "data": {"title": "Greenfield Animal Shelter: volunteer information", "max_words": 1, "text": "Day Emily volunteers: [[1]]\nTime she arrives: [[2]] o'clock\nLength of training session: [[3]] hours\nMinimum time asked: four hours a week for [[4]] months\nThings the shelter needs: old towels and [[5]]"},
+   "answer": {"items": {"1": ["Saturday", "Saturdays"], "2": ["eight", "8"], "3": ["two", "2"], "4": ["six", "6"], "5": ["blankets", "blanket"]}},
+   "explanation": "\"spends her Saturdays at the Greenfield Animal Shelter\" / \"I get there at eight\" / \"a two-hour training session\" / \"at least four hours a week for six months\" / \"they always need old towels and blankets\"."},
+  {"type": "multiple_choice", "prompt": "Why did Emily start volunteering?",
+   "data": {"options": [
+    {"id": "a", "text": "She needed experience for her biology course."},
+    {"id": "b", "text": "She wanted to be with animals again."},
+    {"id": "c", "text": "She wanted to adopt a dog from the shelter."}]},
+   "answer": {"items": {"q": ["b"]}},
+   "explanation": "\"Honestly, I missed having animals around.\" She studies biology, but she never says the course requires it. She can't keep pets in the dorms, so adopting a dog is not possible."},
+  {"type": "multiple_choice", "prompt": "According to Emily, why are good photos important?",
+   "data": {"options": [
+    {"id": "a", "text": "Most people first see the animals on the internet."},
+    {"id": "b", "text": "The shelter sells the photos to raise money."},
+    {"id": "c", "text": "They help the staff to recognise each animal."}]},
+   "answer": {"items": {"q": ["a"]}},
+   "explanation": "\"Because people choose a pet online first.\" A good photo \"can really change an animal's chances\". Nothing is said about selling photos or recognising animals."},
+  {"type": "true_false_not_given", "prompt": "True, False or Not Given?",
+   "data": {"mode": "tfng", "statements": [
+    {"id": "1", "text": "Emily enjoys cleaning the kennels."},
+    {"id": "2", "text": "New volunteers can work with nervous animals from the first day."},
+    {"id": "3", "text": "Biscuit was adopted by a retired teacher."},
+    {"id": "4", "text": "Emily has already applied to study to become a vet."}]},
+   "answer": {"items": {"1": ["F"], "2": ["F"], "3": ["T"], "4": ["NG"]}},
+   "explanation": "1: cleaning the kennels \"isn't glamorous at all\", so she doesn't enjoy it. 2: \"You don't work with the nervous animals until the staff know you.\" 3: \"A retired teacher came in looking for a quiet companion.\" 4: she is \"thinking seriously\" about it, but we don't know if she has applied."},
+  {"type": "short_answer", "prompt": "Answer the questions. Write NO MORE THAN THREE WORDS or A NUMBER.",
+   "data": {"max_words": 3, "items": [
+    {"id": "1", "text": "How many dogs did Emily have when she was growing up?"},
+    {"id": "2", "text": "How long did Biscuit wait for a family?"},
+    {"id": "3", "text": "What kind of job did Emily want before?"}]},
+   "answer": {"items": {"1": ["two", "2", "two dogs", "2 dogs"], "2": ["eleven months", "11 months"], "3": ["a laboratory job", "laboratory job", "a job in a laboratory", "in a laboratory", "lab job", "laboratory"]}},
+   "explanation": "\"I grew up with two dogs\" / \"he waited eleven months for a family\" / \"I used to want a job in a laboratory.\""}
+ ],
+ "vocab": [
+  {"word": "volunteer", "pos": "verb", "definition": "to work for an organisation without being paid", "uzbek": "ko'ngilli bo'lib ishlamoq", "example": "Why did you start volunteering there?", "ipa": "/ˌvɒlənˈtɪə/", "collocations": ["volunteer at a shelter", "volunteer your time"], "cefr": "B1", "approved": true},
+  {"word": "shelter", "pos": "noun", "definition": "a place where animals or people without a home are looked after", "uzbek": "boshpana, panohgoh", "example": "She spends her Saturdays at the Greenfield Animal Shelter.", "ipa": "/ˈʃeltə/", "collocations": ["animal shelter", "dogs' shelter"], "cefr": "B1", "approved": true},
+  {"word": "kennel", "pos": "noun", "definition": "a small house or space where a dog is kept", "uzbek": "it uychasi", "example": "The first job is cleaning the dog kennels.", "ipa": "/ˈkenl/", "collocations": ["clean the kennels", "dog kennel"], "cefr": "B2", "approved": true},
+  {"word": "glamorous", "pos": "adjective", "definition": "exciting and attractive, often connected with money or fame", "uzbek": "jozibali, hashamatli", "example": "Cleaning the kennels isn't glamorous at all.", "ipa": "/ˈɡlæmərəs/", "collocations": ["a glamorous job", "not very glamorous"], "cefr": "B2", "approved": true},
+  {"word": "companion", "pos": "noun", "definition": "a person or animal that you spend time with", "uzbek": "hamroh, do'st", "example": "A retired teacher came in looking for a quiet companion.", "ipa": "/kəmˈpæniən/", "collocations": ["a loyal companion", "travelling companion"], "cefr": "B2", "approved": true},
+  {"word": "patient", "pos": "adjective", "definition": "able to wait calmly without getting angry", "uzbek": "sabrli", "example": "I've learned to be patient.", "ipa": "/ˈpeɪʃnt/", "collocations": ["be patient with someone", "very patient"], "cefr": "B1", "approved": true},
+  {"word": "commit", "pos": "verb", "definition": "to promise to give your time or energy to something", "uzbek": "o'z zimmasiga olmoq, sodiq qolmoq", "example": "Only do it if you can commit.", "ipa": "/kəˈmɪt/", "collocations": ["commit to something", "fully commit"], "cefr": "B2", "approved": true}
+ ],
+ "post_listening": {
+  "discussion": ["Would you like to volunteer at an animal shelter? Why or why not?", "Why do you think older animals wait longer for a home?"],
+  "speaking": ["Imagine you are asking a shelter if you can volunteer. With a partner, role-play the conversation."],
+  "writing": "Write a short advert (80-100 words) asking students to volunteer at Greenfield Animal Shelter. Include what volunteers do and what the shelter asks for.",
+  "critical": ["Emily says volunteers must commit for six months. Is this fair, or does it stop busy students from helping?"]
+ }
+}

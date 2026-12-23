@@ -1,0 +1,77 @@
+{
+ "slug": "a2-renting-a-bike",
+ "title": "Renting a Bike by the Sea",
+ "summary": "Jenna, a tourist, rents a bike for the day in a seaside town. Listen for prices, times and the rules.",
+ "level": "A2", "content_type": "conversation", "accent": "mixed", "difficulty": 2, "featured": false,
+ "categories": ["travel", "conversations", "international-accents"],
+ "speakers": [
+  {"id": "A", "name": "Owen", "role": "Bike shop worker", "voice": "bm_fable", "accent": "british"},
+  {"id": "B", "name": "Jenna", "role": "Tourist from the United States", "voice": "af_nova", "accent": "american"}
+ ],
+ "settings": {"transcript": "after", "exam_max_plays": 2, "exam_allow_pause": false},
+ "pre_listening": {
+  "intro": "Jenna is on holiday in a small town by the sea in England. She goes to Harbour Bikes to rent a bike for the day.",
+  "warmup": ["Do you like cycling? Where do you ride a bike?", "What do you need to know before you rent a bike or a car?"],
+  "prediction": ["What rules do you think the bike shop has? Think of two."]
+ },
+ "lines": [
+  {"s": "A", "t": "Morning! Welcome to Harbour Bikes. Can I help you?"},
+  {"s": "B", "t": "Hi. Yes, I'd like to rent a bike for today, please. How much is it?"},
+  {"s": "A", "t": "It's four pounds an hour, or fifteen pounds for the whole day."},
+  {"s": "B", "t": "I want to ride along the coast to Kingsley Bay. How long does that take?"},
+  {"s": "A", "t": "About an hour each way. So the day price is better for you."},
+  {"s": "B", "t": "OK, the whole day, then. What time do you close?"},
+  {"s": "A", "t": "We close at six. Please bring the bike back before six, or you pay an extra five pounds."},
+  {"s": "B", "t": "Fine. Do I need to pay a deposit?"},
+  {"s": "A", "t": "Yes. The deposit is fifty pounds. You get it back when you return the bike."},
+  {"s": "B", "t": "Can I pay the deposit by card?"},
+  {"s": "A", "t": "Yes, card is fine. And I need to see some ID. A passport or a driving licence."},
+  {"s": "B", "t": "Here's my passport."},
+  {"s": "A", "t": "Thanks. OK, Jenna, which bike would you like? We have city bikes and mountain bikes."},
+  {"s": "B", "t": "The road along the coast is flat, isn't it?"},
+  {"s": "A", "t": "Mostly, yes. A city bike is fine. It's more comfortable, and it has a basket for your bag."},
+  {"s": "B", "t": "Perfect. Do I get a helmet?"},
+  {"s": "A", "t": "Yes, a helmet and a lock are free. Please always lock the bike when you stop. And remember, bikes aren't allowed on the beach."},
+  {"s": "B", "t": "OK. What do I do if I get a flat tire?"},
+  {"s": "A", "t": "Just call us. The number's on the bike. We'll come and help you."},
+  {"s": "B", "t": "Great. Oh, and is there a good place for lunch in Kingsley Bay?"},
+  {"s": "A", "t": "Yes, try the Blue Door Café, near the harbour. Their fish soup is excellent."},
+  {"s": "B", "t": "Thanks. See you before six!"}
+ ],
+ "questions": [
+  {"type": "note_completion", "prompt": "Complete Jenna's notes. Write ONE WORD or A NUMBER for each answer.",
+   "data": {"title": "Harbour Bikes – my notes", "max_words": 1,
+            "text": "Price for the whole day: £[[1]]\nBring the bike back before [[2]] o'clock\nDeposit: £[[3]] (I get it back)\nMy bike: a [[4]] bike with a basket\nLunch: Blue Door Café, try the fish [[5]]"},
+   "answer": {"items": {"1": ["fifteen", "15"], "2": ["six", "6"], "3": ["fifty", "50"], "4": ["city"], "5": ["soup"]}},
+   "explanation": "\"fifteen pounds for the whole day\" / \"bring the bike back before six\" / \"The deposit is fifty pounds\" / \"A city bike is fine\" / \"Their fish soup is excellent.\" Four pounds is the price for one hour, and five pounds is the extra cost if she is late."},
+  {"type": "multiple_choice", "prompt": "What does Jenna get for free? Choose TWO.",
+   "data": {"multi": true, "pick": 2, "options": [{"id": "a", "text": "a helmet"}, {"id": "b", "text": "a map"}, {"id": "c", "text": "a lock"}, {"id": "d", "text": "a bottle of water"}]},
+   "answer": {"items": {"q": ["a", "c"]}},
+   "explanation": "Owen says \"a helmet and a lock are free\". Nobody talks about a map or water."},
+  {"type": "true_false_not_given", "prompt": "Are these sentences true or false?",
+   "data": {"mode": "tf", "statements": [
+     {"id": "1", "text": "The ride to Kingsley Bay takes about one hour."},
+     {"id": "2", "text": "Jenna shows her driving licence."},
+     {"id": "3", "text": "Jenna can pay the deposit by card."},
+     {"id": "4", "text": "Jenna can ride the bike on the beach."}]},
+   "answer": {"items": {"1": ["T"], "2": ["F"], "3": ["T"], "4": ["F"]}},
+   "explanation": "1: \"About an hour each way.\" 2: Owen asks for \"A passport or a driving licence\", and she says \"Here's my passport.\" 3: \"Yes, card is fine.\" 4: \"bikes aren't allowed on the beach\"."},
+  {"type": "short_answer", "prompt": "Answer the questions. Write NO MORE THAN THREE WORDS or A NUMBER.",
+   "data": {"max_words": 3, "items": [{"id": "1", "text": "How much does the bike cost for one hour?"}, {"id": "2", "text": "What must Jenna do if she has a flat tire?"}, {"id": "3", "text": "Why is a city bike good for Jenna? Give ONE reason."}]},
+   "answer": {"items": {"1": ["four pounds", "£4", "4", "4 pounds", "four"], "2": ["call them", "call us", "call the shop", "call Harbour Bikes", "phone them", "call"], "3": ["more comfortable", "it's more comfortable", "comfortable", "it has a basket", "has a basket", "a basket", "the road is flat", "road is flat", "flat road"]}},
+   "explanation": "\"It's four pounds an hour.\" / \"Just call us. The number's on the bike.\" / \"It's more comfortable, and it has a basket for your bag\"; also the coast road is mostly flat."}
+ ],
+ "vocab": [
+  {"word": "rent", "pos": "verb", "ipa": "/rent/", "definition": "to pay money to use something for a short time", "uzbek": "ijaraga olmoq", "example": "I'd like to rent a bike for today, please.", "collocations": ["rent a bike", "rent a car"], "cefr": "A2", "approved": true},
+  {"word": "deposit", "pos": "noun", "ipa": "/dɪˈpɒzɪt/", "definition": "money you pay first and get back later when you return something", "uzbek": "garov puli, zaklad", "example": "The deposit is fifty pounds.", "collocations": ["pay a deposit", "get your deposit back"], "cefr": "B1", "approved": true},
+  {"word": "coast", "pos": "noun", "ipa": "/kəʊst/", "definition": "the land next to the sea", "uzbek": "qirg'oq, sohil", "example": "I want to ride along the coast to Kingsley Bay.", "collocations": ["along the coast", "on the coast"], "cefr": "A2", "approved": true},
+  {"word": "helmet", "pos": "noun", "ipa": "/ˈhelmɪt/", "definition": "a hard hat that keeps your head safe", "uzbek": "dubulg'a, kaska", "example": "Do I get a helmet?", "collocations": ["wear a helmet", "a bike helmet"], "cefr": "A2", "approved": true},
+  {"word": "flat", "pos": "adjective", "ipa": "/flæt/", "definition": "1. without hills; 2. (of a tyre) with no air in it", "uzbek": "tekis; (shina) teshilgan, havosi chiqqan", "example": "What do I do if I get a flat tire?", "collocations": ["a flat road", "a flat tyre"], "cefr": "A2", "approved": true},
+  {"word": "be allowed", "pos": "phrase", "ipa": "/bi əˈlaʊd/", "definition": "to have permission to do something", "uzbek": "ruxsat berilgan bo'lmoq", "example": "Bikes aren't allowed on the beach.", "collocations": ["not allowed", "allowed to enter"], "cefr": "A2", "approved": true}
+ ],
+ "post_listening": {
+  "discussion": ["Is cycling popular in your town? Why or why not?", "Is it a good idea for tourists to rent bikes? Why?"],
+  "speaking": ["Role-play: Student A works in a bike or car rental shop, Student B is a tourist. Ask about prices, times and rules."],
+  "writing": "Write a short message (40–60 words) to a friend. Invite them to rent bikes with you. Say where you will go, the price and what time you will meet."
+ }
+}

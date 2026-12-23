@@ -1,0 +1,78 @@
+{
+ "slug": "a1-my-favourite-food",
+ "title": "My Favourite Food",
+ "summary": "Three people talk about their favourite food and their meal times. Listen for food words and times.",
+ "level": "A1", "content_type": "monologue", "accent": "mixed", "difficulty": 1, "featured": false,
+ "categories": ["health-lifestyle", "everyday-english"],
+ "speakers": [
+  {"id": "L", "name": "Lola", "role": "Office worker", "voice": "bf_isabella", "accent": "british"},
+  {"id": "J", "name": "Jack", "role": "Teacher", "voice": "am_adam", "accent": "american"},
+  {"id": "D", "name": "Dilnoza", "role": "Student from Tashkent", "voice": "af_bella", "accent": "american"}
+ ],
+ "settings": {"transcript": "after", "exam_max_plays": 2, "exam_allow_pause": false},
+ "pre_listening": {
+  "intro": "You are going to hear three people. Each person talks about their favourite food and when they eat.",
+  "warmup": ["What is your favourite food?", "What time do you have breakfast?"],
+  "prediction": ["What food words do you think you will hear? Make a list."],
+  "tips": ["Listen for times: seven o'clock, half past seven.", "Listen for small words like don't. They change the meaning."]
+ },
+ "lines": [
+  {"s": "L", "t": "Hello, I'm Lola. My favourite food is pasta with tomato sauce."},
+  {"s": "L", "t": "I eat pasta two times a week."},
+  {"s": "L", "t": "I have breakfast at seven o'clock. I eat bread and an egg."},
+  {"s": "L", "t": "I have lunch at one o'clock at work."},
+  {"pause": 1},
+  {"s": "J", "t": "Hi, my name is Jack. I love fish. Fish is my favourite food."},
+  {"s": "J", "t": "I don't eat meat. I eat a lot of vegetables too."},
+  {"s": "J", "t": "I don't have breakfast. I just drink coffee in the morning."},
+  {"s": "J", "t": "I have a big dinner at eight o'clock in the evening."},
+  {"pause": 1},
+  {"s": "D", "t": "Hello! I'm Dilnoza, and I'm from Tashkent."},
+  {"s": "D", "t": "My favourite food is plov. It's rice with meat and carrots."},
+  {"s": "D", "t": "My family eats plov every Thursday."},
+  {"s": "D", "t": "I have breakfast at half past seven. I eat bread and drink green tea."},
+  {"s": "D", "t": "We have dinner together at seven o'clock."}
+ ],
+ "questions": [
+  {"type": "multiple_matching", "prompt": "Who says this? Choose ONE OR MORE people for each sentence.",
+   "data": {"multi": true, "items": [
+     {"id": "1", "text": "doesn't eat breakfast"},
+     {"id": "2", "text": "eats bread for breakfast"},
+     {"id": "3", "text": "doesn't eat meat"},
+     {"id": "4", "text": "loves a food with rice"}],
+    "options": [{"id": "L", "text": "Lola"}, {"id": "J", "text": "Jack"}, {"id": "D", "text": "Dilnoza"}]},
+   "answer": {"items": {"1": ["J"], "2": ["L", "D"], "3": ["J"], "4": ["D"]}},
+   "explanation": "1: Jack says \"I don't have breakfast. I just drink coffee.\" 2: Lola says \"I eat bread and an egg\" and Dilnoza says \"I eat bread and drink green tea\", so both are correct. 3: Jack says \"I don't eat meat.\" Dilnoza's plov has meat in it. 4: Dilnoza says plov is \"rice with meat and carrots\"."},
+  {"type": "true_false_not_given", "prompt": "Are these sentences true or false?",
+   "data": {"mode": "tf", "statements": [
+     {"id": "1", "text": "Lola eats pasta two times a week."},
+     {"id": "2", "text": "Jack drinks coffee in the morning."},
+     {"id": "3", "text": "Dilnoza's family has dinner at eight o'clock."}]},
+   "answer": {"items": {"1": ["T"], "2": ["T"], "3": ["F"]}},
+   "explanation": "1: \"I eat pasta two times a week.\" 2: \"I just drink coffee in the morning.\" 3: False. Dilnoza says \"We have dinner together at seven o'clock.\" Eight o'clock is Jack's dinner time."},
+  {"type": "number_recognition", "prompt": "Listen for the times. Write them as numbers, for example 9:00 or 9:30.",
+   "data": {"items": [
+     {"id": "1", "text": "Lola has lunch at"},
+     {"id": "2", "text": "Jack has dinner at"},
+     {"id": "3", "text": "Dilnoza has breakfast at"}]},
+   "answer": {"items": {"1": ["1:00", "1", "1.00", "13:00", "one o'clock", "one"], "2": ["8:00", "8", "8.00", "20:00", "eight o'clock", "eight"], "3": ["7:30", "7.30", "half past seven", "seven thirty"]}},
+   "explanation": "Lola: \"I have lunch at one o'clock at work.\" Jack: \"I have a big dinner at eight o'clock in the evening.\" Dilnoza: \"I have breakfast at half past seven.\" Half past seven is 7:30. Lola has breakfast at seven o'clock, not Dilnoza."},
+  {"type": "gap_fill", "prompt": "Complete the sentences with ONE word from the recording.",
+   "data": {"text": "Lola likes pasta with tomato [[1]].\nPlov is rice with meat and [[2]].\nDilnoza drinks green [[3]] for breakfast.", "max_words": 1},
+   "answer": {"items": {"1": ["sauce"], "2": ["carrots"], "3": ["tea"]}},
+   "explanation": "\"pasta with tomato sauce\" / \"rice with meat and carrots\" / \"I eat bread and drink green tea.\""}
+ ],
+ "vocab": [
+  {"word": "favourite", "pos": "adjective", "ipa": "/ˈfeɪvərɪt/", "definition": "the one you like most", "uzbek": "sevimli", "example": "My favourite food is pasta with tomato sauce.", "collocations": ["favourite food", "my favourite"], "cefr": "A1", "approved": true},
+  {"word": "breakfast", "pos": "noun", "ipa": "/ˈbrekfəst/", "definition": "the first meal of the day, in the morning", "uzbek": "nonushta", "example": "I have breakfast at seven o'clock.", "collocations": ["have breakfast", "for breakfast"], "cefr": "A1", "approved": true},
+  {"word": "vegetable", "pos": "noun", "ipa": "/ˈvedʒtəbl/", "definition": "a plant we eat, for example a carrot or a potato", "uzbek": "sabzavot", "example": "I eat a lot of vegetables too.", "collocations": ["fresh vegetables", "eat vegetables"], "cefr": "A1", "approved": true},
+  {"word": "meat", "pos": "noun", "ipa": "/miːt/", "definition": "food from an animal, for example beef or chicken", "uzbek": "go'sht", "example": "Jack doesn't eat meat.", "collocations": ["eat meat", "rice with meat"], "cefr": "A1", "approved": true},
+  {"word": "a lot of", "pos": "phrase", "ipa": "/ə ˈlɒt əv/", "definition": "many or much", "uzbek": "ko'p, juda ko'p", "example": "I eat a lot of vegetables.", "collocations": ["a lot of food", "a lot of people"], "cefr": "A1", "approved": true},
+  {"word": "together", "pos": "adverb", "ipa": "/təˈɡeðə/", "definition": "with other people", "uzbek": "birga", "example": "We have dinner together at seven o'clock.", "collocations": ["eat together", "have dinner together"], "cefr": "A1", "approved": true}
+ ],
+ "post_listening": {
+  "discussion": ["Who is most like you: Lola, Jack or Dilnoza? Why?", "What food does your family eat every week?"],
+  "speaking": ["Tell a partner about your favourite food and your meal times."],
+  "writing": "Write 4–5 sentences about your favourite food and when you have breakfast, lunch and dinner."
+ }
+}

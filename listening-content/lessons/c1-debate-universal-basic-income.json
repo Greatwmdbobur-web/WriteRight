@@ -1,0 +1,104 @@
+{
+ "slug": "c1-debate-universal-basic-income",
+ "title": "Debate: Should Everyone Get a Basic Income?",
+ "summary": "A social policy researcher and an economist debate a universal basic income: simplicity and the poverty trap against cost, work and the limits of pilot studies. Listen for concessions and the exact point of disagreement.",
+ "level": "C1", "content_type": "debate", "accent": "mixed", "difficulty": 4, "featured": false,
+ "categories": ["debates", "business-english"],
+ "speakers": [
+  {"id": "L", "name": "Laura Benson", "role": "Debate moderator", "voice": "af_sarah", "accent": "american"},
+  {"id": "A", "name": "Doctor Amira Haddad", "role": "Social policy researcher, for the motion", "voice": "bf_lily", "accent": "british"},
+  {"id": "J", "name": "Doctor James Whitaker", "role": "Economist, against the motion", "voice": "am_liam", "accent": "american"}
+ ],
+ "settings": {"transcript": "after", "exam_max_plays": 2, "exam_allow_pause": false},
+ "pre_listening": {
+  "intro": "This is a formal public debate. The motion is that every adult should receive a regular, unconditional basic income from the state. The two speakers agree about several problems but disagree about the solution.",
+  "warmup": ["If everyone in your country received a small monthly payment from the government, what would people do with it?", "What problems do people sometimes have when they apply for help from the state?"],
+  "prediction": ["Predict one argument for a basic income and one argument against it."],
+  "tips": ["Listen for concessions: \"I share many of Amira's concerns\", \"I accept the distinction\", \"That's fair\".", "Key terms: means test, poverty trap, gross cost and net cost. Their meaning is explained in the debate."]
+ },
+ "lines": [
+  {"s": "L", "t": "Good evening, and welcome to tonight's debate. The motion is simple to state and hard to settle: every adult should receive a regular, unconditional basic income from the state. Arguing for the motion is Doctor Amira Haddad, a social policy researcher. Arguing against is Doctor James Whitaker, an economist. Amira, the floor is yours."},
+  {"s": "A", "t": "Thank you. Let me start by defining terms, because a lot of confusion comes from that. A universal basic income is a regular cash payment to every adult, without a means test and without any requirement to work or to look for work. Rich or poor, employed or not, you receive it."},
+  {"s": "A", "t": "My case rests on three points. First, simplicity. Many welfare systems are enormously complex. People have to prove again and again that they're poor enough or ill enough to deserve help, and many people who are entitled to support never claim it, because the process is humiliating or confusing."},
+  {"s": "A", "t": "Second, the so-called poverty trap. In many systems, when someone on benefits takes a job, they lose so much support that they're barely better off. A basic income doesn't disappear when you start earning, so work always pays."},
+  {"s": "A", "t": "And third, it recognises the enormous amount of unpaid work in our societies: caring for children, looking after elderly parents, volunteering. That work holds communities together, and at the moment it earns nothing."},
+  {"s": "L", "t": "James, your response."},
+  {"s": "J", "t": "Thank you. I'd like to say first that I share many of Amira's concerns. Our welfare systems are often cruel and badly designed, and the poverty trap is real. My disagreement is with the solution, not the diagnosis."},
+  {"s": "J", "t": "The fundamental problem is cost. If you pay a meaningful income to every adult, including millionaires, the bill is enormous. You then have two options. You can pay a small amount that's affordable but doesn't actually lift anyone out of poverty. Or you can pay a decent amount, which would require very large tax increases or cuts to other services."},
+  {"s": "J", "t": "And here's the danger. If a basic income replaces targeted support, people with disabilities, whose costs of living are much higher, could end up worse off than they are now."},
+  {"s": "J", "t": "My second concern is work. I don't believe most people would stop working. But even small reductions in working hours, across a whole economy, would shrink the tax base that pays for the scheme."},
+  {"s": "L", "t": "Amira, the cost question seems to be the heart of it."},
+  {"s": "A", "t": "It is, and James is right that the headline cost looks frightening. But that figure is misleading. Most people in work would pay back their basic income, and more, through their taxes. The net cost, the actual transfer from richer to poorer, is much smaller than the gross cost. And I would never argue for abolishing disability support. A basic income should be a floor, not a ceiling."},
+  {"s": "J", "t": "I accept the distinction between gross and net cost. But once you keep disability benefits, and housing support, and design a tax system that takes the payment back from higher earners, you've rebuilt a lot of the complexity you set out to remove."},
+  {"s": "L", "t": "What about the evidence? Have trials told us anything?"},
+  {"s": "A", "t": "They have. Finland ran a two-year experiment in which a group of unemployed people received a monthly payment with no conditions. The effect on employment was small, but participants reported better wellbeing, less stress and more trust in institutions. Other pilots around the world have found broadly similar results. People don't tend to stop working, and they often use the money sensibly."},
+  {"s": "J", "t": "With respect, that's exactly the problem with pilots. They give money to a limited group of people for a limited time, often funded from outside. They can't tell us what would happen if an entire country received the payment permanently and paid for it through its own taxes. Would prices rise? Would some employers lower wages? A pilot simply can't answer those questions."},
+  {"s": "A", "t": "That's fair. No pilot is a perfect model. But the alternative is never trying anything new."},
+  {"s": "L", "t": "We're almost out of time. Final statements, briefly. James?"},
+  {"s": "J", "t": "Fix the welfare system we have. Simplify it, remove the poverty trap, and target help where it's needed most. That's achievable now."},
+  {"s": "A", "t": "And I'd say this. We've been trying to fix the old system for decades. At some point, we should ask whether the design itself is the problem."}
+ ],
+ "questions": [
+  {"type": "multiple_matching", "prompt": "Which speaker or speakers make each point? Choose ONE OR MORE speakers for each statement.",
+   "data": {"multi": true, "items": [
+     {"id": "1", "text": "Existing welfare systems are often badly designed."},
+     {"id": "2", "text": "Most people would not stop working if they received the payment."},
+     {"id": "3", "text": "A basic income could leave disabled people worse off if it replaced targeted help."},
+     {"id": "4", "text": "Many people who could receive support never apply for it."},
+     {"id": "5", "text": "Unpaid caring work deserves recognition."}],
+    "options": [{"id": "A", "text": "Amira"}, {"id": "J", "text": "James"}]},
+   "answer": {"items": {"1": ["A", "J"], "2": ["A", "J"], "3": ["J"], "4": ["A"], "5": ["A"]}},
+   "explanation": "1: Amira says the systems are \"enormously complex\" and James says they are \"often cruel and badly designed\". 2: James: \"I don't believe most people would stop working\"; Amira: \"People don't tend to stop working\". 3: James: people with disabilities \"could end up worse off\". 4: Amira: \"many people who are entitled to support never claim it\". 5: Amira's third point about caring and volunteering."},
+  {"type": "true_false_not_given", "prompt": "Are these statements True, False or Not Given?",
+   "data": {"statements": [
+     {"id": "1", "text": "A universal basic income is paid only to people who are looking for work."},
+     {"id": "2", "text": "James believes the poverty trap is not a real problem."},
+     {"id": "3", "text": "Participants in the Finnish trial reported lower stress."},
+     {"id": "4", "text": "The Finnish trial included people with all levels of income."},
+     {"id": "5", "text": "Amira helped to design one of the pilot studies she mentions."}]},
+   "answer": {"items": {"1": ["F"], "2": ["F"], "3": ["T"], "4": ["F"], "5": ["NG"]}},
+   "explanation": "1: it is paid \"without any requirement to work or to look for work\". 2: James says \"the poverty trap is real\". 3: participants reported \"less stress\". 4: the payment went to \"a group of unemployed people\". 5: Amira's own role in any pilot is never mentioned."},
+  {"type": "multiple_choice", "prompt": "What does James mean when he says \"My disagreement is with the solution, not the diagnosis\"?",
+   "data": {"options": [
+     {"id": "a", "text": "He agrees the problems are real but doubts a basic income would solve them."},
+     {"id": "b", "text": "He thinks the current welfare system works well."},
+     {"id": "c", "text": "He believes Amira's figures are wrong."},
+     {"id": "d", "text": "He thinks the problem should be studied by more experts."}]},
+   "answer": {"items": {"q": ["a"]}},
+   "explanation": "The \"diagnosis\" is the description of the problem, which he accepts: \"I share many of Amira's concerns... the poverty trap is real.\" He then attacks the solution on cost and work. He calls the system \"cruel\", so b is wrong."},
+  {"type": "multiple_choice", "prompt": "Why does James say a realistic basic income scheme would \"rebuild a lot of the complexity\"?",
+   "data": {"options": [
+     {"id": "a", "text": "Keeping other benefits and taxing the payment back would add rules again."},
+     {"id": "b", "text": "Pilot studies are too complicated to repeat across a whole country."},
+     {"id": "c", "text": "Employers would have to calculate wages in a new way."},
+     {"id": "d", "text": "Millionaires would refuse to accept the payment."}]},
+   "answer": {"items": {"q": ["a"]}},
+   "explanation": "\"once you keep disability benefits, and housing support, and design a tax system that takes the payment back from higher earners, you've rebuilt a lot of the complexity you set out to remove.\""},
+  {"type": "summary_completion", "prompt": "Complete the summary using words from the box. There are more words than gaps.",
+   "data": {"word_bank": ["trap", "cost", "net", "floor", "permanently", "inflation", "gross", "ceiling", "temporarily"],
+            "text": "Amira argues that a basic income would remove the poverty [[1]], because the payment does not disappear when people start earning. James's main objection is [[2]]. Amira replies that the [[3]] cost is much smaller than the headline figure. She says a basic income should be a [[4]], not a ceiling. James argues that pilots cannot show what would happen if a whole country paid for the scheme [[5]]."},
+   "answer": {"items": {"1": ["trap"], "2": ["cost"], "3": ["net"], "4": ["floor"], "5": ["permanently"]}},
+   "explanation": "\"the so-called poverty trap\"; \"The fundamental problem is cost\"; \"The net cost... is much smaller than the gross cost\"; \"a floor, not a ceiling\"; \"if an entire country received the payment permanently\". \"Gross\" is the larger headline figure, not the smaller one; \"temporarily\" describes pilots, not a whole country."},
+  {"type": "short_answer", "prompt": "Answer the questions. Write NO MORE THAN THREE WORDS for each answer.",
+   "data": {"max_words": 3, "items": [
+     {"id": "1", "text": "Which country ran the two-year experiment?"},
+     {"id": "2", "text": "Name ONE kind of unpaid work that Amira mentions."}]},
+   "answer": {"items": {"1": ["Finland"], "2": ["caring for children", "looking after elderly parents", "volunteering", "childcare", "caring for parents", "looking after parents"]}},
+   "explanation": "\"Finland ran a two-year experiment\"; \"caring for children, looking after elderly parents, volunteering\"."}
+ ],
+ "vocab": [
+  {"word": "unconditional", "pos": "adjective", "ipa": "/ˌʌnkənˈdɪʃənl/", "definition": "given without any requirements or conditions", "uzbek": "shartsiz", "example": "Every adult should receive an unconditional basic income.", "collocations": ["unconditional support", "unconditional love"], "cefr": "C1", "approved": true},
+  {"word": "entitled", "pos": "adjective", "ipa": "/ɪnˈtaɪtld/", "definition": "having the right to have or do something", "uzbek": "huquqli, haqli", "example": "Many people who are entitled to support never claim it.", "collocations": ["entitled to benefits", "legally entitled"], "cefr": "B2", "approved": true},
+  {"word": "humiliating", "pos": "adjective", "ipa": "/hjuːˈmɪlieɪtɪŋ/", "definition": "making you feel ashamed or that you have lost respect", "uzbek": "kamsituvchi, xo'rlovchi", "example": "The process is humiliating or confusing.", "collocations": ["a humiliating experience", "deeply humiliating"], "cefr": "C1", "approved": true},
+  {"word": "diagnosis", "pos": "noun", "ipa": "/ˌdaɪəɡˈnəʊsɪs/", "definition": "an explanation of what a problem is and what causes it", "uzbek": "tashxis; muammoni aniqlash", "example": "My disagreement is with the solution, not the diagnosis.", "collocations": ["make a diagnosis", "an accurate diagnosis"], "cefr": "C1", "approved": true},
+  {"word": "abolish", "pos": "verb", "ipa": "/əˈbɒlɪʃ/", "definition": "to officially end a law, system or practice", "uzbek": "bekor qilmoq", "example": "I would never argue for abolishing disability support.", "collocations": ["abolish a tax", "abolish a system"], "cefr": "C1", "approved": true},
+  {"word": "tax base", "pos": "noun", "ipa": "/ˈtæks beɪs/", "definition": "the total income or activity that a government can collect tax from", "uzbek": "soliq bazasi", "example": "Fewer working hours would shrink the tax base.", "collocations": ["shrink the tax base", "a broad tax base"], "cefr": "C2", "approved": true},
+  {"word": "pilot", "pos": "noun", "ipa": "/ˈpaɪlət/", "definition": "a small test of a plan before it is used more widely", "uzbek": "tajriba loyihasi, sinov dasturi", "example": "That's exactly the problem with pilots.", "collocations": ["a pilot scheme", "run a pilot"], "cefr": "C1", "approved": true}
+ ],
+ "post_listening": {
+  "discussion": ["Who do you think won the debate? Which single argument was most persuasive?", "Would a basic income work in Uzbekistan? What problems might be different here?"],
+  "speaking": ["Work in pairs. One person argues for the motion and one against, for one minute each, using at least one concession phrase."],
+  "writing": "Write a 250-word discursive essay: \"A universal basic income would do more good than harm.\" Present both sides before giving your opinion.",
+  "critical": ["James says pilots cannot show what would happen in a whole country. Is there any kind of evidence that could answer his questions without introducing the policy nationally?"]
+ }
+}

@@ -1,0 +1,416 @@
+{
+ "slug": "a1-my-pet",
+ "title": "My Pet Rabbit",
+ "summary": "Rosa is nine. She talks about her pet rabbit, Cloud. Listen for what he looks like and what he eats.",
+ "level": "A1",
+ "content_type": "monologue",
+ "accent": "american",
+ "categories": [
+  "everyday-english",
+  "american-english"
+ ],
+ "pre_listening": {
+  "intro": "Rosa is a schoolgirl. She talks about her pet rabbit.",
+  "warmup": [
+   "Do you have a pet? What is it?",
+   "What animals are good pets?"
+  ],
+  "prediction": [
+   "What do rabbits eat? What do you think Rosa says?"
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Is a rabbit a good pet? Why or why not?",
+   "What pet do you want to have?"
+  ],
+  "speaking": [
+   "Describe a pet (yours or a friend's) to a partner: name, colour, age and food."
+  ],
+  "writing": "Write 5 sentences about a pet you have or want. Say what it looks like and what it eats."
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 1,
+ "duration_band": "short",
+ "duration_sec": 72,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Rosa",
+   "role": "Schoolgirl",
+   "accent": "american"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/a1-my-pet.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 5.12,
+   "speaker": "A"
+  },
+  {
+   "start": 6.12,
+   "end": 10.05,
+   "speaker": "A"
+  },
+  {
+   "start": 11.05,
+   "end": 14.14,
+   "speaker": "A"
+  },
+  {
+   "start": 15.14,
+   "end": 19.13,
+   "speaker": "A"
+  },
+  {
+   "start": 20.13,
+   "end": 22.86,
+   "speaker": "A"
+  },
+  {
+   "start": 23.86,
+   "end": 28.17,
+   "speaker": "A"
+  },
+  {
+   "start": 29.17,
+   "end": 33.39,
+   "speaker": "A"
+  },
+  {
+   "start": 34.39,
+   "end": 38.11,
+   "speaker": "A"
+  },
+  {
+   "start": 39.11,
+   "end": 43.8,
+   "speaker": "A"
+  },
+  {
+   "start": 44.8,
+   "end": 50.28,
+   "speaker": "A"
+  },
+  {
+   "start": 51.28,
+   "end": 56.15,
+   "speaker": "A"
+  },
+  {
+   "start": 57.15,
+   "end": 61.56,
+   "speaker": "A"
+  },
+  {
+   "start": 62.56,
+   "end": 66.19,
+   "speaker": "A"
+  },
+  {
+   "start": 67.19,
+   "end": 70.94,
+   "speaker": "A"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 5.12,
+   "speaker": "A",
+   "text": "Hi! My name is Rosa. I'm nine years old."
+  },
+  {
+   "start": 6.12,
+   "end": 10.05,
+   "speaker": "A",
+   "text": "I have a pet rabbit. His name is Cloud."
+  },
+  {
+   "start": 11.05,
+   "end": 14.14,
+   "speaker": "A",
+   "text": "He is white and very soft."
+  },
+  {
+   "start": 15.14,
+   "end": 19.13,
+   "speaker": "A",
+   "text": "He has big ears and a small pink nose."
+  },
+  {
+   "start": 20.13,
+   "end": 22.86,
+   "speaker": "A",
+   "text": "Cloud is two years old."
+  },
+  {
+   "start": 23.86,
+   "end": 28.17,
+   "speaker": "A",
+   "text": "He lives in a small wooden house in our garden."
+  },
+  {
+   "start": 29.17,
+   "end": 33.39,
+   "speaker": "A",
+   "text": "Every morning, I give him food and water."
+  },
+  {
+   "start": 34.39,
+   "end": 38.11,
+   "speaker": "A",
+   "text": "Cloud eats grass and hay every day."
+  },
+  {
+   "start": 39.11,
+   "end": 43.8,
+   "speaker": "A",
+   "text": "He loves carrots, but carrots are only a small treat."
+  },
+  {
+   "start": 44.8,
+   "end": 50.28,
+   "speaker": "A",
+   "text": "After school, Cloud runs in the garden. He is very fast!"
+  },
+  {
+   "start": 51.28,
+   "end": 56.15,
+   "speaker": "A",
+   "text": "He doesn't like the cat next door. He hides from her."
+  },
+  {
+   "start": 57.15,
+   "end": 61.56,
+   "speaker": "A",
+   "text": "On Saturday, I clean his house with my dad."
+  },
+  {
+   "start": 62.56,
+   "end": 66.19,
+   "speaker": "A",
+   "text": "Cloud sleeps a lot in the afternoon."
+  },
+  {
+   "start": 67.19,
+   "end": 70.94,
+   "speaker": "A",
+   "text": "I love Cloud. He is my best friend."
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "type": "short_answer",
+   "prompt": "Answer the questions. Write ONE WORD or A NUMBER.",
+   "data": {
+    "max_words": 1,
+    "items": [
+     {
+      "id": "1",
+      "text": "How old is Rosa?"
+     },
+     {
+      "id": "2",
+      "text": "What colour is Cloud?"
+     },
+     {
+      "id": "3",
+      "text": "How old is Cloud?"
+     },
+     {
+      "id": "4",
+      "text": "Who helps Rosa clean the rabbit's house?"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "9",
+      "nine"
+     ],
+     "2": [
+      "white"
+     ],
+     "3": [
+      "2",
+      "two"
+     ],
+     "4": [
+      "dad",
+      "her dad",
+      "father",
+      "her father"
+     ]
+    }
+   },
+   "explanation": "\"I'm nine years old.\" \"He is white.\" \"Cloud is two years old.\" \"I clean his house with my dad.\" Be careful: nine is Rosa's age, and two is Cloud's age."
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Are these sentences true or false?",
+   "data": {
+    "mode": "tf",
+    "statements": [
+     {
+      "id": "1",
+      "text": "Cloud has small ears."
+     },
+     {
+      "id": "2",
+      "text": "Rosa gives Cloud food every morning."
+     },
+     {
+      "id": "3",
+      "text": "Cloud likes the cat next door."
+     },
+     {
+      "id": "4",
+      "text": "Cloud runs fast."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "F"
+     ],
+     "2": [
+      "T"
+     ],
+     "3": [
+      "F"
+     ],
+     "4": [
+      "T"
+     ]
+    }
+   },
+   "explanation": "1: False. He has \"big ears\". His nose is small. 2: \"Every morning, I give him food and water.\" 3: False. \"He doesn't like the cat next door.\" 4: \"He is very fast!\""
+  },
+  {
+   "type": "gap_fill",
+   "prompt": "Complete the sentences with ONE word from the recording.",
+   "data": {
+    "text": "Cloud eats grass and [[1]] every day.\nCarrots are only a small [[2]].\nCloud lives in a small [[3]] house in the garden.",
+    "max_words": 1
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "hay"
+     ],
+     "2": [
+      "treat"
+     ],
+     "3": [
+      "wooden"
+     ]
+    }
+   },
+   "explanation": "\"Cloud eats grass and hay every day.\" \"Carrots are only a small treat.\" \"He lives in a small wooden house in our garden.\""
+  }
+ ],
+ "vocab": [
+  {
+   "word": "pet",
+   "pos": "noun",
+   "ipa": "/pet/",
+   "definition": "an animal that lives with you at home",
+   "uzbek": "uy hayvoni",
+   "example": "I have a pet rabbit.",
+   "collocations": [
+    "have a pet",
+    "pet rabbit"
+   ],
+   "cefr": "A1",
+   "approved": true
+  },
+  {
+   "word": "rabbit",
+   "pos": "noun",
+   "ipa": "/ˈræbɪt/",
+   "definition": "a small animal with long ears and soft fur",
+   "uzbek": "quyon",
+   "example": "His name is Cloud. He is a rabbit.",
+   "collocations": [
+    "pet rabbit",
+    "white rabbit"
+   ],
+   "cefr": "A1",
+   "approved": true
+  },
+  {
+   "word": "soft",
+   "pos": "adjective",
+   "ipa": "/sɒft/",
+   "definition": "nice to touch, not hard",
+   "uzbek": "yumshoq",
+   "example": "He is white and very soft.",
+   "collocations": [
+    "very soft",
+    "soft fur"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "hay",
+   "pos": "noun",
+   "ipa": "/heɪ/",
+   "definition": "dry grass that animals eat",
+   "uzbek": "pichan",
+   "example": "Cloud eats grass and hay every day.",
+   "collocations": [
+    "eat hay",
+    "fresh hay"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "treat",
+   "pos": "noun",
+   "ipa": "/triːt/",
+   "definition": "a special, nice thing you get sometimes, not every day",
+   "uzbek": "siylov, kamdan-kam beriladigan shirinlik",
+   "example": "Carrots are only a small treat.",
+   "collocations": [
+    "a small treat",
+    "a special treat"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "clean",
+   "pos": "verb",
+   "ipa": "/kliːn/",
+   "definition": "to make something not dirty",
+   "uzbek": "tozalamoq",
+   "example": "I clean his house with my dad.",
+   "collocations": [
+    "clean the house",
+    "clean your room"
+   ],
+   "cefr": "A1",
+   "approved": true
+  }
+ ]
+}

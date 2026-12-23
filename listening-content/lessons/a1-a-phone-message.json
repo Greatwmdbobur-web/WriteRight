@@ -1,0 +1,71 @@
+{
+ "slug": "a1-a-phone-message",
+ "title": "A Phone Message",
+ "summary": "David leaves a voicemail for Anna. The meeting has a new time and a new place. Listen and take notes.",
+ "level": "A1", "content_type": "monologue", "accent": "american", "difficulty": 2, "featured": false,
+ "categories": ["everyday-english", "business-english", "american-english"],
+ "speakers": [
+  {"id": "A", "name": "David", "role": "Office worker", "voice": "am_adam", "accent": "american"}
+ ],
+ "settings": {"transcript": "after", "exam_max_plays": 2, "exam_allow_pause": false},
+ "pre_listening": {
+  "intro": "David works in an office. He leaves a phone message for Anna about a meeting.",
+  "warmup": ["Do you listen to voice messages on your phone?", "What do people say in a phone message?"],
+  "prediction": ["What information is in a message about a meeting? For example: the day, ..."],
+  "tips": ["Write short notes while you listen: day, time, place."]
+ },
+ "lines": [
+  {"s": "A", "t": "Hello, Anna. This is David from the office."},
+  {"s": "A", "t": "It's Monday morning, about ten o'clock."},
+  {"s": "A", "t": "I'm calling about our meeting on Wednesday."},
+  {"s": "A", "t": "The time is different now."},
+  {"s": "A", "t": "It isn't at two o'clock. It's at four o'clock."},
+  {"s": "A", "t": "And the place is different too."},
+  {"s": "A", "t": "It isn't in my office. It's in the Blue Room."},
+  {"s": "A", "t": "The Blue Room is on the third floor."},
+  {"s": "A", "t": "It's next to the kitchen."},
+  {"s": "A", "t": "Please bring your laptop and the new price list."},
+  {"s": "A", "t": "Mister Patel is coming to the meeting too."},
+  {"s": "A", "t": "He's from the bank. His name is P, A, T, E, L."},
+  {"s": "A", "t": "The meeting is one hour, from four to five."},
+  {"s": "A", "t": "Can you call me back today, please?"},
+  {"s": "A", "t": "My number is five five five, two nine one six."},
+  {"s": "A", "t": "Again, that's five five five, two nine one six."},
+  {"s": "A", "t": "Thanks, Anna. Bye!"}
+ ],
+ "questions": [
+  {"type": "note_completion", "prompt": "Complete Anna's notes. Write ONE WORD or A NUMBER for each answer.",
+   "data": {"title": "Meeting – new information", "max_words": 1,
+    "text": "Day: [[1]]\nNew time: [[2]] o'clock\nPlace: the Blue [[3]]\nFloor: the [[4]] floor\nBring: laptop and the new price [[5]]\nVisitor: Mister [[6]], from the bank"},
+   "answer": {"items": {"1": ["Wednesday"], "2": ["four", "4"], "3": ["Room"], "4": ["third", "3rd"], "5": ["list"], "6": ["Patel"]}},
+   "explanation": "\"our meeting on Wednesday\" / \"It's at four o'clock.\" / \"It's in the Blue Room.\" / \"on the third floor\" / \"bring your laptop and the new price list\" / \"His name is P, A, T, E, L.\" Monday is the day of the message, not the meeting."},
+  {"type": "multiple_choice", "prompt": "What was the OLD time of the meeting?",
+   "data": {"options": [{"id": "a", "text": "Two o'clock"}, {"id": "b", "text": "Four o'clock"}, {"id": "c", "text": "Ten o'clock"}]},
+   "answer": {"items": {"q": ["a"]}},
+   "explanation": "\"It isn't at two o'clock. It's at four o'clock.\" Four o'clock is the new time. Ten o'clock is the time of David's call."},
+  {"type": "true_false_not_given", "prompt": "Are these sentences true or false?",
+   "data": {"mode": "tf", "statements": [
+     {"id": "1", "text": "The Blue Room is next to the kitchen."},
+     {"id": "2", "text": "The meeting is two hours long."},
+     {"id": "3", "text": "David wants Anna to call him today."}]},
+   "answer": {"items": {"1": ["T"], "2": ["F"], "3": ["T"]}},
+   "explanation": "1: \"It's next to the kitchen.\" 2: \"The meeting is one hour, from four to five.\" 3: \"Can you call me back today, please?\""},
+  {"type": "number_recognition", "prompt": "Write David's phone number.",
+   "data": {"items": [{"id": "1", "text": "David's number:"}]},
+   "answer": {"items": {"1": ["555 2916", "5552916", "555-2916", "555 29 16"]}},
+   "explanation": "\"My number is five five five, two nine one six.\" He says it two times."}
+ ],
+ "vocab": [
+  {"word": "message", "pos": "noun", "ipa": "/ˈmesɪdʒ/", "definition": "information that you send or leave for another person", "uzbek": "xabar", "example": "David leaves a phone message for Anna.", "collocations": ["leave a message", "a phone message"], "cefr": "A1", "approved": true},
+  {"word": "meeting", "pos": "noun", "ipa": "/ˈmiːtɪŋ/", "definition": "a time when people come together to talk about work", "uzbek": "yig'ilish, uchrashuv", "example": "I'm calling about our meeting on Wednesday.", "collocations": ["have a meeting", "a meeting room"], "cefr": "A1", "approved": true},
+  {"word": "floor", "pos": "noun", "ipa": "/flɔːr/", "definition": "one level of a building", "uzbek": "qavat", "example": "The Blue Room is on the third floor.", "collocations": ["on the third floor", "the top floor"], "cefr": "A1", "approved": true},
+  {"word": "bring", "pos": "verb", "ipa": "/brɪŋ/", "definition": "to take something with you to a place", "uzbek": "olib kelmoq", "example": "Please bring your laptop.", "collocations": ["bring your laptop", "bring a friend"], "cefr": "A1", "approved": true},
+  {"word": "call back", "pos": "phrasal verb", "ipa": "/kɔːl bæk/", "definition": "to phone a person who phoned you before", "uzbek": "qayta qo'ng'iroq qilmoq", "example": "Can you call me back today, please?", "collocations": ["call me back", "call back later"], "cefr": "A2", "approved": true},
+  {"word": "different", "pos": "adjective", "ipa": "/ˈdɪfrənt/", "definition": "not the same", "uzbek": "boshqacha, farqli", "example": "The time is different now.", "collocations": ["very different", "a different place"], "cefr": "A1", "approved": true}
+ ],
+ "post_listening": {
+  "discussion": ["Do you like phone calls or text messages better? Why?", "What do you do when you can't go to a meeting or a lesson?"],
+  "speaking": ["Leave a phone message for a partner. Change the time and place of a meeting."],
+  "writing": "Write a short text message (30–40 words) to a friend. Change the time and place of your meeting."
+ }
+}

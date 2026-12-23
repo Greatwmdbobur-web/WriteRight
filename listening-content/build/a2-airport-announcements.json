@@ -1,0 +1,545 @@
+{
+ "slug": "a2-airport-announcements",
+ "title": "Airport Announcements",
+ "summary": "Five short announcements at an airport and on a plane: boarding, a delay, a gate change, the captain's welcome and the snack trolley.",
+ "level": "A2",
+ "content_type": "news",
+ "accent": "mixed",
+ "categories": [
+  "travel",
+  "everyday-english"
+ ],
+ "pre_listening": {
+  "intro": "You will hear five announcements. The first three are in Westford Airport. The last two are on a plane.",
+  "warmup": [
+   "Have you ever flown on a plane? Where did you go?",
+   "What information do you hear in airport announcements?"
+  ],
+  "prediction": [
+   "Think of three problems that can happen at an airport."
+  ],
+  "tips": [
+   "Each announcement has one main topic. Listen for it first, then listen for numbers."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "What would you do if your flight was delayed for five hours?",
+   "Is it better to travel by plane or by train? Why?"
+  ],
+  "speaking": [
+   "Work in pairs. Write and read your own airport announcement: a flight, a gate, a time and one problem."
+  ],
+  "writing": "Write a text message (40–50 words) to a friend who is meeting you at the airport. Your flight is delayed. Give the new time and the reason."
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 2,
+ "duration_band": "short",
+ "duration_sec": 133,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Airport announcer",
+   "role": "Westford Airport",
+   "accent": "british"
+  },
+  {
+   "id": "B",
+   "name": "Captain Hughes",
+   "role": "Pilot",
+   "accent": "british"
+  },
+  {
+   "id": "C",
+   "name": "Flight attendant",
+   "role": "Cabin crew",
+   "accent": "american"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/a2-airport-announcements.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 9.67,
+   "speaker": "A"
+  },
+  {
+   "start": 10.47,
+   "end": 17.68,
+   "speaker": "A"
+  },
+  {
+   "start": 20.48,
+   "end": 29.14,
+   "speaker": "A"
+  },
+  {
+   "start": 29.94,
+   "end": 41.2,
+   "speaker": "A"
+  },
+  {
+   "start": 42.0,
+   "end": 47.51,
+   "speaker": "A"
+  },
+  {
+   "start": 50.31,
+   "end": 58.97,
+   "speaker": "A"
+  },
+  {
+   "start": 59.77,
+   "end": 70.69,
+   "speaker": "A"
+  },
+  {
+   "start": 73.74,
+   "end": 82.79,
+   "speaker": "B"
+  },
+  {
+   "start": 83.59,
+   "end": 95.19,
+   "speaker": "B"
+  },
+  {
+   "start": 95.99,
+   "end": 104.59,
+   "speaker": "B"
+  },
+  {
+   "start": 107.64,
+   "end": 113.89,
+   "speaker": "C"
+  },
+  {
+   "start": 114.69,
+   "end": 124.2,
+   "speaker": "C"
+  },
+  {
+   "start": 125.0,
+   "end": 132.39,
+   "speaker": "C"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 9.67,
+   "speaker": "A",
+   "text": "Good morning, ladies and gentlemen. This is a boarding call for Northway Airlines flight four two six to Rome."
+  },
+  {
+   "start": 10.47,
+   "end": 17.68,
+   "speaker": "A",
+   "text": "Passengers, please go to gate twelve now. Please have your passport and boarding pass ready."
+  },
+  {
+   "start": 20.48,
+   "end": 29.14,
+   "speaker": "A",
+   "text": "Attention, please. Blue Coast flight two one eight to Lisbon is delayed because of bad weather in Lisbon."
+  },
+  {
+   "start": 29.94,
+   "end": 41.2,
+   "speaker": "A",
+   "text": "The new departure time is one forty-five. Passengers on this flight can get a free drink and a sandwich at the Sky Café on the first floor."
+  },
+  {
+   "start": 42.0,
+   "end": 47.51,
+   "speaker": "A",
+   "text": "Please show your boarding pass at the café. We are sorry for the delay."
+  },
+  {
+   "start": 50.31,
+   "end": 58.97,
+   "speaker": "A",
+   "text": "This is an important message for passengers on flight five five zero to Dublin. The gate has changed."
+  },
+  {
+   "start": 59.77,
+   "end": 70.69,
+   "speaker": "A",
+   "text": "The flight now leaves from gate twenty-three, not gate nine. Gate twenty-three is about ten minutes' walk from here, so please go there now."
+  },
+  {
+   "start": 73.74,
+   "end": 82.79,
+   "speaker": "B",
+   "text": "Good afternoon, everyone. This is your captain speaking. Welcome on board this flight to Istanbul."
+  },
+  {
+   "start": 83.59,
+   "end": 95.19,
+   "speaker": "B",
+   "text": "Our flight time today is three hours and twenty minutes. The weather in Istanbul is sunny, and the temperature is twenty-four degrees."
+  },
+  {
+   "start": 95.99,
+   "end": 104.59,
+   "speaker": "B",
+   "text": "We're going to land at about six o'clock, local time. Sit back, relax and enjoy the flight."
+  },
+  {
+   "start": 107.64,
+   "end": 113.89,
+   "speaker": "C",
+   "text": "Ladies and gentlemen, in a few minutes we're going to serve drinks and snacks."
+  },
+  {
+   "start": 114.69,
+   "end": 124.2,
+   "speaker": "C",
+   "text": "Tea, coffee and water are free. Sandwiches cost five euros, and chocolate bars cost two euros."
+  },
+  {
+   "start": 125.0,
+   "end": 132.39,
+   "speaker": "C",
+   "text": "Please note that we only take card payments today. We can't take cash. Thank you."
+  }
+ ],
+ "sections": [
+  {
+   "title": "Announcement 1",
+   "start": 0.6,
+   "end": 19.68
+  },
+  {
+   "title": "Announcement 2",
+   "start": 19.68,
+   "end": 49.51
+  },
+  {
+   "title": "Announcement 3",
+   "start": 49.51,
+   "end": 72.69
+  },
+  {
+   "title": "Announcement 4",
+   "start": 72.69,
+   "end": 106.59
+  },
+  {
+   "title": "Announcement 5",
+   "start": 106.59,
+   "end": 133.19
+  }
+ ],
+ "questions": [
+  {
+   "type": "matching_information",
+   "prompt": "What is each announcement about? Choose the correct answer. There is one extra answer.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "Announcement 1"
+     },
+     {
+      "id": "2",
+      "text": "Announcement 2"
+     },
+     {
+      "id": "3",
+      "text": "Announcement 3"
+     },
+     {
+      "id": "4",
+      "text": "Announcement 4"
+     },
+     {
+      "id": "5",
+      "text": "Announcement 5"
+     }
+    ],
+    "options": [
+     {
+      "id": "a",
+      "text": "a flight that is late"
+     },
+     {
+      "id": "b",
+      "text": "a new gate"
+     },
+     {
+      "id": "c",
+      "text": "food and drinks on the plane"
+     },
+     {
+      "id": "d",
+      "text": "passengers can get on the plane now"
+     },
+     {
+      "id": "e",
+      "text": "the flight time and the weather"
+     },
+     {
+      "id": "f",
+      "text": "a lost bag"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "d"
+     ],
+     "2": [
+      "a"
+     ],
+     "3": [
+      "b"
+     ],
+     "4": [
+      "e"
+     ],
+     "5": [
+      "c"
+     ]
+    }
+   },
+   "explanation": "1 is \"a boarding call\": passengers go to the gate now. 2: the Lisbon flight \"is delayed\". 3: \"The gate has changed.\" 4: the captain gives the \"flight time\" and says \"The weather in Istanbul is sunny\". 5: \"we're going to serve drinks and snacks.\" Nobody talks about a lost bag."
+  },
+  {
+   "type": "number_recognition",
+   "prompt": "Listen for the numbers. Write them as numbers, for example 7, 3:15 or €4.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "Gate for the flight to Rome:"
+     },
+     {
+      "id": "2",
+      "text": "New departure time for the flight to Lisbon:"
+     },
+     {
+      "id": "3",
+      "text": "New gate for the flight to Dublin:"
+     },
+     {
+      "id": "4",
+      "text": "Temperature in Istanbul (degrees):"
+     },
+     {
+      "id": "5",
+      "text": "Price of a sandwich on the plane: €"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "12",
+      "twelve"
+     ],
+     "2": [
+      "1:45",
+      "1.45",
+      "13:45",
+      "one forty-five",
+      "one forty five"
+     ],
+     "3": [
+      "23",
+      "twenty-three",
+      "twenty three"
+     ],
+     "4": [
+      "24",
+      "twenty-four",
+      "twenty four"
+     ],
+     "5": [
+      "5",
+      "€5",
+      "five"
+     ]
+    }
+   },
+   "explanation": "\"go to gate twelve\" / \"The new departure time is one forty-five\" / \"gate twenty-three, not gate nine\" (nine is the old gate) / \"twenty-four degrees\" / \"Sandwiches cost five euros\" (two euros is the price of a chocolate bar)."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "Why is the flight to Lisbon late?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "There is a problem with the plane."
+     },
+     {
+      "id": "b",
+      "text": "The weather in Lisbon is bad."
+     },
+     {
+      "id": "c",
+      "text": "The pilot is late."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "The flight \"is delayed because of bad weather in Lisbon.\" Nothing is said about the plane or the pilot."
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Are these sentences true or false?",
+   "data": {
+    "mode": "tf",
+    "statements": [
+     {
+      "id": "1",
+      "text": "Lisbon passengers must pay for their drink at the Sky Café."
+     },
+     {
+      "id": "2",
+      "text": "It takes about ten minutes to walk to gate twenty-three."
+     },
+     {
+      "id": "3",
+      "text": "The plane is going to land in Istanbul at about six o'clock."
+     },
+     {
+      "id": "4",
+      "text": "On the plane, tea and coffee are free."
+     },
+     {
+      "id": "5",
+      "text": "You can pay for snacks with cash."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "F"
+     ],
+     "2": [
+      "T"
+     ],
+     "3": [
+      "T"
+     ],
+     "4": [
+      "T"
+     ],
+     "5": [
+      "F"
+     ]
+    }
+   },
+   "explanation": "1: they \"can get a free drink and a sandwich\". 2: \"about ten minutes' walk from here\". 3: \"We're going to land at about six o'clock, local time.\" 4: \"Tea, coffee and water are free.\" 5: \"We can't take cash.\""
+  }
+ ],
+ "vocab": [
+  {
+   "word": "boarding pass",
+   "pos": "noun",
+   "definition": "a card or paper you show before you get on a plane",
+   "uzbek": "bortga chiqish taloni",
+   "example": "Please have your passport and boarding pass ready.",
+   "ipa": "/ˈbɔːdɪŋ pɑːs/",
+   "collocations": [
+    "show your boarding pass",
+    "print a boarding pass"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "delayed",
+   "pos": "adjective",
+   "definition": "later than planned",
+   "uzbek": "kechiktirilgan",
+   "example": "Flight two one eight to Lisbon is delayed.",
+   "ipa": "/dɪˈleɪd/",
+   "collocations": [
+    "delayed flight",
+    "be delayed by an hour"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "departure",
+   "pos": "noun",
+   "definition": "the time when a plane, train or bus leaves",
+   "uzbek": "jo'nab ketish",
+   "example": "The new departure time is one forty-five.",
+   "ipa": "/dɪˈpɑːtʃə/",
+   "collocations": [
+    "departure time",
+    "departure gate"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "gate",
+   "pos": "noun",
+   "definition": "the place in an airport where you get on a plane",
+   "uzbek": "chiqish yo'lagi (aeroportda)",
+   "example": "Passengers, please go to gate twelve now.",
+   "ipa": "/ɡeɪt/",
+   "collocations": [
+    "gate number",
+    "go to gate twelve"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "land",
+   "pos": "verb",
+   "definition": "to come down to the ground after flying",
+   "uzbek": "qo'nmoq",
+   "example": "We're going to land at about six o'clock.",
+   "ipa": "/lænd/",
+   "collocations": [
+    "land safely",
+    "land at the airport"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "on board",
+   "pos": "phrase",
+   "definition": "on a plane, ship or train",
+   "uzbek": "samolyot (kema) bortida",
+   "example": "Welcome on board this flight to Istanbul.",
+   "ipa": "/ɒn bɔːd/",
+   "collocations": [
+    "welcome on board",
+    "go on board"
+   ],
+   "cefr": "B1",
+   "approved": true
+  }
+ ]
+}

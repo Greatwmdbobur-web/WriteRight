@@ -1,0 +1,108 @@
+{
+ "slug": "c1-debate-tourism-at-heritage-sites",
+ "title": "Debate: Should Old Cities Limit Tourists?",
+ "summary": "A conservation expert and a guesthouse owner from Bukhara debate whether historic city centres should strictly limit visitor numbers, and find more common ground than expected.",
+ "level": "C1", "content_type": "debate", "accent": "mixed", "difficulty": 4, "featured": false,
+ "categories": ["travel", "debates"],
+ "speakers": [
+  {"id": "N", "name": "Nina Alvarez", "role": "Debate moderator", "voice": "af_bella", "accent": "american"},
+  {"id": "H", "name": "Dr Helen Carver", "role": "Adviser on the conservation of historic towns", "voice": "bf_lily", "accent": "british"},
+  {"id": "F", "name": "Farrukh Nazarov", "role": "Owner of a family guesthouse in Bukhara", "voice": "am_liam", "accent": "american"}
+ ],
+ "settings": {"transcript": "after", "exam_max_plays": 2, "exam_allow_pause": false},
+ "pre_listening": {
+  "intro": "You will hear a debate on the motion: historic city centres should put strict limits on the number of visitors. Helen Carver speaks for the motion and Farrukh Nazarov speaks against it. Notice where they disagree and where they move closer together.",
+  "warmup": ["Have you visited a historic city that was very crowded with tourists? How did it feel?", "What do local people gain from tourism, and what can they lose?"],
+  "prediction": ["Predict two arguments for limiting tourists and two arguments against."],
+  "tips": ["In debates, speakers often accept part of the other side's point before disagreeing. Listen for \"I agree with more of that than you might expect\" and \"That's a fair risk, but\".", "Keep a separate note of each speaker's proposals."]
+ },
+ "lines": [
+  {"s": "N", "t": "Welcome to tonight's debate. The motion is: historic city centres should put strict limits on the number of visitors."},
+  {"s": "N", "t": "Speaking for the motion is Doctor Helen Carver, who has spent twenty years advising on the conservation of historic towns. Speaking against is Farrukh Nazarov, who runs a family guesthouse in the old city of Bukhara. Helen, you have the first word."},
+  {"s": "H", "t": "Thank you. Let me start with what nobody disputes. Tourism brings money, and historic places need money. But a historic centre is not a theme park. It's a fragile physical structure, and it's also somebody's home."},
+  {"s": "H", "t": "When visitor numbers grow without limit, three things happen. Old surfaces wear away, quite literally, under millions of feet. Ordinary shops that served residents are replaced by souvenir stalls. And rents rise, so families move out, until the old town is beautiful by day and empty at night."},
+  {"s": "H", "t": "At that point, what are tourists actually coming to see? A stage set."},
+  {"s": "N", "t": "Farrukh, your response."},
+  {"s": "F", "t": "I agree with more of that than Helen might expect. Nobody wants an empty museum. But I'd ask: limits decided by whom, and paid for by whom?"},
+  {"s": "F", "t": "When I was growing up, many of the old houses in our quarter were falling apart, because families simply didn't have the money to repair them. Tourism changed that."},
+  {"s": "F", "t": "My parents restored our house using traditional materials, partly because guests wanted to stay in an authentic old building. So in our case, visitors haven't been a threat to heritage. They've been the reason it survived."},
+  {"s": "H", "t": "That's a genuinely good example, and I don't want to dismiss it. But notice what you said. It worked because the numbers were manageable. Strict limits don't mean no tourism. They mean deciding how much a place can carry before the damage outweighs the benefit."},
+  {"s": "F", "t": "Fine, but strict limits have side effects. If you cap numbers, prices go up, and you end up with fewer, richer visitors. Then the small guesthouses and the craftspeople suffer first, and the big hotels survive."},
+  {"s": "F", "t": "I've seen that argument made in the name of protecting heritage, and the people who lose are local."},
+  {"s": "N", "t": "Helen, is that a fair point?"},
+  {"s": "H", "t": "It's a fair risk, but it's not an inevitable result. It depends on how limits are designed. You could limit large tour groups at the busiest sites at the busiest hours, which is where most of the physical damage happens, rather than limiting everyone."},
+  {"s": "H", "t": "And you could use a tourist tax, and spend it visibly, on repairs and on keeping housing affordable for residents."},
+  {"s": "F", "t": "Now that I could support. My worry with taxes is that they disappear into a general budget, and residents never see the result. If the money goes back into the quarter, and people can see it, then yes."},
+  {"s": "N", "t": "Let me raise something neither of you has mentioned: day trippers. A lot of crowding comes from visitors who stay a few hours and spend very little."},
+  {"s": "F", "t": "That's true everywhere. Someone who stays three nights eats in local restaurants, hires a local guide and buys from the potters. Someone who rushes through in two hours mostly takes photographs. I'd rather encourage longer stays than ban anyone."},
+  {"s": "H", "t": "And I'd agree that's where limits should bite first. Day trips concentrate people at a few famous sites at exactly the same time. Spreading visitors across the city, and across the year, does a lot of the work that people imagine only a ban could do."},
+  {"s": "N", "t": "We're almost out of time. Closing statements, please. Farrukh?"},
+  {"s": "F", "t": "Heritage isn't only old bricks. It's the people who live among them, and those people need an income. Protect the buildings, yes, but don't protect them from the people whose living depends on them."},
+  {"s": "N", "t": "Helen?"},
+  {"s": "H", "t": "Farrukh and I want the same thing: a living old city. My point is simply that without limits of some kind, the crowds eventually destroy the very thing they came for. Good limits aren't the enemy of local income. Badly managed growth is."},
+  {"s": "N", "t": "Helen Carver and Farrukh Nazarov, thank you both."}
+ ],
+ "questions": [
+  {"type": "matching_speakers", "prompt": "Who makes each point? Choose Helen (H), Farrukh (F) or Nina (N).",
+   "data": {"items": [
+     {"id": "1", "text": "Money from visitors helped save old houses from falling apart."},
+     {"id": "2", "text": "Uncontrolled tourism can push residents out of the old town."},
+     {"id": "3", "text": "Tax money often disappears without residents seeing any benefit."},
+     {"id": "4", "text": "Most physical damage happens at certain sites at certain times."},
+     {"id": "5", "text": "Visitors who stay only a few hours cause a lot of the crowding."}],
+    "options": [{"id": "H", "text": "Helen"}, {"id": "F", "text": "Farrukh"}, {"id": "N", "text": "Nina"}]},
+   "answer": {"items": {"1": ["F"], "2": ["H"], "3": ["F"], "4": ["H"], "5": ["N"]}},
+   "explanation": "1: Farrukh: \"many of the old houses in our quarter were falling apart ... Tourism changed that.\" 2: Helen: \"rents rise, so families move out\". 3: Farrukh: \"they disappear into a general budget, and residents never see the result\". 4: Helen: \"the busiest sites at the busiest hours, which is where most of the physical damage happens\". 5: the moderator, Nina: \"A lot of crowding comes from visitors who stay a few hours and spend very little.\" Farrukh and Helen respond to her point, but she raises it."},
+  {"type": "multiple_matching", "prompt": "Which speaker or speakers express each view? Choose ONE OR BOTH speakers for each statement.",
+   "data": {"multi": true, "items": [
+     {"id": "1", "text": "Historic places need the money that tourism brings."},
+     {"id": "2", "text": "A crowded old town can become little more than a stage set."},
+     {"id": "3", "text": "A tourist tax is acceptable if it is clearly spent on the area."},
+     {"id": "4", "text": "Spreading visitors across the year can reduce the need for bans."},
+     {"id": "5", "text": "Heritage includes the people who live there, not only buildings."}],
+    "options": [{"id": "H", "text": "Helen"}, {"id": "F", "text": "Farrukh"}]},
+   "answer": {"items": {"1": ["H", "F"], "2": ["H"], "3": ["H", "F"], "4": ["H"], "5": ["F"]}},
+   "explanation": "1: Helen: \"Tourism brings money, and historic places need money.\" Farrukh: tourism paid to repair old houses. 2: Helen: \"what are tourists actually coming to see? A stage set.\" 3: Helen suggests a tax spent \"visibly\"; Farrukh: \"Now that I could support ... If the money goes back into the quarter ... then yes.\" 4: Helen: \"Spreading visitors across the city, and across the year, does a lot of the work that people imagine only a ban could do.\" 5: Farrukh: \"Heritage isn't only old bricks. It's the people who live among them.\" Helen also wants \"a living old city\", but she does not say this."},
+  {"type": "multiple_choice", "prompt": "Why does the moderator mention day trippers?",
+   "data": {"options": [
+     {"id": "a", "text": "to bring in an issue that neither speaker had discussed"},
+     {"id": "b", "text": "to support Helen's argument for a complete ban"},
+     {"id": "c", "text": "to ask Farrukh how many visitors his guesthouse has"},
+     {"id": "d", "text": "to end the debate and move to closing statements"}]},
+   "answer": {"items": {"q": ["a"]}},
+   "explanation": "\"Let me raise something neither of you has mentioned: day trippers.\" Helen never argues for a complete ban: \"Strict limits don't mean no tourism.\" The closing statements come later."},
+  {"type": "speaker_attitude", "prompt": "Choose the attitude shown in each case.",
+   "data": {"items": [
+     {"id": "1", "text": "Helen, on Farrukh's example of his parents' house"},
+     {"id": "2", "text": "Farrukh, on tourist taxes in general"},
+     {"id": "3", "text": "Farrukh, on Helen's idea of spending the tax on the area"},
+     {"id": "4", "text": "Helen, on the claim that limits hurt small local businesses"}],
+    "options": [
+     {"id": "respect", "text": "respect for the other side's point"},
+     {"id": "suspicion", "text": "suspicion"},
+     {"id": "conditional", "text": "support with a condition"},
+     {"id": "partial", "text": "accepting a risk but not a certainty"},
+     {"id": "rejection", "text": "complete rejection"}]},
+   "answer": {"items": {"1": ["respect"], "2": ["suspicion"], "3": ["conditional"], "4": ["partial"]}},
+   "explanation": "1: \"That's a genuinely good example, and I don't want to dismiss it.\" 2: \"My worry with taxes is that they disappear into a general budget.\" 3: \"Now that I could support ... If the money goes back into the quarter, and people can see it, then yes.\" 4: \"It's a fair risk, but it's not an inevitable result.\" Neither speaker completely rejects the other's view."},
+  {"type": "gap_fill", "prompt": "Complete the sentences with ONE word from the debate.",
+   "data": {"max_words": 1, "text": "Helen says that old [[1]] wear away under millions of feet.\nShops for residents are replaced by [[2]] stalls.\nFarrukh's parents restored their house using [[3]] materials.\nVisitors who stay three nights hire a local [[4]]."},
+   "answer": {"items": {"1": ["surfaces"], "2": ["souvenir"], "3": ["traditional"], "4": ["guide"]}},
+   "explanation": "1: \"Old surfaces wear away, quite literally, under millions of feet.\" 2: \"replaced by souvenir stalls\". 3: \"using traditional materials\". 4: \"hires a local guide and buys from the potters\"."}
+ ],
+ "vocab": [
+  {"word": "fragile", "pos": "adjective", "ipa": "/ˈfrædʒaɪl/", "definition": "easily damaged or broken", "uzbek": "mo'rt, nozik", "example": "A historic centre is a fragile physical structure.", "collocations": ["fragile structure", "a fragile balance"], "cefr": "B2", "approved": true},
+  {"word": "authentic", "pos": "adjective", "ipa": "/ɔːˈθentɪk/", "definition": "real and original, not a copy", "uzbek": "haqiqiy, asl", "example": "Guests wanted to stay in an authentic old building.", "collocations": ["an authentic experience", "authentic materials"], "cefr": "B2", "approved": true},
+  {"word": "dismiss", "pos": "verb", "ipa": "/dɪsˈmɪs/", "definition": "to decide that something is not important or not worth considering", "uzbek": "e'tiborsiz qoldirmoq, rad etmoq", "example": "That's a genuinely good example, and I don't want to dismiss it.", "collocations": ["dismiss an idea", "quickly dismiss"], "cefr": "C1", "approved": true},
+  {"word": "outweigh", "pos": "verb", "ipa": "/ˌaʊtˈweɪ/", "definition": "to be greater or more important than something else", "uzbek": "ustun kelmoq", "example": "How much can a place carry before the damage outweighs the benefit?", "collocations": ["the benefits outweigh the costs", "far outweigh"], "cefr": "C1", "approved": true},
+  {"word": "cap", "pos": "verb", "ipa": "/kæp/", "definition": "to set an upper limit on an amount or number", "uzbek": "yuqori chegarasini belgilamoq", "example": "If you cap numbers, prices go up.", "collocations": ["cap visitor numbers", "cap prices"], "cefr": "C1", "approved": true},
+  {"word": "inevitable", "pos": "adjective", "ipa": "/ɪnˈevɪtəbl/", "definition": "certain to happen and impossible to avoid", "uzbek": "muqarrar", "example": "It's a fair risk, but it's not an inevitable result.", "collocations": ["an inevitable result", "almost inevitable"], "cefr": "C1", "approved": true},
+  {"word": "day tripper", "pos": "noun", "ipa": "/ˈdeɪ ˌtrɪpə/", "definition": "a visitor who comes for one day and does not stay overnight", "uzbek": "bir kunlik sayyoh", "example": "Let me raise something neither of you has mentioned: day trippers.", "collocations": ["crowds of day trippers", "attract day trippers"], "cefr": "C1", "approved": true}
+ ],
+ "post_listening": {
+  "discussion": ["Think of a historic place in Uzbekistan, such as Bukhara, Samarkand or Khiva. Which of Helen's three problems, if any, can you see there?", "Do you agree with Farrukh that limits can help big hotels more than small guesthouses?"],
+  "speaking": ["Hold a mini-debate in groups of three on the same motion. One person is the moderator and must raise one new issue."],
+  "writing": "Write a 250-word opinion essay: \"Historic city centres should limit the number of visitors.\" Give both sides and your own view.",
+  "critical": ["Helen says, \"Good limits aren't the enemy of local income. Badly managed growth is.\" Who should decide what counts as good limits: residents, governments, experts or businesses?"]
+ }
+}

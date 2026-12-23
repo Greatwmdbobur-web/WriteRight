@@ -1,0 +1,492 @@
+{
+ "slug": "a2-a-holiday-in-bukhara",
+ "title": "Three Days in Bukhara",
+ "summary": "Megan, a traveller from Canada, talks about her three days in the old city of Bukhara: the places she saw, the food she ate and the people she met.",
+ "level": "A2",
+ "content_type": "monologue",
+ "accent": "american",
+ "categories": [
+  "travel",
+  "culture-traditions"
+ ],
+ "pre_listening": {
+  "intro": "Megan visited Bukhara, one of the oldest cities in Uzbekistan. She describes what she did on each of her three days.",
+  "warmup": [
+   "Have you been to Bukhara? What do you know about it?",
+   "What do tourists usually want to see in an old city?"
+  ],
+  "prediction": [
+   "Which famous places in Bukhara do you think Megan will talk about?"
+  ],
+  "tips": [
+   "Listen for the words first, second and third day. They help you put the events in order."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Which place in Megan's trip would you like to see most? Why?",
+   "What should a tourist see and eat in your town?"
+  ],
+  "speaking": [
+   "Tell a partner about a trip you took. Say what you did on the first, second and third day."
+  ],
+  "writing": "Write a short postcard (50–70 words) from Bukhara or another city you know. Say where you went, what you ate and what you bought."
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 2,
+ "duration_band": "short",
+ "duration_sec": 137,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Megan",
+   "role": "Traveller from Canada",
+   "accent": "american"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/a2-a-holiday-in-bukhara.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 9.71,
+   "speaker": "A"
+  },
+  {
+   "start": 10.51,
+   "end": 19.43,
+   "speaker": "A"
+  },
+  {
+   "start": 20.23,
+   "end": 29.21,
+   "speaker": "A"
+  },
+  {
+   "start": 30.01,
+   "end": 40.33,
+   "speaker": "A"
+  },
+  {
+   "start": 41.13,
+   "end": 47.81,
+   "speaker": "A"
+  },
+  {
+   "start": 48.61,
+   "end": 59.43,
+   "speaker": "A"
+  },
+  {
+   "start": 60.23,
+   "end": 64.75,
+   "speaker": "A"
+  },
+  {
+   "start": 65.55,
+   "end": 76.0,
+   "speaker": "A"
+  },
+  {
+   "start": 76.8,
+   "end": 86.38,
+   "speaker": "A"
+  },
+  {
+   "start": 87.18,
+   "end": 92.39,
+   "speaker": "A"
+  },
+  {
+   "start": 93.19,
+   "end": 101.34,
+   "speaker": "A"
+  },
+  {
+   "start": 102.14,
+   "end": 109.35,
+   "speaker": "A"
+  },
+  {
+   "start": 110.15,
+   "end": 120.3,
+   "speaker": "A"
+  },
+  {
+   "start": 121.1,
+   "end": 127.97,
+   "speaker": "A"
+  },
+  {
+   "start": 128.77,
+   "end": 136.15,
+   "speaker": "A"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 9.71,
+   "speaker": "A",
+   "text": "Last spring, I spent three days in Bukhara, in Uzbekistan. It was my first trip to Central Asia."
+  },
+  {
+   "start": 10.51,
+   "end": 19.43,
+   "speaker": "A",
+   "text": "I took the fast train from Tashkent. The journey was about four hours, and the train was very comfortable."
+  },
+  {
+   "start": 20.23,
+   "end": 29.21,
+   "speaker": "A",
+   "text": "On the first day, I walked around the old city. The streets are narrow, and most of the old buildings are made of brick."
+  },
+  {
+   "start": 30.01,
+   "end": 40.33,
+   "speaker": "A",
+   "text": "In the evening, I sat by Lyabi Hauz. It's an old pool in the centre of the old city, with big old trees around it."
+  },
+  {
+   "start": 41.13,
+   "end": 47.81,
+   "speaker": "A",
+   "text": "I drank green tea there and watched families walk by. It was really relaxing."
+  },
+  {
+   "start": 48.61,
+   "end": 59.43,
+   "speaker": "A",
+   "text": "On the second day, I visited the Kalyan Minaret. It's a very tall tower, and you can see it from almost everywhere in the old city."
+  },
+  {
+   "start": 60.23,
+   "end": 64.75,
+   "speaker": "A",
+   "text": "Next to it, there's a big mosque with a beautiful blue dome."
+  },
+  {
+   "start": 65.55,
+   "end": 76.0,
+   "speaker": "A",
+   "text": "Then I went to the Ark. The Ark is an old fortress with thick walls. A long time ago, the rulers of Bukhara lived there."
+  },
+  {
+   "start": 76.8,
+   "end": 86.38,
+   "speaker": "A",
+   "text": "After that, I walked through the trading domes. These are old covered markets, and people still sell things there today."
+  },
+  {
+   "start": 87.18,
+   "end": 92.39,
+   "speaker": "A",
+   "text": "I bought a hand-made scarf for my mother. It was red and gold."
+  },
+  {
+   "start": 93.19,
+   "end": 101.34,
+   "speaker": "A",
+   "text": "On the third day, I visited the Samanid Mausoleum in a park. It's more than a thousand years old."
+  },
+  {
+   "start": 102.14,
+   "end": 109.35,
+   "speaker": "A",
+   "text": "It's quite small, but the brickwork is amazing. The bricks make lots of different patterns."
+  },
+  {
+   "start": 110.15,
+   "end": 120.3,
+   "speaker": "A",
+   "text": "For lunch, I ate plov with my guide, Aziz. Plov is rice cooked with meat, carrots and onions. It was delicious."
+  },
+  {
+   "start": 121.1,
+   "end": 127.97,
+   "speaker": "A",
+   "text": "The weather was warm and sunny every day, and the people were very friendly and helpful."
+  },
+  {
+   "start": 128.77,
+   "end": 136.15,
+   "speaker": "A",
+   "text": "Next year, I'm going to come back to Uzbekistan. This time, I'm going to visit Khiva."
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "type": "ordering",
+   "prompt": "Put Megan's activities in the order she did them.",
+   "data": {
+    "events": [
+     {
+      "id": "a",
+      "text": "She travelled by train from Tashkent."
+     },
+     {
+      "id": "b",
+      "text": "She drank tea by an old pool."
+     },
+     {
+      "id": "c",
+      "text": "She saw a very tall tower."
+     },
+     {
+      "id": "d",
+      "text": "She bought a present in a covered market."
+     },
+     {
+      "id": "e",
+      "text": "She visited a building that is more than a thousand years old."
+     }
+    ]
+   },
+   "answer": {
+    "order": [
+     "a",
+     "b",
+     "c",
+     "d",
+     "e"
+    ]
+   },
+   "explanation": "She took \"the fast train from Tashkent\" to get there. On the first day she sat by Lyabi Hauz and \"drank green tea\". On the second day she saw the Kalyan Minaret, then the Ark, then the trading domes, where she \"bought a hand-made scarf\". On the third day she visited the Samanid Mausoleum."
+  },
+  {
+   "type": "short_answer",
+   "prompt": "Answer the questions. Write NO MORE THAN TWO WORDS or A NUMBER.",
+   "data": {
+    "max_words": 2,
+    "items": [
+     {
+      "id": "1",
+      "text": "How long was the train journey? About ... hours."
+     },
+     {
+      "id": "2",
+      "text": "What did Megan buy for her mother?"
+     },
+     {
+      "id": "3",
+      "text": "What is the name of Megan's guide?"
+     },
+     {
+      "id": "4",
+      "text": "Which city is Megan going to visit next year?"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "four",
+      "4"
+     ],
+     "2": [
+      "a scarf",
+      "scarf",
+      "a hand-made scarf"
+     ],
+     "3": [
+      "Aziz"
+     ],
+     "4": [
+      "Khiva"
+     ]
+    }
+   },
+   "explanation": "\"The journey was about four hours.\" / \"I bought a hand-made scarf for my mother.\" / \"I ate plov with my guide, Aziz.\" / \"This time, I'm going to visit Khiva.\""
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Are these sentences true or false?",
+   "data": {
+    "mode": "tf",
+    "statements": [
+     {
+      "id": "1",
+      "text": "The streets in the old city are wide."
+     },
+     {
+      "id": "2",
+      "text": "Long ago, the rulers of Bukhara lived in the Ark."
+     },
+     {
+      "id": "3",
+      "text": "People don't sell things in the trading domes now."
+     },
+     {
+      "id": "4",
+      "text": "The Samanid Mausoleum is a very big building."
+     },
+     {
+      "id": "5",
+      "text": "It rained on one of Megan's days in Bukhara."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "F"
+     ],
+     "2": [
+      "T"
+     ],
+     "3": [
+      "F"
+     ],
+     "4": [
+      "F"
+     ],
+     "5": [
+      "F"
+     ]
+    }
+   },
+   "explanation": "1: \"The streets are narrow.\" 2: \"A long time ago, the rulers of Bukhara lived there.\" 3: \"people still sell things there today.\" 4: \"It's quite small.\" 5: \"The weather was warm and sunny every day.\""
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "What does Megan say about plov?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "It is rice with meat, carrots and onions."
+     },
+     {
+      "id": "b",
+      "text": "It is a kind of bread with meat."
+     },
+     {
+      "id": "c",
+      "text": "She didn't like it very much."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "a"
+     ]
+    }
+   },
+   "explanation": "\"Plov is rice cooked with meat, carrots and onions. It was delicious.\" It is not bread, and she liked it."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "journey",
+   "pos": "noun",
+   "definition": "travelling from one place to another",
+   "uzbek": "safar, yo'l",
+   "example": "The journey was about four hours.",
+   "ipa": "/ˈdʒɜːni/",
+   "collocations": [
+    "a long journey",
+    "a train journey"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "narrow",
+   "pos": "adjective",
+   "definition": "not wide; with only a short distance from one side to the other",
+   "uzbek": "tor",
+   "example": "The streets are narrow.",
+   "ipa": "/ˈnærəʊ/",
+   "collocations": [
+    "a narrow street",
+    "narrow road"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "fortress",
+   "pos": "noun",
+   "definition": "a large, strong building with thick walls, built to keep people safe",
+   "uzbek": "qal'a",
+   "example": "The Ark is an old fortress with thick walls.",
+   "ipa": "/ˈfɔːtrəs/",
+   "collocations": [
+    "an old fortress",
+    "fortress walls"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "covered market",
+   "pos": "noun",
+   "definition": "a market with a roof over it",
+   "uzbek": "usti yopiq bozor",
+   "example": "These are old covered markets.",
+   "ipa": "/ˈkʌvəd ˈmɑːkɪt/",
+   "collocations": [
+    "an old covered market"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "hand-made",
+   "pos": "adjective",
+   "definition": "made by a person, not by a machine",
+   "uzbek": "qo'lda yasalgan",
+   "example": "I bought a hand-made scarf for my mother.",
+   "ipa": "/ˌhændˈmeɪd/",
+   "collocations": [
+    "hand-made carpet",
+    "hand-made scarf"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "delicious",
+   "pos": "adjective",
+   "definition": "tasting very good",
+   "uzbek": "mazali",
+   "example": "Plov is rice cooked with meat. It was delicious.",
+   "ipa": "/dɪˈlɪʃəs/",
+   "collocations": [
+    "delicious food",
+    "smell delicious"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "relaxing",
+   "pos": "adjective",
+   "definition": "making you feel calm and rested",
+   "uzbek": "tinchlantiruvchi, orom beruvchi",
+   "example": "It was really relaxing.",
+   "ipa": "/rɪˈlæksɪŋ/",
+   "collocations": [
+    "a relaxing evening",
+    "really relaxing"
+   ],
+   "cefr": "A2",
+   "approved": true
+  }
+ ]
+}

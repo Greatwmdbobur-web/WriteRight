@@ -1,0 +1,79 @@
+{
+ "slug": "b1-local-news-a-new-park",
+ "title": "Local News: A New Park Opens",
+ "summary": "A local TV report on the opening of Riverside Park in the town of Millbrook. Most people love it, but one business owner is worried.",
+ "level": "B1", "content_type": "news", "accent": "british", "difficulty": 3, "featured": false,
+ "categories": ["news", "british-english"],
+ "speakers": [
+  {"id": "G", "name": "Graham", "role": "News presenter", "voice": "bm_george", "accent": "british"},
+  {"id": "S", "name": "Sophie Lane", "role": "Reporter", "voice": "bf_isabella", "accent": "british"},
+  {"id": "P", "name": "Peter Holt", "role": "Local resident", "voice": "bm_lewis", "accent": "british"},
+  {"id": "L", "name": "Leila Mason", "role": "Café owner", "voice": "bf_lily", "accent": "british"}
+ ],
+ "settings": {"transcript": "after", "exam_max_plays": 2, "exam_allow_pause": false},
+ "pre_listening": {
+  "intro": "You will hear a report from a local evening news programme. The town in the story is fictional.",
+  "warmup": ["Is there a park near your home? How often do you go there?", "What makes a good park?"],
+  "prediction": ["A new park opens in a town. Who might be happy about it? Who might not be happy?"],
+  "tips": ["News reports use a lot of numbers. Before you listen, look at the number questions and think about what kind of number you need."]
+ },
+ "lines": [
+  {"s": "G", "t": "Good evening. Our top story tonight: after three years of building work, the new Riverside Park in Millbrook opened to the public this morning. The park is on the site of the old bus station, which closed in twenty nineteen. Our reporter Sophie Lane was there."},
+  {"s": "S", "t": "Thanks, Graham. Well, it was a sunny morning, and there was a big crowd here for the opening. The park stretches along the river and has a playground, a skate park, and a small lake with a wooden bridge. More than four hundred new trees have been planted."},
+  {"s": "S", "t": "The town council says the park cost around four point two million pounds, a little more than it planned. Most visitors I spoke to were very positive. Peter Holt has lived in Millbrook for over fifty years."},
+  {"s": "P", "t": "It's wonderful. When the bus station was here, this whole area was grey and noisy. Now I can walk by the river with my granddaughter. I came at eight o'clock this morning, before the speeches, just to have it to myself for an hour."},
+  {"s": "S", "t": "But not everyone is happy. Leila Mason runs a café on Station Road, opposite the park's main gate."},
+  {"s": "L", "t": "Don't get me wrong, the park looks lovely. My problem is parking. The council removed nearly a hundred parking spaces to build it. My customers used to park there and pop in for a coffee. This month my sales are already down."},
+  {"s": "L", "t": "I really hope people visiting the park will become my new customers. But at the moment, I'm worried."},
+  {"s": "S", "t": "The council says a new car park for one hundred and twenty cars will open next spring, about five minutes' walk from here. Some residents have also asked about safety at night. The park will close at ten in the evening, and there will be lights along the main paths."},
+  {"s": "S", "t": "For the children here today, though, there was only one opinion. The skate park already had a long queue before lunch. This is Sophie Lane for Millbrook Evening News."},
+  {"s": "G", "t": "Thanks, Sophie. The park is open from seven in the morning every day, and entry is free."}
+ ],
+ "questions": [
+  {"type": "number_recognition", "prompt": "Write the numbers you hear.",
+   "data": {"items": [
+     {"id": "1", "text": "The year the bus station closed:"},
+     {"id": "2", "text": "Number of new trees (more than):"},
+     {"id": "3", "text": "Cost of the park in pounds (about):"},
+     {"id": "4", "text": "Number of cars in the new car park:"}]},
+   "answer": {"items": {"1": ["2019", "twenty nineteen"], "2": ["400", "four hundred"], "3": ["4.2 million", "£4.2 million", "4,200,000", "four point two million", "4200000"], "4": ["120", "one hundred and twenty", "a hundred and twenty"]}},
+   "explanation": "\"which closed in twenty nineteen\" / \"More than four hundred new trees\" / \"around four point two million pounds\" / \"a new car park for one hundred and twenty cars\". Do not confuse 120 with \"nearly a hundred parking spaces\", which were removed."},
+  {"type": "matching_speakers", "prompt": "Who says this? Choose Peter (P), Leila (L) or Sophie (S).",
+   "data": {"items": [
+     {"id": "1", "text": "The area used to be unattractive."},
+     {"id": "2", "text": "Her business is earning less money."},
+     {"id": "3", "text": "Young visitors clearly liked one part of the park."},
+     {"id": "4", "text": "He arrived early to enjoy the park quietly."},
+     {"id": "5", "text": "Space for cars was taken away to make the park."}],
+    "options": [{"id": "P", "text": "Peter"}, {"id": "L", "text": "Leila"}, {"id": "S", "text": "Sophie"}]},
+   "answer": {"items": {"1": ["P"], "2": ["L"], "3": ["S"], "4": ["P"], "5": ["L"]}},
+   "explanation": "1: Peter: \"this whole area was grey and noisy\". 2: Leila: \"This month my sales are already down.\" 3: Sophie: \"The skate park already had a long queue before lunch.\" 4: Peter: \"I came at eight o'clock this morning, before the speeches, just to have it to myself.\" 5: Leila: \"The council removed nearly a hundred parking spaces to build it.\" Sophie talks about the new car park, not the spaces that were removed."},
+  {"type": "multiple_choice", "prompt": "What does the council say about parking?",
+   "data": {"options": [{"id": "a", "text": "The old parking spaces will come back next year."}, {"id": "b", "text": "A new car park will open near the park in the spring."}, {"id": "c", "text": "Visitors should come to the park by bus."}]},
+   "answer": {"items": {"q": ["b"]}},
+   "explanation": "\"a new car park for one hundred and twenty cars will open next spring, about five minutes' walk from here\". Nobody says the old spaces will return (a). The bus station closed, and nobody suggests coming by bus (c)."},
+  {"type": "true_false_not_given", "prompt": "Do these statements agree with the report? Choose True, False or Not Given.",
+   "data": {"mode": "tfng", "statements": [
+     {"id": "1", "text": "The park cost more than the council expected."},
+     {"id": "2", "text": "The park is open twenty-four hours a day."},
+     {"id": "3", "text": "There are fish in the new lake."},
+     {"id": "4", "text": "The weather was bad on the opening day."},
+     {"id": "5", "text": "Leila thinks the park is ugly."}]},
+   "answer": {"items": {"1": ["T"], "2": ["F"], "3": ["NG"], "4": ["F"], "5": ["F"]}},
+   "explanation": "1: \"a little more than it planned\". 2: \"The park will close at ten in the evening\" and opens \"from seven in the morning\". 3: The lake and the bridge are mentioned, but not fish. 4: \"it was a sunny morning\". 5: \"the park looks lovely\". Her problem is parking, not how the park looks."}
+ ],
+ "vocab": [
+  {"word": "site", "pos": "noun", "definition": "a place where something is, was, or will be built", "uzbek": "joy, maydon", "example": "The park is on the site of the old bus station.", "ipa": "/saɪt/", "collocations": ["building site", "on the site of"], "cefr": "B1", "approved": true},
+  {"word": "council", "pos": "noun", "definition": "a group of people elected to manage a town or city", "uzbek": "kengash (shahar kengashi)", "example": "The town council says the park cost around four point two million pounds.", "ipa": "/ˈkaʊnsl/", "collocations": ["town council", "the council says"], "cefr": "B1", "approved": true},
+  {"word": "resident", "pos": "noun", "definition": "a person who lives in a particular place", "uzbek": "aholi, yashovchi", "example": "Some residents have also asked about safety at night.", "ipa": "/ˈrezɪdənt/", "collocations": ["local residents", "long-term resident"], "cefr": "B1", "approved": true},
+  {"word": "pop in", "pos": "phrasal verb", "definition": "to visit a place quickly, for a short time", "uzbek": "kirib o'tmoq, bir zumga kirmoq", "example": "My customers used to park there and pop in for a coffee.", "ipa": "/pɒp ˈɪn/", "collocations": ["pop in for a coffee", "pop in to see someone"], "cefr": "B1", "approved": true},
+  {"word": "Don't get me wrong", "pos": "phrase", "definition": "said before a criticism, to show you are not completely negative", "uzbek": "meni noto'g'ri tushunmang", "example": "Don't get me wrong, the park looks lovely.", "ipa": "/dəʊnt ɡet mi ˈrɒŋ/", "collocations": ["don't get me wrong, but", "don't get me wrong, I like it"], "cefr": "B2", "approved": true},
+  {"word": "queue", "pos": "noun", "definition": "a line of people waiting for something", "uzbek": "navbat", "example": "The skate park already had a long queue before lunch.", "ipa": "/kjuː/", "collocations": ["a long queue", "join the queue"], "cefr": "B1", "approved": true}
+ ],
+ "post_listening": {
+  "discussion": ["Do you agree with Peter or with Leila? Can both of them be right?", "What should a town do when a new project helps some people but causes problems for others?"],
+  "speaking": ["You are a reporter. Interview a partner about a new place that opened in your town. Ask what they like and what problems it causes."],
+  "writing": "Write a short news report (100-120 words) about something new in your town or university.",
+  "critical": ["The report gives one happy resident and one worried business owner. Is that enough to know what the whole town thinks? Why or why not?"]
+ }
+}

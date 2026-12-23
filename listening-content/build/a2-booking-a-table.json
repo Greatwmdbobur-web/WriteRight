@@ -1,0 +1,562 @@
+{
+ "slug": "a2-booking-a-table",
+ "title": "Booking a Table",
+ "summary": "Tom phones a restaurant to book a table for his mother's birthday. Listen for the day, the time and the number of people. Careful: he changes his mind!",
+ "level": "A2",
+ "content_type": "conversation",
+ "accent": "british",
+ "categories": [
+  "everyday-english",
+  "conversations",
+  "british-english"
+ ],
+ "pre_listening": {
+  "intro": "Tom calls The Olive Tree restaurant. He wants a table for a family birthday dinner. The first plan doesn't work, so he changes it.",
+  "warmup": [
+   "When did you last eat at a restaurant? Who did you go with?",
+   "Do you book a table before you go, or do you just walk in?"
+  ],
+  "prediction": [
+   "What information will the restaurant need from Tom? Make a list of four things."
+  ],
+  "tips": [
+   "People often change an answer in a phone call. Listen to the end of each part before you write.",
+   "Phone numbers are often said in groups: oh seven nine four six."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Which do you like more: eating inside or outside? Why?",
+   "How does your family celebrate birthdays?"
+  ],
+  "speaking": [
+   "Role-play: Student A works at a restaurant, Student B phones to book a table. The first time Student B asks for is full, so choose another time."
+  ],
+  "writing": "Write a short message (40–60 words) to a friend. Tell them about a restaurant booking: the day, the time, the place and who is coming."
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 2,
+ "duration_band": "short",
+ "duration_sec": 147,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Sophie",
+   "role": "Restaurant assistant",
+   "accent": "british"
+  },
+  {
+   "id": "B",
+   "name": "Tom",
+   "role": "Customer",
+   "accent": "british"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/a2-booking-a-table.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 6.59,
+   "speaker": "A"
+  },
+  {
+   "start": 7.64,
+   "end": 13.04,
+   "speaker": "B"
+  },
+  {
+   "start": 14.09,
+   "end": 16.65,
+   "speaker": "A"
+  },
+  {
+   "start": 17.7,
+   "end": 26.6,
+   "speaker": "B"
+  },
+  {
+   "start": 27.65,
+   "end": 32.13,
+   "speaker": "A"
+  },
+  {
+   "start": 33.18,
+   "end": 35.59,
+   "speaker": "B"
+  },
+  {
+   "start": 36.64,
+   "end": 45.04,
+   "speaker": "A"
+  },
+  {
+   "start": 46.09,
+   "end": 55.59,
+   "speaker": "B"
+  },
+  {
+   "start": 56.64,
+   "end": 61.25,
+   "speaker": "A"
+  },
+  {
+   "start": 62.3,
+   "end": 65.15,
+   "speaker": "B"
+  },
+  {
+   "start": 66.2,
+   "end": 69.75,
+   "speaker": "A"
+  },
+  {
+   "start": 70.8,
+   "end": 77.09,
+   "speaker": "B"
+  },
+  {
+   "start": 78.14,
+   "end": 84.47,
+   "speaker": "A"
+  },
+  {
+   "start": 85.52,
+   "end": 90.62,
+   "speaker": "B"
+  },
+  {
+   "start": 91.67,
+   "end": 95.15,
+   "speaker": "A"
+  },
+  {
+   "start": 96.2,
+   "end": 101.7,
+   "speaker": "B"
+  },
+  {
+   "start": 102.75,
+   "end": 108.56,
+   "speaker": "A"
+  },
+  {
+   "start": 109.61,
+   "end": 114.58,
+   "speaker": "B"
+  },
+  {
+   "start": 115.63,
+   "end": 124.67,
+   "speaker": "A"
+  },
+  {
+   "start": 125.72,
+   "end": 130.72,
+   "speaker": "B"
+  },
+  {
+   "start": 131.77,
+   "end": 137.95,
+   "speaker": "A"
+  },
+  {
+   "start": 139.0,
+   "end": 142.18,
+   "speaker": "B"
+  },
+  {
+   "start": 143.23,
+   "end": 146.05,
+   "speaker": "A"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 6.59,
+   "speaker": "A",
+   "text": "Good afternoon, The Olive Tree restaurant. Sophie speaking. How can I help?"
+  },
+  {
+   "start": 7.64,
+   "end": 13.04,
+   "speaker": "B",
+   "text": "Hello. I'd like to book a table for Friday evening, please."
+  },
+  {
+   "start": 14.09,
+   "end": 16.65,
+   "speaker": "A",
+   "text": "Of course. For how many people?"
+  },
+  {
+   "start": 17.7,
+   "end": 26.6,
+   "speaker": "B",
+   "text": "For four people. Oh, wait. My sister is bringing her husband and their son. So that's seven people."
+  },
+  {
+   "start": 27.65,
+   "end": 32.13,
+   "speaker": "A",
+   "text": "Seven people on Friday. And what time would you like?"
+  },
+  {
+   "start": 33.18,
+   "end": 35.59,
+   "speaker": "B",
+   "text": "At about eight o'clock?"
+  },
+  {
+   "start": 36.64,
+   "end": 45.04,
+   "speaker": "A",
+   "text": "I'm sorry, Friday is very busy. We're full at eight. We have a table at six thirty or at nine fifteen."
+  },
+  {
+   "start": 46.09,
+   "end": 55.59,
+   "speaker": "B",
+   "text": "Hmm. Six thirty is too early for us, and nine fifteen is too late for my mother. What about Saturday?"
+  },
+  {
+   "start": 56.64,
+   "end": 61.25,
+   "speaker": "A",
+   "text": "Let me look. Yes, on Saturday we have a table at eight o'clock."
+  },
+  {
+   "start": 62.3,
+   "end": 65.15,
+   "speaker": "B",
+   "text": "Great. Saturday at eight, then."
+  },
+  {
+   "start": 66.2,
+   "end": 69.75,
+   "speaker": "A",
+   "text": "Would you like to sit inside or in the garden?"
+  },
+  {
+   "start": 70.8,
+   "end": 77.09,
+   "speaker": "B",
+   "text": "In the garden, please. It's my mother's birthday, and she loves flowers."
+  },
+  {
+   "start": 78.14,
+   "end": 84.47,
+   "speaker": "A",
+   "text": "How lovely. The garden is quieter than inside, too. Can I have your name, please?"
+  },
+  {
+   "start": 85.52,
+   "end": 90.62,
+   "speaker": "B",
+   "text": "Tom Fairley. That's F, A, I, R, L, E, Y."
+  },
+  {
+   "start": 91.67,
+   "end": 95.15,
+   "speaker": "A",
+   "text": "Thank you, Mr Fairley. And a phone number?"
+  },
+  {
+   "start": 96.2,
+   "end": 101.7,
+   "speaker": "B",
+   "text": "Oh seven nine four six, two one three, five eight eight."
+  },
+  {
+   "start": 102.75,
+   "end": 108.56,
+   "speaker": "A",
+   "text": "Oh seven nine four six, two one three, five eight eight. Is that right?"
+  },
+  {
+   "start": 109.61,
+   "end": 114.58,
+   "speaker": "B",
+   "text": "Yes, that's right. Oh, and can we bring a birthday cake?"
+  },
+  {
+   "start": 115.63,
+   "end": 124.67,
+   "speaker": "A",
+   "text": "Yes, but there's a charge of ten pounds for that. Or we can make a cake for you. Our chocolate cake is twenty-five pounds."
+  },
+  {
+   "start": 125.72,
+   "end": 130.72,
+   "speaker": "B",
+   "text": "I think we'll bring our own cake. My wife is making it."
+  },
+  {
+   "start": 131.77,
+   "end": 137.95,
+   "speaker": "A",
+   "text": "No problem. Please arrive on time. We only keep the table for fifteen minutes."
+  },
+  {
+   "start": 139.0,
+   "end": 142.18,
+   "speaker": "B",
+   "text": "OK. Thanks very much, Sophie."
+  },
+  {
+   "start": 143.23,
+   "end": 146.05,
+   "speaker": "A",
+   "text": "You're welcome. See you on Saturday!"
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "type": "note_completion",
+   "prompt": "Complete the booking form. Write ONE WORD or A NUMBER for each answer.",
+   "data": {
+    "title": "The Olive Tree – Table Booking",
+    "max_words": 1,
+    "text": "Name: Tom [[1]]\nDay: [[2]]\nTime: [[3]] o'clock\nNumber of people: [[4]]\nTable: in the [[5]]"
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "Fairley"
+     ],
+     "2": [
+      "Saturday",
+      "Sat"
+     ],
+     "3": [
+      "eight",
+      "8",
+      "8:00",
+      "8.00",
+      "20:00"
+     ],
+     "4": [
+      "seven",
+      "7"
+     ],
+     "5": [
+      "garden"
+     ]
+    }
+   },
+   "explanation": "Tom spells his name \"F, A, I, R, L, E, Y\". Friday is full at eight, so he says \"Saturday at eight, then.\" He first says \"four people\", but then his sister, her husband and their son are coming: \"So that's seven people.\" He asks for a table \"In the garden, please.\""
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "Why doesn't Tom book a table on Friday?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "The restaurant is closed on Friday."
+     },
+     {
+      "id": "b",
+      "text": "The free times are too early or too late."
+     },
+     {
+      "id": "c",
+      "text": "His sister can't come on Friday."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "Sophie offers six thirty or nine fifteen. Tom says \"Six thirty is too early for us, and nine fifteen is too late for my mother.\" The restaurant is open but busy, and his sister is not the problem."
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Are these sentences true or false?",
+   "data": {
+    "mode": "tf",
+    "statements": [
+     {
+      "id": "1",
+      "text": "The dinner is for Tom's mother's birthday."
+     },
+     {
+      "id": "2",
+      "text": "The garden is noisier than inside the restaurant."
+     },
+     {
+      "id": "3",
+      "text": "Tom is going to buy the chocolate cake from the restaurant."
+     },
+     {
+      "id": "4",
+      "text": "The restaurant keeps a table for fifteen minutes if you are late."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "T"
+     ],
+     "2": [
+      "F"
+     ],
+     "3": [
+      "F"
+     ],
+     "4": [
+      "T"
+     ]
+    }
+   },
+   "explanation": "1: \"It's my mother's birthday.\" 2: Sophie says \"The garden is quieter than inside.\" 3: Tom says \"we'll bring our own cake. My wife is making it.\" 4: \"We only keep the table for fifteen minutes.\""
+  },
+  {
+   "type": "number_recognition",
+   "prompt": "Listen for the numbers. Write them as numbers, for example 01234 567 890 or £5.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "Tom's phone number:"
+     },
+     {
+      "id": "2",
+      "text": "The charge for bringing your own cake: £"
+     },
+     {
+      "id": "3",
+      "text": "The price of the restaurant's chocolate cake: £"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "07946 213 588",
+      "07946213588",
+      "07946 213588",
+      "0794 6213 588"
+     ],
+     "2": [
+      "10",
+      "£10",
+      "ten"
+     ],
+     "3": [
+      "25",
+      "£25",
+      "twenty-five",
+      "twenty five"
+     ]
+    }
+   },
+   "explanation": "The phone number is \"Oh seven nine four six, two one three, five eight eight\" (07946 213 588). Bringing a cake has \"a charge of ten pounds\". The chocolate cake \"is twenty-five pounds\"."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "book",
+   "pos": "verb",
+   "definition": "to ask for a table, room or seat for a later time",
+   "uzbek": "band qilmoq, oldindan buyurtma bermoq",
+   "example": "I'd like to book a table for Friday evening.",
+   "ipa": "/bʊk/",
+   "collocations": [
+    "book a table",
+    "book a room"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "full",
+   "pos": "adjective",
+   "definition": "with no free places",
+   "uzbek": "to'la, bo'sh joy yo'q",
+   "example": "We're full at eight.",
+   "ipa": "/fʊl/",
+   "collocations": [
+    "fully booked",
+    "full at eight"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "quiet",
+   "pos": "adjective",
+   "definition": "with very little noise",
+   "uzbek": "tinch, sokin",
+   "example": "The garden is quieter than inside.",
+   "ipa": "/ˈkwaɪət/",
+   "collocations": [
+    "a quiet place",
+    "quieter than"
+   ],
+   "cefr": "A1",
+   "approved": true
+  },
+  {
+   "word": "charge",
+   "pos": "noun",
+   "definition": "money that you must pay for a service",
+   "uzbek": "to'lov, haq",
+   "example": "There's a charge of ten pounds for that.",
+   "ipa": "/tʃɑːdʒ/",
+   "collocations": [
+    "a small charge",
+    "free of charge"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "on time",
+   "pos": "phrase",
+   "definition": "at the correct time, not late",
+   "uzbek": "o'z vaqtida",
+   "example": "Please arrive on time.",
+   "ipa": "/ɒn taɪm/",
+   "collocations": [
+    "arrive on time",
+    "be on time"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "own",
+   "pos": "adjective",
+   "definition": "belonging to you, not to another person",
+   "uzbek": "o'zining",
+   "example": "We'll bring our own cake.",
+   "ipa": "/əʊn/",
+   "collocations": [
+    "your own",
+    "my own room"
+   ],
+   "cefr": "A2",
+   "approved": true
+  }
+ ]
+}

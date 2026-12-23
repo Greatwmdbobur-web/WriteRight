@@ -1,0 +1,294 @@
+{
+ "slug": "a1-dictation-at-school",
+ "title": "Dictation: My Classroom",
+ "summary": "A teacher describes his classroom. Listen, then write six short sentences exactly as you hear them.",
+ "level": "A1",
+ "content_type": "dictation",
+ "accent": "british",
+ "difficulty": 1,
+ "featured": false,
+ "categories": [
+  "education",
+  "everyday-english",
+  "british-english"
+ ],
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Mister Brown",
+   "role": "English teacher",
+   "voice": "bm_george",
+   "accent": "british",
+   "speed": 0.9
+  }
+ ],
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 3,
+  "exam_allow_pause": true
+ },
+ "pre_listening": {
+  "intro": "First listen to the whole text. Then write each sentence. In Practice mode you can play each sentence many times.",
+  "warmup": [
+   "What is in your classroom?",
+   "How many students are in your group?"
+  ],
+  "tips": [
+   "Write what you hear first, then check spelling.",
+   "Listen for small words: a, the, on, in.",
+   "Write numbers as words, for example twenty."
+  ]
+ },
+ "lines": [
+  {
+   "s": "A",
+   "t": "This is my classroom at Park School."
+  },
+  {
+   "s": "A",
+   "t": "It's a big room with three windows."
+  },
+  {
+   "s": "A",
+   "t": "There are twenty desks and twenty chairs."
+  },
+  {
+   "s": "A",
+   "t": "My desk is in front of the whiteboard."
+  },
+  {
+   "s": "A",
+   "t": "There is a clock on the wall."
+  },
+  {
+   "s": "A",
+   "t": "The students sit in four rows."
+  },
+  {
+   "s": "A",
+   "t": "Every morning, they open their books at nine o'clock."
+  },
+  {
+   "s": "A",
+   "t": "We have English on Monday and Wednesday."
+  },
+  {
+   "s": "A",
+   "t": "There are a lot of plants near the windows."
+  },
+  {
+   "s": "A",
+   "t": "The students water them on Fridays."
+  },
+  {
+   "s": "A",
+   "t": "Next to the clock, there is a big map of the world."
+  },
+  {
+   "s": "A",
+   "t": "The students like it very much."
+  },
+  {
+   "s": "A",
+   "t": "I like my classroom because it's bright and clean."
+  }
+ ],
+ "questions": [
+  {
+   "type": "dictation",
+   "prompt": "Sentence 1: write what you hear.",
+   "line": 1,
+   "points": 2,
+   "explanation": "\"It's\" means \"it is\". Listen for \"with three windows\"."
+  },
+  {
+   "type": "dictation",
+   "prompt": "Sentence 2: write what you hear.",
+   "line": 2,
+   "points": 2,
+   "explanation": "\"There are\" goes with plural words: desks, chairs. You hear \"twenty\" two times."
+  },
+  {
+   "type": "dictation",
+   "prompt": "Sentence 3: write what you hear.",
+   "line": 3,
+   "points": 2,
+   "explanation": "\"In front of\" is three words. \"Whiteboard\" is one word."
+  },
+  {
+   "type": "dictation",
+   "prompt": "Sentence 4: write what you hear.",
+   "line": 4,
+   "points": 2,
+   "explanation": "\"There is\" goes with one thing: a clock. Listen for \"on the wall\"."
+  },
+  {
+   "type": "dictation",
+   "prompt": "Sentence 5: write what you hear.",
+   "line": 6,
+   "points": 2,
+   "explanation": "\"Every morning\" comes first. \"Nine o'clock\" has an apostrophe."
+  },
+  {
+   "type": "dictation",
+   "prompt": "Sentence 6: write what you hear.",
+   "line": 12,
+   "points": 2,
+   "explanation": "\"Because\" gives the reason: the room is bright and clean."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "When do the students water the plants?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "On Mondays"
+     },
+     {
+      "id": "b",
+      "text": "On Wednesdays"
+     },
+     {
+      "id": "c",
+      "text": "On Fridays"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "c"
+     ]
+    }
+   },
+   "explanation": "\"The students water them on Fridays.\" Monday and Wednesday are the days for English."
+  },
+  {
+   "type": "short_answer",
+   "prompt": "Answer the questions. Write ONE WORD or A NUMBER.",
+   "data": {
+    "max_words": 1,
+    "items": [
+     {
+      "id": "1",
+      "text": "How many rows do the students sit in?"
+     },
+     {
+      "id": "2",
+      "text": "What is on the wall?"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "4",
+      "four"
+     ],
+     "2": [
+      "clock",
+      "a clock"
+     ]
+    }
+   },
+   "explanation": "\"The students sit in four rows.\" / \"There is a clock on the wall.\""
+  }
+ ],
+ "vocab": [
+  {
+   "word": "classroom",
+   "pos": "noun",
+   "ipa": "/ˈklɑːsruːm/",
+   "definition": "a room in a school where students have lessons",
+   "uzbek": "sinf xonasi",
+   "example": "This is my classroom at Park School.",
+   "collocations": [
+    "in the classroom",
+    "a big classroom"
+   ],
+   "cefr": "A1",
+   "approved": true
+  },
+  {
+   "word": "desk",
+   "pos": "noun",
+   "ipa": "/desk/",
+   "definition": "a table where you sit to write or work",
+   "uzbek": "parta, yozuv stoli",
+   "example": "There are twenty desks and twenty chairs.",
+   "collocations": [
+    "at my desk",
+    "the teacher's desk"
+   ],
+   "cefr": "A1",
+   "approved": true
+  },
+  {
+   "word": "whiteboard",
+   "pos": "noun",
+   "ipa": "/ˈwaɪtbɔːd/",
+   "definition": "a white board on the wall that a teacher writes on",
+   "uzbek": "oq doska",
+   "example": "My desk is in front of the whiteboard.",
+   "collocations": [
+    "write on the whiteboard",
+    "in front of the whiteboard"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "row",
+   "pos": "noun",
+   "ipa": "/rəʊ/",
+   "definition": "a line of people or things next to each other",
+   "uzbek": "qator",
+   "example": "The students sit in four rows.",
+   "collocations": [
+    "in a row",
+    "the front row"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "plant",
+   "pos": "noun",
+   "ipa": "/plɑːnt/",
+   "definition": "a green living thing that grows, often in a pot",
+   "uzbek": "o'simlik, gul",
+   "example": "There are a lot of plants near the windows.",
+   "collocations": [
+    "water the plants",
+    "a green plant"
+   ],
+   "cefr": "A1",
+   "approved": true
+  },
+  {
+   "word": "bright",
+   "pos": "adjective",
+   "ipa": "/braɪt/",
+   "definition": "full of light",
+   "uzbek": "yorug'",
+   "example": "It's bright and clean.",
+   "collocations": [
+    "a bright room",
+    "bright and clean"
+   ],
+   "cefr": "A2",
+   "approved": true
+  }
+ ],
+ "post_listening": {
+  "discussion": [
+   "What is in your classroom?",
+   "What do you like about your classroom?"
+  ],
+  "speaking": [
+   "Describe your classroom to a partner. Use there is and there are."
+  ],
+  "writing": "Write 5 sentences about your classroom. Say what is in it and where."
+ }
+}

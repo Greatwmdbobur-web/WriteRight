@@ -1,0 +1,489 @@
+{
+ "slug": "b2-dictation-cities-and-climate",
+ "title": "Dictation: Cities and Climate",
+ "summary": "A short talk about how cities add to climate change, why they suffer from it, and how they are adapting. Write six sentences exactly as you hear them.",
+ "level": "B2",
+ "content_type": "dictation",
+ "accent": "british",
+ "categories": [
+  "nature-environment",
+  "geography"
+ ],
+ "pre_listening": {
+  "intro": "You will hear a short talk about cities and climate. Six of the sentences are for dictation. Listen to the whole talk first, then write each dictation sentence exactly.",
+  "warmup": [
+   "Is your city hotter than the countryside around it in summer? Why do you think that is?",
+   "What is your city doing to become greener?"
+  ],
+  "prediction": [
+   "Which of these words do you expect to hear: asphalt, flooding, shade, reflect, drainage?"
+  ],
+  "tips": [
+   "Small words like \"the\", \"of\", \"and\" and \"can\" are spoken quickly and weakly. Check that you have not missed them.",
+   "Check plural -s endings and spelling of longer words such as \"vulnerable\" and \"surrounding\"."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Which of the ideas in the talk would work best in your city? Why?",
+   "Why do you think some cities change faster than others?"
+  ],
+  "speaking": [
+   "Describe a street in your town and suggest two changes that would make it cooler in summer."
+  ],
+  "writing": "Write a paragraph (120–150 words) explaining why cities are both a cause of climate change and a place where solutions can be found.",
+  "critical": [
+   "The speaker says \"None of these measures is enough on its own\". Why might a city still choose to start with just one?"
+  ]
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 3,
+ "duration_band": "short",
+ "duration_sec": 115,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Thomas Reid",
+   "role": "Speaker",
+   "accent": "british"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/b2-dictation-cities-and-climate.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 8.02,
+   "speaker": "A"
+  },
+  {
+   "start": 8.42,
+   "end": 15.29,
+   "speaker": "A"
+  },
+  {
+   "start": 15.69,
+   "end": 22.5,
+   "speaker": "A"
+  },
+  {
+   "start": 22.9,
+   "end": 28.83,
+   "speaker": "A"
+  },
+  {
+   "start": 29.23,
+   "end": 34.82,
+   "speaker": "A"
+  },
+  {
+   "start": 35.22,
+   "end": 41.49,
+   "speaker": "A"
+  },
+  {
+   "start": 41.89,
+   "end": 47.8,
+   "speaker": "A"
+  },
+  {
+   "start": 48.2,
+   "end": 54.56,
+   "speaker": "A"
+  },
+  {
+   "start": 54.96,
+   "end": 60.93,
+   "speaker": "A"
+  },
+  {
+   "start": 61.33,
+   "end": 69.03,
+   "speaker": "A"
+  },
+  {
+   "start": 69.43,
+   "end": 77.15,
+   "speaker": "A"
+  },
+  {
+   "start": 77.55,
+   "end": 83.87,
+   "speaker": "A"
+  },
+  {
+   "start": 84.27,
+   "end": 91.89,
+   "speaker": "A"
+  },
+  {
+   "start": 92.29,
+   "end": 98.98,
+   "speaker": "A"
+  },
+  {
+   "start": 99.38,
+   "end": 106.62,
+   "speaker": "A"
+  },
+  {
+   "start": 107.02,
+   "end": 114.5,
+   "speaker": "A"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 8.02,
+   "speaker": "A",
+   "text": "Cities cover only a small part of the planet's land, but today they are home to more than half of its people."
+  },
+  {
+   "start": 8.42,
+   "end": 15.29,
+   "speaker": "A",
+   "text": "That is why many experts believe the fight against climate change will be won or lost in cities."
+  },
+  {
+   "start": 15.69,
+   "end": 22.5,
+   "speaker": "A",
+   "text": "In most urban areas, a large share of greenhouse gases comes from buildings and transport."
+  },
+  {
+   "start": 22.9,
+   "end": 28.83,
+   "speaker": "A",
+   "text": "At the same time, cities are especially vulnerable to the effects of a warming climate."
+  },
+  {
+   "start": 29.23,
+   "end": 34.82,
+   "speaker": "A",
+   "text": "Concrete and asphalt absorb heat during the day and release it slowly at night."
+  },
+  {
+   "start": 35.22,
+   "end": 41.49,
+   "speaker": "A",
+   "text": "As a result, city centres can be several degrees warmer than the surrounding countryside."
+  },
+  {
+   "start": 41.89,
+   "end": 47.8,
+   "speaker": "A",
+   "text": "Many coastal cities also face rising sea levels and more frequent flooding."
+  },
+  {
+   "start": 48.2,
+   "end": 54.56,
+   "speaker": "A",
+   "text": "In some places, heavy rain now overwhelms drains that were built for a different century."
+  },
+  {
+   "start": 54.96,
+   "end": 60.93,
+   "speaker": "A",
+   "text": "The good news is that cities are also places where change can happen quickly."
+  },
+  {
+   "start": 61.33,
+   "end": 69.03,
+   "speaker": "A",
+   "text": "Because people live close together, public transport, cycling and walking make more sense than in the countryside."
+  },
+  {
+   "start": 69.43,
+   "end": 77.15,
+   "speaker": "A",
+   "text": "Planting trees along streets provides shade and can noticeably lower temperatures on hot afternoons."
+  },
+  {
+   "start": 77.55,
+   "end": 83.87,
+   "speaker": "A",
+   "text": "Some cities are painting roofs white, so that they reflect sunlight instead of absorbing it."
+  },
+  {
+   "start": 84.27,
+   "end": 91.89,
+   "speaker": "A",
+   "text": "Others are turning car parks into small parks and redesigning streets so that rainwater soaks into the ground."
+  },
+  {
+   "start": 92.29,
+   "end": 98.98,
+   "speaker": "A",
+   "text": "Green roofs, covered with plants, can also hold rainwater and help keep buildings cool in summer."
+  },
+  {
+   "start": 99.38,
+   "end": 106.62,
+   "speaker": "A",
+   "text": "None of these measures is enough on its own, but together they can make cities cooler, cleaner and safer."
+  },
+  {
+   "start": 107.02,
+   "end": 114.5,
+   "speaker": "A",
+   "text": "In the end, the cities that adapt fastest will probably be the best places to live in the coming decades."
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "type": "dictation",
+   "prompt": "Sentence 1: write what you hear.",
+   "points": 2,
+   "explanation": "Listen for the fixed phrase \"won or lost\" and the weak forms in \"the fight against\". Spelling: \"experts\", \"climate\".",
+   "data": {
+    "start": 8.27,
+    "end": 15.489999999999998
+   },
+   "answer": {
+    "text": "That is why many experts believe the fight against climate change will be won or lost in cities."
+   }
+  },
+  {
+   "type": "dictation",
+   "prompt": "Sentence 2: write what you hear.",
+   "points": 2,
+   "explanation": "\"At the same time\" is linked together quickly. Spelling: \"especially\" (double l), \"vulnerable\", \"effects\" (a noun, not \"affects\").",
+   "data": {
+    "start": 22.75,
+    "end": 29.029999999999998
+   },
+   "answer": {
+    "text": "At the same time, cities are especially vulnerable to the effects of a warming climate."
+   }
+  },
+  {
+   "type": "dictation",
+   "prompt": "Sentence 3: write what you hear.",
+   "points": 2,
+   "explanation": "\"Concrete and asphalt\" is two nouns joined by a weak \"and\". Spelling: \"absorb\", \"release\"; \"slowly\" is an adverb.",
+   "data": {
+    "start": 29.080000000000002,
+    "end": 35.02
+   },
+   "answer": {
+    "text": "Concrete and asphalt absorb heat during the day and release it slowly at night."
+   }
+  },
+  {
+   "type": "dictation",
+   "prompt": "Sentence 4: write what you hear.",
+   "points": 2,
+   "explanation": "\"As a result\" sounds like one word. Spelling: \"centres\" (British spelling; the American spelling \"centers\" is also a correct spelling), \"several degrees\", \"surrounding\" (double r).",
+   "data": {
+    "start": 35.07,
+    "end": 41.690000000000005
+   },
+   "answer": {
+    "text": "As a result, city centres can be several degrees warmer than the surrounding countryside."
+   }
+  },
+  {
+   "type": "dictation",
+   "prompt": "Sentence 5: write what you hear.",
+   "points": 2,
+   "explanation": "The subject is \"Planting trees\" (an -ing form). Check \"provides\" with -s, and the adverb \"noticeably\" (keep the e: notice + ably).",
+   "data": {
+    "start": 69.28,
+    "end": 77.35000000000001
+   },
+   "answer": {
+    "text": "Planting trees along streets provides shade and can noticeably lower temperatures on hot afternoons."
+   }
+  },
+  {
+   "type": "dictation",
+   "prompt": "Sentence 6: write what you hear.",
+   "points": 2,
+   "explanation": "Notice the word play: \"car parks\" become \"small parks\". \"So that\" introduces a purpose. Spelling: \"redesigning\", \"rainwater\" (one word), \"soaks\".",
+   "data": {
+    "start": 84.11999999999999,
+    "end": 92.09
+   },
+   "answer": {
+    "text": "Others are turning car parks into small parks and redesigning streets so that rainwater soaks into the ground."
+   }
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "According to the speaker, why do public transport, cycling and walking make more sense in cities?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Because cities have more money to spend on transport."
+     },
+     {
+      "id": "b",
+      "text": "Because people live close together."
+     },
+     {
+      "id": "c",
+      "text": "Because the weather in cities is cooler."
+     },
+     {
+      "id": "d",
+      "text": "Because cars are not allowed in most city centres."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"Because people live close together, public transport, cycling and walking make more sense than in the countryside.\" Money, weather and car bans are not mentioned as reasons."
+  },
+  {
+   "type": "short_answer",
+   "prompt": "Answer the questions. Write NO MORE THAN TWO WORDS for each answer.",
+   "data": {
+    "max_words": 2,
+    "items": [
+     {
+      "id": "1",
+      "text": "What colour are some cities painting roofs?"
+     },
+     {
+      "id": "2",
+      "text": "What do green roofs hold, as well as keeping buildings cool?"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "white"
+     ],
+     "2": [
+      "rainwater",
+      "rain water",
+      "rain",
+      "water"
+     ]
+    }
+   },
+   "explanation": "\"Some cities are painting roofs white, so that they reflect sunlight\"; \"Green roofs, covered with plants, can also hold rainwater\"."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "urban",
+   "pos": "adjective",
+   "ipa": "/ˈɜːbən/",
+   "definition": "connected with towns and cities",
+   "uzbek": "shaharga oid, shahar",
+   "example": "In most urban areas, a large share of greenhouse gases comes from buildings and transport.",
+   "collocations": [
+    "urban areas",
+    "urban planning"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "vulnerable",
+   "pos": "adjective",
+   "ipa": "/ˈvʌlnərəbl/",
+   "definition": "easily hurt or damaged",
+   "uzbek": "zaif, himoyasiz",
+   "example": "Cities are especially vulnerable to the effects of a warming climate.",
+   "collocations": [
+    "vulnerable to",
+    "especially vulnerable"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "absorb",
+   "pos": "verb",
+   "ipa": "/əbˈzɔːb/",
+   "definition": "to take in heat, light or liquid",
+   "uzbek": "yutmoq, shimib olmoq",
+   "example": "Concrete and asphalt absorb heat during the day.",
+   "collocations": [
+    "absorb heat",
+    "absorb water"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "surrounding",
+   "pos": "adjective",
+   "ipa": "/səˈraʊndɪŋ/",
+   "definition": "all around a particular place",
+   "uzbek": "atrofdagi",
+   "example": "City centres can be warmer than the surrounding countryside.",
+   "collocations": [
+    "the surrounding area",
+    "surrounding villages"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "overwhelm",
+   "pos": "verb",
+   "ipa": "/ˌəʊvəˈwelm/",
+   "definition": "to be too much for something, so it cannot work properly",
+   "uzbek": "bosib ketmoq, (sig'imidan) oshib ketmoq",
+   "example": "Heavy rain now overwhelms drains that were built for a different century.",
+   "collocations": [
+    "overwhelm a system",
+    "be overwhelmed by"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "reflect",
+   "pos": "verb",
+   "ipa": "/rɪˈflekt/",
+   "definition": "to send back light or heat from a surface",
+   "uzbek": "qaytarmoq (nur, issiqlikni)",
+   "example": "White roofs reflect sunlight instead of absorbing it.",
+   "collocations": [
+    "reflect sunlight",
+    "reflect heat"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "adapt",
+   "pos": "verb",
+   "ipa": "/əˈdæpt/",
+   "definition": "to change in order to deal with a new situation",
+   "uzbek": "moslashmoq",
+   "example": "The cities that adapt fastest will be the best places to live.",
+   "collocations": [
+    "adapt to change",
+    "adapt quickly"
+   ],
+   "cefr": "B2",
+   "approved": true
+  }
+ ]
+}

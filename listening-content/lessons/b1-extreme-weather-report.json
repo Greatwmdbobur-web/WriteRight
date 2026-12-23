@@ -1,0 +1,80 @@
+{
+ "slug": "b1-extreme-weather-report",
+ "title": "Heat, Then Hail: A Week of Wild Weather",
+ "summary": "A news feature from the fictional Valmora Valley, where a record heatwave was followed by violent storms. A reporter talks to a fruit farmer and a local resident.",
+ "level": "B1", "content_type": "news", "accent": "mixed", "difficulty": 3, "featured": false,
+ "categories": ["news", "nature-environment"],
+ "speakers": [
+  {"id": "A", "name": "Newsreader", "role": "Studio presenter", "voice": "bf_alice", "accent": "british"},
+  {"id": "R", "name": "Daniel Moss", "role": "Reporter", "voice": "am_onyx", "accent": "american"},
+  {"id": "F", "name": "Tom Archer", "role": "Fruit farmer", "voice": "bm_daniel", "accent": "british"},
+  {"id": "S", "name": "Maria Lopez", "role": "Local resident", "voice": "af_sky", "accent": "american"}
+ ],
+ "settings": {"transcript": "after", "exam_max_plays": 2, "exam_allow_pause": false},
+ "pre_listening": {
+  "intro": "You will hear a news feature about extreme weather in Valmora Valley, an imaginary farming region. The places and people are invented for this lesson.",
+  "warmup": ["What is the hottest weather you have ever experienced? What did you do?", "What kinds of extreme weather happen in your country?"],
+  "prediction": ["The title says heat, then hail. What problems do you think the heat caused? And the storms?"],
+  "tips": ["News reports contain many numbers. Write them down quickly as digits."]
+ },
+ "lines": [
+  {"s": "A", "t": "Good evening. It has been a week of extreme weather in Valmora Valley. First, a heatwave broke temperature records. Then, violent storms brought hail and flooding. Our reporter Daniel Moss has been there all week."},
+  {"s": "R", "t": "Thanks. Well, on Tuesday afternoon, the temperature here reached forty-one degrees, the highest ever recorded in the valley. Roads became so hot that the surface started to melt in some places, and the town of Brinsley asked people to use less water, because the reservoir was getting dangerously low."},
+  {"s": "R", "t": "Then, on Thursday night, the weather changed suddenly. Huge storm clouds came in from the west, and in less than an hour there was heavy rain, strong wind and hailstones as big as golf balls. Around two hundred homes lost electricity, and the river in Brinsley rose by two metres. Some streets near the river are still under water."},
+  {"s": "R", "t": "I'm standing in an orchard with fruit farmer Tom Archer. Tom, how bad is the damage?"},
+  {"s": "F", "t": "It's terrible, to be honest. The heat was bad enough. We were watering the trees day and night. But the hail was worse. In twenty minutes it destroyed about half of this year's peaches. They're bruised and cut, so we can't sell them to supermarkets."},
+  {"s": "R", "t": "What will you do with them?"},
+  {"s": "F", "t": "Some will go to make juice and jam, but we'll get a much lower price. We're hoping the government will offer farmers some help, but nothing has been promised yet."},
+  {"s": "R", "t": "In the town, people have been helping each other. Maria Lopez lives on one of the flooded streets."},
+  {"s": "S", "t": "During the heatwave, I was really worried about the older people on our street. A lot of them live alone, so a few of us knocked on doors twice a day and brought them water. The library also opened as a cool place where anyone could sit in the afternoon. Then on Thursday, the water came into my kitchen. My neighbours came with sandbags at midnight. I'll never forget that."},
+  {"s": "R", "t": "Scientists say heatwaves like this are becoming more common as the climate warms, and that warmer air can also make some storms more intense. For now, officials are asking people to avoid driving through flooded roads, to drink plenty of water, and to check on older neighbours. More storms are possible on Sunday. Back to the studio."},
+  {"s": "A", "t": "Daniel Moss, thank you. And for advice on what to do in extreme weather, you can visit our website."}
+ ],
+ "questions": [
+  {"type": "number_recognition", "prompt": "Write the numbers you hear.",
+   "data": {"items": [
+     {"id": "1", "text": "Highest temperature on Tuesday (degrees):"},
+     {"id": "2", "text": "Number of homes without electricity:"},
+     {"id": "3", "text": "How much the river rose (metres):"},
+     {"id": "4", "text": "How long it took the hail to destroy the peaches (minutes):"}]},
+   "answer": {"items": {"1": ["41", "forty-one", "forty one"], "2": ["200", "two hundred", "around 200", "about 200"], "3": ["2", "two"], "4": ["20", "twenty"]}},
+   "explanation": "\"the temperature here reached forty-one degrees\" / \"Around two hundred homes lost electricity\" / \"the river in Brinsley rose by two metres\" / \"In twenty minutes it destroyed about half of this year's peaches\"."},
+  {"type": "note_completion", "prompt": "Complete the reporter's notes. Write ONE WORD for each answer.",
+   "data": {"title": "Valmora Valley: weather week", "max_words": 1, "text": "Tuesday: in some places the road surface began to [[1]]\nBrinsley: people asked to save water, because the [[2]] was low\nThursday: storm clouds arrived from the [[3]]\nHailstones: as big as golf [[4]]\nDamaged peaches will be used for juice and [[5]]"},
+   "answer": {"items": {"1": ["melt"], "2": ["reservoir"], "3": ["west"], "4": ["balls"], "5": ["jam"]}},
+   "explanation": "\"the surface started to melt\" / \"the reservoir was getting dangerously low\" / \"storm clouds came in from the west\" / \"hailstones as big as golf balls\" / \"Some will go to make juice and jam\"."},
+  {"type": "matching_information", "prompt": "Who says this? Choose the reporter (a), Tom (b) or Maria (c). You can use a letter more than once.",
+   "data": {"items": [
+     {"id": "1", "text": "The storms were more harmful than the heat."},
+     {"id": "2", "text": "A public building was used to help people stay cool."},
+     {"id": "3", "text": "More bad weather may come at the weekend."},
+     {"id": "4", "text": "Support from the government is not certain."},
+     {"id": "5", "text": "People on the street visited lonely neighbours."}],
+    "options": [{"id": "a", "text": "Daniel Moss, the reporter"}, {"id": "b", "text": "Tom Archer, the farmer"}, {"id": "c", "text": "Maria Lopez, the resident"}]},
+   "answer": {"items": {"1": ["b"], "2": ["c"], "3": ["a"], "4": ["b"], "5": ["c"]}},
+   "explanation": "1: Tom: \"The heat was bad enough ... But the hail was worse.\" 2: Maria: \"The library also opened as a cool place\". 3: the reporter: \"More storms are possible on Sunday.\" 4: Tom: \"nothing has been promised yet\". 5: Maria: \"A lot of them live alone, so a few of us knocked on doors twice a day\"."},
+  {"type": "multiple_choice", "prompt": "Why can't Tom sell the damaged peaches to supermarkets?",
+   "data": {"options": [{"id": "a", "text": "They are too small because of the heat."}, {"id": "b", "text": "They have marks and cuts from the hail."}, {"id": "c", "text": "The roads to the town are flooded."}]},
+   "answer": {"items": {"q": ["b"]}},
+   "explanation": "\"They're bruised and cut, so we can't sell them to supermarkets.\" Tom does not mention the size of the fruit or the roads."},
+  {"type": "multiple_choice", "prompt": "What do scientists say, according to the report?",
+   "data": {"options": [{"id": "a", "text": "This heatwave was caused only by the storms."}, {"id": "b", "text": "Heatwaves are becoming more frequent as the climate gets warmer."}, {"id": "c", "text": "Storms will become less common in the future."}]},
+   "answer": {"items": {"q": ["b"]}},
+   "explanation": "\"Scientists say heatwaves like this are becoming more common as the climate warms\". They say warmer air can make some storms \"more intense\", not less common."}
+ ],
+ "vocab": [
+  {"word": "heatwave", "pos": "noun", "definition": "a period of unusually hot weather", "uzbek": "jazirama, issiq to'lqini", "example": "A heatwave broke temperature records.", "ipa": "/ˈhiːtweɪv/", "collocations": ["a summer heatwave", "during the heatwave"], "cefr": "B1", "approved": true},
+  {"word": "hail", "pos": "noun", "definition": "small balls of ice that fall from the sky like rain", "uzbek": "do'l", "example": "The hail destroyed about half of the peaches.", "ipa": "/heɪl/", "collocations": ["heavy hail", "a hail storm"], "cefr": "B2", "approved": true},
+  {"word": "reservoir", "pos": "noun", "definition": "a large lake used to store water for a town", "uzbek": "suv ombori", "example": "The reservoir was getting dangerously low.", "ipa": "/ˈrezəvwɑː/", "collocations": ["a water reservoir", "the reservoir is low"], "cefr": "B2", "approved": true},
+  {"word": "flood", "pos": "verb", "definition": "to cover a place with water", "uzbek": "suv bosmoq", "example": "Some streets near the river are flooded.", "ipa": "/flʌd/", "collocations": ["flooded streets", "be badly flooded"], "cefr": "B1", "approved": true},
+  {"word": "damage", "pos": "noun", "definition": "harm that makes something broken or less useful", "uzbek": "zarar, shikast", "example": "How bad is the damage?", "ipa": "/ˈdæmɪdʒ/", "collocations": ["serious damage", "cause damage"], "cefr": "B1", "approved": true},
+  {"word": "bruised", "pos": "adjective", "definition": "(of fruit) with dark soft marks where it has been hit", "uzbek": "ezilgan, lat yegan (meva)", "example": "They're bruised and cut.", "ipa": "/bruːzd/", "collocations": ["bruised fruit", "badly bruised"], "cefr": "B2", "approved": true},
+  {"word": "intense", "pos": "adjective", "definition": "very strong", "uzbek": "kuchli, shiddatli", "example": "Warmer air can make some storms more intense.", "ipa": "/ɪnˈtens/", "collocations": ["intense heat", "more intense"], "cefr": "B2", "approved": true}
+ ],
+ "post_listening": {
+  "discussion": ["How did people in Brinsley help each other? Does this happen in your neighbourhood?", "What should a town do to prepare for extreme heat?"],
+  "speaking": ["Work in pairs. Student A is a reporter, Student B lives in a town after a big storm. Do a short interview about what happened and how people helped."],
+  "writing": "Write a short news report (100–120 words) about extreme weather in an invented town. Include at least three numbers.",
+  "critical": ["The reporter says scientists link more heatwaves to a warming climate. Why is it difficult to say that one single storm was caused by climate change?"]
+ }
+}

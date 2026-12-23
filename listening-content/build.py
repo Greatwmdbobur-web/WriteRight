@@ -74,7 +74,7 @@ def build(kokoro, path):
         sf.write(w, wav, sr)
         mp3 = os.path.join(AUDIO, L["slug"] + ".mp3")
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", w, "-ac", "1", "-ar", "24000",
-                        "-codec:a", "libmp3lame", "-b:a", "48k", mp3], check=True)
+                        "-codec:a", "libmp3lame", "-b:a", "32k", mp3], check=True)
     duration = int(round(t))
 
     questions = []

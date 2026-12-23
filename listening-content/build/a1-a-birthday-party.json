@@ -1,0 +1,513 @@
+{
+ "slug": "a1-a-birthday-party",
+ "title": "A Birthday Party",
+ "summary": "Lucy phones her friend Sam and invites him to her birthday party. Listen for the day, the time, the address and what to bring.",
+ "level": "A1",
+ "content_type": "conversation",
+ "accent": "british",
+ "categories": [
+  "conversations",
+  "everyday-english",
+  "british-english"
+ ],
+ "pre_listening": {
+  "intro": "Lucy phones her friend Sam. She invites him to a party.",
+  "warmup": [
+   "When is your birthday?",
+   "What do you do on your birthday?"
+  ],
+  "prediction": [
+   "What information do you need for a party? Make a list: the day, the time..."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "What do you like to do at a birthday party?",
+   "What is a good birthday present for a friend?"
+  ],
+  "speaking": [
+   "Phone a partner and invite him or her to your party. Say the day, the time, the address and what to bring."
+  ],
+  "writing": "Write a short invitation (30–40 words) to your birthday party. Write the day, the time, the address and what to bring."
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 1,
+ "duration_band": "short",
+ "duration_sec": 105,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Lucy",
+   "role": "Birthday girl",
+   "accent": "british"
+  },
+  {
+   "id": "B",
+   "name": "Sam",
+   "role": "Lucy's friend",
+   "accent": "british"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/a1-a-birthday-party.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 3.69,
+   "speaker": "A"
+  },
+  {
+   "start": 4.94,
+   "end": 7.74,
+   "speaker": "B"
+  },
+  {
+   "start": 8.99,
+   "end": 16.71,
+   "speaker": "A"
+  },
+  {
+   "start": 17.96,
+   "end": 21.84,
+   "speaker": "B"
+  },
+  {
+   "start": 23.09,
+   "end": 27.1,
+   "speaker": "A"
+  },
+  {
+   "start": 28.35,
+   "end": 31.94,
+   "speaker": "B"
+  },
+  {
+   "start": 33.19,
+   "end": 38.05,
+   "speaker": "A"
+  },
+  {
+   "start": 39.3,
+   "end": 41.41,
+   "speaker": "B"
+  },
+  {
+   "start": 42.66,
+   "end": 45.95,
+   "speaker": "A"
+  },
+  {
+   "start": 47.2,
+   "end": 50.66,
+   "speaker": "B"
+  },
+  {
+   "start": 51.91,
+   "end": 55.77,
+   "speaker": "A"
+  },
+  {
+   "start": 57.02,
+   "end": 60.41,
+   "speaker": "B"
+  },
+  {
+   "start": 61.66,
+   "end": 70.7,
+   "speaker": "A"
+  },
+  {
+   "start": 71.95,
+   "end": 75.39,
+   "speaker": "B"
+  },
+  {
+   "start": 76.64,
+   "end": 80.24,
+   "speaker": "A"
+  },
+  {
+   "start": 81.49,
+   "end": 84.54,
+   "speaker": "B"
+  },
+  {
+   "start": 85.79,
+   "end": 88.06,
+   "speaker": "A"
+  },
+  {
+   "start": 89.31,
+   "end": 92.44,
+   "speaker": "B"
+  },
+  {
+   "start": 93.69,
+   "end": 96.23,
+   "speaker": "A"
+  },
+  {
+   "start": 97.48,
+   "end": 100.81,
+   "speaker": "B"
+  },
+  {
+   "start": 102.06,
+   "end": 104.55,
+   "speaker": "A"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 3.69,
+   "speaker": "A",
+   "text": "Hello, Sam? It's Lucy."
+  },
+  {
+   "start": 4.94,
+   "end": 7.74,
+   "speaker": "B",
+   "text": "Hi, Lucy! How are you?"
+  },
+  {
+   "start": 8.99,
+   "end": 16.71,
+   "speaker": "A",
+   "text": "I'm fine, thanks. Listen, it's my birthday on Saturday. I'm having a party. Can you come?"
+  },
+  {
+   "start": 17.96,
+   "end": 21.84,
+   "speaker": "B",
+   "text": "A party? Yes, I'd love to! What time?"
+  },
+  {
+   "start": 23.09,
+   "end": 27.1,
+   "speaker": "A",
+   "text": "It starts at seven o'clock in the evening."
+  },
+  {
+   "start": 28.35,
+   "end": 31.94,
+   "speaker": "B",
+   "text": "Seven o'clock. Is it at your house?"
+  },
+  {
+   "start": 33.19,
+   "end": 38.05,
+   "speaker": "A",
+   "text": "No, it's at my sister's flat. Her flat is bigger."
+  },
+  {
+   "start": 39.3,
+   "end": 41.41,
+   "speaker": "B",
+   "text": "What's the address?"
+  },
+  {
+   "start": 42.66,
+   "end": 45.95,
+   "speaker": "A",
+   "text": "It's forty-two Park Road."
+  },
+  {
+   "start": 47.2,
+   "end": 50.66,
+   "speaker": "B",
+   "text": "Sorry, forty-two or forty-four?"
+  },
+  {
+   "start": 51.91,
+   "end": 55.77,
+   "speaker": "A",
+   "text": "Forty-two. Park Road, near the cinema."
+  },
+  {
+   "start": 57.02,
+   "end": 60.41,
+   "speaker": "B",
+   "text": "OK. What can I bring? A cake?"
+  },
+  {
+   "start": 61.66,
+   "end": 70.7,
+   "speaker": "A",
+   "text": "No, my sister is making a big chocolate cake. Can you bring some music? You have a lot of great songs."
+  },
+  {
+   "start": 71.95,
+   "end": 75.39,
+   "speaker": "B",
+   "text": "Sure. I can bring my speaker too."
+  },
+  {
+   "start": 76.64,
+   "end": 80.24,
+   "speaker": "A",
+   "text": "Great! And bring a friend if you want."
+  },
+  {
+   "start": 81.49,
+   "end": 84.54,
+   "speaker": "B",
+   "text": "Can I bring my brother, Tom?"
+  },
+  {
+   "start": 85.79,
+   "end": 88.06,
+   "speaker": "A",
+   "text": "Yes, of course."
+  },
+  {
+   "start": 89.31,
+   "end": 92.44,
+   "speaker": "B",
+   "text": "And how old are you this year?"
+  },
+  {
+   "start": 93.69,
+   "end": 96.23,
+   "speaker": "A",
+   "text": "I'm twenty-one!"
+  },
+  {
+   "start": 97.48,
+   "end": 100.81,
+   "speaker": "B",
+   "text": "Wow! See you on Saturday, Lucy."
+  },
+  {
+   "start": 102.06,
+   "end": 104.55,
+   "speaker": "A",
+   "text": "Thanks, Sam. Bye!"
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "type": "note_completion",
+   "prompt": "Complete the party information. Write ONE WORD or A NUMBER for each answer.",
+   "data": {
+    "title": "Lucy's Birthday Party",
+    "max_words": 1,
+    "text": "Day: [[1]]\nTime: [[2]] o'clock in the evening\nPlace: Lucy's sister's [[3]]\nAddress: [[4]] Park Road\nIt is near the [[5]]"
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "Saturday"
+     ],
+     "2": [
+      "seven",
+      "7"
+     ],
+     "3": [
+      "flat",
+      "apartment"
+     ],
+     "4": [
+      "forty-two",
+      "42",
+      "forty two"
+     ],
+     "5": [
+      "cinema"
+     ]
+    }
+   },
+   "explanation": "\"it's my birthday on Saturday\" / \"It starts at seven o'clock in the evening.\" / \"it's at my sister's flat\" / \"Forty-two. Park Road, near the cinema.\" Sam asks about forty-four, but the number is forty-two."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "What is Sam going to bring?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "a chocolate cake"
+     },
+     {
+      "id": "b",
+      "text": "music and a speaker"
+     },
+     {
+      "id": "c",
+      "text": "a present"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "Lucy asks \"Can you bring some music?\" and Sam says \"I can bring my speaker too.\" Sam offers a cake, but Lucy's sister is making the cake."
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Are these sentences true or false?",
+   "data": {
+    "mode": "tf",
+    "statements": [
+     {
+      "id": "1",
+      "text": "The party is at Lucy's house."
+     },
+     {
+      "id": "2",
+      "text": "Sam's brother can come to the party."
+     },
+     {
+      "id": "3",
+      "text": "Lucy is twenty-one this year."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "F"
+     ],
+     "2": [
+      "T"
+     ],
+     "3": [
+      "T"
+     ]
+    }
+   },
+   "explanation": "1: \"Is it at your house?\" \"No, it's at my sister's flat.\" 2: \"Can I bring my brother, Tom?\" \"Yes, of course.\" 3: \"I'm twenty-one!\""
+  },
+  {
+   "type": "short_answer",
+   "prompt": "Answer the questions. Write ONE WORD.",
+   "data": {
+    "max_words": 1,
+    "items": [
+     {
+      "id": "1",
+      "text": "What is the name of Sam's brother?"
+     },
+     {
+      "id": "2",
+      "text": "What kind of cake is Lucy's sister making?"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "Tom"
+     ],
+     "2": [
+      "chocolate"
+     ]
+    }
+   },
+   "explanation": "\"Can I bring my brother, Tom?\" / \"my sister is making a big chocolate cake.\""
+  }
+ ],
+ "vocab": [
+  {
+   "word": "party",
+   "pos": "noun",
+   "ipa": "/ˈpɑːti/",
+   "definition": "a time when people meet to eat, talk and have fun",
+   "uzbek": "ziyofat, bazm",
+   "example": "I'm having a party.",
+   "collocations": [
+    "have a party",
+    "a birthday party"
+   ],
+   "cefr": "A1",
+   "approved": true
+  },
+  {
+   "word": "invite",
+   "pos": "verb",
+   "ipa": "/ɪnˈvaɪt/",
+   "definition": "to ask someone to come to a party or event",
+   "uzbek": "taklif qilmoq",
+   "example": "Lucy invites Sam to her party.",
+   "collocations": [
+    "invite a friend",
+    "invite someone to a party"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "address",
+   "pos": "noun",
+   "ipa": "/əˈdres/",
+   "definition": "the number and street where a person lives",
+   "uzbek": "manzil",
+   "example": "What's the address?",
+   "collocations": [
+    "my address",
+    "a new address"
+   ],
+   "cefr": "A1",
+   "approved": true
+  },
+  {
+   "word": "flat",
+   "pos": "noun",
+   "ipa": "/flæt/",
+   "definition": "a home with rooms on one floor of a building",
+   "uzbek": "kvartira, xonadon",
+   "example": "It's at my sister's flat.",
+   "collocations": [
+    "a big flat",
+    "live in a flat"
+   ],
+   "cefr": "A1",
+   "approved": true
+  },
+  {
+   "word": "bring",
+   "pos": "verb",
+   "ipa": "/brɪŋ/",
+   "definition": "to take something or someone with you to a place",
+   "uzbek": "olib kelmoq",
+   "example": "Can you bring some music?",
+   "collocations": [
+    "bring a friend",
+    "bring some food"
+   ],
+   "cefr": "A1",
+   "approved": true
+  },
+  {
+   "word": "near",
+   "pos": "preposition",
+   "ipa": "/nɪə/",
+   "definition": "not far from",
+   "uzbek": "yaqinida",
+   "example": "Park Road, near the cinema.",
+   "collocations": [
+    "near the station",
+    "near my house"
+   ],
+   "cefr": "A1",
+   "approved": true
+  }
+ ]
+}
