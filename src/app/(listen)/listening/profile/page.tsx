@@ -23,7 +23,7 @@ export default async function Profile() {
         </div>
         <Link href="/profile" className="la-btn la-btn-ghost la-btn-sm">Edit name and group</Link>
       </header>
-      <section className="grid gap-3 sm:grid-cols-4">
+      <section className="grid grid-cols-2 gap-3 sm:grid-cols-4">
         <div className="la-card la-card-tight la-stat"><b>{stats?.points ?? 0}</b><span>total points</span></div>
         <div className="la-card la-card-tight la-stat"><b>{stats?.lessons ?? 0}</b><span>lessons</span></div>
         <div className="la-card la-card-tight la-stat"><b>{stats?.streak ?? 0}🔥</b><span>day streak</span></div>

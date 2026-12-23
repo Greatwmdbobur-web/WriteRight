@@ -47,7 +47,7 @@ export default async function Progress() {
         <p className="muted">Every number here comes from lessons you have actually completed.</p>
       </header>
 
-      <section className="grid gap-3 sm:grid-cols-3 lg:grid-cols-6">
+      <section className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
         {[
           ["Estimated learning level", stats?.estimated_level ?? "—"],
           ["Lessons completed", stats?.lessons ?? 0],

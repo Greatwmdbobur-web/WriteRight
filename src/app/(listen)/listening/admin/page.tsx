@@ -34,7 +34,7 @@ export default async function Admin() {
           <label className="mt-2 flex items-center gap-2 text-sm"><input type="checkbox" name="publish" defaultChecked /> Publish them now</label>
         </ActionForm>
       </section>
-      <section className="grid gap-3 sm:grid-cols-3 lg:grid-cols-6">
+      <section className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
         {[["Registered users", s?.users], ["Students", s?.students], ["Active students (7 days)", s?.active_students], ["Published lessons", `${s?.published ?? 0} / ${s?.lessons ?? 0}`], ["Listening attempts", s?.attempts], ["Learning minutes", s?.minutes]].map(([k, v]) => (
           <div key={String(k)} className="la-card la-card-tight la-stat"><b>{v ?? 0}</b><span>{k}</span></div>
         ))}
