@@ -1,0 +1,567 @@
+{
+ "slug": "a2-planning-a-party",
+ "title": "The Surprise Party",
+ "summary": "Three friends plan a surprise birthday party for Sophie. Who is going to do what?",
+ "level": "A2",
+ "content_type": "conversation",
+ "accent": "american",
+ "categories": [
+  "conversations",
+  "everyday-english",
+  "american-english"
+ ],
+ "pre_listening": {
+  "intro": "Nora, Ben and Priya want to give their friend Sophie a surprise party for her birthday. Listen to their plan.",
+  "warmup": [
+   "Have you ever had a surprise party?",
+   "What do you need for a good party?"
+  ],
+  "prediction": [
+   "What do the three friends need to decide? Think of four things."
+  ],
+  "tips": [
+   "Listen for 'I can' and 'I'm going to'. They tell you who does each job.",
+   "Some times and numbers change. Write the last one you hear."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Do you like surprise parties? Why or why not?",
+   "How do people in your country celebrate birthdays?"
+  ],
+  "speaking": [
+   "In groups of three, plan a party for a classmate. Decide the place, the food, the time and who does each job."
+  ],
+  "writing": "Write an invitation (50–70 words) to a surprise party. Give the day, the time, the place and one important rule."
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 2,
+ "duration_band": "short",
+ "duration_sec": 133,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Nora",
+   "role": "Friend",
+   "accent": "american"
+  },
+  {
+   "id": "B",
+   "name": "Ben",
+   "role": "Friend",
+   "accent": "american"
+  },
+  {
+   "id": "C",
+   "name": "Priya",
+   "role": "Friend",
+   "accent": "american"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/a2-planning-a-party.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 7.06,
+   "speaker": "A"
+  },
+  {
+   "start": 8.11,
+   "end": 12.72,
+   "speaker": "B"
+  },
+  {
+   "start": 13.77,
+   "end": 18.79,
+   "speaker": "C"
+  },
+  {
+   "start": 19.84,
+   "end": 23.61,
+   "speaker": "A"
+  },
+  {
+   "start": 24.66,
+   "end": 26.82,
+   "speaker": "B"
+  },
+  {
+   "start": 27.87,
+   "end": 32.73,
+   "speaker": "C"
+  },
+  {
+   "start": 33.78,
+   "end": 42.76,
+   "speaker": "A"
+  },
+  {
+   "start": 43.81,
+   "end": 49.08,
+   "speaker": "B"
+  },
+  {
+   "start": 50.13,
+   "end": 53.97,
+   "speaker": "C"
+  },
+  {
+   "start": 55.02,
+   "end": 59.76,
+   "speaker": "B"
+  },
+  {
+   "start": 60.81,
+   "end": 63.84,
+   "speaker": "A"
+  },
+  {
+   "start": 64.89,
+   "end": 72.82,
+   "speaker": "C"
+  },
+  {
+   "start": 73.87,
+   "end": 78.89,
+   "speaker": "B"
+  },
+  {
+   "start": 79.94,
+   "end": 85.91,
+   "speaker": "A"
+  },
+  {
+   "start": 86.96,
+   "end": 97.05,
+   "speaker": "B"
+  },
+  {
+   "start": 98.1,
+   "end": 100.19,
+   "speaker": "A"
+  },
+  {
+   "start": 101.24,
+   "end": 107.04,
+   "speaker": "C"
+  },
+  {
+   "start": 108.09,
+   "end": 112.91,
+   "speaker": "A"
+  },
+  {
+   "start": 113.96,
+   "end": 118.74,
+   "speaker": "C"
+  },
+  {
+   "start": 119.79,
+   "end": 124.1,
+   "speaker": "B"
+  },
+  {
+   "start": 125.15,
+   "end": 131.72,
+   "speaker": "A"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 7.06,
+   "speaker": "A",
+   "text": "OK, so Sophie's birthday is next Friday. Let's plan a surprise party."
+  },
+  {
+   "start": 8.11,
+   "end": 12.72,
+   "speaker": "B",
+   "text": "Great idea. But where? My apartment is too small."
+  },
+  {
+   "start": 13.77,
+   "end": 18.79,
+   "speaker": "C",
+   "text": "What about my place? I have a big living room and a balcony."
+  },
+  {
+   "start": 19.84,
+   "end": 23.61,
+   "speaker": "A",
+   "text": "Perfect. How many people are we going to invite?"
+  },
+  {
+   "start": 24.66,
+   "end": 26.82,
+   "speaker": "B",
+   "text": "Maybe fifteen?"
+  },
+  {
+   "start": 27.87,
+   "end": 32.73,
+   "speaker": "C",
+   "text": "Let's say twenty. Sophie has a lot of friends from work."
+  },
+  {
+   "start": 33.78,
+   "end": 42.76,
+   "speaker": "A",
+   "text": "OK, twenty. I can send the invitations. I'm going to make a group chat, but without Sophie, of course."
+  },
+  {
+   "start": 43.81,
+   "end": 49.08,
+   "speaker": "B",
+   "text": "What about food? I can cook. I make really good tacos."
+  },
+  {
+   "start": 50.13,
+   "end": 53.97,
+   "speaker": "C",
+   "text": "Tacos are great, but Sophie doesn't eat meat."
+  },
+  {
+   "start": 55.02,
+   "end": 59.76,
+   "speaker": "B",
+   "text": "No problem. I can make vegetable tacos too."
+  },
+  {
+   "start": 60.81,
+   "end": 63.84,
+   "speaker": "A",
+   "text": "And the cake? Sophie loves chocolate."
+  },
+  {
+   "start": 64.89,
+   "end": 72.82,
+   "speaker": "C",
+   "text": "I'm going to order one from the bakery on Hill Street. It costs about forty dollars."
+  },
+  {
+   "start": 73.87,
+   "end": 78.89,
+   "speaker": "B",
+   "text": "Let's share the cost. That's about thirteen dollars each."
+  },
+  {
+   "start": 79.94,
+   "end": 85.91,
+   "speaker": "A",
+   "text": "Good. Now, the big question. How do we get Sophie to Priya's apartment?"
+  },
+  {
+   "start": 86.96,
+   "end": 97.05,
+   "speaker": "B",
+   "text": "Easy. Nora, you ask her to go to the movies with you on Friday. Then on the way, you say you need to get something from Priya's place."
+  },
+  {
+   "start": 98.1,
+   "end": 100.19,
+   "speaker": "A",
+   "text": "I love it. What time?"
+  },
+  {
+   "start": 101.24,
+   "end": 107.04,
+   "speaker": "C",
+   "text": "Everyone arrives at seven, and Nora brings Sophie at seven thirty."
+  },
+  {
+   "start": 108.09,
+   "end": 112.91,
+   "speaker": "A",
+   "text": "Hmm, Sophie finishes work at seven. Let's make it later."
+  },
+  {
+   "start": 113.96,
+   "end": 118.74,
+   "speaker": "C",
+   "text": "OK, guests at seven thirty, and you bring her at eight."
+  },
+  {
+   "start": 119.79,
+   "end": 124.1,
+   "speaker": "B",
+   "text": "And I'm going to bring music and some balloons."
+  },
+  {
+   "start": 125.15,
+   "end": 131.72,
+   "speaker": "A",
+   "text": "This is going to be so much fun. Remember, nobody says anything to Sophie."
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "type": "matching_speakers",
+   "prompt": "Who is going to do each job? Choose Nora (N), Ben (B) or Priya (P).",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "send the invitations"
+     },
+     {
+      "id": "2",
+      "text": "cook the food"
+     },
+     {
+      "id": "3",
+      "text": "order the cake"
+     },
+     {
+      "id": "4",
+      "text": "bring music and balloons"
+     },
+     {
+      "id": "5",
+      "text": "have the party at home"
+     },
+     {
+      "id": "6",
+      "text": "bring Sophie to the party"
+     }
+    ],
+    "options": [
+     {
+      "id": "N",
+      "text": "Nora"
+     },
+     {
+      "id": "B",
+      "text": "Ben"
+     },
+     {
+      "id": "P",
+      "text": "Priya"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "N"
+     ],
+     "2": [
+      "B"
+     ],
+     "3": [
+      "P"
+     ],
+     "4": [
+      "B"
+     ],
+     "5": [
+      "P"
+     ],
+     "6": [
+      "N"
+     ]
+    }
+   },
+   "explanation": "1: Nora: \"I can send the invitations.\" 2: Ben: \"I can cook.\" 3: Priya: \"I'm going to order one from the bakery.\" 4: Ben: \"I'm going to bring music and some balloons.\" 5: Priya: \"What about my place?\" Ben's apartment is too small. 6: Priya says \"you bring her at eight\" to Nora."
+  },
+  {
+   "type": "number_recognition",
+   "prompt": "Write the final number or time for each answer.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "Number of people they are going to invite:"
+     },
+     {
+      "id": "2",
+      "text": "Price of the cake: $"
+     },
+     {
+      "id": "3",
+      "text": "The guests arrive at:"
+     },
+     {
+      "id": "4",
+      "text": "Nora brings Sophie at:"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "20",
+      "twenty"
+     ],
+     "2": [
+      "40",
+      "forty",
+      "$40"
+     ],
+     "3": [
+      "7:30",
+      "7.30",
+      "seven thirty",
+      "19:30"
+     ],
+     "4": [
+      "8",
+      "8:00",
+      "8.00",
+      "eight",
+      "20:00"
+     ]
+    }
+   },
+   "explanation": "Ben says fifteen, but Priya says \"Let's say twenty\" and Nora agrees. The cake \"costs about forty dollars\". First the plan is seven and seven thirty, but Sophie finishes work at seven, so: \"guests at seven thirty, and you bring her at eight.\""
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "Why is Ben going to make vegetable tacos?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Priya doesn't eat meat."
+     },
+     {
+      "id": "b",
+      "text": "Sophie doesn't eat meat."
+     },
+     {
+      "id": "c",
+      "text": "Meat is too expensive."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "Priya says \"Sophie doesn't eat meat.\" Priya is talking about Sophie, not herself. Nobody talks about the price of meat."
+  },
+  {
+   "type": "gap_fill",
+   "prompt": "Complete the sentences with ONE word from the conversation.",
+   "data": {
+    "max_words": 1,
+    "text": "Priya has a big living room and a [[1]].\nNora is going to ask Sophie to go to the [[2]] on Friday."
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "balcony"
+     ],
+     "2": [
+      "movies",
+      "cinema"
+     ]
+    }
+   },
+   "explanation": "\"I have a big living room and a balcony.\" / \"you ask her to go to the movies with you on Friday.\""
+  }
+ ],
+ "vocab": [
+  {
+   "word": "surprise party",
+   "pos": "noun",
+   "ipa": "/sərˈpraɪz ˌpɑːrti/",
+   "definition": "a party that the special person doesn't know about before",
+   "uzbek": "kutilmagan ziyofat, syurpriz bazm",
+   "example": "Let's plan a surprise party.",
+   "collocations": [
+    "plan a surprise party",
+    "throw a surprise party"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "invite",
+   "pos": "verb",
+   "ipa": "/ɪnˈvaɪt/",
+   "definition": "to ask someone to come to a party or event",
+   "uzbek": "taklif qilmoq",
+   "example": "How many people are we going to invite?",
+   "collocations": [
+    "invite friends",
+    "invite someone to a party"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "invitation",
+   "pos": "noun",
+   "ipa": "/ˌɪnvɪˈteɪʃən/",
+   "definition": "a message that asks someone to come to an event",
+   "uzbek": "taklifnoma",
+   "example": "I can send the invitations.",
+   "collocations": [
+    "send invitations",
+    "a wedding invitation"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "bakery",
+   "pos": "noun",
+   "ipa": "/ˈbeɪkəri/",
+   "definition": "a shop that makes and sells bread and cakes",
+   "uzbek": "novvoyxona, qandolatxona",
+   "example": "I'm going to order one from the bakery.",
+   "collocations": [
+    "local bakery",
+    "order from a bakery"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "share the cost",
+   "pos": "phrase",
+   "ipa": "/ʃer ðə kɔːst/",
+   "definition": "to pay for something together",
+   "uzbek": "xarajatni bo'lishmoq",
+   "example": "Let's share the cost.",
+   "collocations": [
+    "share the cost of",
+    "share the bill"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "balloon",
+   "pos": "noun",
+   "ipa": "/bəˈluːn/",
+   "definition": "a small colored rubber bag that you fill with air for parties",
+   "uzbek": "havo shari",
+   "example": "I'm going to bring music and some balloons.",
+   "collocations": [
+    "blow up a balloon",
+    "party balloons"
+   ],
+   "cefr": "A2",
+   "approved": true
+  }
+ ]
+}

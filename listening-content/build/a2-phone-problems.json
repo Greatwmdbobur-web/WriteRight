@@ -1,0 +1,570 @@
+{
+ "slug": "a2-phone-problems",
+ "title": "Phone Problems",
+ "summary": "Laura's new phone keeps turning off. She calls customer service to get help.",
+ "level": "A2",
+ "content_type": "conversation",
+ "accent": "american",
+ "categories": [
+  "everyday-english",
+  "conversations",
+  "american-english"
+ ],
+ "pre_listening": {
+  "intro": "Laura has a problem with her phone. She calls the phone company. The agent asks questions and writes a repair ticket.",
+  "warmup": [
+   "What problems can a phone have?",
+   "Have you ever called customer service? Was it helpful?"
+  ],
+  "prediction": [
+   "What will the agent ask Laura? Think of three questions."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "What do you do first when your phone stops working?",
+   "Is it better to repair an old phone or buy a new one?"
+  ],
+  "speaking": [
+   "Role-play: Student A has a problem with a laptop. Student B works in customer service and asks questions."
+  ],
+  "writing": "Write a short email (60–80 words) to a company about a broken product. Say what the problem is and when it started."
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 2,
+ "duration_band": "short",
+ "duration_sec": 121,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Tyler",
+   "role": "Customer service agent",
+   "accent": "american"
+  },
+  {
+   "id": "B",
+   "name": "Laura",
+   "role": "Customer",
+   "accent": "american"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/a2-phone-problems.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 6.62,
+   "speaker": "A"
+  },
+  {
+   "start": 7.67,
+   "end": 13.3,
+   "speaker": "B"
+  },
+  {
+   "start": 14.35,
+   "end": 18.15,
+   "speaker": "A"
+  },
+  {
+   "start": 19.2,
+   "end": 22.74,
+   "speaker": "B"
+  },
+  {
+   "start": 23.79,
+   "end": 27.07,
+   "speaker": "A"
+  },
+  {
+   "start": 28.12,
+   "end": 32.54,
+   "speaker": "B"
+  },
+  {
+   "start": 33.59,
+   "end": 36.55,
+   "speaker": "A"
+  },
+  {
+   "start": 37.6,
+   "end": 45.99,
+   "speaker": "B"
+  },
+  {
+   "start": 47.04,
+   "end": 50.56,
+   "speaker": "A"
+  },
+  {
+   "start": 51.61,
+   "end": 54.96,
+   "speaker": "B"
+  },
+  {
+   "start": 56.01,
+   "end": 58.67,
+   "speaker": "A"
+  },
+  {
+   "start": 59.72,
+   "end": 62.52,
+   "speaker": "B"
+  },
+  {
+   "start": 63.57,
+   "end": 68.41,
+   "speaker": "A"
+  },
+  {
+   "start": 69.46,
+   "end": 72.06,
+   "speaker": "B"
+  },
+  {
+   "start": 73.11,
+   "end": 77.98,
+   "speaker": "A"
+  },
+  {
+   "start": 79.03,
+   "end": 82.8,
+   "speaker": "B"
+  },
+  {
+   "start": 83.85,
+   "end": 88.89,
+   "speaker": "A"
+  },
+  {
+   "start": 89.94,
+   "end": 94.52,
+   "speaker": "B"
+  },
+  {
+   "start": 95.57,
+   "end": 101.83,
+   "speaker": "A"
+  },
+  {
+   "start": 102.88,
+   "end": 106.89,
+   "speaker": "B"
+  },
+  {
+   "start": 107.94,
+   "end": 115.06,
+   "speaker": "A"
+  },
+  {
+   "start": 116.11,
+   "end": 120.51,
+   "speaker": "B"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 6.62,
+   "speaker": "A",
+   "text": "Thank you for calling Brightline Mobile. My name is Tyler. How can I help you today?"
+  },
+  {
+   "start": 7.67,
+   "end": 13.3,
+   "speaker": "B",
+   "text": "Hi. I have a problem with my phone. The screen goes black, and then it turns off."
+  },
+  {
+   "start": 14.35,
+   "end": 18.15,
+   "speaker": "A",
+   "text": "I'm sorry to hear that. Can I have your name, please?"
+  },
+  {
+   "start": 19.2,
+   "end": 22.74,
+   "speaker": "B",
+   "text": "Laura Mendez. That's M, E, N, D, E, Z."
+  },
+  {
+   "start": 23.79,
+   "end": 27.07,
+   "speaker": "A",
+   "text": "Thank you, Laura. And what's the phone model?"
+  },
+  {
+   "start": 28.12,
+   "end": 32.54,
+   "speaker": "B",
+   "text": "It's a Brightline Nova Five. I bought it two months ago."
+  },
+  {
+   "start": 33.59,
+   "end": 36.55,
+   "speaker": "A",
+   "text": "OK. When did the problem start?"
+  },
+  {
+   "start": 37.6,
+   "end": 45.99,
+   "speaker": "B",
+   "text": "Last Tuesday. It happens about five times a day. Yesterday, it turned off in the middle of a call with my boss."
+  },
+  {
+   "start": 47.04,
+   "end": 50.56,
+   "speaker": "A",
+   "text": "Oh no. Did you drop the phone, or did it get wet?"
+  },
+  {
+   "start": 51.61,
+   "end": 54.96,
+   "speaker": "B",
+   "text": "No, never. I always keep it in a case."
+  },
+  {
+   "start": 56.01,
+   "end": 58.67,
+   "speaker": "A",
+   "text": "Have you tried restarting it?"
+  },
+  {
+   "start": 59.72,
+   "end": 62.52,
+   "speaker": "B",
+   "text": "Yes, three times. It didn't help."
+  },
+  {
+   "start": 63.57,
+   "end": 68.41,
+   "speaker": "A",
+   "text": "OK. Your phone is less than one year old, so the repair is free."
+  },
+  {
+   "start": 69.46,
+   "end": 72.06,
+   "speaker": "B",
+   "text": "Oh, good. What do I need to do?"
+  },
+  {
+   "start": 73.11,
+   "end": 77.98,
+   "speaker": "A",
+   "text": "You can take it to one of our stores, or you can send it to us by mail."
+  },
+  {
+   "start": 79.03,
+   "end": 82.8,
+   "speaker": "B",
+   "text": "I need my phone for work. How long does it take?"
+  },
+  {
+   "start": 83.85,
+   "end": 88.89,
+   "speaker": "A",
+   "text": "In the store, it takes about one hour. By mail, it takes about a week."
+  },
+  {
+   "start": 89.94,
+   "end": 94.52,
+   "speaker": "B",
+   "text": "Then I'm going to go to the store. Is there one near Pine Street?"
+  },
+  {
+   "start": 95.57,
+   "end": 101.83,
+   "speaker": "A",
+   "text": "Yes, our store on Grand Avenue. It's open from nine to six. Please bring your receipt."
+  },
+  {
+   "start": 102.88,
+   "end": 106.89,
+   "speaker": "B",
+   "text": "My receipt? I think I lost it. Is that a problem?"
+  },
+  {
+   "start": 107.94,
+   "end": 115.06,
+   "speaker": "A",
+   "text": "No problem. I can see your order on my computer. Your repair number is four seven two eight."
+  },
+  {
+   "start": 116.11,
+   "end": 120.51,
+   "speaker": "B",
+   "text": "Four seven two eight. Thanks so much for your help, Tyler."
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "type": "note_completion",
+   "prompt": "Complete the repair ticket. Write ONE WORD or A NUMBER for each answer.",
+   "data": {
+    "title": "Brightline Mobile – Repair Ticket",
+    "max_words": 1,
+    "text": "Customer: Laura [[1]]\nPhone: Brightline Nova [[2]]\nProblem: the screen goes [[3]], then the phone turns off\nProblem started: last [[4]]\nRepair number: [[5]]"
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "Mendez"
+     ],
+     "2": [
+      "Five",
+      "5"
+     ],
+     "3": [
+      "black"
+     ],
+     "4": [
+      "Tuesday"
+     ],
+     "5": [
+      "4728",
+      "four seven two eight"
+     ]
+    }
+   },
+   "explanation": "Laura spells \"M, E, N, D, E, Z\". The phone is \"a Brightline Nova Five\". \"The screen goes black, and then it turns off.\" It started \"Last Tuesday\". \"Your repair number is four seven two eight.\""
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "Why is the repair free?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "The phone is less than one year old."
+     },
+     {
+      "id": "b",
+      "text": "Laura has her receipt."
+     },
+     {
+      "id": "c",
+      "text": "Laura is going to send it by mail."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "a"
+     ]
+    }
+   },
+   "explanation": "Tyler says \"Your phone is less than one year old, so the repair is free.\" Laura thinks she lost her receipt, and she is going to the store, not using the mail."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "What is Laura going to do?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Send her phone by mail"
+     },
+     {
+      "id": "b",
+      "text": "Take her phone to a store"
+     },
+     {
+      "id": "c",
+      "text": "Buy a new phone"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "By mail it takes \"about a week\", but she needs her phone for work, so she says \"Then I'm going to go to the store.\""
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Are these sentences true or false?",
+   "data": {
+    "mode": "tf",
+    "statements": [
+     {
+      "id": "1",
+      "text": "Laura's phone got wet."
+     },
+     {
+      "id": "2",
+      "text": "Laura restarted her phone three times."
+     },
+     {
+      "id": "3",
+      "text": "A repair in the store takes about a week."
+     },
+     {
+      "id": "4",
+      "text": "In the end, Laura doesn't need her receipt."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "F"
+     ],
+     "2": [
+      "T"
+     ],
+     "3": [
+      "F"
+     ],
+     "4": [
+      "T"
+     ]
+    }
+   },
+   "explanation": "1: False. \"No, never. I always keep it in a case.\" 2: \"Yes, three times.\" 3: False. In the store \"it takes about one hour\"; a week is by mail. 4: Tyler first asks for the receipt, but then says \"No problem. I can see your order on my computer.\""
+  },
+  {
+   "type": "number_recognition",
+   "prompt": "Write a number for each answer.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "Laura bought the phone ... months ago."
+     },
+     {
+      "id": "2",
+      "text": "The problem happens about ... times a day."
+     },
+     {
+      "id": "3",
+      "text": "The store on Grand Avenue closes at ..."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "2",
+      "two"
+     ],
+     "2": [
+      "5",
+      "five"
+     ],
+     "3": [
+      "6",
+      "six",
+      "6:00",
+      "6 pm",
+      "6pm",
+      "18:00"
+     ]
+    }
+   },
+   "explanation": "\"I bought it two months ago.\" \"It happens about five times a day.\" The store is \"open from nine to six\"."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "screen",
+   "pos": "noun",
+   "ipa": "/skriːn/",
+   "definition": "the flat glass part of a phone, TV or computer where you see pictures",
+   "uzbek": "ekran",
+   "example": "The screen goes black.",
+   "collocations": [
+    "phone screen",
+    "a broken screen"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "turn off",
+   "pos": "phrasal verb",
+   "ipa": "/tɜːrn ɔːf/",
+   "definition": "to stop working; to make a machine stop",
+   "uzbek": "o'chmoq, o'chirmoq",
+   "example": "The screen goes black, and then it turns off.",
+   "collocations": [
+    "turn off your phone",
+    "turn off the light"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "drop",
+   "pos": "verb",
+   "ipa": "/drɑːp/",
+   "definition": "to let something fall",
+   "uzbek": "tushirib yubormoq",
+   "example": "Did you drop the phone?",
+   "collocations": [
+    "drop your phone",
+    "drop a glass"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "restart",
+   "pos": "verb",
+   "ipa": "/ˌriːˈstɑːrt/",
+   "definition": "to turn a computer or phone off and on again",
+   "uzbek": "qayta ishga tushirmoq",
+   "example": "Have you tried restarting it?",
+   "collocations": [
+    "restart your phone",
+    "restart the computer"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "repair",
+   "pos": "noun",
+   "ipa": "/rɪˈper/",
+   "definition": "the work of fixing something that is broken",
+   "uzbek": "ta'mir",
+   "example": "The repair is free.",
+   "collocations": [
+    "free repair",
+    "repair number"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "receipt",
+   "pos": "noun",
+   "ipa": "/rɪˈsiːt/",
+   "definition": "a piece of paper that shows you paid for something",
+   "uzbek": "chek, kvitansiya",
+   "example": "Please bring your receipt.",
+   "collocations": [
+    "keep the receipt",
+    "lose a receipt"
+   ],
+   "cefr": "B1",
+   "approved": true
+  }
+ ]
+}

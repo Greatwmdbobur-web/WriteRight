@@ -1,0 +1,554 @@
+{
+ "slug": "a2-school-sports-day",
+ "title": "School Radio: Sports Day",
+ "summary": "Two students on the school radio talk about the winners of sports day. Listen for names, numbers and results.",
+ "level": "A2",
+ "content_type": "news",
+ "accent": "american",
+ "categories": [
+  "education",
+  "news",
+  "american-english"
+ ],
+ "pre_listening": {
+  "intro": "It is the end of sports day at Greenfield School. On the school radio, Mia asks Josh about the races and the winners.",
+  "warmup": [
+   "Does your school or university have a sports day? What happens there?",
+   "Which sport are you good at?"
+  ],
+  "prediction": [
+   "Which sports do you think Josh will talk about?"
+  ],
+  "tips": [
+   "Write down names and numbers quickly while you listen. Check them on the second listening."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Is it more important to win or to take part? Why?",
+   "Which sports are popular at schools in your country?"
+  ],
+  "speaking": [
+   "You are a radio reporter. Tell the class about a sports event, a concert or a competition you saw. Give names and results."
+  ],
+  "writing": "Write a short news report (50–70 words) for your school or university website about a sports event. Say who won and give two numbers."
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 2,
+ "duration_band": "short",
+ "duration_sec": 132,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Mia Lopez",
+   "role": "School radio presenter",
+   "accent": "american"
+  },
+  {
+   "id": "B",
+   "name": "Josh Turner",
+   "role": "School radio reporter",
+   "accent": "american"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/a2-school-sports-day.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 7.34,
+   "speaker": "A"
+  },
+  {
+   "start": 8.14,
+   "end": 15.31,
+   "speaker": "A"
+  },
+  {
+   "start": 16.36,
+   "end": 24.79,
+   "speaker": "B"
+  },
+  {
+   "start": 25.84,
+   "end": 30.25,
+   "speaker": "A"
+  },
+  {
+   "start": 31.3,
+   "end": 39.96,
+   "speaker": "B"
+  },
+  {
+   "start": 41.01,
+   "end": 43.4,
+   "speaker": "A"
+  },
+  {
+   "start": 44.45,
+   "end": 57.64,
+   "speaker": "B"
+  },
+  {
+   "start": 58.69,
+   "end": 61.72,
+   "speaker": "A"
+  },
+  {
+   "start": 62.77,
+   "end": 71.26,
+   "speaker": "B"
+  },
+  {
+   "start": 72.31,
+   "end": 76.74,
+   "speaker": "A"
+  },
+  {
+   "start": 77.79,
+   "end": 85.24,
+   "speaker": "B"
+  },
+  {
+   "start": 86.29,
+   "end": 89.98,
+   "speaker": "A"
+  },
+  {
+   "start": 91.03,
+   "end": 96.96,
+   "speaker": "B"
+  },
+  {
+   "start": 97.76,
+   "end": 106.66,
+   "speaker": "B"
+  },
+  {
+   "start": 107.71,
+   "end": 112.4,
+   "speaker": "A"
+  },
+  {
+   "start": 113.45,
+   "end": 123.24,
+   "speaker": "B"
+  },
+  {
+   "start": 124.29,
+   "end": 130.99,
+   "speaker": "A"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 7.34,
+   "speaker": "A",
+   "text": "Good afternoon, and welcome to Greenfield School Radio. I'm Mia Lopez."
+  },
+  {
+   "start": 8.14,
+   "end": 15.31,
+   "speaker": "A",
+   "text": "Today was our school sports day, and Josh Turner was there. Josh, how did it go?"
+  },
+  {
+   "start": 16.36,
+   "end": 24.79,
+   "speaker": "B",
+   "text": "Hi, Mia. It was a great day. The weather was perfect, sunny but not too hot, and more than three hundred students took part."
+  },
+  {
+   "start": 25.84,
+   "end": 30.25,
+   "speaker": "A",
+   "text": "Let's start with the running. Who won the one hundred meters?"
+  },
+  {
+   "start": 31.3,
+   "end": 39.96,
+   "speaker": "B",
+   "text": "In the girls' race, the winner was Hana Sato from class nine B. She was very fast. She finished in fourteen seconds."
+  },
+  {
+   "start": 41.01,
+   "end": 43.4,
+   "speaker": "A",
+   "text": "Wow. And the boys' race?"
+  },
+  {
+   "start": 44.45,
+   "end": 57.64,
+   "speaker": "B",
+   "text": "That was really exciting. Daniel Brooks from ten A was first for most of the race. But at the end, Omar Hassan from nine C ran past him. Omar won by less than one second."
+  },
+  {
+   "start": 58.69,
+   "end": 61.72,
+   "speaker": "A",
+   "text": "Poor Daniel! What about the long jump?"
+  },
+  {
+   "start": 62.77,
+   "end": 71.26,
+   "speaker": "B",
+   "text": "Lucy Green from ten A jumped four meters twenty. That's a new school record. The old record was four meters ten."
+  },
+  {
+   "start": 72.31,
+   "end": 76.74,
+   "speaker": "A",
+   "text": "Amazing. And I hear the teachers ran a race too."
+  },
+  {
+   "start": 77.79,
+   "end": 85.24,
+   "speaker": "B",
+   "text": "Yes, they did. Mr Wilson, the math teacher, won it. He was very happy, but he says his legs hurt now."
+  },
+  {
+   "start": 86.29,
+   "end": 89.98,
+   "speaker": "A",
+   "text": "Ha! And which class won the big cup this year?"
+  },
+  {
+   "start": 91.03,
+   "end": 96.96,
+   "speaker": "B",
+   "text": "Well, last year class ten A won the cup, and everybody thought they were going to win again."
+  },
+  {
+   "start": 97.76,
+   "end": 106.66,
+   "speaker": "B",
+   "text": "But this year the winners were class nine C, with one hundred and twelve points. Ten A were second, with one hundred and five."
+  },
+  {
+   "start": 107.71,
+   "end": 112.4,
+   "speaker": "A",
+   "text": "Congratulations to nine C! Is there any other news?"
+  },
+  {
+   "start": 113.45,
+   "end": 123.24,
+   "speaker": "B",
+   "text": "Yes. The school kitchen sold lemonade and fruit, and all the money is going to the new school garden. They made six hundred dollars."
+  },
+  {
+   "start": 124.29,
+   "end": 130.99,
+   "speaker": "A",
+   "text": "That's great. Thanks, Josh. And that's all from Greenfield School Radio today."
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "type": "multiple_matching",
+   "prompt": "Who did these things? Choose ONE person for each sentence. There is one extra person.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "won the girls' one hundred meters"
+     },
+     {
+      "id": "2",
+      "text": "won the boys' one hundred meters"
+     },
+     {
+      "id": "3",
+      "text": "jumped further than anyone before at the school"
+     },
+     {
+      "id": "4",
+      "text": "won the teachers' race"
+     }
+    ],
+    "options": [
+     {
+      "id": "H",
+      "text": "Hana Sato"
+     },
+     {
+      "id": "D",
+      "text": "Daniel Brooks"
+     },
+     {
+      "id": "O",
+      "text": "Omar Hassan"
+     },
+     {
+      "id": "L",
+      "text": "Lucy Green"
+     },
+     {
+      "id": "W",
+      "text": "Mr Wilson"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "H"
+     ],
+     "2": [
+      "O"
+     ],
+     "3": [
+      "L"
+     ],
+     "4": [
+      "W"
+     ]
+    }
+   },
+   "explanation": "1: \"the winner was Hana Sato\". 2: \"Omar Hassan from nine C ran past him. Omar won\". Daniel was first \"for most of the race\" but didn't win. 3: Lucy \"jumped four meters twenty. That's a new school record.\" 4: \"Mr Wilson, the math teacher, won it.\""
+  },
+  {
+   "type": "number_recognition",
+   "prompt": "Listen for the numbers. Write them as numbers.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "Hana's time (seconds):"
+     },
+     {
+      "id": "2",
+      "text": "Lucy's long jump (meters):"
+     },
+     {
+      "id": "3",
+      "text": "Points for the winning class:"
+     },
+     {
+      "id": "4",
+      "text": "Money from the school kitchen ($):"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "14",
+      "fourteen"
+     ],
+     "2": [
+      "4.20",
+      "4.2",
+      "4,20",
+      "4 meters 20",
+      "four meters twenty"
+     ],
+     "3": [
+      "112",
+      "one hundred and twelve",
+      "one hundred twelve"
+     ],
+     "4": [
+      "600",
+      "$600",
+      "six hundred",
+      "six hundred dollars"
+     ]
+    }
+   },
+   "explanation": "\"She finished in fourteen seconds.\" / \"jumped four meters twenty\" (the old record was 4.10) / \"class nine C, with one hundred and twelve points\" (ten A had 105) / \"They made six hundred dollars.\""
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "Which class won the big cup this year?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Class 10A"
+     },
+     {
+      "id": "b",
+      "text": "Class 9B"
+     },
+     {
+      "id": "c",
+      "text": "Class 9C"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "c"
+     ]
+    }
+   },
+   "explanation": "\"This year the winners were class nine C.\" Class ten A won last year and came second this year. Nine B is Hana's class."
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Are these sentences true or false?",
+   "data": {
+    "mode": "tf",
+    "statements": [
+     {
+      "id": "1",
+      "text": "The weather on sports day was very hot."
+     },
+     {
+      "id": "2",
+      "text": "More than three hundred students took part."
+     },
+     {
+      "id": "3",
+      "text": "Daniel Brooks won the boys' race."
+     },
+     {
+      "id": "4",
+      "text": "The money from the kitchen is for new sports equipment."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "F"
+     ],
+     "2": [
+      "T"
+     ],
+     "3": [
+      "F"
+     ],
+     "4": [
+      "F"
+     ]
+    }
+   },
+   "explanation": "1: \"sunny but not too hot\". 2: \"more than three hundred students took part\". 3: Omar ran past Daniel at the end and won. 4: \"all the money is going to the new school garden\"."
+  },
+  {
+   "type": "gap_fill",
+   "prompt": "Complete the sentences with ONE word from the report.",
+   "data": {
+    "max_words": 1,
+    "text": "Omar won by less than one [[1]].\nAfter his race, Mr Wilson's [[2]] hurt.\nThe school kitchen sold lemonade and [[3]]."
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "second"
+     ],
+     "2": [
+      "legs"
+     ],
+     "3": [
+      "fruit"
+     ]
+    }
+   },
+   "explanation": "\"Omar won by less than one second.\" / \"he says his legs hurt now\" / \"The school kitchen sold lemonade and fruit\"."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "take part",
+   "pos": "phrase",
+   "ipa": "/teɪk pɑːrt/",
+   "definition": "to do an activity with other people",
+   "uzbek": "ishtirok etmoq, qatnashmoq",
+   "example": "More than three hundred students took part.",
+   "collocations": [
+    "take part in a race",
+    "take part in a competition"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "race",
+   "pos": "noun",
+   "ipa": "/reɪs/",
+   "definition": "a competition to see who is the fastest",
+   "uzbek": "poyga, yugurish musobaqasi",
+   "example": "In the girls' race, the winner was Hana Sato.",
+   "collocations": [
+    "win a race",
+    "run a race"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "winner",
+   "pos": "noun",
+   "ipa": "/ˈwɪnɚ/",
+   "definition": "the person or team that is first in a competition",
+   "uzbek": "g'olib",
+   "example": "The winner was Hana Sato from class nine B.",
+   "collocations": [
+    "the winner of the race",
+    "the overall winner"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "record",
+   "pos": "noun",
+   "ipa": "/ˈrekɚd/",
+   "definition": "the best result ever in a sport",
+   "uzbek": "rekord",
+   "example": "That's a new school record.",
+   "collocations": [
+    "a new record",
+    "break a record"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "cup",
+   "pos": "noun",
+   "ipa": "/kʌp/",
+   "definition": "a large metal prize for the winner of a competition",
+   "uzbek": "kubok",
+   "example": "Which class won the big cup this year?",
+   "collocations": [
+    "win the cup",
+    "lift the cup"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "congratulations",
+   "pos": "exclamation",
+   "ipa": "/kənˌɡrætʃəˈleɪʃənz/",
+   "definition": "words you say to someone when they do something well",
+   "uzbek": "tabriklayman",
+   "example": "Congratulations to nine C!",
+   "collocations": [
+    "congratulations on your win",
+    "congratulations to the team"
+   ],
+   "cefr": "A2",
+   "approved": true
+  }
+ ]
+}

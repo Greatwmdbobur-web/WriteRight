@@ -1,0 +1,547 @@
+{
+ "slug": "a2-healthy-habits-podcast",
+ "title": "Small Steps: Three Healthy Habits",
+ "summary": "Two podcast hosts share simple tips about water, sleep and walking, and talk about their own habits.",
+ "level": "A2",
+ "content_type": "podcast",
+ "accent": "mixed",
+ "categories": [
+  "health-lifestyle",
+  "podcasts"
+ ],
+ "pre_listening": {
+  "intro": "Grace and Ben have a podcast called Small Steps. In this episode they give three easy tips for a healthier life.",
+  "warmup": [
+   "How many hours do you usually sleep?",
+   "Do you walk a lot every day? Where do you walk?"
+  ],
+  "prediction": [
+   "The tips are about water, sleep and walking. What do you think each tip will say?"
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Which tip is the easiest for you? Which is the most difficult?",
+   "Do you use your phone in bed? Is it a problem?"
+  ],
+  "speaking": [
+   "Give your partner one more healthy tip. Explain why it is good and how to start."
+  ],
+  "writing": "Write a message (50–60 words) to the podcast. Say which tip you tried this week and what happened."
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 2,
+ "duration_band": "short",
+ "duration_sec": 134,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Grace",
+   "role": "Podcast host",
+   "accent": "british"
+  },
+  {
+   "id": "B",
+   "name": "Ben",
+   "role": "Podcast host",
+   "accent": "american"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/a2-healthy-habits-podcast.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 8.43,
+   "speaker": "A"
+  },
+  {
+   "start": 9.48,
+   "end": 15.73,
+   "speaker": "B"
+  },
+  {
+   "start": 16.78,
+   "end": 22.26,
+   "speaker": "A"
+  },
+  {
+   "start": 23.31,
+   "end": 28.8,
+   "speaker": "B"
+  },
+  {
+   "start": 29.85,
+   "end": 38.53,
+   "speaker": "A"
+  },
+  {
+   "start": 39.58,
+   "end": 42.12,
+   "speaker": "B"
+  },
+  {
+   "start": 43.17,
+   "end": 48.86,
+   "speaker": "A"
+  },
+  {
+   "start": 49.91,
+   "end": 57.83,
+   "speaker": "B"
+  },
+  {
+   "start": 58.88,
+   "end": 61.16,
+   "speaker": "A"
+  },
+  {
+   "start": 62.21,
+   "end": 70.47,
+   "speaker": "B"
+  },
+  {
+   "start": 71.52,
+   "end": 77.4,
+   "speaker": "A"
+  },
+  {
+   "start": 78.45,
+   "end": 87.16,
+   "speaker": "B"
+  },
+  {
+   "start": 88.21,
+   "end": 91.43,
+   "speaker": "A"
+  },
+  {
+   "start": 92.48,
+   "end": 97.41,
+   "speaker": "B"
+  },
+  {
+   "start": 98.46,
+   "end": 106.22,
+   "speaker": "A"
+  },
+  {
+   "start": 107.27,
+   "end": 110.22,
+   "speaker": "B"
+  },
+  {
+   "start": 111.27,
+   "end": 117.94,
+   "speaker": "A"
+  },
+  {
+   "start": 118.99,
+   "end": 126.52,
+   "speaker": "B"
+  },
+  {
+   "start": 127.57,
+   "end": 132.87,
+   "speaker": "A"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 8.43,
+   "speaker": "A",
+   "text": "Hello and welcome to Small Steps, the podcast about easy ways to feel better. I'm Grace."
+  },
+  {
+   "start": 9.48,
+   "end": 15.73,
+   "speaker": "B",
+   "text": "And I'm Ben. Today we have three simple tips for you: water, sleep and walking."
+  },
+  {
+   "start": 16.78,
+   "end": 22.26,
+   "speaker": "A",
+   "text": "Let's start with water. Ben, how much water do you drink every day?"
+  },
+  {
+   "start": 23.31,
+   "end": 28.8,
+   "speaker": "B",
+   "text": "Honestly? Not much. I usually drink coffee. Three or four cups a day."
+  },
+  {
+   "start": 29.85,
+   "end": 38.53,
+   "speaker": "A",
+   "text": "Ben! Coffee isn't the same. Doctors often say most adults need about six to eight glasses of water a day."
+  },
+  {
+   "start": 39.58,
+   "end": 42.12,
+   "speaker": "B",
+   "text": "I know, I know. So what's your tip?"
+  },
+  {
+   "start": 43.17,
+   "end": 48.86,
+   "speaker": "A",
+   "text": "Keep a bottle of water on your desk. When you see it, you drink. It's easy."
+  },
+  {
+   "start": 49.91,
+   "end": 57.83,
+   "speaker": "B",
+   "text": "OK, I'm going to try that this week. Now, tip number two is sleep. This is my favorite topic."
+  },
+  {
+   "start": 58.88,
+   "end": 61.16,
+   "speaker": "A",
+   "text": "Because you love sleeping!"
+  },
+  {
+   "start": 62.21,
+   "end": 70.47,
+   "speaker": "B",
+   "text": "Exactly. But seriously, sleep is really important. Most adults need seven to nine hours a night."
+  },
+  {
+   "start": 71.52,
+   "end": 77.4,
+   "speaker": "A",
+   "text": "I usually sleep about six hours. I watch videos on my phone in bed."
+  },
+  {
+   "start": 78.45,
+   "end": 87.16,
+   "speaker": "B",
+   "text": "That's the problem, Grace. My tip is: put your phone in another room one hour before bed. Read a book instead."
+  },
+  {
+   "start": 88.21,
+   "end": 91.43,
+   "speaker": "A",
+   "text": "Hmm. That's difficult for me, but I'll try."
+  },
+  {
+   "start": 92.48,
+   "end": 97.41,
+   "speaker": "B",
+   "text": "And the last tip is walking. Grace, this is your favorite, right?"
+  },
+  {
+   "start": 98.46,
+   "end": 106.22,
+   "speaker": "A",
+   "text": "Yes! I walk to work every day. It takes twenty-five minutes, and I always feel happier when I arrive."
+  },
+  {
+   "start": 107.27,
+   "end": 110.22,
+   "speaker": "B",
+   "text": "What about people who live far from work?"
+  },
+  {
+   "start": 111.27,
+   "end": 117.94,
+   "speaker": "A",
+   "text": "Get off the bus one stop early and walk the rest. Or take the stairs, not the lift."
+  },
+  {
+   "start": 118.99,
+   "end": 126.52,
+   "speaker": "B",
+   "text": "Good idea. So, homework for our listeners this week: drink more water, sleep more, and walk more."
+  },
+  {
+   "start": 127.57,
+   "end": 132.87,
+   "speaker": "A",
+   "text": "Send us a message and tell us which tip you tried. See you next week!"
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "type": "matching_speakers",
+   "prompt": "Who does each sentence describe? Choose Grace or Ben.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "drinks three or four cups of coffee a day"
+     },
+     {
+      "id": "2",
+      "text": "gives the tip about a bottle of water"
+     },
+     {
+      "id": "3",
+      "text": "says sleep is their favourite topic"
+     },
+     {
+      "id": "4",
+      "text": "uses a phone in bed"
+     },
+     {
+      "id": "5",
+      "text": "walks to work"
+     }
+    ],
+    "options": [
+     {
+      "id": "G",
+      "text": "Grace"
+     },
+     {
+      "id": "B",
+      "text": "Ben"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "B"
+     ],
+     "2": [
+      "G"
+     ],
+     "3": [
+      "B"
+     ],
+     "4": [
+      "G"
+     ],
+     "5": [
+      "G"
+     ]
+    }
+   },
+   "explanation": "1: Ben: \"I usually drink coffee. Three or four cups a day.\" 2: Grace: \"Keep a bottle of water on your desk.\" 3: Ben: \"This is my favorite topic.\" 4: Grace: \"I watch videos on my phone in bed.\" 5: Grace: \"I walk to work every day.\""
+  },
+  {
+   "type": "summary_completion",
+   "prompt": "Complete the summary with words from the box. There are more words than gaps.",
+   "data": {
+    "max_words": 1,
+    "text": "Most adults need seven to nine [[1]] of sleep a night.\nBen says: put your phone in another [[2]] one hour before bed.\nInstead of using your phone, read a [[3]].\nIf you live far from work, get off the bus one [[4]] early.\nYou can also take the stairs, not the [[5]].",
+    "word_bank": [
+     "hours",
+     "minutes",
+     "room",
+     "bag",
+     "book",
+     "film",
+     "stop",
+     "station",
+     "lift",
+     "car"
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "hours"
+     ],
+     "2": [
+      "room"
+     ],
+     "3": [
+      "book"
+     ],
+     "4": [
+      "stop"
+     ],
+     "5": [
+      "lift"
+     ]
+    }
+   },
+   "explanation": "\"Most adults need seven to nine hours a night.\" / \"put your phone in another room one hour before bed. Read a book instead.\" / \"Get off the bus one stop early\" / \"take the stairs, not the lift\"."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "How long does Grace's walk to work take?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "fifteen minutes"
+     },
+     {
+      "id": "b",
+      "text": "twenty-five minutes"
+     },
+     {
+      "id": "c",
+      "text": "one hour"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "Grace says \"It takes twenty-five minutes.\" \"One hour\" is in Ben's sleep tip: \"one hour before bed\"."
+  },
+  {
+   "type": "speaker_attitude",
+   "prompt": "How do the hosts feel? Choose the best answer for each situation.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "Ben, about Grace's water tip"
+     },
+     {
+      "id": "2",
+      "text": "Grace, about Ben's phone tip"
+     },
+     {
+      "id": "3",
+      "text": "Grace, when she arrives at work"
+     }
+    ],
+    "options": [
+     {
+      "id": "ready",
+      "text": "ready to try it"
+     },
+     {
+      "id": "unsure",
+      "text": "not sure it will be easy"
+     },
+     {
+      "id": "happy",
+      "text": "happy"
+     },
+     {
+      "id": "bored",
+      "text": "bored"
+     },
+     {
+      "id": "angry",
+      "text": "angry"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "ready"
+     ],
+     "2": [
+      "unsure"
+     ],
+     "3": [
+      "happy"
+     ]
+    }
+   },
+   "explanation": "1: Ben: \"OK, I'm going to try that this week.\" 2: Grace: \"Hmm. That's difficult for me, but I'll try.\" 3: \"I always feel happier when I arrive.\" Nobody is bored or angry; \"Ben!\" is a friendly joke."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "tip",
+   "pos": "noun",
+   "ipa": "/tɪp/",
+   "definition": "a useful piece of advice",
+   "uzbek": "maslahat",
+   "example": "Today we have three simple tips for you.",
+   "collocations": [
+    "a useful tip",
+    "give someone a tip"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "honestly",
+   "pos": "adverb",
+   "ipa": "/ˈɑːnɪstli/",
+   "definition": "used when you say the true thing, even if it is not good",
+   "uzbek": "rostini aytsam",
+   "example": "Honestly? Not much.",
+   "collocations": [
+    "honestly speaking"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "adult",
+   "pos": "noun",
+   "ipa": "/əˈdʌlt/",
+   "definition": "a person who is no longer a child",
+   "uzbek": "katta yoshli odam",
+   "example": "Most adults need seven to nine hours a night.",
+   "collocations": [
+    "young adults",
+    "adults and children"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "instead",
+   "pos": "adverb",
+   "ipa": "/ɪnˈsted/",
+   "definition": "in the place of something else",
+   "uzbek": "o'rniga",
+   "example": "Read a book instead.",
+   "collocations": [
+    "instead of",
+    "do something else instead"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "get off",
+   "pos": "phrasal verb",
+   "ipa": "/ɡet ɔːf/",
+   "definition": "to leave a bus, train or plane",
+   "uzbek": "(transportdan) tushmoq",
+   "example": "Get off the bus one stop early and walk the rest.",
+   "collocations": [
+    "get off the bus",
+    "get off at the next stop"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "habit",
+   "pos": "noun",
+   "ipa": "/ˈhæbɪt/",
+   "definition": "something you do often, usually without thinking",
+   "uzbek": "odat",
+   "example": "Small steps can make healthy habits.",
+   "collocations": [
+    "a healthy habit",
+    "a bad habit"
+   ],
+   "cefr": "A2",
+   "approved": true
+  }
+ ]
+}

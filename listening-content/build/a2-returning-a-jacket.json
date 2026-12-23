@@ -1,0 +1,599 @@
+{
+ "slug": "a2-returning-a-jacket",
+ "title": "Returning a Jacket",
+ "summary": "Emily takes a broken jacket back to a clothes store. Will she get her money back or a new jacket?",
+ "level": "A2",
+ "content_type": "conversation",
+ "accent": "american",
+ "categories": [
+  "everyday-english",
+  "conversations",
+  "american-english"
+ ],
+ "pre_listening": {
+  "intro": "Emily bought a jacket last week, but there is a problem with it. She goes back to the store with her receipt.",
+  "warmup": [
+   "Have you ever taken something back to a shop? What happened?",
+   "Do you always keep your receipts?"
+  ],
+  "prediction": [
+   "What can a shop give you when you return something? Think of two possibilities."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Is it easy to return things in shops in your country?",
+   "Do you prefer a refund or an exchange? Why?"
+  ],
+  "speaking": [
+   "Role-play: you want to return something you bought (shoes, a phone case, a bag). Your partner is the shop assistant."
+  ],
+  "writing": "Write a short message (50–60 words) to an online shop. Say what you bought, what is wrong with it, and what you want: a refund or an exchange."
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 2,
+ "duration_band": "short",
+ "duration_sec": 133,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Marcus",
+   "role": "Store assistant",
+   "accent": "american"
+  },
+  {
+   "id": "B",
+   "name": "Emily",
+   "role": "Customer",
+   "accent": "american"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/a2-returning-a-jacket.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 3.74,
+   "speaker": "A"
+  },
+  {
+   "start": 4.79,
+   "end": 10.31,
+   "speaker": "B"
+  },
+  {
+   "start": 11.36,
+   "end": 14.26,
+   "speaker": "A"
+  },
+  {
+   "start": 15.31,
+   "end": 21.05,
+   "speaker": "B"
+  },
+  {
+   "start": 22.1,
+   "end": 26.82,
+   "speaker": "A"
+  },
+  {
+   "start": 27.87,
+   "end": 31.58,
+   "speaker": "B"
+  },
+  {
+   "start": 32.63,
+   "end": 40.31,
+   "speaker": "A"
+  },
+  {
+   "start": 41.36,
+   "end": 42.64,
+   "speaker": "B"
+  },
+  {
+   "start": 43.69,
+   "end": 50.39,
+   "speaker": "A"
+  },
+  {
+   "start": 51.44,
+   "end": 54.64,
+   "speaker": "B"
+  },
+  {
+   "start": 55.69,
+   "end": 65.48,
+   "speaker": "A"
+  },
+  {
+   "start": 66.53,
+   "end": 70.9,
+   "speaker": "B"
+  },
+  {
+   "start": 71.95,
+   "end": 76.09,
+   "speaker": "A"
+  },
+  {
+   "start": 77.14,
+   "end": 81.39,
+   "speaker": "B"
+  },
+  {
+   "start": 82.44,
+   "end": 86.92,
+   "speaker": "A"
+  },
+  {
+   "start": 87.97,
+   "end": 92.85,
+   "speaker": "B"
+  },
+  {
+   "start": 93.9,
+   "end": 98.17,
+   "speaker": "A"
+  },
+  {
+   "start": 99.22,
+   "end": 101.93,
+   "speaker": "B"
+  },
+  {
+   "start": 102.98,
+   "end": 110.12,
+   "speaker": "A"
+  },
+  {
+   "start": 111.17,
+   "end": 117.0,
+   "speaker": "B"
+  },
+  {
+   "start": 118.05,
+   "end": 122.4,
+   "speaker": "A"
+  },
+  {
+   "start": 123.45,
+   "end": 127.87,
+   "speaker": "B"
+  },
+  {
+   "start": 128.92,
+   "end": 131.86,
+   "speaker": "A"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 3.74,
+   "speaker": "A",
+   "text": "Hi there. How can I help you today?"
+  },
+  {
+   "start": 4.79,
+   "end": 10.31,
+   "speaker": "B",
+   "text": "Hi. I bought this jacket here last week, and I'd like to return it."
+  },
+  {
+   "start": 11.36,
+   "end": 14.26,
+   "speaker": "A",
+   "text": "Sure. Is there a problem with it?"
+  },
+  {
+   "start": 15.31,
+   "end": 21.05,
+   "speaker": "B",
+   "text": "Well, yes. I wore it once, and the zipper broke. Look, it doesn't close."
+  },
+  {
+   "start": 22.1,
+   "end": 26.82,
+   "speaker": "A",
+   "text": "Oh, I see. I'm sorry about that. Do you have your receipt?"
+  },
+  {
+   "start": 27.87,
+   "end": 31.58,
+   "speaker": "B",
+   "text": "Yes, here it is. I bought it last Saturday."
+  },
+  {
+   "start": 32.63,
+   "end": 40.31,
+   "speaker": "A",
+   "text": "Thanks. OK, it was a green jacket, size medium, and you paid eighty-five dollars."
+  },
+  {
+   "start": 41.36,
+   "end": 42.64,
+   "speaker": "B",
+   "text": "That's right."
+  },
+  {
+   "start": 43.69,
+   "end": 50.39,
+   "speaker": "A",
+   "text": "So, would you like a refund, or would you like to exchange it for a new one?"
+  },
+  {
+   "start": 51.44,
+   "end": 54.64,
+   "speaker": "B",
+   "text": "Hmm. Do you have the same jacket in green?"
+  },
+  {
+   "start": 55.69,
+   "end": 65.48,
+   "speaker": "A",
+   "text": "Let me check on the computer. I'm sorry, we don't have any more green ones in medium. We only have large."
+  },
+  {
+   "start": 66.53,
+   "end": 70.9,
+   "speaker": "B",
+   "text": "Large is too big for me. What other colors do you have?"
+  },
+  {
+   "start": 71.95,
+   "end": 76.09,
+   "speaker": "A",
+   "text": "We have it in black and in dark blue, in medium."
+  },
+  {
+   "start": 77.14,
+   "end": 81.39,
+   "speaker": "B",
+   "text": "I'm not sure about black. Can I see the dark blue one?"
+  },
+  {
+   "start": 82.44,
+   "end": 86.92,
+   "speaker": "A",
+   "text": "Of course. Here you go. The mirror is over there."
+  },
+  {
+   "start": 87.97,
+   "end": 92.85,
+   "speaker": "B",
+   "text": "Oh, I like this. It's nicer than the green one, actually."
+  },
+  {
+   "start": 93.9,
+   "end": 98.17,
+   "speaker": "A",
+   "text": "It looks great on you. Do you want to try the zipper?"
+  },
+  {
+   "start": 99.22,
+   "end": 101.93,
+   "speaker": "B",
+   "text": "Yes. Good, it works perfectly."
+  },
+  {
+   "start": 102.98,
+   "end": 110.12,
+   "speaker": "A",
+   "text": "So, an exchange then? The price is the same, so you don't need to pay anything."
+  },
+  {
+   "start": 111.17,
+   "end": 117.0,
+   "speaker": "B",
+   "text": "Great. Oh, and one question. How long do I have to return things here?"
+  },
+  {
+   "start": 118.05,
+   "end": 122.4,
+   "speaker": "A",
+   "text": "You have thirty days, but you always need the receipt."
+  },
+  {
+   "start": 123.45,
+   "end": 127.87,
+   "speaker": "B",
+   "text": "OK, I'll keep it safe this time. Thanks for your help."
+  },
+  {
+   "start": 128.92,
+   "end": 131.86,
+   "speaker": "A",
+   "text": "You're welcome. Have a nice day."
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "type": "multiple_choice",
+   "prompt": "What was wrong with the jacket?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "It was the wrong size."
+     },
+     {
+      "id": "b",
+      "text": "The zipper broke."
+     },
+     {
+      "id": "c",
+      "text": "Emily didn't like the color."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "Emily says \"I wore it once, and the zipper broke.\" The size was right (medium), and she asks for the same jacket in green, so she liked the color."
+  },
+  {
+   "type": "short_answer",
+   "prompt": "Answer the questions. Write NO MORE THAN TWO WORDS or A NUMBER.",
+   "data": {
+    "max_words": 2,
+    "items": [
+     {
+      "id": "1",
+      "text": "On which day did Emily buy the jacket?"
+     },
+     {
+      "id": "2",
+      "text": "How much did the jacket cost (in dollars)?"
+     },
+     {
+      "id": "3",
+      "text": "What size does Emily wear?"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "Saturday",
+      "last Saturday"
+     ],
+     "2": [
+      "85",
+      "eighty-five",
+      "eighty five",
+      "$85",
+      "85 dollars"
+     ],
+     "3": [
+      "medium",
+      "size medium"
+     ]
+    }
+   },
+   "explanation": "\"I bought it last Saturday.\" / \"you paid eighty-five dollars\" / \"a green jacket, size medium\". Large is \"too big\" for her."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "What does Emily leave the store with?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Her money back"
+     },
+     {
+      "id": "b",
+      "text": "A green jacket in size large"
+     },
+     {
+      "id": "c",
+      "text": "A dark blue jacket in size medium"
+     },
+     {
+      "id": "d",
+      "text": "A black jacket in size medium"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "c"
+     ]
+    }
+   },
+   "explanation": "She asks \"Can I see the dark blue one?\", likes it, and Marcus says \"So, an exchange then?\" She doesn't take a refund. Large is too big, and she is \"not sure about black\"."
+  },
+  {
+   "type": "ordering",
+   "prompt": "Put these events in the order they happen.",
+   "data": {
+    "events": [
+     {
+      "id": "a",
+      "text": "Emily tries the zipper on the new jacket."
+     },
+     {
+      "id": "b",
+      "text": "Emily gives Marcus the receipt."
+     },
+     {
+      "id": "c",
+      "text": "Emily asks how long she has to return things."
+     },
+     {
+      "id": "d",
+      "text": "Marcus checks on the computer."
+     },
+     {
+      "id": "e",
+      "text": "Marcus shows Emily where the mirror is."
+     }
+    ]
+   },
+   "answer": {
+    "order": [
+     "b",
+     "d",
+     "e",
+     "a",
+     "c"
+    ]
+   },
+   "explanation": "First \"Yes, here it is\" (the receipt). Then \"Let me check on the computer.\" Then \"The mirror is over there.\" Then \"Do you want to try the zipper?\" Last, \"How long do I have to return things here?\""
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Are these sentences true or false?",
+   "data": {
+    "mode": "tf",
+    "statements": [
+     {
+      "id": "1",
+      "text": "Emily wore the jacket many times before the zipper broke."
+     },
+     {
+      "id": "2",
+      "text": "The store still has the green jacket in size large."
+     },
+     {
+      "id": "3",
+      "text": "Emily thinks the dark blue jacket is nicer than the green one."
+     },
+     {
+      "id": "4",
+      "text": "Emily pays a little more money for the new jacket."
+     },
+     {
+      "id": "5",
+      "text": "Customers can return things without a receipt."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "F"
+     ],
+     "2": [
+      "T"
+     ],
+     "3": [
+      "T"
+     ],
+     "4": [
+      "F"
+     ],
+     "5": [
+      "F"
+     ]
+    }
+   },
+   "explanation": "1: \"I wore it once.\" 2: \"We only have large.\" 3: \"It's nicer than the green one, actually.\" 4: \"The price is the same, so you don't need to pay anything.\" 5: \"You always need the receipt.\""
+  }
+ ],
+ "vocab": [
+  {
+   "word": "return",
+   "pos": "verb",
+   "ipa": "/rɪˈtɝːn/",
+   "definition": "to take something back to the shop where you bought it",
+   "uzbek": "qaytarib bermoq",
+   "example": "I bought this jacket here last week, and I'd like to return it.",
+   "collocations": [
+    "return an item",
+    "return something to a store"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "receipt",
+   "pos": "noun",
+   "ipa": "/rɪˈsiːt/",
+   "definition": "a piece of paper that shows what you bought and how much you paid",
+   "uzbek": "chek, kvitansiya",
+   "example": "Do you have your receipt?",
+   "collocations": [
+    "keep the receipt",
+    "show your receipt"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "zipper",
+   "pos": "noun",
+   "ipa": "/ˈzɪpɚ/",
+   "definition": "a metal or plastic fastener that closes clothes or bags (British English: zip)",
+   "uzbek": "zamok (kiyimdagi), molniya",
+   "example": "I wore it once, and the zipper broke.",
+   "collocations": [
+    "the zipper broke",
+    "close the zipper"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "refund",
+   "pos": "noun",
+   "ipa": "/ˈriːfʌnd/",
+   "definition": "money that a shop gives back to you",
+   "uzbek": "pulni qaytarish",
+   "example": "Would you like a refund?",
+   "collocations": [
+    "get a refund",
+    "ask for a refund"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "exchange",
+   "pos": "verb",
+   "ipa": "/ɪksˈtʃeɪndʒ/",
+   "definition": "to give something back and get a different thing",
+   "uzbek": "almashtirmoq",
+   "example": "Would you like to exchange it for a new one?",
+   "collocations": [
+    "exchange it for",
+    "make an exchange"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "look great on",
+   "pos": "phrase",
+   "ipa": "/lʊk ɡreɪt ɑːn/",
+   "definition": "to make someone look very nice (about clothes)",
+   "uzbek": "juda yarashmoq",
+   "example": "It looks great on you.",
+   "collocations": [
+    "it looks great on you",
+    "looks good on her"
+   ],
+   "cefr": "A2",
+   "approved": true
+  }
+ ]
+}

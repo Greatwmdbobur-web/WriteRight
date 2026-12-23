@@ -1,0 +1,456 @@
+{
+ "slug": "a2-the-lost-passport",
+ "title": "The Lost Passport",
+ "summary": "On holiday in Lisbon, Kate loses her passport two days before her flight home. How does she get home?",
+ "level": "A2",
+ "content_type": "story",
+ "accent": "british",
+ "categories": [
+  "travel",
+  "short-stories",
+  "british-english"
+ ],
+ "pre_listening": {
+  "intro": "Kate tells a story about a holiday in Lisbon, in Portugal. She loses her passport, and she needs help to go home.",
+  "warmup": [
+   "What important things do you take on holiday?",
+   "What can you do if you lose something important in another country?"
+  ],
+  "prediction": [
+   "Who can help Kate? Think of two people or places."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "What was the best thing Kate did after she lost her passport?",
+   "How do you keep your documents safe when you travel?"
+  ],
+  "speaking": [
+   "Tell a partner about a time you lost something. Where were you? Who helped you?"
+  ],
+  "writing": "Write a short email (60–80 words) from Kate to a friend. Tell the friend what happened in Lisbon."
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 2,
+ "duration_band": "short",
+ "duration_sec": 106,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Kate",
+   "role": "Storyteller",
+   "accent": "british"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/a2-the-lost-passport.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 5.53,
+   "speaker": "A"
+  },
+  {
+   "start": 6.33,
+   "end": 12.24,
+   "speaker": "A"
+  },
+  {
+   "start": 13.04,
+   "end": 18.84,
+   "speaker": "A"
+  },
+  {
+   "start": 19.64,
+   "end": 27.83,
+   "speaker": "A"
+  },
+  {
+   "start": 28.63,
+   "end": 35.82,
+   "speaker": "A"
+  },
+  {
+   "start": 36.62,
+   "end": 42.38,
+   "speaker": "A"
+  },
+  {
+   "start": 43.18,
+   "end": 49.2,
+   "speaker": "A"
+  },
+  {
+   "start": 50.0,
+   "end": 59.0,
+   "speaker": "A"
+  },
+  {
+   "start": 59.8,
+   "end": 66.8,
+   "speaker": "A"
+  },
+  {
+   "start": 67.6,
+   "end": 75.09,
+   "speaker": "A"
+  },
+  {
+   "start": 75.89,
+   "end": 80.41,
+   "speaker": "A"
+  },
+  {
+   "start": 81.21,
+   "end": 89.08,
+   "speaker": "A"
+  },
+  {
+   "start": 89.88,
+   "end": 94.87,
+   "speaker": "A"
+  },
+  {
+   "start": 95.67,
+   "end": 105.25,
+   "speaker": "A"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 5.53,
+   "speaker": "A",
+   "text": "Last summer, I went on holiday to Lisbon with my sister, Amy."
+  },
+  {
+   "start": 6.33,
+   "end": 12.24,
+   "speaker": "A",
+   "text": "On the third day, we went to a busy market. I bought some cherries and a hat."
+  },
+  {
+   "start": 13.04,
+   "end": 18.84,
+   "speaker": "A",
+   "text": "When we got back to the hotel, I opened my bag, and my passport wasn't there."
+  },
+  {
+   "start": 19.64,
+   "end": 27.83,
+   "speaker": "A",
+   "text": "I looked everywhere: in my bag, in my suitcase, under the bed. Nothing. Our flight home was in two days."
+  },
+  {
+   "start": 28.63,
+   "end": 35.82,
+   "speaker": "A",
+   "text": "First, the hotel receptionist helped us. She called the market, but nobody had a passport."
+  },
+  {
+   "start": 36.62,
+   "end": 42.38,
+   "speaker": "A",
+   "text": "Then we went to the police station, and I told a police officer what happened."
+  },
+  {
+   "start": 43.18,
+   "end": 49.2,
+   "speaker": "A",
+   "text": "He wrote a report and gave me a copy. He said, \"You need this for the embassy.\""
+  },
+  {
+   "start": 50.0,
+   "end": 59.0,
+   "speaker": "A",
+   "text": "The next morning, we took a taxi to the British Embassy. I waited for an hour, and then a kind woman called my name."
+  },
+  {
+   "start": 59.8,
+   "end": 66.8,
+   "speaker": "A",
+   "text": "I showed her the police report and my driving licence, and I gave her two new photos."
+  },
+  {
+   "start": 67.6,
+   "end": 75.09,
+   "speaker": "A",
+   "text": "I also paid a fee for an emergency travel document. She said, \"Come back tomorrow at ten.\""
+  },
+  {
+   "start": 75.89,
+   "end": 80.41,
+   "speaker": "A",
+   "text": "I was so worried, but the next day the document was ready."
+  },
+  {
+   "start": 81.21,
+   "end": 89.08,
+   "speaker": "A",
+   "text": "It wasn't a real passport. It was a piece of paper with my photo on it, but I could fly home with it."
+  },
+  {
+   "start": 89.88,
+   "end": 94.87,
+   "speaker": "A",
+   "text": "We caught our flight that evening, and I was very happy to be home."
+  },
+  {
+   "start": 95.67,
+   "end": 105.25,
+   "speaker": "A",
+   "text": "Now I always take a photo of my passport before I travel, and I keep my passport in a safe place, not in my bag."
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "type": "ordering",
+   "prompt": "Put the events in the correct order.",
+   "data": {
+    "events": [
+     {
+      "id": "a",
+      "text": "Kate went to the police station."
+     },
+     {
+      "id": "b",
+      "text": "Kate went to the embassy."
+     },
+     {
+      "id": "c",
+      "text": "Kate went to a busy market."
+     },
+     {
+      "id": "d",
+      "text": "The receptionist called the market."
+     },
+     {
+      "id": "e",
+      "text": "Kate flew home."
+     }
+    ]
+   },
+   "answer": {
+    "order": [
+     "c",
+     "d",
+     "a",
+     "b",
+     "e"
+    ]
+   },
+   "explanation": "\"we went to a busy market\" \"First, the hotel receptionist helped us. She called the market\" \"Then we went to the police station\" \"The next morning, we took a taxi to the British Embassy.\" \"We caught our flight that evening\"."
+  },
+  {
+   "type": "short_answer",
+   "prompt": "Answer the questions. Write NO MORE THAN TWO WORDS.",
+   "data": {
+    "max_words": 2,
+    "items": [
+     {
+      "id": "1",
+      "text": "Who did Kate travel with?"
+     },
+     {
+      "id": "2",
+      "text": "What fruit did Kate buy at the market?"
+     },
+     {
+      "id": "3",
+      "text": "How long did Kate wait at the embassy?"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "her sister",
+      "sister",
+      "Amy",
+      "her sister Amy"
+     ],
+     "2": [
+      "cherries",
+      "cherry"
+     ],
+     "3": [
+      "an hour",
+      "one hour",
+      "1 hour",
+      "hour"
+     ]
+    }
+   },
+   "explanation": "1: \"with my sister, Amy.\" 2: \"I bought some cherries and a hat.\" 3: \"I waited for an hour\"."
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Are these sentences true or false?",
+   "data": {
+    "mode": "tf",
+    "statements": [
+     {
+      "id": "1",
+      "text": "The police officer gave Kate a copy of his report."
+     },
+     {
+      "id": "2",
+      "text": "Kate gave the embassy three new photos."
+     },
+     {
+      "id": "3",
+      "text": "The emergency travel document was a real passport."
+     },
+     {
+      "id": "4",
+      "text": "Kate paid for the emergency travel document."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "T"
+     ],
+     "2": [
+      "F"
+     ],
+     "3": [
+      "F"
+     ],
+     "4": [
+      "T"
+     ]
+    }
+   },
+   "explanation": "1: \"He wrote a report and gave me a copy.\" 2: False. \"I gave her two new photos.\" 3: False. \"It wasn't a real passport. It was a piece of paper with my photo on it\". 4: \"I also paid a fee for an emergency travel document.\""
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "What does Kate do now before she travels?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "She keeps her passport in her bag."
+     },
+     {
+      "id": "b",
+      "text": "She takes a photo of her passport."
+     },
+     {
+      "id": "c",
+      "text": "She never goes to markets."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"Now I always take a photo of my passport before I travel, and I keep my passport in a safe place, not in my bag.\" She doesn't say she never goes to markets."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "passport",
+   "pos": "noun",
+   "ipa": "/ˈpɑːspɔːt/",
+   "definition": "an official document that you show when you travel to another country",
+   "uzbek": "pasport",
+   "example": "My passport wasn't there.",
+   "collocations": [
+    "lose your passport",
+    "passport photo"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "receptionist",
+   "pos": "noun",
+   "ipa": "/rɪˈsepʃənɪst/",
+   "definition": "a person who works at the front desk of a hotel or office",
+   "uzbek": "qabulxona xodimi, administrator",
+   "example": "The hotel receptionist helped us.",
+   "collocations": [
+    "hotel receptionist",
+    "ask the receptionist"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "report",
+   "pos": "noun",
+   "ipa": "/rɪˈpɔːt/",
+   "definition": "a written description of what happened",
+   "uzbek": "bayonnoma, hisobot",
+   "example": "He wrote a report and gave me a copy.",
+   "collocations": [
+    "police report",
+    "write a report"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "embassy",
+   "pos": "noun",
+   "ipa": "/ˈembəsi/",
+   "definition": "the office of one country's government in another country",
+   "uzbek": "elchixona",
+   "example": "We took a taxi to the British Embassy.",
+   "collocations": [
+    "go to the embassy",
+    "British Embassy"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "fee",
+   "pos": "noun",
+   "ipa": "/fiː/",
+   "definition": "money that you pay for a service",
+   "uzbek": "to'lov, yig'im",
+   "example": "I paid a fee for an emergency travel document.",
+   "collocations": [
+    "pay a fee",
+    "small fee"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "emergency",
+   "pos": "noun",
+   "ipa": "/ɪˈmɜːdʒənsi/",
+   "definition": "a sudden, serious situation that needs quick action",
+   "uzbek": "favqulodda holat",
+   "example": "I needed an emergency travel document.",
+   "collocations": [
+    "in an emergency",
+    "emergency number"
+   ],
+   "cefr": "B1",
+   "approved": true
+  }
+ ]
+}

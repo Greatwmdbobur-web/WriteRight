@@ -1,0 +1,683 @@
+{
+ "slug": "c1-lecture-glaciers-and-climate",
+ "title": "Lecture: How Glaciers Remember the Climate",
+ "summary": "A university geography lecture on how glacier ice and the landscapes glaciers leave behind record past climates, with a closer look at the mountain glaciers of Central Asia. Practise note-taking and following an academic argument.",
+ "level": "C1",
+ "content_type": "lecture",
+ "accent": "british",
+ "categories": [
+  "academic-lectures",
+  "geography",
+  "nature-environment"
+ ],
+ "pre_listening": {
+  "intro": "You will hear part of a second-year lecture in physical geography. The lecturer explains how glaciers act as records of past climate and then turns to the glaciers of the Tien Shan and Pamir mountains. Take notes as you listen.",
+  "warmup": [
+   "Have you ever seen a glacier, in real life or in a film? Where was it?",
+   "Where does the water in the big rivers of Central Asia come from?"
+  ],
+  "prediction": [
+   "The lecturer calls glaciers an archive. What kind of information do you think ice could store?"
+  ],
+  "tips": [
+   "Listen for signposting such as \"Let me start with\", \"The second kind of evidence\" and \"Finally\".",
+   "Notice hedging: \"roughly\", \"broadly speaking\", \"we should be careful\". The lecturer is not always certain, and questions test this.",
+   "Write numbers and technical terms quickly; you can correct spelling later."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Why might a few years of high rivers make governments less willing to plan for water shortages?",
+   "Which kind of climate evidence do you find more convincing: ice cores or moraines? Why?"
+  ],
+  "speaking": [
+   "Using only your notes, explain to a partner in two minutes how an ice core can tell us about the past."
+  ],
+  "writing": "Write a 220-word summary of the lecture for a classmate who missed it. Use at least three signposting phrases (first, in addition, to sum up).",
+  "critical": [
+   "The lecturer says glaciers in different places may behave differently. Why is it risky to draw conclusions about a whole region from one glacier?"
+  ]
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 4,
+ "duration_band": "medium",
+ "duration_sec": 327,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Doctor Callum Reid",
+   "role": "Lecturer in physical geography",
+   "accent": "british"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/c1-lecture-glaciers-and-climate.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 18.35,
+   "speaker": "A"
+  },
+  {
+   "start": 18.69,
+   "end": 36.63,
+   "speaker": "A"
+  },
+  {
+   "start": 36.97,
+   "end": 58.79,
+   "speaker": "A"
+  },
+  {
+   "start": 59.13,
+   "end": 85.08,
+   "speaker": "A"
+  },
+  {
+   "start": 85.42,
+   "end": 106.86,
+   "speaker": "A"
+  },
+  {
+   "start": 107.2,
+   "end": 127.57,
+   "speaker": "A"
+  },
+  {
+   "start": 127.91,
+   "end": 145.57,
+   "speaker": "A"
+  },
+  {
+   "start": 145.91,
+   "end": 165.26,
+   "speaker": "A"
+  },
+  {
+   "start": 165.6,
+   "end": 183.57,
+   "speaker": "A"
+  },
+  {
+   "start": 183.91,
+   "end": 203.72,
+   "speaker": "A"
+  },
+  {
+   "start": 204.06,
+   "end": 223.63,
+   "speaker": "A"
+  },
+  {
+   "start": 223.97,
+   "end": 247.11,
+   "speaker": "A"
+  },
+  {
+   "start": 247.45,
+   "end": 265.1,
+   "speaker": "A"
+  },
+  {
+   "start": 265.44,
+   "end": 292.25,
+   "speaker": "A"
+  },
+  {
+   "start": 292.59,
+   "end": 315.27,
+   "speaker": "A"
+  },
+  {
+   "start": 315.61,
+   "end": 325.98,
+   "speaker": "A"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 18.35,
+   "speaker": "A",
+   "text": "Right, let's make a start. Last week we looked at how glaciers move. Today I want to look at glaciers in a rather different way, not as moving masses of ice, but as archives. Libraries, if you like, that have been quietly recording the climate for thousands of years."
+  },
+  {
+   "start": 18.69,
+   "end": 36.63,
+   "speaker": "A",
+   "text": "I'll do this in three stages. First, what the ice itself can tell us. Second, what glaciers leave behind in the landscape. And third, a regional case: the mountain glaciers of Central Asia, which matter enormously for the people living downstream."
+  },
+  {
+   "start": 36.97,
+   "end": 58.79,
+   "speaker": "A",
+   "text": "Let me start with how a glacier forms, because the record depends on it. In places where more snow falls in winter than melts in summer, the snow builds up year after year. The weight of the new snow presses down on the old. Gradually it becomes a dense, grainy material called firn, and eventually, solid glacier ice."
+  },
+  {
+   "start": 59.13,
+   "end": 85.08,
+   "speaker": "A",
+   "text": "Now, here's the important point. As the snow turns into ice, tiny bubbles of air are sealed inside it. Those bubbles are, quite literally, samples of the atmosphere from the time the ice formed. So when scientists drill out a long cylinder of ice, an ice core, and analyse the bubbles, they can measure how much carbon dioxide the air contained centuries or even many thousands of years ago."
+  },
+  {
+   "start": 85.42,
+   "end": 106.86,
+   "speaker": "A",
+   "text": "The ice can also tell us about temperature, although indirectly. Water molecules come in slightly heavier and lighter forms. Broadly speaking, the colder it was when the snow fell, the smaller the share of the heavier form. So by measuring that ratio layer by layer, researchers can reconstruct a temperature history."
+  },
+  {
+   "start": 107.2,
+   "end": 127.57,
+   "speaker": "A",
+   "text": "And there's more. Layers of dust tell us about dry, windy periods. Thin bands of volcanic ash act as time markers, because if we know when a particular eruption happened, we can date the ice around it. The longest cores, drilled in Antarctica, reach back roughly eight hundred thousand years."
+  },
+  {
+   "start": 127.91,
+   "end": 145.57,
+   "speaker": "A",
+   "text": "I should add a caution, though. Mountain glaciers like the ones we'll discuss later are much smaller and warmer than the Antarctic ice sheet. Their summer melting can blur or even erase the layers. So their ice records tend to be shorter and harder to read."
+  },
+  {
+   "start": 145.91,
+   "end": 165.26,
+   "speaker": "A",
+   "text": "The second kind of evidence isn't in the ice at all. It's in what glaciers leave behind. As a glacier flows, it pushes and carries enormous amounts of rock and soil. Where the front of the glacier stays in one place for a while, this material piles up into a ridge called a moraine."
+  },
+  {
+   "start": 165.6,
+   "end": 183.57,
+   "speaker": "A",
+   "text": "When the glacier later retreats, the moraine remains, like a line drawn on the ground saying, the ice reached this far. By dating these ridges, and there are several techniques for doing that, we can work out when glaciers were larger and, from that, when the climate was colder."
+  },
+  {
+   "start": 183.91,
+   "end": 203.72,
+   "speaker": "A",
+   "text": "The advantage of moraines is that they exist in almost every mountain range. The disadvantage is that each new advance of the ice can bulldoze the evidence of earlier, smaller advances. So the landscape record is a bit like a notebook in which some pages have been torn out."
+  },
+  {
+   "start": 204.06,
+   "end": 223.63,
+   "speaker": "A",
+   "text": "Finally, let's turn to Central Asia. The Tien Shan and the Pamir mountains hold thousands of glaciers. One of them, the Fedchenko Glacier in Tajikistan, is more than seventy kilometres long, which makes it one of the longest glaciers anywhere outside the polar regions."
+  },
+  {
+   "start": 223.97,
+   "end": 247.11,
+   "speaker": "A",
+   "text": "Why do these glaciers matter so much? Because in summer, just when farmers in the lowlands need water most and rain is scarce, meltwater from snow and ice feeds the great rivers of the region, the Amu Darya and the Syr Darya. In a sense, the glaciers act as water towers. They store winter precipitation and release it in the hot season."
+  },
+  {
+   "start": 247.45,
+   "end": 265.1,
+   "speaker": "A",
+   "text": "Most studies agree that many glaciers in the Tien Shan have lost a significant amount of ice over recent decades. The picture in parts of the Pamir is more mixed, and we should be careful not to assume that every glacier is behaving in the same way."
+  },
+  {
+   "start": 265.44,
+   "end": 292.25,
+   "speaker": "A",
+   "text": "There's also a counterintuitive point here that I'd like you to remember. When a glacier starts shrinking, the rivers it feeds may actually carry more water for a while, because more ice is melting. Hydrologists call the moment when this extra flow reaches its maximum peak water. After that, as the glacier gets smaller, the summer flow declines. So a few good years of high rivers can give a false sense of security."
+  },
+  {
+   "start": 292.59,
+   "end": 315.27,
+   "speaker": "A",
+   "text": "To sum up, then. Glacier ice stores air, chemical signals of temperature, dust and ash. Moraines record how far the ice once reached, although that record is incomplete. And in Central Asia, these archives are not only of academic interest. They help us predict how much water millions of people can count on in the future."
+  },
+  {
+   "start": 315.61,
+   "end": 325.98,
+   "speaker": "A",
+   "text": "For the seminar, please find one study of a glacier in the Tien Shan or the Pamir and be ready to explain what method it used. Thanks very much."
+  }
+ ],
+ "sections": [
+  {
+   "title": "1. Introduction",
+   "start": 0.6,
+   "end": 36.63
+  },
+  {
+   "title": "2. The ice as an archive",
+   "start": 36.63,
+   "end": 145.57
+  },
+  {
+   "title": "3. The landscape as an archive",
+   "start": 145.57,
+   "end": 203.72
+  },
+  {
+   "title": "4. Central Asia",
+   "start": 203.72,
+   "end": 292.25
+  },
+  {
+   "title": "5. Summary",
+   "start": 292.25,
+   "end": 326.78
+  }
+ ],
+ "questions": [
+  {
+   "type": "note_completion",
+   "prompt": "Complete the lecture notes. Write NO MORE THAN TWO WORDS for each answer.",
+   "data": {
+    "title": "Glaciers as climate archives",
+    "max_words": 2,
+    "text": "Snow is compressed into a grainy material called [[1]], then into ice.\nAir bubbles = samples of the past [[2]]\nGas measured from bubbles: [[3]]\nTime markers in the ice: bands of volcanic [[4]]\nLandscape evidence: ridges of rock called [[5]]\nMoment of maximum extra river flow: [[6]]"
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "firn"
+     ],
+     "2": [
+      "atmosphere",
+      "air"
+     ],
+     "3": [
+      "carbon dioxide",
+      "CO2"
+     ],
+     "4": [
+      "ash"
+     ],
+     "5": [
+      "moraines",
+      "moraine"
+     ],
+     "6": [
+      "peak water"
+     ]
+    }
+   },
+   "explanation": "\"a dense, grainy material called firn\"; the bubbles are \"samples of the atmosphere\"; scientists \"measure how much carbon dioxide the air contained\"; \"thin bands of volcanic ash act as time markers\"; the ridge is \"called a moraine\"; \"Hydrologists call the moment when this extra flow reaches its maximum peak water.\""
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "How do scientists use the ice to learn about past temperatures?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "They measure how thick each yearly layer of snow is."
+     },
+     {
+      "id": "b",
+      "text": "They compare the amounts of heavier and lighter water molecules."
+     },
+     {
+      "id": "c",
+      "text": "They count the number of air bubbles in each layer."
+     },
+     {
+      "id": "d",
+      "text": "They measure how much dust fell in each period."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"Water molecules come in slightly heavier and lighter forms... by measuring that ratio layer by layer, researchers can reconstruct a temperature history.\" Bubbles give carbon dioxide, not temperature (c), and dust shows \"dry, windy periods\" (d). Layer thickness is never mentioned (a)."
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Do these statements agree with what the lecturer says? Choose True, False or Not Given.",
+   "data": {
+    "statements": [
+     {
+      "id": "1",
+      "text": "Ice records from mountain glaciers are usually easier to read than those from Antarctica."
+     },
+     {
+      "id": "2",
+      "text": "Moraines can be found in nearly all mountain ranges."
+     },
+     {
+      "id": "3",
+      "text": "The Fedchenko Glacier is the longest glacier in Asia."
+     },
+     {
+      "id": "4",
+      "text": "The lecturer says glaciers in the Pamir are all shrinking at the same rate as those in the Tien Shan."
+     },
+     {
+      "id": "5",
+      "text": "Most of the meltwater in Central Asia is used for drinking water in cities."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "F"
+     ],
+     "2": [
+      "T"
+     ],
+     "3": [
+      "NG"
+     ],
+     "4": [
+      "F"
+     ],
+     "5": [
+      "NG"
+     ]
+    }
+   },
+   "explanation": "1 False: mountain glacier records \"tend to be shorter and harder to read\". 2 True: moraines \"exist in almost every mountain range\". 3 Not Given: he only says it is \"one of the longest glaciers anywhere outside the polar regions\"; no comparison with the rest of Asia is made. 4 False: \"The picture in parts of the Pamir is more mixed\". 5 Not Given: he mentions farmers in the lowlands, but says nothing about how much water cities use."
+  },
+  {
+   "type": "matching_headings",
+   "prompt": "Choose the best heading for each part of the lecture. There are two extra headings.",
+   "data": {
+    "items": [
+     {
+      "id": "s2",
+      "text": "Part 2"
+     },
+     {
+      "id": "s3",
+      "text": "Part 3"
+     },
+     {
+      "id": "s4",
+      "text": "Part 4"
+     }
+    ],
+    "options": [
+     {
+      "id": "a",
+      "text": "Water stores under threat, and a misleading early warning sign"
+     },
+     {
+      "id": "b",
+      "text": "Chemical and physical clues sealed inside the ice"
+     },
+     {
+      "id": "c",
+      "text": "An incomplete record written on the ground"
+     },
+     {
+      "id": "d",
+      "text": "Why glaciers move faster in summer"
+     },
+     {
+      "id": "e",
+      "text": "New drilling technology in the Pamir"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "s2": [
+      "b"
+     ],
+     "s3": [
+      "c"
+     ],
+     "s4": [
+      "a"
+     ]
+    }
+   },
+   "explanation": "Part 2 covers bubbles, the ratio of water molecules, dust and ash. Part 3 describes moraines as \"a notebook in which some pages have been torn out\". Part 4 calls the glaciers \"water towers\" and warns that high rivers \"can give a false sense of security\". Glacier movement was last week's topic, and drilling in the Pamir is never mentioned."
+  },
+  {
+   "type": "short_answer",
+   "prompt": "Answer the questions. Write NO MORE THAN THREE WORDS or A NUMBER.",
+   "data": {
+    "max_words": 3,
+    "items": [
+     {
+      "id": "1",
+      "text": "Roughly how many years do the longest Antarctic ice cores cover?"
+     },
+     {
+      "id": "2",
+      "text": "Which two rivers does the lecturer name?"
+     },
+     {
+      "id": "3",
+      "text": "What image does the lecturer use for the role glaciers play in storing winter precipitation?"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "800,000",
+      "800000",
+      "eight hundred thousand",
+      "800 000"
+     ],
+     "2": [
+      "Amu Darya and Syr Darya",
+      "Syr Darya and Amu Darya",
+      "Amu Darya, Syr Darya"
+     ],
+     "3": [
+      "water towers",
+      "water tower"
+     ]
+    }
+   },
+   "explanation": "\"reach back roughly eight hundred thousand years\"; \"the Amu Darya and the Syr Darya\"; \"the glaciers act as water towers\"."
+  },
+  {
+   "type": "ordering",
+   "prompt": "Put the stages in the correct order, according to the lecture.",
+   "data": {
+    "events": [
+     {
+      "id": "a",
+      "text": "Snow builds up because more falls than melts."
+     },
+     {
+      "id": "b",
+      "text": "The snow becomes firn under the weight of new snow."
+     },
+     {
+      "id": "c",
+      "text": "Air is trapped in bubbles as solid ice forms."
+     },
+     {
+      "id": "d",
+      "text": "A glacier begins to shrink and river flow increases."
+     },
+     {
+      "id": "e",
+      "text": "River flow reaches its highest point."
+     },
+     {
+      "id": "f",
+      "text": "Summer flow in the river starts to fall."
+     }
+    ]
+   },
+   "answer": {
+    "order": [
+     "a",
+     "b",
+     "c",
+     "d",
+     "e",
+     "f"
+    ]
+   },
+   "explanation": "The lecture describes formation (snow builds up, firn, then ice with sealed bubbles) and then the melting sequence: \"the rivers it feeds may actually carry more water for a while\", the maximum is \"peak water\", and \"after that... the summer flow declines\"."
+  },
+  {
+   "type": "speaker_attitude",
+   "prompt": "What is the lecturer's attitude in each case?",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "The temperature evidence from the ice"
+     },
+     {
+      "id": "2",
+      "text": "Generalising about all Central Asian glaciers"
+     },
+     {
+      "id": "3",
+      "text": "A few years of unusually high rivers"
+     }
+    ],
+    "options": [
+     {
+      "id": "qualified",
+      "text": "accepts it but stresses it is indirect or approximate"
+     },
+     {
+      "id": "caution",
+      "text": "warns against a hasty conclusion"
+     },
+     {
+      "id": "concern",
+      "text": "sees it as potentially misleading"
+     },
+     {
+      "id": "dismissal",
+      "text": "rejects it as unscientific"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "qualified"
+     ],
+     "2": [
+      "caution"
+     ],
+     "3": [
+      "concern"
+     ]
+    }
+   },
+   "explanation": "Temperature can be read \"although indirectly\" and \"broadly speaking\". On generalising he says \"we should be careful not to assume that every glacier is behaving in the same way\". High rivers \"can give a false sense of security\". He never rejects any evidence as unscientific."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "archive",
+   "pos": "noun",
+   "definition": "a collection of records that stores information about the past",
+   "uzbek": "arxiv",
+   "example": "Glaciers can be seen as archives of past climate.",
+   "ipa": "/ˈɑːkaɪv/",
+   "collocations": [
+    "a natural archive",
+    "historical archive"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "accumulate",
+   "pos": "verb",
+   "definition": "to gradually increase in amount over a period of time",
+   "uzbek": "to'planmoq",
+   "example": "Snow accumulates year after year where more falls than melts.",
+   "ipa": "/əˈkjuːmjəleɪt/",
+   "collocations": [
+    "accumulate slowly",
+    "accumulate evidence"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "reconstruct",
+   "pos": "verb",
+   "definition": "to build a picture of something in the past from the information available",
+   "uzbek": "qayta tiklamoq",
+   "example": "Researchers can reconstruct a temperature history.",
+   "ipa": "/ˌriːkənˈstrʌkt/",
+   "collocations": [
+    "reconstruct the past",
+    "reconstruct events"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "retreat",
+   "pos": "verb",
+   "definition": "of a glacier: to become shorter as the ice melts back",
+   "uzbek": "chekinmoq, qisqarmoq",
+   "example": "When the glacier later retreats, the moraine remains.",
+   "ipa": "/rɪˈtriːt/",
+   "collocations": [
+    "glaciers retreat",
+    "retreat rapidly"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "precipitation",
+   "pos": "noun",
+   "definition": "rain, snow or hail that falls to the ground",
+   "uzbek": "yog'ingarchilik",
+   "example": "The glaciers store winter precipitation.",
+   "ipa": "/prɪˌsɪpɪˈteɪʃn/",
+   "collocations": [
+    "annual precipitation",
+    "heavy precipitation"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "counterintuitive",
+   "pos": "adjective",
+   "definition": "different from what you would naturally expect",
+   "uzbek": "kutilmagan, aqlga zid tuyuladigan",
+   "example": "There's a counterintuitive point here that I'd like you to remember.",
+   "ipa": "/ˌkaʊntərɪnˈtjuːɪtɪv/",
+   "collocations": [
+    "a counterintuitive result",
+    "seem counterintuitive"
+   ],
+   "cefr": "C2",
+   "approved": true
+  },
+  {
+   "word": "downstream",
+   "pos": "adverb",
+   "definition": "further along a river, in the direction the water flows",
+   "uzbek": "daryo quyi oqimida",
+   "example": "The glaciers matter for the people living downstream.",
+   "ipa": "/ˌdaʊnˈstriːm/",
+   "collocations": [
+    "people downstream",
+    "flow downstream"
+   ],
+   "cefr": "C1",
+   "approved": true
+  }
+ ]
+}

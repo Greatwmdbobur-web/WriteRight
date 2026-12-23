@@ -1,0 +1,465 @@
+{
+ "slug": "a2-camels-of-the-desert",
+ "title": "Camels of the Desert",
+ "summary": "One hump or two? Learn how camels live in hot and cold deserts, and why people call them the ship of the desert.",
+ "level": "A2",
+ "content_type": "documentary",
+ "accent": "british",
+ "categories": [
+  "nature-environment",
+  "interesting-facts",
+  "british-english"
+ ],
+ "pre_listening": {
+  "intro": "This short documentary is about camels. Listen for the two kinds of camel and the ways their bodies help them in the desert.",
+  "warmup": [
+   "Have you ever seen a camel? Where?",
+   "What do you know about deserts?"
+  ],
+  "prediction": [
+   "What is inside a camel's hump, do you think?"
+  ],
+  "tips": [
+   "Listen for 'one hump' and 'two humps'. They tell you which camel the narrator is talking about."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Which camel fact surprised you the most?",
+   "Why were camels so important on the Silk Road?"
+  ],
+  "speaking": [
+   "Choose an animal from your country. Tell a partner where it lives and how its body helps it."
+  ],
+  "writing": "Write 60–80 words about an animal that lives in a hot or cold place. How does it stay alive there?"
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 2,
+ "duration_band": "short",
+ "duration_sec": 134,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Narrator",
+   "role": "Documentary narrator",
+   "accent": "british"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/a2-camels-of-the-desert.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 10.69,
+   "speaker": "A"
+  },
+  {
+   "start": 11.49,
+   "end": 20.83,
+   "speaker": "A"
+  },
+  {
+   "start": 21.63,
+   "end": 31.11,
+   "speaker": "A"
+  },
+  {
+   "start": 31.91,
+   "end": 40.27,
+   "speaker": "A"
+  },
+  {
+   "start": 41.07,
+   "end": 46.42,
+   "speaker": "A"
+  },
+  {
+   "start": 47.22,
+   "end": 55.54,
+   "speaker": "A"
+  },
+  {
+   "start": 56.34,
+   "end": 65.79,
+   "speaker": "A"
+  },
+  {
+   "start": 66.59,
+   "end": 76.32,
+   "speaker": "A"
+  },
+  {
+   "start": 77.12,
+   "end": 82.95,
+   "speaker": "A"
+  },
+  {
+   "start": 83.75,
+   "end": 89.44,
+   "speaker": "A"
+  },
+  {
+   "start": 90.24,
+   "end": 102.13,
+   "speaker": "A"
+  },
+  {
+   "start": 102.93,
+   "end": 110.14,
+   "speaker": "A"
+  },
+  {
+   "start": 110.94,
+   "end": 122.67,
+   "speaker": "A"
+  },
+  {
+   "start": 123.47,
+   "end": 133.22,
+   "speaker": "A"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 10.69,
+   "speaker": "A",
+   "text": "Camels are amazing animals. They can live in very hot and very dry places, where many other animals can't."
+  },
+  {
+   "start": 11.49,
+   "end": 20.83,
+   "speaker": "A",
+   "text": "There are two main kinds of camel. The dromedary has one hump. It lives in North Africa and the Middle East."
+  },
+  {
+   "start": 21.63,
+   "end": 31.11,
+   "speaker": "A",
+   "text": "The Bactrian camel has two humps. It lives in Central Asia, for example in Mongolia and China."
+  },
+  {
+   "start": 31.91,
+   "end": 40.27,
+   "speaker": "A",
+   "text": "Many people think a camel's hump is full of water. That's not true. The hump is full of fat."
+  },
+  {
+   "start": 41.07,
+   "end": 46.42,
+   "speaker": "A",
+   "text": "When there isn't any food, the camel can use this fat for energy."
+  },
+  {
+   "start": 47.22,
+   "end": 55.54,
+   "speaker": "A",
+   "text": "When a camel doesn't eat for a long time, its hump gets smaller, and it can fall to one side."
+  },
+  {
+   "start": 56.34,
+   "end": 65.79,
+   "speaker": "A",
+   "text": "Camels can walk for many days without drinking. And when they find water, they can drink a lot very quickly."
+  },
+  {
+   "start": 66.59,
+   "end": 76.32,
+   "speaker": "A",
+   "text": "Camels have other clever tricks for the desert. They have two rows of long eyelashes, and they can close their noses."
+  },
+  {
+   "start": 77.12,
+   "end": 82.95,
+   "speaker": "A",
+   "text": "This keeps the sand out of their eyes and noses in a sandstorm."
+  },
+  {
+   "start": 83.75,
+   "end": 89.44,
+   "speaker": "A",
+   "text": "Their feet are big and wide, so they don't sink into the soft sand."
+  },
+  {
+   "start": 90.24,
+   "end": 102.13,
+   "speaker": "A",
+   "text": "Bactrian camels can also live in cold deserts. In winter, they grow a thick, warm coat. In spring, the coat falls off."
+  },
+  {
+   "start": 102.93,
+   "end": 110.14,
+   "speaker": "A",
+   "text": "For thousands of years, people have used camels to carry heavy things across deserts."
+  },
+  {
+   "start": 110.94,
+   "end": 122.67,
+   "speaker": "A",
+   "text": "On the old Silk Road, long lines of camels carried silk, spices and other goods through cities like Samarkand and Bukhara."
+  },
+  {
+   "start": 123.47,
+   "end": 133.22,
+   "speaker": "A",
+   "text": "Today, people still use camels for milk, meat and wool. Some people call the camel the ship of the desert."
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "type": "matching_information",
+   "prompt": "Which camel is it? Choose the dromedary, the Bactrian camel, or both.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "It has one hump."
+     },
+     {
+      "id": "2",
+      "text": "It lives in Mongolia and China."
+     },
+     {
+      "id": "3",
+      "text": "It lives in North Africa."
+     },
+     {
+      "id": "4",
+      "text": "It grows a thick coat in winter."
+     },
+     {
+      "id": "5",
+      "text": "It can walk for many days without drinking."
+     }
+    ],
+    "options": [
+     {
+      "id": "a",
+      "text": "the dromedary"
+     },
+     {
+      "id": "b",
+      "text": "the Bactrian camel"
+     },
+     {
+      "id": "c",
+      "text": "both"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "a"
+     ],
+     "2": [
+      "b"
+     ],
+     "3": [
+      "a"
+     ],
+     "4": [
+      "b"
+     ],
+     "5": [
+      "c"
+     ]
+    }
+   },
+   "explanation": "1 and 3: \"The dromedary has one hump. It lives in North Africa and the Middle East.\" 2: The Bactrian camel \"lives in Central Asia, for example in Mongolia and China.\" 4: \"Bactrian camels can also live in cold deserts. In winter, they grow a thick, warm coat.\" 5: The narrator says \"Camels can walk for many days without drinking\" about all camels, so the answer is both."
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Are these sentences true or false?",
+   "data": {
+    "mode": "tf",
+    "statements": [
+     {
+      "id": "1",
+      "text": "A camel's hump is full of water."
+     },
+     {
+      "id": "2",
+      "text": "A camel's hump gets smaller when it doesn't eat for a long time."
+     },
+     {
+      "id": "3",
+      "text": "Camels can close their noses."
+     },
+     {
+      "id": "4",
+      "text": "Camels have small, narrow feet."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "F"
+     ],
+     "2": [
+      "T"
+     ],
+     "3": [
+      "T"
+     ],
+     "4": [
+      "F"
+     ]
+    }
+   },
+   "explanation": "1: False. \"Many people think a camel's hump is full of water. That's not true. The hump is full of fat.\" 2: \"its hump gets smaller\". 3: \"they can close their noses.\" 4: False. \"Their feet are big and wide\"."
+  },
+  {
+   "type": "gap_fill",
+   "prompt": "Complete the sentences with ONE word from the documentary.",
+   "data": {
+    "max_words": 1,
+    "text": "Camels have two rows of long [[1]].\nTheir wide feet don't [[2]] into the soft sand.\nOn the Silk Road, camels carried silk and [[3]].\nSome people call the camel the [[4]] of the desert."
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "eyelashes"
+     ],
+     "2": [
+      "sink"
+     ],
+     "3": [
+      "spices"
+     ],
+     "4": [
+      "ship"
+     ]
+    }
+   },
+   "explanation": "\"They have two rows of long eyelashes\". \"they don't sink into the soft sand.\" \"camels carried silk, spices and other goods\". \"Some people call the camel the ship of the desert.\""
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "What does a camel use the fat in its hump for?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "For energy when there is no food"
+     },
+     {
+      "id": "b",
+      "text": "To make water"
+     },
+     {
+      "id": "c",
+      "text": "To stay warm in winter"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "a"
+     ]
+    }
+   },
+   "explanation": "\"When there isn't any food, the camel can use this fat for energy.\" In winter, Bactrian camels stay warm with a thick coat, not with the hump."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "hump",
+   "pos": "noun",
+   "ipa": "/hʌmp/",
+   "definition": "a large round part on a camel's back",
+   "uzbek": "o'rkach",
+   "example": "The dromedary has one hump.",
+   "collocations": [
+    "one hump",
+    "two humps"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "dry",
+   "pos": "adjective",
+   "ipa": "/draɪ/",
+   "definition": "with no water or very little rain",
+   "uzbek": "quruq",
+   "example": "Camels can live in very hot and very dry places.",
+   "collocations": [
+    "dry weather",
+    "a dry place"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "energy",
+   "pos": "noun",
+   "ipa": "/ˈenədʒi/",
+   "definition": "the power that a body needs to move and work",
+   "uzbek": "energiya, quvvat",
+   "example": "The camel can use this fat for energy.",
+   "collocations": [
+    "give energy",
+    "full of energy"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "eyelash",
+   "pos": "noun",
+   "ipa": "/ˈaɪlæʃ/",
+   "definition": "one of the small hairs on the edge of your eye",
+   "uzbek": "kiprik",
+   "example": "They have two rows of long eyelashes.",
+   "collocations": [
+    "long eyelashes"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "sink",
+   "pos": "verb",
+   "ipa": "/sɪŋk/",
+   "definition": "to go down into something soft or under water",
+   "uzbek": "botmoq, cho'kmoq",
+   "example": "They don't sink into the soft sand.",
+   "collocations": [
+    "sink into the sand",
+    "sink in water"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "goods",
+   "pos": "noun",
+   "ipa": "/ɡʊdz/",
+   "definition": "things that people buy and sell",
+   "uzbek": "mollar, tovarlar",
+   "example": "Camels carried silk, spices and other goods.",
+   "collocations": [
+    "carry goods",
+    "sell goods"
+   ],
+   "cefr": "B1",
+   "approved": true
+  }
+ ]
+}

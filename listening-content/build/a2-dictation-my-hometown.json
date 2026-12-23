@@ -1,0 +1,438 @@
+{
+ "slug": "a2-dictation-my-hometown",
+ "title": "Dictation: My Hometown",
+ "summary": "Malika talks about her hometown, Fergana. Listen, then write six sentences exactly as you hear them.",
+ "level": "A2",
+ "content_type": "dictation",
+ "accent": "american",
+ "categories": [
+  "geography",
+  "culture-traditions",
+  "american-english"
+ ],
+ "pre_listening": {
+  "intro": "First listen to the whole text. Then write each sentence. In Practice mode you can play each sentence as many times as you need.",
+  "warmup": [
+   "Where is your hometown? What is it famous for?",
+   "What do you miss about your hometown when you are away?"
+  ],
+  "tips": [
+   "Write what you hear first, then check spelling.",
+   "Listen for small words: a, the, in, of, and.",
+   "Place names start with a capital letter: Fergana, Margilan, Tashkent."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "What would you show a visitor in your hometown?",
+   "Is it better to study in your hometown or in another city?"
+  ],
+  "speaking": [
+   "Tell a partner about your hometown: where it is, the weather, and what it is famous for."
+  ],
+  "writing": "Write six sentences (60–80 words) about your hometown. Then read them to a partner as a dictation."
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 3,
+  "exam_allow_pause": true
+ },
+ "difficulty": 2,
+ "duration_band": "short",
+ "duration_sec": 104,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Malika",
+   "role": "University student from Fergana",
+   "accent": "american"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/a2-dictation-my-hometown.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 8.94,
+   "speaker": "A"
+  },
+  {
+   "start": 9.74,
+   "end": 15.71,
+   "speaker": "A"
+  },
+  {
+   "start": 16.51,
+   "end": 23.6,
+   "speaker": "A"
+  },
+  {
+   "start": 24.4,
+   "end": 31.97,
+   "speaker": "A"
+  },
+  {
+   "start": 32.77,
+   "end": 39.83,
+   "speaker": "A"
+  },
+  {
+   "start": 40.63,
+   "end": 48.55,
+   "speaker": "A"
+  },
+  {
+   "start": 49.35,
+   "end": 55.51,
+   "speaker": "A"
+  },
+  {
+   "start": 56.31,
+   "end": 62.05,
+   "speaker": "A"
+  },
+  {
+   "start": 62.85,
+   "end": 69.1,
+   "speaker": "A"
+  },
+  {
+   "start": 69.9,
+   "end": 78.29,
+   "speaker": "A"
+  },
+  {
+   "start": 79.09,
+   "end": 87.02,
+   "speaker": "A"
+  },
+  {
+   "start": 87.82,
+   "end": 94.54,
+   "speaker": "A"
+  },
+  {
+   "start": 95.34,
+   "end": 103.68,
+   "speaker": "A"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 8.94,
+   "speaker": "A",
+   "text": "My name is Malika, and I come from Fergana in Uzbekistan."
+  },
+  {
+   "start": 9.74,
+   "end": 15.71,
+   "speaker": "A",
+   "text": "Fergana is a city in the east of the country."
+  },
+  {
+   "start": 16.51,
+   "end": 23.6,
+   "speaker": "A",
+   "text": "It is in a big valley, and there are mountains all around it."
+  },
+  {
+   "start": 24.4,
+   "end": 31.97,
+   "speaker": "A",
+   "text": "The summers are very hot, but the winters are quite cold."
+  },
+  {
+   "start": 32.77,
+   "end": 39.83,
+   "speaker": "A",
+   "text": "My city has wide streets and a lot of green trees."
+  },
+  {
+   "start": 40.63,
+   "end": 48.55,
+   "speaker": "A",
+   "text": "In the evening, families sit together in the parks and drink tea."
+  },
+  {
+   "start": 49.35,
+   "end": 55.51,
+   "speaker": "A",
+   "text": "Near Fergana, there is a town called Margilan."
+  },
+  {
+   "start": 56.31,
+   "end": 62.05,
+   "speaker": "A",
+   "text": "Margilan is famous for its beautiful silk."
+  },
+  {
+   "start": 62.85,
+   "end": 69.1,
+   "speaker": "A",
+   "text": "You can visit a silk factory and see how people make it."
+  },
+  {
+   "start": 69.9,
+   "end": 78.29,
+   "speaker": "A",
+   "text": "In summer, the markets are full of apricots, grapes and melons."
+  },
+  {
+   "start": 79.09,
+   "end": 87.02,
+   "speaker": "A",
+   "text": "Now I study in Tashkent, so I don't go home very often."
+  },
+  {
+   "start": 87.82,
+   "end": 94.54,
+   "speaker": "A",
+   "text": "But I miss my hometown, especially my mother's cooking."
+  },
+  {
+   "start": 95.34,
+   "end": 103.68,
+   "speaker": "A",
+   "text": "Next summer, I'm going to show my friends my favorite places there."
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "type": "dictation",
+   "prompt": "Sentence 1: write what you hear.",
+   "points": 2,
+   "explanation": "\"In the east of the country\": remember \"the\" before east and country.",
+   "data": {
+    "start": 9.59,
+    "end": 15.91
+   },
+   "answer": {
+    "text": "Fergana is a city in the east of the country."
+   }
+  },
+  {
+   "type": "dictation",
+   "prompt": "Sentence 2: write what you hear.",
+   "points": 2,
+   "explanation": "\"Valley\" has double L. \"All around it\" means on every side.",
+   "data": {
+    "start": 16.360000000000003,
+    "end": 23.8
+   },
+   "answer": {
+    "text": "It is in a big valley, and there are mountains all around it."
+   }
+  },
+  {
+   "type": "dictation",
+   "prompt": "Sentence 3: write what you hear.",
+   "points": 2,
+   "explanation": "Two parts joined by \"but\": hot summers, cold winters. \"Quite\" is spelled Q, U, I, T, E.",
+   "data": {
+    "start": 24.25,
+    "end": 32.17
+   },
+   "answer": {
+    "text": "The summers are very hot, but the winters are quite cold."
+   }
+  },
+  {
+   "type": "dictation",
+   "prompt": "Sentence 4: write what you hear.",
+   "points": 2,
+   "explanation": "\"In the evening\" comes first. \"Drink tea\": no \"a\" before tea.",
+   "data": {
+    "start": 40.480000000000004,
+    "end": 48.75
+   },
+   "answer": {
+    "text": "In the evening, families sit together in the parks and drink tea."
+   }
+  },
+  {
+   "type": "dictation",
+   "prompt": "Sentence 5: write what you hear.",
+   "points": 2,
+   "explanation": "\"How people make it\": \"it\" is the silk.",
+   "data": {
+    "start": 62.7,
+    "end": 69.3
+   },
+   "answer": {
+    "text": "You can visit a silk factory and see how people make it."
+   }
+  },
+  {
+   "type": "dictation",
+   "prompt": "Sentence 6: write what you hear.",
+   "points": 2,
+   "explanation": "\"Don't\" is \"do not\". \"Very often\" means many times.",
+   "data": {
+    "start": 78.94,
+    "end": 87.22
+   },
+   "answer": {
+    "text": "Now I study in Tashkent, so I don't go home very often."
+   }
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "What is Margilan famous for?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Its mountains"
+     },
+     {
+      "id": "b",
+      "text": "Its silk"
+     },
+     {
+      "id": "c",
+      "text": "Its melons"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"Margilan is famous for its beautiful silk.\" The mountains are around Fergana, and melons are in the markets."
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Are these sentences true or false?",
+   "data": {
+    "mode": "tf",
+    "statements": [
+     {
+      "id": "1",
+      "text": "Fergana is in the west of Uzbekistan."
+     },
+     {
+      "id": "2",
+      "text": "Malika lives in Fergana now."
+     },
+     {
+      "id": "3",
+      "text": "Malika misses her mother's cooking."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "F"
+     ],
+     "2": [
+      "F"
+     ],
+     "3": [
+      "T"
+     ]
+    }
+   },
+   "explanation": "1: False. \"Fergana is a city in the east of the country.\" 2: False. \"Now I study in Tashkent.\" 3: \"I miss my hometown, especially my mother's cooking.\""
+  }
+ ],
+ "vocab": [
+  {
+   "word": "hometown",
+   "pos": "noun",
+   "ipa": "/ˈhoʊmtaʊn/",
+   "definition": "the town or city where you were born or grew up",
+   "uzbek": "tug'ilgan shahar, ona shahar",
+   "example": "I miss my hometown.",
+   "collocations": [
+    "my hometown",
+    "go back to your hometown"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "valley",
+   "pos": "noun",
+   "ipa": "/ˈvæli/",
+   "definition": "low land between hills or mountains",
+   "uzbek": "vodiy",
+   "example": "It is in a big valley.",
+   "collocations": [
+    "Fergana Valley",
+    "a green valley"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "wide",
+   "pos": "adjective",
+   "ipa": "/waɪd/",
+   "definition": "big from one side to the other",
+   "uzbek": "keng",
+   "example": "My city has wide streets.",
+   "collocations": [
+    "wide streets",
+    "a wide river"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "famous for",
+   "pos": "phrase",
+   "ipa": "/ˈfeɪməs fɔːr/",
+   "definition": "known by many people because of something",
+   "uzbek": "... bilan mashhur",
+   "example": "Margilan is famous for its beautiful silk.",
+   "collocations": [
+    "famous for its food",
+    "world famous"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "silk",
+   "pos": "noun",
+   "ipa": "/sɪlk/",
+   "definition": "a soft, smooth cloth made from the threads of an insect",
+   "uzbek": "ipak",
+   "example": "You can visit a silk factory.",
+   "collocations": [
+    "silk scarf",
+    "silk factory"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "miss",
+   "pos": "verb",
+   "ipa": "/mɪs/",
+   "definition": "to feel sad because someone or something is not with you",
+   "uzbek": "sog'inmoq",
+   "example": "I miss my hometown.",
+   "collocations": [
+    "miss your family",
+    "miss home"
+   ],
+   "cefr": "A2",
+   "approved": true
+  }
+ ]
+}

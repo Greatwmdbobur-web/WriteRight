@@ -1,0 +1,469 @@
+{
+ "slug": "a2-radio-traffic-news",
+ "title": "Morning Traffic News",
+ "summary": "A local radio station gives the morning traffic and travel news: roads, trains, buses and the weather.",
+ "level": "A2",
+ "content_type": "news",
+ "accent": "british",
+ "categories": [
+  "news",
+  "everyday-english",
+  "british-english"
+ ],
+ "pre_listening": {
+  "intro": "It's half past seven in the morning in the town of Westbridge. Sarah gives the traffic and travel news on the radio.",
+  "warmup": [
+   "How do you travel to university or work?",
+   "What problems can make you late in the morning?"
+  ],
+  "prediction": [
+   "What problems can a traffic report talk about? Make a list."
+  ],
+  "tips": [
+   "A radio report moves quickly from one place to the next. Listen for the place names."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "What is the traffic like in your town in the morning?",
+   "Do you listen to the radio? What do you listen to?"
+  ],
+  "speaking": [
+   "Work in pairs. Write and read a short travel report for your town: one road problem, one bus or train problem and the weather."
+  ],
+  "writing": "Write a message (40–60 words) to your teacher. Say you are going to be late, and explain the travel problem."
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 2,
+ "duration_band": "short",
+ "duration_sec": 108,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Mark",
+   "role": "Radio presenter",
+   "accent": "british"
+  },
+  {
+   "id": "B",
+   "name": "Sarah",
+   "role": "Travel reporter",
+   "accent": "british"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/a2-radio-traffic-news.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 9.58,
+   "speaker": "A"
+  },
+  {
+   "start": 10.63,
+   "end": 15.41,
+   "speaker": "B"
+  },
+  {
+   "start": 16.21,
+   "end": 28.97,
+   "speaker": "B"
+  },
+  {
+   "start": 29.77,
+   "end": 33.84,
+   "speaker": "B"
+  },
+  {
+   "start": 34.64,
+   "end": 46.01,
+   "speaker": "B"
+  },
+  {
+   "start": 46.81,
+   "end": 57.48,
+   "speaker": "B"
+  },
+  {
+   "start": 58.28,
+   "end": 70.1,
+   "speaker": "B"
+  },
+  {
+   "start": 70.9,
+   "end": 81.29,
+   "speaker": "B"
+  },
+  {
+   "start": 82.09,
+   "end": 89.72,
+   "speaker": "B"
+  },
+  {
+   "start": 90.52,
+   "end": 98.5,
+   "speaker": "B"
+  },
+  {
+   "start": 99.55,
+   "end": 107.06,
+   "speaker": "A"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 9.58,
+   "speaker": "A",
+   "text": "Good morning. It's half past seven, and this is Westbridge Radio. Here's Sarah with the traffic and travel news."
+  },
+  {
+   "start": 10.63,
+   "end": 15.41,
+   "speaker": "B",
+   "text": "Thanks, Mark. Well, it's a difficult morning on the roads."
+  },
+  {
+   "start": 16.21,
+   "end": 28.97,
+   "speaker": "B",
+   "text": "First, there was an accident on the ring road, near the hospital, at about six o'clock. Nobody was hurt, but one lane is closed, and the traffic is very slow."
+  },
+  {
+   "start": 29.77,
+   "end": 33.84,
+   "speaker": "B",
+   "text": "So drivers, please use Park Lane this morning."
+  },
+  {
+   "start": 34.64,
+   "end": 46.01,
+   "speaker": "B",
+   "text": "In the city centre, King's Bridge is closed until Sunday for repairs. You can't drive over it, but you can still walk or cycle across."
+  },
+  {
+   "start": 46.81,
+   "end": 57.48,
+   "speaker": "B",
+   "text": "On Station Road, the new traffic lights aren't working. A police officer is directing the traffic there, so please be patient."
+  },
+  {
+   "start": 58.28,
+   "end": 70.1,
+   "speaker": "B",
+   "text": "Now, the trains. The seven forty-five train to London is cancelled because of a problem with the train. The next train is at eight fifteen."
+  },
+  {
+   "start": 70.9,
+   "end": 81.29,
+   "speaker": "B",
+   "text": "And the buses. This week, number twelve buses aren't stopping at the market. The bus stop is on Mill Street, about two minutes away."
+  },
+  {
+   "start": 82.09,
+   "end": 89.72,
+   "speaker": "B",
+   "text": "Finally, the weather. It's foggy this morning, especially near the river, so please drive slowly."
+  },
+  {
+   "start": 90.52,
+   "end": 98.5,
+   "speaker": "B",
+   "text": "The fog is going to clear by about ten o'clock, and this afternoon is going to be sunny and warm."
+  },
+  {
+   "start": 99.55,
+   "end": 107.06,
+   "speaker": "A",
+   "text": "Thanks, Sarah. Sunny and warm, I like the sound of that. Our next travel news is at eight o'clock."
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "type": "matching_headings",
+   "prompt": "What is the problem in each place? Choose the correct answer. There is one extra answer.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "the ring road"
+     },
+     {
+      "id": "2",
+      "text": "King's Bridge"
+     },
+     {
+      "id": "3",
+      "text": "Station Road"
+     },
+     {
+      "id": "4",
+      "text": "the market"
+     }
+    ],
+    "options": [
+     {
+      "id": "a",
+      "text": "an accident"
+     },
+     {
+      "id": "b",
+      "text": "repairs"
+     },
+     {
+      "id": "c",
+      "text": "broken traffic lights"
+     },
+     {
+      "id": "d",
+      "text": "a bus stop has moved"
+     },
+     {
+      "id": "e",
+      "text": "flooding"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "a"
+     ],
+     "2": [
+      "b"
+     ],
+     "3": [
+      "c"
+     ],
+     "4": [
+      "d"
+     ]
+    }
+   },
+   "explanation": "1: \"there was an accident on the ring road\". 2: \"King's Bridge is closed until Sunday for repairs.\" 3: \"the new traffic lights aren't working\". 4: \"number twelve buses aren't stopping at the market. The bus stop is on Mill Street\". The reporter talks about fog near the river, not flooding."
+  },
+  {
+   "type": "number_recognition",
+   "prompt": "Listen for the times. Write each time as a number, for example 6:30.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "The accident happened at about"
+     },
+     {
+      "id": "2",
+      "text": "The cancelled train was at"
+     },
+     {
+      "id": "3",
+      "text": "The next train to London is at"
+     },
+     {
+      "id": "4",
+      "text": "The fog is going to clear by about"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "6:00",
+      "6",
+      "6.00",
+      "06:00",
+      "six"
+     ],
+     "2": [
+      "7:45",
+      "7.45",
+      "07:45",
+      "seven forty-five"
+     ],
+     "3": [
+      "8:15",
+      "8.15",
+      "08:15",
+      "eight fifteen"
+     ],
+     "4": [
+      "10:00",
+      "10",
+      "10.00",
+      "ten"
+     ]
+    }
+   },
+   "explanation": "\"at about six o'clock\". \"The seven forty-five train to London is cancelled\". \"The next train is at eight fifteen.\" \"The fog is going to clear by about ten o'clock\"."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "What can people do on King's Bridge this week?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Drive over it slowly"
+     },
+     {
+      "id": "b",
+      "text": "Walk or cycle across it"
+     },
+     {
+      "id": "c",
+      "text": "Nothing. It is closed to everyone."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"You can't drive over it, but you can still walk or cycle across.\" It is closed to cars, not to everyone."
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Are these sentences true or false?",
+   "data": {
+    "mode": "tf",
+    "statements": [
+     {
+      "id": "1",
+      "text": "Somebody was hurt in the accident."
+     },
+     {
+      "id": "2",
+      "text": "A police officer is helping the traffic on Station Road."
+     },
+     {
+      "id": "3",
+      "text": "This afternoon is going to be sunny."
+     },
+     {
+      "id": "4",
+      "text": "The next travel news is at half past eight."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "F"
+     ],
+     "2": [
+      "T"
+     ],
+     "3": [
+      "T"
+     ],
+     "4": [
+      "F"
+     ]
+    }
+   },
+   "explanation": "1: False. \"Nobody was hurt\". 2: \"A police officer is directing the traffic there\". 3: \"this afternoon is going to be sunny and warm.\" 4: False. \"Our next travel news is at eight o'clock.\""
+  }
+ ],
+ "vocab": [
+  {
+   "word": "accident",
+   "pos": "noun",
+   "ipa": "/ˈæksɪdənt/",
+   "definition": "something bad that happens by chance, for example when two cars hit each other",
+   "uzbek": "avariya, baxtsiz hodisa",
+   "example": "There was an accident on the ring road.",
+   "collocations": [
+    "a car accident",
+    "have an accident"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "lane",
+   "pos": "noun",
+   "ipa": "/leɪn/",
+   "definition": "one part of a big road for one line of cars",
+   "uzbek": "yo'l qatori, polosa",
+   "example": "One lane is closed.",
+   "collocations": [
+    "one lane",
+    "the fast lane"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "cancelled",
+   "pos": "adjective",
+   "ipa": "/ˈkænsəld/",
+   "definition": "not happening, although it was planned",
+   "uzbek": "bekor qilingan",
+   "example": "The seven forty-five train is cancelled.",
+   "collocations": [
+    "a cancelled train",
+    "cancelled flight"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "patient",
+   "pos": "adjective",
+   "ipa": "/ˈpeɪʃənt/",
+   "definition": "able to wait calmly without getting angry",
+   "uzbek": "sabrli",
+   "example": "Please be patient.",
+   "collocations": [
+    "be patient",
+    "very patient"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "foggy",
+   "pos": "adjective",
+   "ipa": "/ˈfɒɡi/",
+   "definition": "with thick cloud near the ground, so it is hard to see",
+   "uzbek": "tumanli",
+   "example": "It's foggy this morning.",
+   "collocations": [
+    "a foggy morning",
+    "foggy weather"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "clear",
+   "pos": "verb",
+   "ipa": "/klɪə/",
+   "definition": "(of fog or cloud) to go away",
+   "uzbek": "tarqalmoq, ochilmoq",
+   "example": "The fog is going to clear by about ten o'clock.",
+   "collocations": [
+    "the fog clears",
+    "the sky clears"
+   ],
+   "cefr": "B1",
+   "approved": true
+  }
+ ]
+}

@@ -1,0 +1,621 @@
+{
+ "slug": "c1-lecture-the-gut-microbiome",
+ "title": "Lecture: The Gut Microbiome, Facts and Uncertainties",
+ "summary": "A university lecture on the community of microbes in the human gut: what we know they do, where the evidence is still weak, and what it means for probiotics and diet. Practise note-taking and spotting hedged claims.",
+ "level": "C1",
+ "content_type": "lecture",
+ "accent": "american",
+ "categories": [
+  "academic-lectures",
+  "science-technology",
+  "health-lifestyle"
+ ],
+ "pre_listening": {
+  "intro": "This is part of an introductory biology lecture for first-year students. The lecturer separates what is well established from what is still uncertain. Listen for the difference.",
+  "warmup": [
+   "Have you ever seen an advertisement for a yoghurt or supplement that claims to improve your digestion? Did you believe it?",
+   "What do you think bacteria in the human body actually do?"
+  ],
+  "prediction": [
+   "The lecture has four parts. Predict one thing the lecturer will say scientists are sure about, and one thing they are not sure about."
+  ],
+  "tips": [
+   "Listen for hedging: \"roughly\", \"reasonably well established\", \"promising, but not yet proven\".",
+   "When the lecturer says \"cross that out\" or \"be careful\", he is correcting a popular belief.",
+   "Signposts such as \"The first is\", \"Now, here's where\" and \"To sum up\" show the structure."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Which claim in the lecture surprised you most? Why?",
+   "Why do you think headlines about the microbiome are often more confident than the scientists?"
+  ],
+  "speaking": [
+   "Using your notes, explain to a partner in two minutes the difference between what scientists know about the microbiome and what is still uncertain."
+  ],
+  "writing": "Write a 200-word summary of the lecture for a classmate who missed it. Use: is well established, however, there is little evidence that, to sum up.",
+  "critical": [
+   "The lecturer asks: is this a correlation, or has someone shown cause? Find a health headline online and apply this question to it. What would a study need to do to show cause?"
+  ]
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 4,
+ "duration_band": "medium",
+ "duration_sec": 338,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Dr Marcus Hale",
+   "role": "Lecturer in microbiology",
+   "accent": "american"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/c1-lecture-the-gut-microbiome.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 14.91,
+   "speaker": "A"
+  },
+  {
+   "start": 15.25,
+   "end": 41.69,
+   "speaker": "A"
+  },
+  {
+   "start": 42.03,
+   "end": 67.16,
+   "speaker": "A"
+  },
+  {
+   "start": 67.5,
+   "end": 75.37,
+   "speaker": "A"
+  },
+  {
+   "start": 75.71,
+   "end": 93.52,
+   "speaker": "A"
+  },
+  {
+   "start": 93.86,
+   "end": 121.21,
+   "speaker": "A"
+  },
+  {
+   "start": 121.55,
+   "end": 136.72,
+   "speaker": "A"
+  },
+  {
+   "start": 137.06,
+   "end": 157.45,
+   "speaker": "A"
+  },
+  {
+   "start": 157.79,
+   "end": 184.53,
+   "speaker": "A"
+  },
+  {
+   "start": 184.87,
+   "end": 212.0,
+   "speaker": "A"
+  },
+  {
+   "start": 212.34,
+   "end": 234.12,
+   "speaker": "A"
+  },
+  {
+   "start": 234.46,
+   "end": 238.84,
+   "speaker": "A"
+  },
+  {
+   "start": 239.18,
+   "end": 269.47,
+   "speaker": "A"
+  },
+  {
+   "start": 269.81,
+   "end": 292.36,
+   "speaker": "A"
+  },
+  {
+   "start": 292.7,
+   "end": 316.66,
+   "speaker": "A"
+  },
+  {
+   "start": 317.0,
+   "end": 337.22,
+   "speaker": "A"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 14.91,
+   "speaker": "A",
+   "text": "Good afternoon, everyone. Today's topic lives inside every one of you, and it has been one of the fastest-growing areas of biology over the past two decades: the gut microbiome."
+  },
+  {
+   "start": 15.25,
+   "end": 41.69,
+   "speaker": "A",
+   "text": "Let me start with a definition. The microbiome is the whole community of microorganisms that live in a particular environment, together with their genes. In the human gut, that community is dominated by bacteria, but it also includes viruses, fungi and other single-celled organisms. Most of them live in the large intestine, also called the colon."
+  },
+  {
+   "start": 42.03,
+   "end": 67.16,
+   "speaker": "A",
+   "text": "Now, you may have heard the claim that bacterial cells in your body outnumber your own cells by ten to one. I'd like you to cross that out of your notes. More recent estimates suggest the two numbers are roughly equal, give or take. It's still an enormous population, but the famous ten to one figure came from a rough calculation that has since been revised."
+  },
+  {
+   "start": 67.5,
+   "end": 75.37,
+   "speaker": "A",
+   "text": "So what are all these microbes actually doing? Let's look at three functions that are reasonably well established."
+  },
+  {
+   "start": 75.71,
+   "end": 93.52,
+   "speaker": "A",
+   "text": "The first is digestion. Our own enzymes can't break down many of the fibres found in plants. Gut bacteria can. They ferment that fibre and produce substances called short-chain fatty acids, which help to feed the cells lining the colon."
+  },
+  {
+   "start": 93.86,
+   "end": 121.21,
+   "speaker": "A",
+   "text": "The second is protection. A dense, settled community of harmless microbes makes it harder for harmful ones to establish themselves. You can think of it as a crowded car park. If every space is taken, a newcomer has nowhere to go. This is one reason why a course of antibiotics, which can kill large numbers of helpful bacteria, is sometimes followed by a gut infection."
+  },
+  {
+   "start": 121.55,
+   "end": 136.72,
+   "speaker": "A",
+   "text": "The third function concerns the immune system. There is good evidence, much of it from experiments on mice raised in completely germ-free conditions, that the microbiome helps the immune system to develop normally."
+  },
+  {
+   "start": 137.06,
+   "end": 157.45,
+   "speaker": "A",
+   "text": "Now, here's where I want you to be careful. If you read the popular press, you'll find the microbiome linked to almost everything: weight, mood, allergies, sleep, even personality. Some of these links are genuinely interesting. But most of the evidence is what we call correlational."
+  },
+  {
+   "start": 157.79,
+   "end": 184.53,
+   "speaker": "A",
+   "text": "In other words, researchers find that people with a certain condition tend to have a different mix of gut bacteria from people without it. What that doesn't tell us is the direction of cause. Does the microbiome contribute to the condition? Does the condition change the microbiome? Or does a third factor, such as diet or medication, affect both? For many conditions, we simply don't know yet."
+  },
+  {
+   "start": 184.87,
+   "end": 212.0,
+   "speaker": "A",
+   "text": "Take the connection between the gut and the brain, which you'll often see called the gut-brain axis. There's no doubt that the gut and the brain communicate, through nerves, hormones and the immune system. And in mice, changing the microbiome can change behaviour. But mice are not people, and the human studies so far are mostly small. So I would describe this field as promising, but not yet proven."
+  },
+  {
+   "start": 212.34,
+   "end": 234.12,
+   "speaker": "A",
+   "text": "There's a second problem, which is that there is no single healthy microbiome. Two perfectly healthy people can have strikingly different communities of bacteria. What seems to matter more is diversity, meaning a wide range of different species, and even that is a general pattern rather than a firm rule."
+  },
+  {
+   "start": 234.46,
+   "end": 238.84,
+   "speaker": "A",
+   "text": "So what does all this mean in practice? I'll mention three things."
+  },
+  {
+   "start": 239.18,
+   "end": 269.47,
+   "speaker": "A",
+   "text": "First, probiotics, the live bacteria sold in supplements and some yoghurts. In a few specific situations, there's reasonable evidence that they help, for example in reducing some cases of diarrhoea linked to antibiotics. But for healthy people, the evidence of benefit is weak, and many of these bacteria don't appear to stay in the gut for long. So I'd be sceptical of any product that promises to reset or rebalance your gut."
+  },
+  {
+   "start": 269.81,
+   "end": 292.36,
+   "speaker": "A",
+   "text": "Second, and far less exciting, is diet. The most consistent advice is to eat a wide variety of plant foods, such as vegetables, fruit, beans and whole grains, because they provide the fibre that many gut bacteria depend on. It isn't glamorous, but it's backed by far more evidence than any capsule."
+  },
+  {
+   "start": 292.7,
+   "end": 316.66,
+   "speaker": "A",
+   "text": "Third, there's one treatment I should mention: the faecal microbiota transplant, in which microbes from a healthy donor are transferred into a patient's gut. It sounds unpleasant, I know. But for one serious, recurring bowel infection, it has proved remarkably effective. For most other conditions, it remains experimental."
+  },
+  {
+   "start": 317.0,
+   "end": 337.22,
+   "speaker": "A",
+   "text": "To sum up, then. The microbiome is real, important and fascinating, but the science is younger than the headlines suggest. When you do the reading for next week, ask yourself one question about every claim: is this a correlation, or has someone actually shown cause? Thank you."
+  }
+ ],
+ "sections": [
+  {
+   "title": "Part 1: What the microbiome is",
+   "start": 0.6,
+   "end": 67.16
+  },
+  {
+   "title": "Part 2: What the microbes do",
+   "start": 67.16,
+   "end": 136.72
+  },
+  {
+   "title": "Part 3: Where the evidence is weaker",
+   "start": 136.72,
+   "end": 234.12
+  },
+  {
+   "title": "Part 4: What this means in practice",
+   "start": 234.12,
+   "end": 338.02
+  }
+ ],
+ "questions": [
+  {
+   "type": "note_completion",
+   "prompt": "Complete the lecture notes. Write NO MORE THAN TWO WORDS for each answer.",
+   "data": {
+    "title": "The gut microbiome – lecture notes",
+    "max_words": 2,
+    "text": "Definition: all the microorganisms in an environment plus their [[1]]\nLocation: mostly in the large intestine, also called the [[2]]\nOld claim of 10:1 bacteria to human cells – new estimate: roughly [[3]]\nFunction 1: bacteria ferment plant [[4]] and produce short-chain fatty acids\nFunction 2: protection – like a crowded [[5]] with no free spaces\nFunction 3: helps the [[6]] system develop normally\nNo single healthy microbiome – what seems to matter more is [[7]]"
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "genes"
+     ],
+     "2": [
+      "colon"
+     ],
+     "3": [
+      "equal",
+      "roughly equal"
+     ],
+     "4": [
+      "fibre",
+      "fiber",
+      "fibres",
+      "fibers"
+     ],
+     "5": [
+      "car park",
+      "parking lot"
+     ],
+     "6": [
+      "immune"
+     ],
+     "7": [
+      "diversity"
+     ]
+    }
+   },
+   "explanation": "\"together with their genes\" / \"the large intestine, also called the colon\" / \"the two numbers are roughly equal\" / \"They ferment that fibre\" / \"a crowded car park\" / \"helps the immune system to develop normally\" / \"What seems to matter more is diversity\"."
+  },
+  {
+   "type": "matching_headings",
+   "prompt": "The lecture has four parts. Choose the best summary for each part. There are two extra summaries.",
+   "data": {
+    "items": [
+     {
+      "id": "p1",
+      "text": "Part 1"
+     },
+     {
+      "id": "p2",
+      "text": "Part 2"
+     },
+     {
+      "id": "p3",
+      "text": "Part 3"
+     },
+     {
+      "id": "p4",
+      "text": "Part 4"
+     }
+    ],
+    "options": [
+     {
+      "id": "a",
+      "text": "Popular links that rest mainly on correlation"
+     },
+     {
+      "id": "b",
+      "text": "A definition and the correction of a well-known figure"
+     },
+     {
+      "id": "c",
+      "text": "Modest advice and one surprisingly successful treatment"
+     },
+     {
+      "id": "d",
+      "text": "Three roles that scientists are fairly confident about"
+     },
+     {
+      "id": "e",
+      "text": "How to design an experiment with germ-free mice"
+     },
+     {
+      "id": "f",
+      "text": "Why antibiotics should no longer be prescribed"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "p1": [
+      "b"
+     ],
+     "p2": [
+      "d"
+     ],
+     "p3": [
+      "a"
+     ],
+     "p4": [
+      "c"
+     ]
+    }
+   },
+   "explanation": "Part 1 defines the microbiome and corrects the ten to one claim. Part 2 gives \"three functions that are reasonably well established\". Part 3 says most evidence is \"correlational\". Part 4 gives cautious advice on probiotics and diet, and calls the transplant \"remarkably effective\" for one infection. Germ-free mice are mentioned only as a source of evidence (e), and antibiotics are never said to be wrong to prescribe (f)."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "What is the lecturer's main concern about many claims linking the microbiome to weight, mood or sleep?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "The studies were carried out only on people with serious illnesses."
+     },
+     {
+      "id": "b",
+      "text": "The research usually cannot show which factor causes which."
+     },
+     {
+      "id": "c",
+      "text": "The links have been disproved by more recent research."
+     },
+     {
+      "id": "d",
+      "text": "Journalists invent the results without reading the studies."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"Most of the evidence is what we call correlational... What that doesn't tell us is the direction of cause.\" He says some links are \"genuinely interesting\", so they are not disproved (c), and he never accuses journalists of inventing results (d)."
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Do these statements agree with what the lecturer says? Choose True, False or Not Given.",
+   "data": {
+    "statements": [
+     {
+      "id": "1",
+      "text": "Taking antibiotics can make the gut more open to infection."
+     },
+     {
+      "id": "2",
+      "text": "Altering the microbiome of mice has been shown to affect how they behave."
+     },
+     {
+      "id": "3",
+      "text": "Large human studies have now confirmed the gut-brain connection."
+     },
+     {
+      "id": "4",
+      "text": "Probiotic bacteria usually remain in the gut for many years."
+     },
+     {
+      "id": "5",
+      "text": "The lecturer has carried out experiments on germ-free mice himself."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "T"
+     ],
+     "2": [
+      "T"
+     ],
+     "3": [
+      "F"
+     ],
+     "4": [
+      "F"
+     ],
+     "5": [
+      "NG"
+     ]
+    }
+   },
+   "explanation": "1: antibiotics are \"sometimes followed by a gut infection\". 2: \"in mice, changing the microbiome can change behaviour\". 3: \"the human studies so far are mostly small\", so this is false. 4: \"many of these bacteria don't appear to stay in the gut for long\". 5: he mentions experiments on mice but never says whether he did them."
+  },
+  {
+   "type": "speaker_attitude",
+   "prompt": "What is the lecturer's attitude to each of these? Choose the best option.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "Research on the gut-brain axis"
+     },
+     {
+      "id": "2",
+      "text": "Products that promise to rebalance your gut"
+     },
+     {
+      "id": "3",
+      "text": "Eating a variety of plant foods"
+     },
+     {
+      "id": "4",
+      "text": "Faecal transplants for one recurring infection"
+     }
+    ],
+    "options": [
+     {
+      "id": "cautious",
+      "text": "cautiously hopeful"
+     },
+     {
+      "id": "sceptical",
+      "text": "sceptical"
+     },
+     {
+      "id": "approving",
+      "text": "approving, though it is not exciting"
+     },
+     {
+      "id": "impressed",
+      "text": "impressed by the results"
+     },
+     {
+      "id": "dismissive",
+      "text": "completely dismissive"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "cautious"
+     ],
+     "2": [
+      "sceptical"
+     ],
+     "3": [
+      "approving"
+     ],
+     "4": [
+      "impressed"
+     ]
+    }
+   },
+   "explanation": "1: \"promising, but not yet proven\". 2: \"I'd be sceptical of any product that promises to reset or rebalance your gut.\" 3: \"It isn't glamorous, but it's backed by far more evidence than any capsule.\" 4: \"it has proved remarkably effective\". He is never completely dismissive: even about the gut-brain links he says some are \"genuinely interesting\"."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "correlational",
+   "pos": "adjective",
+   "definition": "showing that two things happen together, but not that one causes the other",
+   "uzbek": "korrelyatsion, o'zaro bog'liqlikni ko'rsatuvchi",
+   "example": "Most of the evidence is correlational.",
+   "ipa": "/ˌkɒrəˈleɪʃənl/",
+   "collocations": [
+    "correlational evidence",
+    "a correlational study"
+   ],
+   "cefr": "C2",
+   "approved": true
+  },
+  {
+   "word": "establish",
+   "pos": "verb",
+   "definition": "to start existing firmly in a place or situation",
+   "uzbek": "o'rnashmoq, mustahkam joylashmoq",
+   "example": "Harmless microbes make it harder for harmful ones to establish themselves.",
+   "ipa": "/ɪˈstæblɪʃ/",
+   "collocations": [
+    "establish themselves",
+    "well established"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "ferment",
+   "pos": "verb",
+   "definition": "to change chemically through the action of bacteria or yeast",
+   "uzbek": "achitmoq, bijg'itmoq",
+   "example": "Gut bacteria ferment fibre from plants.",
+   "ipa": "/fəˈment/",
+   "collocations": [
+    "ferment sugar",
+    "ferment fibre"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "strikingly",
+   "pos": "adverb",
+   "definition": "in a way that is very noticeable",
+   "uzbek": "yaqqol, hayratlanarli darajada",
+   "example": "Two healthy people can have strikingly different bacteria.",
+   "ipa": "/ˈstraɪkɪŋli/",
+   "collocations": [
+    "strikingly different",
+    "strikingly similar"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "sceptical",
+   "pos": "adjective",
+   "definition": "having doubts that a claim is true",
+   "uzbek": "shubha bilan qaraydigan, skeptik",
+   "example": "I'd be sceptical of any product that promises to reset your gut.",
+   "ipa": "/ˈskeptɪkl/",
+   "collocations": [
+    "sceptical of a claim",
+    "deeply sceptical"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "recurring",
+   "pos": "adjective",
+   "definition": "happening again and again",
+   "uzbek": "takrorlanuvchi, qaytalanuvchi",
+   "example": "It works for one serious, recurring bowel infection.",
+   "ipa": "/rɪˈkɜːrɪŋ/",
+   "collocations": [
+    "a recurring problem",
+    "recurring infection"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "glamorous",
+   "pos": "adjective",
+   "definition": "attractive and exciting in a special way",
+   "uzbek": "jozibali, hashamatli",
+   "example": "Eating more vegetables isn't glamorous, but it works.",
+   "ipa": "/ˈɡlæmərəs/",
+   "collocations": [
+    "not very glamorous",
+    "a glamorous lifestyle"
+   ],
+   "cefr": "B2",
+   "approved": true
+  }
+ ]
+}

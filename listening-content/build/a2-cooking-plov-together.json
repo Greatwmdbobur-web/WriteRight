@@ -1,0 +1,565 @@
+{
+ "slug": "a2-cooking-plov-together",
+ "title": "Cooking Plov Together",
+ "summary": "Nodira teaches her guest Lucas how to cook Uzbek plov, step by step.",
+ "level": "A2",
+ "content_type": "conversation",
+ "accent": "mixed",
+ "categories": [
+  "culture-traditions",
+  "everyday-english",
+  "conversations"
+ ],
+ "pre_listening": {
+  "intro": "Lucas is visiting Uzbekistan. His host, Nodira, shows him how to cook plov at home. Listen for the order of the steps.",
+  "warmup": [
+   "Can you cook plov? Who taught you?",
+   "What is the most important thing to make good plov?"
+  ],
+  "prediction": [
+   "Which comes first in plov: the rice, the meat or the carrots?"
+  ],
+  "tips": [
+   "Listen for order words: first, next, after that, then."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "When does your family cook plov? Who cooks it?",
+   "Is the plov in your region different from Nodira's plov? How?"
+  ],
+  "speaking": [
+   "Explain to a partner how to cook your favourite dish. Use first, next, after that and then."
+  ],
+  "writing": "Write a recipe (60–80 words) for a dish from your country. Use first, next, then and after that."
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 2,
+ "duration_band": "short",
+ "duration_sec": 139,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Nodira",
+   "role": "Host from Tashkent",
+   "accent": "british"
+  },
+  {
+   "id": "B",
+   "name": "Lucas",
+   "role": "Guest from Canada",
+   "accent": "american"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/a2-cooking-plov-together.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 6.42,
+   "speaker": "A"
+  },
+  {
+   "start": 7.47,
+   "end": 12.0,
+   "speaker": "B"
+  },
+  {
+   "start": 13.05,
+   "end": 18.57,
+   "speaker": "A"
+  },
+  {
+   "start": 19.62,
+   "end": 22.22,
+   "speaker": "B"
+  },
+  {
+   "start": 23.27,
+   "end": 28.95,
+   "speaker": "A"
+  },
+  {
+   "start": 30.0,
+   "end": 33.37,
+   "speaker": "B"
+  },
+  {
+   "start": 34.42,
+   "end": 40.14,
+   "speaker": "A"
+  },
+  {
+   "start": 41.19,
+   "end": 43.75,
+   "speaker": "B"
+  },
+  {
+   "start": 44.8,
+   "end": 54.08,
+   "speaker": "A"
+  },
+  {
+   "start": 55.13,
+   "end": 59.24,
+   "speaker": "B"
+  },
+  {
+   "start": 60.29,
+   "end": 67.12,
+   "speaker": "A"
+  },
+  {
+   "start": 68.17,
+   "end": 70.58,
+   "speaker": "B"
+  },
+  {
+   "start": 71.63,
+   "end": 78.99,
+   "speaker": "A"
+  },
+  {
+   "start": 80.04,
+   "end": 82.18,
+   "speaker": "B"
+  },
+  {
+   "start": 83.23,
+   "end": 91.67,
+   "speaker": "A"
+  },
+  {
+   "start": 92.72,
+   "end": 94.86,
+   "speaker": "B"
+  },
+  {
+   "start": 95.91,
+   "end": 103.35,
+   "speaker": "A"
+  },
+  {
+   "start": 104.4,
+   "end": 106.26,
+   "speaker": "B"
+  },
+  {
+   "start": 107.31,
+   "end": 113.54,
+   "speaker": "A"
+  },
+  {
+   "start": 114.59,
+   "end": 117.1,
+   "speaker": "B"
+  },
+  {
+   "start": 118.15,
+   "end": 125.96,
+   "speaker": "A"
+  },
+  {
+   "start": 127.01,
+   "end": 131.6,
+   "speaker": "B"
+  },
+  {
+   "start": 132.65,
+   "end": 138.41,
+   "speaker": "A"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 6.42,
+   "speaker": "A",
+   "text": "Welcome to my kitchen, Lucas. Today you're going to learn to cook plov."
+  },
+  {
+   "start": 7.47,
+   "end": 12.0,
+   "speaker": "B",
+   "text": "Great. I ate plov in a restaurant yesterday, and I loved it."
+  },
+  {
+   "start": 13.05,
+   "end": 18.57,
+   "speaker": "A",
+   "text": "Home-made plov is better, you'll see. This big pot is called a kazan."
+  },
+  {
+   "start": 19.62,
+   "end": 22.22,
+   "speaker": "B",
+   "text": "A kazan. It's very heavy."
+  },
+  {
+   "start": 23.27,
+   "end": 28.95,
+   "speaker": "A",
+   "text": "Yes, it's made of iron. First, we heat the oil. We need a lot of oil."
+  },
+  {
+   "start": 30.0,
+   "end": 33.37,
+   "speaker": "B",
+   "text": "Wow. That's much more than I usually use."
+  },
+  {
+   "start": 34.42,
+   "end": 40.14,
+   "speaker": "A",
+   "text": "Next, we fry the onions until they're golden. Can you cut them for me?"
+  },
+  {
+   "start": 41.19,
+   "end": 43.75,
+   "speaker": "B",
+   "text": "Sure. They're making me cry."
+  },
+  {
+   "start": 44.8,
+   "end": 54.08,
+   "speaker": "A",
+   "text": "Everyone cries in my kitchen. After the onions, we add the meat. I'm using lamb today, but beef is fine too."
+  },
+  {
+   "start": 55.13,
+   "end": 59.24,
+   "speaker": "B",
+   "text": "It smells wonderful already. What about the carrots?"
+  },
+  {
+   "start": 60.29,
+   "end": 67.12,
+   "speaker": "A",
+   "text": "The carrots come next. Look, I cut them into long thin pieces, not small squares."
+  },
+  {
+   "start": 68.17,
+   "end": 70.58,
+   "speaker": "B",
+   "text": "Why are some of them yellow?"
+  },
+  {
+   "start": 71.63,
+   "end": 78.99,
+   "speaker": "A",
+   "text": "In Uzbekistan we often use yellow and red carrots together. The yellow ones are sweeter."
+  },
+  {
+   "start": 80.04,
+   "end": 82.18,
+   "speaker": "B",
+   "text": "Interesting. And then?"
+  },
+  {
+   "start": 83.23,
+   "end": 91.67,
+   "speaker": "A",
+   "text": "Then we add water, salt and cumin, and we cook it for about forty minutes. This part is called zirvak."
+  },
+  {
+   "start": 92.72,
+   "end": 94.86,
+   "speaker": "B",
+   "text": "When do we add the rice?"
+  },
+  {
+   "start": 95.91,
+   "end": 103.35,
+   "speaker": "A",
+   "text": "Now. I washed it three times. We put it on top, and we don't stir it. That's very important."
+  },
+  {
+   "start": 104.4,
+   "end": 106.26,
+   "speaker": "B",
+   "text": "Not even once?"
+  },
+  {
+   "start": 107.31,
+   "end": 113.54,
+   "speaker": "A",
+   "text": "Not even once. Then I put a whole head of garlic in the middle and close the lid."
+  },
+  {
+   "start": 114.59,
+   "end": 117.1,
+   "speaker": "B",
+   "text": "How long does it cook now?"
+  },
+  {
+   "start": 118.15,
+   "end": 125.96,
+   "speaker": "A",
+   "text": "About twenty-five minutes, on low heat. Then we mix it and put it on a big plate, with the meat on top."
+  },
+  {
+   "start": 127.01,
+   "end": 131.6,
+   "speaker": "B",
+   "text": "I can't wait. When do Uzbek families usually eat plov?"
+  },
+  {
+   "start": 132.65,
+   "end": 138.41,
+   "speaker": "A",
+   "text": "At weddings, on holidays, and when guests come. So today, it's for you."
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "type": "ordering",
+   "prompt": "Put the steps for cooking plov in the correct order.",
+   "data": {
+    "events": [
+     {
+      "id": "a",
+      "text": "Add the carrots."
+     },
+     {
+      "id": "b",
+      "text": "Fry the onions."
+     },
+     {
+      "id": "c",
+      "text": "Put the rice on top."
+     },
+     {
+      "id": "d",
+      "text": "Add the meat."
+     },
+     {
+      "id": "e",
+      "text": "Heat the oil."
+     }
+    ]
+   },
+   "answer": {
+    "order": [
+     "e",
+     "b",
+     "d",
+     "a",
+     "c"
+    ]
+   },
+   "explanation": "\"First, we heat the oil.\" \"Next, we fry the onions.\" \"After the onions, we add the meat.\" \"The carrots come next.\" Then water, salt and cumin, and after that the rice: \"We put it on top.\""
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "Why does Nodira use yellow carrots?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "They are cheaper."
+     },
+     {
+      "id": "b",
+      "text": "They are sweeter."
+     },
+     {
+      "id": "c",
+      "text": "They cook faster."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "Nodira says \"The yellow ones are sweeter.\" She doesn't talk about the price or the cooking time of the carrots."
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Are these sentences true or false?",
+   "data": {
+    "mode": "tf",
+    "statements": [
+     {
+      "id": "1",
+      "text": "The kazan is made of iron."
+     },
+     {
+      "id": "2",
+      "text": "Nodira is using beef today."
+     },
+     {
+      "id": "3",
+      "text": "You should stir the rice once."
+     },
+     {
+      "id": "4",
+      "text": "Nodira washed the rice three times."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "T"
+     ],
+     "2": [
+      "F"
+     ],
+     "3": [
+      "F"
+     ],
+     "4": [
+      "T"
+     ]
+    }
+   },
+   "explanation": "1: \"it's made of iron.\" 2: False. \"I'm using lamb today, but beef is fine too.\" 3: False. \"we don't stir it\" and \"Not even once.\" 4: \"I washed it three times.\""
+  },
+  {
+   "type": "short_answer",
+   "prompt": "Answer the questions. Write NO MORE THAN TWO WORDS or A NUMBER.",
+   "data": {
+    "max_words": 2,
+    "items": [
+     {
+      "id": "1",
+      "text": "What is the big pot called?"
+     },
+     {
+      "id": "2",
+      "text": "How many minutes does the zirvak cook?"
+     },
+     {
+      "id": "3",
+      "text": "What does Nodira put in the middle of the rice?"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "kazan",
+      "a kazan",
+      "qozon"
+     ],
+     "2": [
+      "40",
+      "forty",
+      "about forty",
+      "about 40"
+     ],
+     "3": [
+      "garlic",
+      "head of garlic",
+      "a whole garlic",
+      "whole garlic"
+     ]
+    }
+   },
+   "explanation": "1: \"This big pot is called a kazan.\" 2: \"we cook it for about forty minutes. This part is called zirvak.\" 3: \"I put a whole head of garlic in the middle.\" The rice cooks for twenty-five minutes, not the zirvak."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "heavy",
+   "pos": "adjective",
+   "ipa": "/ˈhevi/",
+   "definition": "weighing a lot; hard to lift",
+   "uzbek": "og'ir",
+   "example": "A kazan is very heavy.",
+   "collocations": [
+    "very heavy",
+    "a heavy bag"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "fry",
+   "pos": "verb",
+   "ipa": "/fraɪ/",
+   "definition": "to cook something in hot oil",
+   "uzbek": "qovurmoq",
+   "example": "We fry the onions until they're golden.",
+   "collocations": [
+    "fry onions",
+    "fried eggs"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "golden",
+   "pos": "adjective",
+   "ipa": "/ˈɡəʊldən/",
+   "definition": "with a light brown-yellow colour, like gold",
+   "uzbek": "tilla rang, oltinrang",
+   "example": "Fry the onions until they're golden.",
+   "collocations": [
+    "golden brown",
+    "golden colour"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "stir",
+   "pos": "verb",
+   "ipa": "/stɜː/",
+   "definition": "to move food round and round with a spoon",
+   "uzbek": "aralashtirmoq",
+   "example": "We put the rice on top, and we don't stir it.",
+   "collocations": [
+    "stir the soup",
+    "stir slowly"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "lid",
+   "pos": "noun",
+   "ipa": "/lɪd/",
+   "definition": "the top part that covers a pot or box",
+   "uzbek": "qopqoq",
+   "example": "Then I close the lid.",
+   "collocations": [
+    "close the lid",
+    "take off the lid"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "sweet",
+   "pos": "adjective",
+   "ipa": "/swiːt/",
+   "definition": "tasting of sugar",
+   "uzbek": "shirin",
+   "example": "The yellow carrots are sweeter.",
+   "collocations": [
+    "sweet tea",
+    "taste sweet"
+   ],
+   "cefr": "A1",
+   "approved": true
+  }
+ ]
+}

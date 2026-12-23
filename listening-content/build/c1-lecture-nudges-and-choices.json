@@ -1,0 +1,607 @@
+{
+ "slug": "c1-lecture-nudges-and-choices",
+ "title": "Lecture: Nudges, Defaults and the Way We Choose",
+ "summary": "A behavioural economics lecture on how the design of a choice changes what people do, why defaults are so powerful, and the serious critiques of nudging. Practise note-taking and following an argument.",
+ "level": "C1",
+ "content_type": "lecture",
+ "accent": "american",
+ "categories": [
+  "academic-lectures",
+  "psychology",
+  "american-english"
+ ],
+ "pre_listening": {
+  "intro": "This is part of a university lecture in an introductory behavioural economics course. The lecturer first explains what a nudge is, then why defaults work, and then spends a long time on the critiques. Listen for how he evaluates the evidence.",
+  "warmup": [
+   "Think of a website or shop that makes one choice much easier than the others. Did it change what you chose?",
+   "Do you usually change the default settings on a new phone, or leave them as they are? Why?"
+  ],
+  "prediction": [
+   "The lecturer says nudges have critics. What objections do you expect him to mention?"
+  ],
+  "tips": [
+   "Signposts such as \"Let me give you a simple example\", \"That leads to the second critique\" and \"So where does that leave us?\" show the structure.",
+   "Hedges like \"appears to be\" and \"seem to hold up\" tell you how strong a claim is.",
+   "Note the difference between what defenders of nudges say and what the lecturer himself thinks."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Find an example of a default in your university or city. Who chose it, and in whose interest?",
+   "Is it ever acceptable for a government to influence people without them noticing?"
+  ],
+  "speaking": [
+   "Using your notes, explain to a partner in two minutes why defaults are powerful and what the main critiques are."
+  ],
+  "writing": "Write a 200-250 word paragraph answering this question: Should governments use nudges? Refer to at least two points from the lecture.",
+  "critical": [
+   "The lecturer says \"there is no neutral way to present a choice\" is the defenders' reply. Does this reply fully answer the manipulation critique? Why or why not?"
+  ]
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 4,
+ "duration_band": "medium",
+ "duration_sec": 356,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Professor Mark Lindqvist",
+   "role": "Lecturer in behavioural economics",
+   "accent": "american"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/c1-lecture-nudges-and-choices.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 13.93,
+   "speaker": "A"
+  },
+  {
+   "start": 14.27,
+   "end": 41.3,
+   "speaker": "A"
+  },
+  {
+   "start": 41.64,
+   "end": 62.91,
+   "speaker": "A"
+  },
+  {
+   "start": 63.25,
+   "end": 73.51,
+   "speaker": "A"
+  },
+  {
+   "start": 73.85,
+   "end": 103.66,
+   "speaker": "A"
+  },
+  {
+   "start": 104.0,
+   "end": 134.78,
+   "speaker": "A"
+  },
+  {
+   "start": 135.12,
+   "end": 165.48,
+   "speaker": "A"
+  },
+  {
+   "start": 165.82,
+   "end": 194.04,
+   "speaker": "A"
+  },
+  {
+   "start": 194.38,
+   "end": 224.7,
+   "speaker": "A"
+  },
+  {
+   "start": 225.04,
+   "end": 251.19,
+   "speaker": "A"
+  },
+  {
+   "start": 251.53,
+   "end": 281.61,
+   "speaker": "A"
+  },
+  {
+   "start": 281.95,
+   "end": 292.92,
+   "speaker": "A"
+  },
+  {
+   "start": 293.26,
+   "end": 315.98,
+   "speaker": "A"
+  },
+  {
+   "start": 316.32,
+   "end": 340.38,
+   "speaker": "A"
+  },
+  {
+   "start": 340.72,
+   "end": 355.01,
+   "speaker": "A"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 13.93,
+   "speaker": "A",
+   "text": "Good afternoon. Last week we questioned the classic assumption that people are rational. Today I want to look at one of the most influential ideas to come out of that challenge: the nudge."
+  },
+  {
+   "start": 14.27,
+   "end": 41.3,
+   "speaker": "A",
+   "text": "A nudge, in the sense economists use the word, is any feature of the way a choice is presented that changes people's behaviour in a predictable way, without forbidding any option and without significantly changing the financial incentives. The person who designs that presentation is sometimes called a choice architect, and the presentation itself is the choice architecture."
+  },
+  {
+   "start": 41.64,
+   "end": 62.91,
+   "speaker": "A",
+   "text": "Let me give you a simple example. Imagine a school canteen. If the fruit is placed at eye level near the till, and the desserts are moved to a shelf at the back, students may well choose more fruit. Nothing is banned. The cake is still there, at the same price. Only the arrangement has changed."
+  },
+  {
+   "start": 63.25,
+   "end": 73.51,
+   "speaker": "A",
+   "text": "Now, of all the tools available to a choice architect, the most powerful is probably the default: the option you get if you do nothing at all."
+  },
+  {
+   "start": 73.85,
+   "end": 103.66,
+   "speaker": "A",
+   "text": "Consider workplace pensions. Under a traditional opt-in system, employees have to fill in a form to join the company pension scheme. Many intend to do it and simply never get round to it. When employers switch to automatic enrolment, so that workers are in the scheme unless they choose to leave, participation tends to rise dramatically. The options are identical. The only thing that has changed is which option requires effort."
+  },
+  {
+   "start": 104.0,
+   "end": 134.78,
+   "speaker": "A",
+   "text": "Organ donation is the other famous case. Countries where citizens are registered as donors unless they opt out typically record far higher registration rates than countries where people must actively sign up. I should add a word of caution here, though. Registration is not the same as actual donation, which depends heavily on hospital systems and on the wishes of families. So the real-world gap is smaller than the headline figures suggest."
+  },
+  {
+   "start": 135.12,
+   "end": 165.48,
+   "speaker": "A",
+   "text": "Why are defaults so powerful? There are at least three reasons. The first is inertia: changing anything takes time and effort, and we tend to put it off. The second is that a default can look like a recommendation. People quite reasonably assume that whoever set it up chose the sensible option. And the third is loss aversion: once something feels like ours, giving it up feels like a loss, and losses weigh more heavily on us than equivalent gains."
+  },
+  {
+   "start": 165.82,
+   "end": 194.04,
+   "speaker": "A",
+   "text": "So far, this sounds encouraging. Small, cheap changes, large effects, and nobody's freedom restricted. Its supporters call this approach libertarian paternalism. Paternalism, because it steers people towards what the designer believes is good for them. Libertarian, because everyone remains free to choose otherwise. But I want to spend the rest of today on the critiques, because they're substantial."
+  },
+  {
+   "start": 194.38,
+   "end": 224.7,
+   "speaker": "A",
+   "text": "The first critique concerns manipulation. A nudge often works precisely because people don't notice it. Critics argue that influencing someone through their blind spots, rather than through reasons they can evaluate, fails to respect them as rational agents. Defenders reply that there is no neutral way to present a choice. The fruit has to go somewhere. If that's right, the question isn't whether to influence people, but how, and in whose interest."
+  },
+  {
+   "start": 225.04,
+   "end": 251.19,
+   "speaker": "A",
+   "text": "That leads to the second critique: who decides what is good for us? A government that nudges citizens towards saving is one thing. A company that nudges customers into a subscription that's easy to start and very hard to cancel is quite another. Some researchers call these harmful designs sludge, the dark twin of the nudge. The techniques are the same. The intentions differ."
+  },
+  {
+   "start": 251.53,
+   "end": 281.61,
+   "speaker": "A",
+   "text": "The third critique is empirical, and it's the one I'd ask you to take most seriously. Early studies reported some striking effects. However, more recent reviews suggest that many published results may be inflated, partly because studies that found no effect were less likely to be published in the first place. Once you adjust for that, the average effect of a typical nudge appears to be considerably smaller than the early enthusiasm implied."
+  },
+  {
+   "start": 281.95,
+   "end": 292.92,
+   "speaker": "A",
+   "text": "Defaults seem to hold up rather well. Some other techniques, such as gentle reminders or messages about what other people do, are far less reliable."
+  },
+  {
+   "start": 293.26,
+   "end": 315.98,
+   "speaker": "A",
+   "text": "And finally, there's a political critique. Nudges are cheap, and that's part of their appeal. But critics worry that governments may use them as a substitute for harder, more expensive policies. Putting healthy food at eye level costs almost nothing. Making healthy food affordable is a different matter entirely."
+  },
+  {
+   "start": 316.32,
+   "end": 340.38,
+   "speaker": "A",
+   "text": "So where does that leave us? My own view, for what it's worth, is that nudges are a useful tool, but a modest one. They work best when the goal is something people already want, such as saving for retirement, but struggle to act on. They work least well, and raise the hardest ethical questions, when they push people towards goals that aren't really their own."
+  },
+  {
+   "start": 340.72,
+   "end": 355.01,
+   "speaker": "A",
+   "text": "For Thursday, I'd like each of you to find one example of choice architecture in your own daily life. A website, a menu, a form. Decide whether it's a nudge or sludge, and bring your evidence."
+  }
+ ],
+ "sections": [
+  {
+   "title": "1. What is a nudge?",
+   "start": 0.6,
+   "end": 62.91
+  },
+  {
+   "title": "2. The power of defaults",
+   "start": 62.91,
+   "end": 165.48
+  },
+  {
+   "title": "3. The critiques",
+   "start": 165.48,
+   "end": 315.98
+  },
+  {
+   "title": "4. Conclusion",
+   "start": 315.98,
+   "end": 355.81
+  }
+ ],
+ "questions": [
+  {
+   "type": "note_completion",
+   "prompt": "Complete the lecture notes. Write NO MORE THAN TWO WORDS for each answer.",
+   "data": {
+    "title": "Nudges and defaults – lecture notes",
+    "max_words": 2,
+    "text": "Nudge: changes behaviour without banning options or significantly changing financial [[1]]\nPerson who designs the presentation of a choice: choice [[2]]\nMost powerful tool: the [[3]] (what you get if you do nothing)\nPensions: switch from opt-in to automatic [[4]] → participation rises\nWhy defaults work: inertia; a default looks like a [[5]]; loss aversion\nHarmful designs using the same techniques: [[6]]"
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "incentives",
+      "incentive"
+     ],
+     "2": [
+      "architect"
+     ],
+     "3": [
+      "default"
+     ],
+     "4": [
+      "enrolment",
+      "enrollment"
+     ],
+     "5": [
+      "recommendation"
+     ],
+     "6": [
+      "sludge"
+     ]
+    }
+   },
+   "explanation": "\"without significantly changing the financial incentives\"; \"sometimes called a choice architect\"; \"the most powerful is probably the default\"; \"switch to automatic enrolment\"; \"a default can look like a recommendation\"; \"Some researchers call these harmful designs sludge\"."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "Why does the lecturer add a word of caution about organ donation?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Opt-out countries actually have lower registration rates."
+     },
+     {
+      "id": "b",
+      "text": "Higher registration does not translate directly into more actual donations."
+     },
+     {
+      "id": "c",
+      "text": "Families are not allowed to give their opinion in opt-out countries."
+     },
+     {
+      "id": "d",
+      "text": "Organ donation is not really an example of a default."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"Registration is not the same as actual donation, which depends heavily on hospital systems and on the wishes of families. So the real-world gap is smaller than the headline figures suggest.\" He says opt-out countries have far higher registration, so a is wrong; families' wishes matter, so c is wrong."
+  },
+  {
+   "type": "matching_information",
+   "prompt": "Match each critique with the point the lecturer makes about it. There is one extra option.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "The manipulation critique"
+     },
+     {
+      "id": "2",
+      "text": "The \"who decides\" critique"
+     },
+     {
+      "id": "3",
+      "text": "The empirical critique"
+     },
+     {
+      "id": "4",
+      "text": "The political critique"
+     }
+    ],
+    "options": [
+     {
+      "id": "a",
+      "text": "Nudges may be used instead of more costly policies."
+     },
+     {
+      "id": "b",
+      "text": "The effects may be smaller than first reported."
+     },
+     {
+      "id": "c",
+      "text": "The same techniques can serve the designer's interests rather than the person's."
+     },
+     {
+      "id": "d",
+      "text": "Nudges influence people through blind spots rather than reasons."
+     },
+     {
+      "id": "e",
+      "text": "Nudges are illegal in many countries."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "d"
+     ],
+     "2": [
+      "c"
+     ],
+     "3": [
+      "b"
+     ],
+     "4": [
+      "a"
+     ]
+    }
+   },
+   "explanation": "1: \"influencing someone through their blind spots, rather than through reasons they can evaluate\". 2: the company subscription example, \"sludge\": \"The techniques are the same. The intentions differ.\" 3: published results \"may be inflated\" and the average effect \"appears to be considerably smaller\". 4: governments may use nudges \"as a substitute for harder, more expensive policies\". Legality (e) is never mentioned."
+  },
+  {
+   "type": "summary_completion",
+   "prompt": "Complete the summary using words from the box. There are more words than gaps.",
+   "data": {
+    "word_bank": [
+     "paternalism",
+     "notice",
+     "neutral",
+     "published",
+     "understand",
+     "honest",
+     "funded",
+     "democracy"
+    ],
+    "text": "Supporters describe the approach as libertarian [[1]], because people remain free to choose. Critics argue that a nudge often works only because people do not [[2]] it. Defenders reply that there is no [[3]] way to present a choice. Early results may look too strong because studies that found no effect were less likely to be [[4]]."
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "paternalism"
+     ],
+     "2": [
+      "notice"
+     ],
+     "3": [
+      "neutral"
+     ],
+     "4": [
+      "published"
+     ]
+    }
+   },
+   "explanation": "\"Its supporters call this approach libertarian paternalism\"; \"A nudge often works precisely because people don't notice it\"; \"there is no neutral way to present a choice\"; \"studies that found no effect were less likely to be published in the first place\". \"Funded\" and \"honest\" are not mentioned in this argument."
+  },
+  {
+   "type": "speaker_attitude",
+   "prompt": "What is the lecturer's attitude in each case?",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "The evidence for defaults"
+     },
+     {
+      "id": "2",
+      "text": "Reminders and messages about what other people do"
+     },
+     {
+      "id": "3",
+      "text": "Nudges in general"
+     }
+    ],
+    "options": [
+     {
+      "id": "fairly-confident",
+      "text": "fairly confident that they work"
+     },
+     {
+      "id": "doubtful",
+      "text": "doubtful about their reliability"
+     },
+     {
+      "id": "qualified",
+      "text": "positive, but with clear limits"
+     },
+     {
+      "id": "dismissive",
+      "text": "completely dismissive"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "fairly-confident"
+     ],
+     "2": [
+      "doubtful"
+     ],
+     "3": [
+      "qualified"
+     ]
+    }
+   },
+   "explanation": "Defaults \"seem to hold up rather well\" (hedged, but positive). Reminders and social messages \"are far less reliable\". Nudges are \"a useful tool, but a modest one\". He is never completely dismissive."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "According to the lecturer, when do nudges work best?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "When people already want the goal but find it hard to act on it."
+     },
+     {
+      "id": "b",
+      "text": "When the government also changes the price of the options."
+     },
+     {
+      "id": "c",
+      "text": "When people know very little about the topic."
+     },
+     {
+      "id": "d",
+      "text": "When people are aware that they are being nudged."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "a"
+     ]
+    }
+   },
+   "explanation": "\"They work best when the goal is something people already want, such as saving for retirement, but struggle to act on.\" Changing prices (b) would no longer be a nudge by his definition."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "incentive",
+   "pos": "noun",
+   "ipa": "/ɪnˈsentɪv/",
+   "definition": "something, often money, that encourages a person to do something",
+   "uzbek": "rag'bat, rag'batlantiruvchi omil",
+   "example": "A nudge doesn't significantly change the financial incentives.",
+   "collocations": [
+    "financial incentive",
+    "an incentive to save"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "inertia",
+   "pos": "noun",
+   "ipa": "/ɪˈnɜːʃə/",
+   "definition": "a tendency to do nothing or to avoid change",
+   "uzbek": "inertsiya, sustkashlik",
+   "example": "The first reason defaults work is inertia.",
+   "collocations": [
+    "institutional inertia",
+    "overcome inertia"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "aversion",
+   "pos": "noun",
+   "ipa": "/əˈvɜːʃn/",
+   "definition": "a strong dislike of something",
+   "uzbek": "yoqtirmaslik, qochish (loss aversion – yo'qotishdan qochish)",
+   "example": "Loss aversion makes giving something up feel painful.",
+   "collocations": [
+    "loss aversion",
+    "an aversion to risk"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "substantial",
+   "pos": "adjective",
+   "ipa": "/səbˈstænʃl/",
+   "definition": "large or important enough to be taken seriously",
+   "uzbek": "jiddiy, salmoqli",
+   "example": "The critiques are substantial.",
+   "collocations": [
+    "a substantial amount",
+    "substantial evidence"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "manipulation",
+   "pos": "noun",
+   "ipa": "/məˌnɪpjuˈleɪʃn/",
+   "definition": "influencing someone in a hidden or unfair way",
+   "uzbek": "manipulyatsiya, yashirin ta'sir o'tkazish",
+   "example": "The first critique concerns manipulation.",
+   "collocations": [
+    "emotional manipulation",
+    "media manipulation"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "inflated",
+   "pos": "adjective",
+   "ipa": "/ɪnˈfleɪtɪd/",
+   "definition": "made to seem bigger or more important than it really is",
+   "uzbek": "oshirib ko'rsatilgan, bo'rttirilgan",
+   "example": "Many published results may be inflated.",
+   "collocations": [
+    "inflated figures",
+    "an inflated sense of"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "modest",
+   "pos": "adjective",
+   "ipa": "/ˈmɒdɪst/",
+   "definition": "not very large or important",
+   "uzbek": "kamtarona, uncha katta bo'lmagan",
+   "example": "Nudges are a useful tool, but a modest one.",
+   "collocations": [
+    "a modest effect",
+    "modest improvement"
+   ],
+   "cefr": "B2",
+   "approved": true
+  }
+ ]
+}

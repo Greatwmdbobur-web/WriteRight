@@ -1,0 +1,497 @@
+{
+ "slug": "a2-a-trip-to-the-mountains",
+ "title": "Lost in the Mountains",
+ "summary": "Daniel and his friend go hiking to a mountain lake, but a broken bridge changes their plans.",
+ "level": "A2",
+ "content_type": "story",
+ "accent": "american",
+ "categories": [
+  "short-stories",
+  "travel",
+  "american-english"
+ ],
+ "pre_listening": {
+  "intro": "Daniel tells a story about a day of hiking with his friend Jake. Something goes wrong, and they need help.",
+  "warmup": [
+   "Do you like walking in the mountains or in the countryside?",
+   "What do you need to take on a long walk?"
+  ],
+  "prediction": [
+   "The story is called 'Lost in the Mountains'. What problems can people have on a mountain walk?"
+  ],
+  "tips": [
+   "Listen for how the people feel: scared, calm, thankful."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "What did Daniel and Jake do wrong? What did they do right?",
+   "Have you ever been lost? What happened?"
+  ],
+  "speaking": [
+   "Retell the story to a partner in your own words. Use first, then, after that and in the end."
+  ],
+  "writing": "Write a short story (80–100 words) about a trip when something went wrong. Say how you felt."
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 2,
+ "duration_band": "short",
+ "duration_sec": 126,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Daniel",
+   "role": "Storyteller",
+   "accent": "american"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/a2-a-trip-to-the-mountains.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 9.56,
+   "speaker": "A"
+  },
+  {
+   "start": 10.36,
+   "end": 17.72,
+   "speaker": "A"
+  },
+  {
+   "start": 18.52,
+   "end": 26.39,
+   "speaker": "A"
+  },
+  {
+   "start": 27.19,
+   "end": 34.13,
+   "speaker": "A"
+  },
+  {
+   "start": 34.93,
+   "end": 40.77,
+   "speaker": "A"
+  },
+  {
+   "start": 41.57,
+   "end": 52.11,
+   "speaker": "A"
+  },
+  {
+   "start": 52.91,
+   "end": 62.06,
+   "speaker": "A"
+  },
+  {
+   "start": 62.86,
+   "end": 69.56,
+   "speaker": "A"
+  },
+  {
+   "start": 70.36,
+   "end": 76.85,
+   "speaker": "A"
+  },
+  {
+   "start": 77.65,
+   "end": 85.97,
+   "speaker": "A"
+  },
+  {
+   "start": 86.77,
+   "end": 97.73,
+   "speaker": "A"
+  },
+  {
+   "start": 98.53,
+   "end": 100.75,
+   "speaker": "A"
+  },
+  {
+   "start": 101.55,
+   "end": 106.73,
+   "speaker": "A"
+  },
+  {
+   "start": 107.53,
+   "end": 117.54,
+   "speaker": "A"
+  },
+  {
+   "start": 118.34,
+   "end": 125.63,
+   "speaker": "A"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 9.56,
+   "speaker": "A",
+   "text": "Last October, my friend Jake and I went hiking in the mountains. We wanted to walk to Blue Lake."
+  },
+  {
+   "start": 10.36,
+   "end": 17.72,
+   "speaker": "A",
+   "text": "The guidebook said it was a four-hour walk. We started at eight o'clock in the morning."
+  },
+  {
+   "start": 18.52,
+   "end": 26.39,
+   "speaker": "A",
+   "text": "The weather was perfect, sunny and cool. For the first two hours, everything was fine."
+  },
+  {
+   "start": 27.19,
+   "end": 34.13,
+   "speaker": "A",
+   "text": "We followed the red signs on the trees, and we stopped a lot to take photos."
+  },
+  {
+   "start": 34.93,
+   "end": 40.77,
+   "speaker": "A",
+   "text": "Then we came to a small river. There was a bridge, but it was broken."
+  },
+  {
+   "start": 41.57,
+   "end": 52.11,
+   "speaker": "A",
+   "text": "So we walked along the river to find another way across. After thirty minutes, we crossed the river on some big rocks."
+  },
+  {
+   "start": 52.91,
+   "end": 62.06,
+   "speaker": "A",
+   "text": "But on the other side, we couldn't find any red signs. Jake looked at his phone, but there was no signal."
+  },
+  {
+   "start": 62.86,
+   "end": 69.56,
+   "speaker": "A",
+   "text": "We were lost. I felt a little scared, because it was getting cold and cloudy."
+  },
+  {
+   "start": 70.36,
+   "end": 76.85,
+   "speaker": "A",
+   "text": "Jake was calmer than me. He said, \"Let's go back to the river and wait.\""
+  },
+  {
+   "start": 77.65,
+   "end": 85.97,
+   "speaker": "A",
+   "text": "Then we heard voices. Two women with a dog were walking down the hill. They were park rangers."
+  },
+  {
+   "start": 86.77,
+   "end": 97.73,
+   "speaker": "A",
+   "text": "They looked at our map and showed us the right path. They said, \"The bridge broke last week. Lots of people get lost here.\""
+  },
+  {
+   "start": 98.53,
+   "end": 100.75,
+   "speaker": "A",
+   "text": "We felt very thankful."
+  },
+  {
+   "start": 101.55,
+   "end": 106.73,
+   "speaker": "A",
+   "text": "In the end, we didn't go to Blue Lake, because it was too late."
+  },
+  {
+   "start": 107.53,
+   "end": 117.54,
+   "speaker": "A",
+   "text": "We walked back to the car with the rangers, and we got there at five o'clock. We were tired and hungry, but happy."
+  },
+  {
+   "start": 118.34,
+   "end": 125.63,
+   "speaker": "A",
+   "text": "Next time, I'm going to take a paper map, and I'm going to check the weather first."
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "type": "ordering",
+   "prompt": "Put the events of the story in the correct order.",
+   "data": {
+    "events": [
+     {
+      "id": "a",
+      "text": "They crossed the river on big rocks."
+     },
+     {
+      "id": "b",
+      "text": "They followed the red signs."
+     },
+     {
+      "id": "c",
+      "text": "They met two park rangers."
+     },
+     {
+      "id": "d",
+      "text": "They found a broken bridge."
+     },
+     {
+      "id": "e",
+      "text": "They walked back to the car."
+     }
+    ]
+   },
+   "answer": {
+    "order": [
+     "b",
+     "d",
+     "a",
+     "c",
+     "e"
+    ]
+   },
+   "explanation": "\"We followed the red signs on the trees\", \"Then we came to a small river. There was a bridge, but it was broken.\" \"After thirty minutes, we crossed the river on some big rocks.\" Later they met \"park rangers\" and \"walked back to the car with the rangers\"."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "Why couldn't Jake use his phone?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "The battery was empty."
+     },
+     {
+      "id": "b",
+      "text": "There was no signal."
+     },
+     {
+      "id": "c",
+      "text": "He dropped it in the river."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"Jake looked at his phone, but there was no signal.\" Daniel doesn't talk about the battery, and nobody dropped a phone."
+  },
+  {
+   "type": "sentence_completion",
+   "prompt": "Complete the sentences. Write ONE WORD or A NUMBER for each answer.",
+   "data": {
+    "max_words": 1,
+    "text": "The guidebook said the walk to Blue Lake took [[1]] hours.\nDaniel and Jake crossed the river on some big [[2]].\nThe two park rangers had a [[3]] with them.\nDaniel and Jake got back to the car at [[4]] o'clock."
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "four",
+      "4"
+     ],
+     "2": [
+      "rocks"
+     ],
+     "3": [
+      "dog"
+     ],
+     "4": [
+      "five",
+      "5"
+     ]
+    }
+   },
+   "explanation": "\"it was a four-hour walk\". \"we crossed the river on some big rocks.\" \"Two women with a dog\". \"we got there at five o'clock.\" Be careful: they started at eight, not five."
+  },
+  {
+   "type": "speaker_attitude",
+   "prompt": "How did they feel? Choose the best word for each situation.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "Daniel, when they were lost"
+     },
+     {
+      "id": "2",
+      "text": "Jake, when they were lost"
+     },
+     {
+      "id": "3",
+      "text": "Daniel and Jake, after the rangers helped them"
+     }
+    ],
+    "options": [
+     {
+      "id": "scared",
+      "text": "scared"
+     },
+     {
+      "id": "calm",
+      "text": "calm"
+     },
+     {
+      "id": "thankful",
+      "text": "thankful"
+     },
+     {
+      "id": "angry",
+      "text": "angry"
+     },
+     {
+      "id": "bored",
+      "text": "bored"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "scared"
+     ],
+     "2": [
+      "calm"
+     ],
+     "3": [
+      "thankful"
+     ]
+    }
+   },
+   "explanation": "1: \"I felt a little scared\". 2: \"Jake was calmer than me.\" 3: \"We felt very thankful.\" Nobody was angry or bored."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "What happened at the end?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "They arrived at Blue Lake with the rangers."
+     },
+     {
+      "id": "b",
+      "text": "They didn't go to Blue Lake because it was too late."
+     },
+     {
+      "id": "c",
+      "text": "They waited by the river until night."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"In the end, we didn't go to Blue Lake, because it was too late.\" Jake wanted to wait by the river, but then the rangers came."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "go hiking",
+   "pos": "phrase",
+   "ipa": "/ɡoʊ ˈhaɪkɪŋ/",
+   "definition": "to go for a long walk in the mountains or countryside",
+   "uzbek": "piyoda sayohatga chiqmoq",
+   "example": "My friend and I went hiking in the mountains.",
+   "collocations": [
+    "go hiking",
+    "a hiking trip"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "sign",
+   "pos": "noun",
+   "ipa": "/saɪn/",
+   "definition": "a picture or words that give information or show the way",
+   "uzbek": "belgi, ko'rsatkich",
+   "example": "We followed the red signs on the trees.",
+   "collocations": [
+    "follow the signs",
+    "road sign"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "cross",
+   "pos": "verb",
+   "ipa": "/krɔːs/",
+   "definition": "to go from one side of something to the other",
+   "uzbek": "kesib o'tmoq",
+   "example": "We crossed the river on some big rocks.",
+   "collocations": [
+    "cross the road",
+    "cross a river"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "signal",
+   "pos": "noun",
+   "ipa": "/ˈsɪɡnəl/",
+   "definition": "the radio waves that let a phone work",
+   "uzbek": "aloqa signali",
+   "example": "There was no signal.",
+   "collocations": [
+    "no signal",
+    "a good signal"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "path",
+   "pos": "noun",
+   "ipa": "/pæθ/",
+   "definition": "a narrow way for walking",
+   "uzbek": "so'qmoq, yo'lak",
+   "example": "They showed us the right path.",
+   "collocations": [
+    "follow a path",
+    "the right path"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "thankful",
+   "pos": "adjective",
+   "ipa": "/ˈθæŋkfəl/",
+   "definition": "happy because someone helped you",
+   "uzbek": "minnatdor",
+   "example": "We felt very thankful.",
+   "collocations": [
+    "very thankful",
+    "thankful for help"
+   ],
+   "cefr": "B1",
+   "approved": true
+  }
+ ]
+}

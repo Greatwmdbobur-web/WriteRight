@@ -1,0 +1,605 @@
+{
+ "slug": "c1-documentary-coral-reefs",
+ "title": "Documentary: Why Coral Reefs Turn White",
+ "summary": "A nature documentary on how corals live, why ocean heat makes them bleach, and what a reef restoration team can and cannot achieve. Practise following a process and a scientist's careful claims.",
+ "level": "C1",
+ "content_type": "documentary",
+ "accent": "mixed",
+ "categories": [
+  "nature-environment",
+  "documentaries",
+  "science-technology"
+ ],
+ "pre_listening": {
+  "intro": "This is an extract from a nature documentary. A narrator explains the science, and a marine biologist describes her team's work on a damaged reef. The restoration project and the scientist are fictional; the science of coral bleaching is real.",
+  "warmup": [
+   "What do you already know about coral reefs? Are corals plants, animals or rocks?",
+   "Why might warmer seas be a problem for sea life?"
+  ],
+  "prediction": [
+   "The documentary explains why reefs turn white. Predict two steps in this process."
+  ],
+  "tips": [
+   "When a process is described, listen for sequence words: \"When\", \"Without\", \"If\", \"Then\".",
+   "Notice how the scientist separates what is known from what is uncertain: \"We can't be certain why\", \"It might be\"."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Doctor Navarro compares restoration to \"replanting a forest while it's still on fire\". Is this a fair comparison?",
+   "Should money be spent on restoring reefs if the main cause of damage has not been solved?"
+  ],
+  "speaking": [
+   "Explain the process of coral bleaching to a partner in five steps, without looking at the script."
+  ],
+  "writing": "Write a 200-word explanation of coral bleaching for a school science magazine. Use sequence words: when, as a result, if, eventually.",
+  "critical": [
+   "The documentary says restoration can \"buy time\". Time for what? What would have to happen for that time to be useful?"
+  ]
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 4,
+ "duration_band": "medium",
+ "duration_sec": 267,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "N",
+   "name": "Narrator",
+   "role": "Documentary narrator",
+   "accent": "british"
+  },
+  {
+   "id": "L",
+   "name": "Doctor Leila Navarro",
+   "role": "Marine biologist leading a reef restoration project",
+   "accent": "american"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/c1-documentary-coral-reefs.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 26.58,
+   "speaker": "N"
+  },
+  {
+   "start": 26.92,
+   "end": 44.82,
+   "speaker": "N"
+  },
+  {
+   "start": 45.41,
+   "end": 69.99,
+   "speaker": "L"
+  },
+  {
+   "start": 70.58,
+   "end": 78.83,
+   "speaker": "N"
+  },
+  {
+   "start": 79.42,
+   "end": 100.82,
+   "speaker": "L"
+  },
+  {
+   "start": 101.41,
+   "end": 107.81,
+   "speaker": "N"
+  },
+  {
+   "start": 108.4,
+   "end": 129.91,
+   "speaker": "L"
+  },
+  {
+   "start": 130.5,
+   "end": 152.43,
+   "speaker": "N"
+  },
+  {
+   "start": 152.77,
+   "end": 158.76,
+   "speaker": "N"
+  },
+  {
+   "start": 159.35,
+   "end": 180.62,
+   "speaker": "L"
+  },
+  {
+   "start": 181.21,
+   "end": 183.92,
+   "speaker": "N"
+  },
+  {
+   "start": 184.51,
+   "end": 206.36,
+   "speaker": "L"
+  },
+  {
+   "start": 206.95,
+   "end": 214.65,
+   "speaker": "N"
+  },
+  {
+   "start": 215.24,
+   "end": 238.32,
+   "speaker": "L"
+  },
+  {
+   "start": 238.66,
+   "end": 258.31,
+   "speaker": "L"
+  },
+  {
+   "start": 258.9,
+   "end": 266.62,
+   "speaker": "N"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 26.58,
+   "speaker": "N",
+   "text": "From the surface, a coral reef can look like a garden of colourful rocks. But every branch, plate and dome you see is built by animals. Corals are colonies of tiny creatures called polyps, each one a soft body with a ring of tentacles, sitting in a cup of limestone that it builds itself. Over centuries, these skeletons accumulate into structures so large that some can be seen from space."
+  },
+  {
+   "start": 26.92,
+   "end": 44.82,
+   "speaker": "N",
+   "text": "Reefs occupy less than one per cent of the ocean floor. Yet, according to commonly cited estimates, they support around a quarter of all known marine species. They also protect coastlines by breaking the force of waves, and they feed and employ millions of people."
+  },
+  {
+   "start": 45.41,
+   "end": 69.99,
+   "speaker": "L",
+   "text": "What most people don't realise is that a coral is really a partnership. Living inside the tissues of the polyps are microscopic algae. The algae use sunlight to make sugars through photosynthesis, and they share much of that food with the coral. In return, they get shelter and nutrients. The algae also give the coral most of its colour. The coral itself is often almost transparent."
+  },
+  {
+   "start": 70.58,
+   "end": 78.83,
+   "speaker": "N",
+   "text": "This partnership is remarkably productive, but it is also fragile. It works only within a narrow range of temperatures."
+  },
+  {
+   "start": 79.42,
+   "end": 100.82,
+   "speaker": "L",
+   "text": "When the water stays a degree or two above the usual summer maximum for several weeks, the partnership starts to break down. The stressed algae begin to produce substances that are harmful to the coral, and the coral expels them. Without the algae, you can see straight through the clear tissue to the white skeleton underneath. That's what we call bleaching."
+  },
+  {
+   "start": 101.41,
+   "end": 107.81,
+   "speaker": "N",
+   "text": "A bleached coral is not yet dead. But it has lost its main source of food, and it is starving."
+  },
+  {
+   "start": 108.4,
+   "end": 129.91,
+   "speaker": "L",
+   "text": "If temperatures fall again quickly enough, the coral can take up algae again and recover, although it's usually weakened and more vulnerable to disease for some time. If the heat lasts too long, the coral dies, and within weeks the skeleton is covered in a fuzzy layer of other algae. Then the reef itself slowly starts to break down."
+  },
+  {
+   "start": 130.5,
+   "end": 152.43,
+   "speaker": "N",
+   "text": "Mass bleaching, affecting reefs across huge areas at once, was barely recorded before the nineteen eighties. In recent decades, as marine heatwaves have become more frequent, it has occurred repeatedly in every major reef region. The gaps between events are now often too short for slow-growing corals to recover fully."
+  },
+  {
+   "start": 152.77,
+   "end": 158.76,
+   "speaker": "N",
+   "text": "On a reef off a small tropical island, Doctor Navarro's team is trying to buy time."
+  },
+  {
+   "start": 159.35,
+   "end": 180.62,
+   "speaker": "L",
+   "text": "This is our nursery. Each of these structures looks a bit like an underwater washing line, or a tree made of plastic pipes. We hang small fragments of coral from them, some no bigger than a fingertip. Fast-growing species can become large enough to transplant in less than a year. Then we fix them back onto damaged parts of the reef."
+  },
+  {
+   "start": 181.21,
+   "end": 183.92,
+   "speaker": "N",
+   "text": "The team chooses its fragments carefully."
+  },
+  {
+   "start": 184.51,
+   "end": 206.36,
+   "speaker": "L",
+   "text": "We pay a lot of attention to corals that survived the last bleaching while their neighbours died. We can't be certain why they survived. It might be their genetics, or the type of algae they carry, or simply a lucky position on the reef. But if some of them are genuinely more heat-tolerant, then growing more of them could make the restored reef more resilient."
+  },
+  {
+   "start": 206.95,
+   "end": 214.65,
+   "speaker": "N",
+   "text": "Projects like this have spread across the tropics. But even their strongest supporters are careful about what they can achieve."
+  },
+  {
+   "start": 215.24,
+   "end": 238.32,
+   "speaker": "L",
+   "text": "I have to be honest about scale. A big restoration project might cover a few hectares. A single reef system can stretch for hundreds of kilometres. We are working with a teaspoon in a bathtub. What we can do is protect particularly important sites, keep genetic diversity alive, and develop techniques that may be needed on a much larger scale in the future."
+  },
+  {
+   "start": 238.66,
+   "end": 258.31,
+   "speaker": "L",
+   "text": "But restoration only works if the water stops getting hotter. If we plant corals into an ocean that keeps warming, we're essentially replanting a forest while it's still on fire. Cutting emissions isn't a separate issue from reef restoration. It's the condition that makes restoration worth doing at all."
+  },
+  {
+   "start": 258.9,
+   "end": 266.62,
+   "speaker": "N",
+   "text": "For now, the young corals sway gently in the current, waiting for a reef that may or may not be ready to receive them."
+  }
+ ],
+ "sections": [
+  {
+   "title": "The living reef",
+   "start": 0.6,
+   "end": 69.99
+  },
+  {
+   "title": "Why reefs turn white",
+   "start": 69.99,
+   "end": 152.43
+  },
+  {
+   "title": "Gardening the sea",
+   "start": 152.43,
+   "end": 206.36
+  },
+  {
+   "title": "The limits of restoration",
+   "start": 206.36,
+   "end": 267.42
+  }
+ ],
+ "questions": [
+  {
+   "type": "ordering",
+   "prompt": "Put the stages of coral bleaching in the order they happen, according to the documentary.",
+   "data": {
+    "events": [
+     {
+      "id": "a",
+      "text": "The water stays warmer than usual for several weeks."
+     },
+     {
+      "id": "b",
+      "text": "The stressed algae produce substances that harm the coral."
+     },
+     {
+      "id": "c",
+      "text": "The coral pushes the algae out of its tissues."
+     },
+     {
+      "id": "d",
+      "text": "The white skeleton becomes visible through the clear tissue."
+     },
+     {
+      "id": "e",
+      "text": "If the heat continues, the coral dies and other algae cover it."
+     }
+    ]
+   },
+   "answer": {
+    "order": [
+     "a",
+     "b",
+     "c",
+     "d",
+     "e"
+    ]
+   },
+   "explanation": "\"When the water stays a degree or two above the usual summer maximum for several weeks... The stressed algae begin to produce substances that are harmful to the coral, and the coral expels them. Without the algae, you can see straight through... to the white skeleton.\" Then: \"If the heat lasts too long, the coral dies, and within weeks the skeleton is covered in a fuzzy layer of other algae.\""
+  },
+  {
+   "type": "note_completion",
+   "prompt": "Complete the notes. Write NO MORE THAN TWO WORDS for each answer.",
+   "data": {
+    "title": "Coral reefs – documentary notes",
+    "max_words": 2,
+    "text": "Corals = colonies of tiny animals called [[1]]\nEach builds a cup of [[2]]\nReefs: under 1% of ocean floor, but about a [[3]] of known marine species\nAlgae make sugars by [[4]] and give corals their colour\nNursery: fragments hung on structures like an underwater [[5]]\nSize of a big restoration project: a few [[6]]"
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "polyps"
+     ],
+     "2": [
+      "limestone"
+     ],
+     "3": [
+      "quarter"
+     ],
+     "4": [
+      "photosynthesis"
+     ],
+     "5": [
+      "washing line"
+     ],
+     "6": [
+      "hectares"
+     ]
+    }
+   },
+   "explanation": "\"tiny creatures called polyps\"; \"a cup of limestone\"; \"around a quarter of all known marine species\"; \"make sugars through photosynthesis\"; \"a bit like an underwater washing line\"; \"might cover a few hectares\"."
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Are these statements True, False or Not Given?",
+   "data": {
+    "statements": [
+     {
+      "id": "1",
+      "text": "Most of a coral's colour comes from the algae living inside it."
+     },
+     {
+      "id": "2",
+      "text": "A bleached coral is already dead."
+     },
+     {
+      "id": "3",
+      "text": "Corals that recover from bleaching are immediately as healthy as before."
+     },
+     {
+      "id": "4",
+      "text": "Doctor Navarro's project is paid for by the island's tourism industry."
+     },
+     {
+      "id": "5",
+      "text": "Doctor Navarro knows exactly why some corals survived the last bleaching."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "T"
+     ],
+     "2": [
+      "F"
+     ],
+     "3": [
+      "F"
+     ],
+     "4": [
+      "NG"
+     ],
+     "5": [
+      "F"
+     ]
+    }
+   },
+   "explanation": "1: \"The algae also give the coral most of its colour.\" 2: \"A bleached coral is not yet dead.\" 3: It is \"usually weakened and more vulnerable to disease for some time\". 4: Funding is never mentioned. 5: \"We can't be certain why they survived.\""
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "What does Doctor Navarro mean when she says \"We are working with a teaspoon in a bathtub\"?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Restoration projects are tiny compared with the size of reef systems."
+     },
+     {
+      "id": "b",
+      "text": "The nursery needs a larger supply of clean water."
+     },
+     {
+      "id": "c",
+      "text": "The coral fragments they grow are extremely small."
+     },
+     {
+      "id": "d",
+      "text": "The project is too expensive for what it achieves."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "a"
+     ]
+    }
+   },
+   "explanation": "She says it right after comparing \"a few hectares\" with reefs that \"stretch for hundreds of kilometres\". The fragments are small (c), but that is not what the metaphor refers to; cost (d) is not mentioned."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "What is Doctor Navarro's view of cutting emissions?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "It is less urgent than restoring damaged reefs."
+     },
+     {
+      "id": "b",
+      "text": "It is a separate issue that scientists should leave to politicians."
+     },
+     {
+      "id": "c",
+      "text": "It is necessary for restoration to be worthwhile."
+     },
+     {
+      "id": "d",
+      "text": "It can only help reefs once restoration is complete."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "c"
+     ]
+    }
+   },
+   "explanation": "\"Cutting emissions isn't a separate issue from reef restoration. It's the condition that makes restoration worth doing at all.\" Option b repeats \"separate issue\" but reverses her meaning."
+  },
+  {
+   "type": "short_answer",
+   "prompt": "Answer the questions. Write NO MORE THAN FOUR WORDS for each answer.",
+   "data": {
+    "max_words": 4,
+    "items": [
+     {
+      "id": "1",
+      "text": "Apart from genetics, give ONE possible reason why some corals survived bleaching."
+     },
+     {
+      "id": "2",
+      "text": "How do reefs protect coastlines?"
+     },
+     {
+      "id": "3",
+      "text": "Before which decade was mass bleaching barely recorded?"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "the type of algae",
+      "type of algae",
+      "the algae they carry",
+      "a lucky position",
+      "lucky position",
+      "their position on the reef"
+     ],
+     "2": [
+      "by breaking the force of waves",
+      "breaking the force of waves",
+      "breaking waves",
+      "by breaking waves"
+     ],
+     "3": [
+      "the 1980s",
+      "1980s",
+      "the nineteen eighties",
+      "nineteen eighties",
+      "the eighties"
+     ]
+    }
+   },
+   "explanation": "1: \"It might be their genetics, or the type of algae they carry, or simply a lucky position on the reef.\" 2: \"they also protect coastlines by breaking the force of waves\". 3: \"barely recorded before the nineteen eighties\"."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "accumulate",
+   "pos": "verb",
+   "ipa": "/əˈkjuːmjəleɪt/",
+   "definition": "to gradually increase or collect over time",
+   "uzbek": "to'planmoq, yig'ilmoq",
+   "example": "Over centuries, these skeletons accumulate into huge structures.",
+   "collocations": [
+    "accumulate wealth",
+    "gradually accumulate"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "fragile",
+   "pos": "adjective",
+   "ipa": "/ˈfrædʒaɪl/",
+   "definition": "easily damaged or broken",
+   "uzbek": "nozik, mo'rt",
+   "example": "The partnership is productive, but it is also fragile.",
+   "collocations": [
+    "a fragile ecosystem",
+    "fragile balance"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "expel",
+   "pos": "verb",
+   "ipa": "/ɪkˈspel/",
+   "definition": "to force something or someone out",
+   "uzbek": "chiqarib yubormoq, haydab chiqarmoq",
+   "example": "The coral expels the algae.",
+   "collocations": [
+    "expel from school",
+    "expel gas"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "transplant",
+   "pos": "verb",
+   "ipa": "/trænsˈplɑːnt/",
+   "definition": "to move a living thing from one place and fix it in another",
+   "uzbek": "ko'chirib o'tqazmoq",
+   "example": "Fast-growing species can be transplanted in less than a year.",
+   "collocations": [
+    "transplant seedlings",
+    "transplant corals"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "resilient",
+   "pos": "adjective",
+   "ipa": "/rɪˈzɪliənt/",
+   "definition": "able to recover quickly after damage or difficulty",
+   "uzbek": "chidamli, tez tiklanadigan",
+   "example": "Heat-tolerant corals could make the reef more resilient.",
+   "collocations": [
+    "a resilient ecosystem",
+    "remarkably resilient"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "scale",
+   "pos": "noun",
+   "ipa": "/skeɪl/",
+   "definition": "the size or level of something, especially compared with something else",
+   "uzbek": "ko'lam, miqyos",
+   "example": "I have to be honest about scale.",
+   "collocations": [
+    "on a large scale",
+    "the scale of the problem"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "sway",
+   "pos": "verb",
+   "ipa": "/sweɪ/",
+   "definition": "to move slowly from side to side",
+   "uzbek": "tebranmoq, chayqalmoq",
+   "example": "The young corals sway gently in the current.",
+   "collocations": [
+    "sway in the wind",
+    "sway gently"
+   ],
+   "cefr": "C1",
+   "approved": true
+  }
+ ]
+}
