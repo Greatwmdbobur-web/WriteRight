@@ -25,7 +25,8 @@ function isOn(path: string, href: string) {
   return href === "/listening" ? path === href : path === href || path.startsWith(href + "/");
 }
 
-export default function TopBar({ staff, admin, unread, theme }: { staff: boolean; admin: boolean; unread: number; theme: "light" | "dark" }) {
+export default function TopBar({ staff, admin, unread, theme: initialTheme }: { staff: boolean; admin: boolean; unread: number; theme: "light" | "dark" }) {
+  const [theme, setTheme] = useState(initialTheme);
   const path = usePathname();
   const router = useRouter();
   const [open, setOpen] = useState(false);
@@ -41,6 +42,7 @@ export default function TopBar({ staff, admin, unread, theme }: { staff: boolean
     const next = theme === "dark" ? "light" : "dark";
     document.cookie = `la_theme=${next}; path=/; max-age=31536000; samesite=lax`;
     document.querySelector(".la")?.setAttribute("data-theme", next);
+    setTheme(next);
     router.refresh();
   }
 
