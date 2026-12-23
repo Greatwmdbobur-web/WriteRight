@@ -50,7 +50,7 @@ export default async function Admin() {
         </div>
         <div className="la-card">
           <h2 className="mb-3 font-extrabold">Most popular categories</h2>
-          {(s?.categories ?? []).length === 0 ? <p className="muted">No data yet.</p> : <ol className="list-decimal space-y-1 pl-5">{s!.categories.map((c) => <li key={c.name}>{c.name} · {c.n} attempts</li>)}</ol>}
+          {(s?.categories ?? []).length === 0 ? <p className="muted">No data yet.</p> : <ol className="list-decimal space-y-1 pl-5">{s!.categories.map((c) => <li key={c.name}>{c.name} · {c.n} {c.n === 1 ? "attempt" : "attempts"}</li>)}</ol>}
           <h2 className="mb-2 mt-5 font-extrabold">Most challenging lessons</h2>
           {hardest.length === 0 ? <p className="muted">Needs at least 2 attempts per lesson.</p> : <ol className="list-decimal space-y-1 pl-5">{hardest.map(([id, x]) => <li key={id}><Link className="link" href={`/listening/teach/lesson/${id}/stats`}>{x.title}</Link> · avg {Math.round(x.sum / x.n)}% ({x.n})</li>)}</ol>}
         </div>

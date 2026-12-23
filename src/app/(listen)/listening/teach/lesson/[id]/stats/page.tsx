@@ -23,7 +23,7 @@ export default async function Stats({ params }: { params: Promise<{ id: string }
     <div className="la-container la-narrow py-8 space-y-4">
       <p className="text-sm"><Link className="link" href={`/listening/teach/lesson/${id}`}>← Back to the editor</Link></p>
       <h1 className="text-2xl font-extrabold">Statistics: {l.title}</h1>
-      <p className="muted">{att?.length ?? 0} attempts visible to you{avg != null ? ` · average ${avg}%` : ""}. Questions most students get wrong may be too hard, unclear, or have a wrong key.</p>
+      <p className="muted">{att?.length ?? 0} {(att?.length ?? 0) === 1 ? "attempt" : "attempts"} visible to you{avg != null ? ` · average ${avg}%` : ""}. Questions most students get wrong may be too hard, unclear, or have a wrong key.</p>
       <div className="la-card">
         <table className="la-table">
           <thead><tr><th>#</th><th>Question</th><th>Type</th><th>Attempts</th><th>Success</th></tr></thead>
