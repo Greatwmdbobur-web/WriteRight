@@ -57,8 +57,8 @@ export function applyFilters(lib: Library, f: Filters): Library {
     if (f.exam && f.exam !== "any" && l.exam !== f.exam) return false;
     if (f.status === "done" && l.best == null) return false;
     if (f.status === "todo" && l.best != null) return false;
-    if (f.questions === "few" && l.question_count > 5) return false;
-    if (f.questions === "many" && l.question_count <= 5) return false;
+    if (f.questions === "few" && l.question_count > 10) return false;
+    if (f.questions === "many" && l.question_count <= 10) return false;
     if (words.length) {
       const hay = `${l.title} ${l.summary} ${l.categories.join(" ")} ${l.content_type}`.toLowerCase();
       if (!words.every((w) => hay.includes(w))) return false;
