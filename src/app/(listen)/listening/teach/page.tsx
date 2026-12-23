@@ -36,7 +36,7 @@ export default async function Teach({ searchParams }: { searchParams: Promise<Re
         <Link href="/listening/teach/classes" className="la-btn la-btn-ghost">🏫 Classes ({classes ?? 0})</Link>
         {profile.role === "admin" && <Link href="/listening/admin" className="la-btn la-btn-ghost">📊 Analytics</Link>}
       </header>
-      <section className="grid gap-3 sm:grid-cols-4">
+      <section className="grid grid-cols-2 gap-3 sm:grid-cols-4">
         {(["draft", "review", "published", "archived"] as Status[]).map((s) => (
           <Link key={s} href={`/listening/teach?status=${s}`} className="la-card la-card-tight la-stat no-underline"><b>{count(s)}</b><span>{STATUS_LABEL[s]}</span></Link>
         ))}

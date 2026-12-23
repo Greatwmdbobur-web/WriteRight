@@ -12,5 +12,5 @@ import l8 from "../../../listening-content/build/c1-lecture-urban-heat.json";
 import l9 from "../../../listening-content/build/c2-panel-memory-witness.json";
 import l10 from "../../../listening-content/build/ielts-practice-test-1.json";
 
-/** Original Englideas lessons with synthetic audio in public/listening/audio. */
+/** Original Listening Academy lessons with synthetic audio in public/listening/audio. */
 export const BUILTIN_LESSONS: Record<string, unknown>[] = [l0, l1, l2, l3, l4, l5, l6, l7, l8, l9, l10];

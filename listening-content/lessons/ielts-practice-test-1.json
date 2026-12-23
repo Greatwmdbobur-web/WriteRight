@@ -672,31 +672,31 @@
     "options": [
      {
       "id": "A",
-      "text": "A  Visitor centre"
+      "text": "Visitor centre"
      },
      {
       "id": "B",
-      "text": "B  Boathouse"
+      "text": "Boathouse"
      },
      {
       "id": "C",
-      "text": "C  Old lime kiln"
+      "text": "Old lime kiln"
      },
      {
       "id": "D",
-      "text": "D  Bird hide"
+      "text": "Bird hide"
      },
      {
       "id": "E",
-      "text": "E  Orchard"
+      "text": "Orchard"
      },
      {
       "id": "F",
-      "text": "F  Car park"
+      "text": "Car park"
      },
      {
       "id": "G",
-      "text": "G  Picnic meadow"
+      "text": "Picnic meadow"
      }
     ]
    },

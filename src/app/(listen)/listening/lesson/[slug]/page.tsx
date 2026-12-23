@@ -1,17 +1,21 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { requireReady } from "@/lib/auth";
+import { createClient } from "@/lib/supabase/server";
 import LessonRunner from "@/components/listening/LessonRunner";
 import VocabList from "@/components/listening/VocabList";
 import Bookmark from "@/components/listening/Bookmark";
 import { Difficulty, LevelBadge, TYPE_EMOJI } from "@/components/listening/LessonCard";
-import { ACCENT_LABEL, BAND_INFO, CONTENT_TYPE_LABEL, EXAM_LABEL, STATUS_LABEL, fmtMinutes, type Lesson, type Question, type Segment, type Vocab } from "@/lib/listening/types";
+import { ACCENT_LABEL, BAND_INFO, CONTENT_TYPE_LABEL, EXAM_LABEL, STATUS_LABEL, countItems, fmtMinutes, type Lesson, type Question, type Segment, type Vocab } from "@/lib/listening/types";
 import type { Mode } from "@/components/listening/Player";
 
 type P = { params: Promise<{ slug: string }>; searchParams: Promise<{ mode?: string; assignment?: string }> };
 
 export async function generateMetadata({ params }: P) {
-  return { title: (await params).slug.replace(/-/g, " ") };
+  const slug = (await params).slug;
+  const supabase = await createClient();
+  const { data } = await supabase.from("listening_lessons").select("title").eq("slug", slug).maybeSingle<{ title: string }>();
+  return { title: data?.title ?? "Lesson" };
 }
 
 export default async function LessonPage({ params, searchParams }: P) {
@@ -68,7 +72,7 @@ export default async function LessonPage({ params, searchParams }: P) {
         <p className="muted text-lg">{lesson.summary}</p>
         <div className="flex flex-wrap items-center gap-x-4 gap-y-2 text-sm muted">
           <span>⏱ {fmtMinutes(lesson.duration_sec)}</span>
-          <span>❓ {(qs ?? []).length} question sets</span>
+          <span>❓ {(qs ?? []).reduce((n, q) => n + countItems(q), 0)} questions</span>
           <span className="flex items-center gap-1">Difficulty <Difficulty value={lesson.difficulty} /></span>
           {best != null && <span className="la-chip la-chip-green">Your best: {Math.round(best)}%</span>}
           <Bookmark lessonId={lesson.id} initial={!!bm} />
@@ -125,12 +129,17 @@ export default async function LessonPage({ params, searchParams }: P) {
         />
       )}
 
-      {(vocab ?? []).length > 0 && (
+      {(vocab ?? []).length > 0 && (mode === "exam" ? (
+        <details id="la-vocab" className="la-card">
+          <summary className="cursor-pointer text-xl font-extrabold">Vocabulary <span className="text-sm font-normal muted">(open it after the exam: the words can give answers away)</span></summary>
+          <div className="mt-3"><VocabList words={vocab ?? []} saved={(saved ?? []).map((s) => s.vocab_id)} accent={accent} /></div>
+        </details>
+      ) : (
         <section id="la-vocab" className="space-y-3" aria-labelledby="la-vh">
           <h2 id="la-vh" className="text-xl font-extrabold">Vocabulary</h2>
           <VocabList words={vocab ?? []} saved={(saved ?? []).map((s) => s.vocab_id)} accent={accent} />
         </section>
-      )}
+      ))}
 
       {(post.discussion?.length || post.speaking?.length || post.writing || post.critical?.length) && (
         <section className="la-card space-y-3" aria-labelledby="la-post">

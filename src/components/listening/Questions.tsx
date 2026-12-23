@@ -1,6 +1,7 @@
 "use client";
 import { Fragment, useMemo } from "react";
-import { QUESTION_TYPE_LABEL, type Choice, type Question, type QuestionResult } from "@/lib/listening/types";
+import { QUESTION_TYPE_LABEL, countItems, type Choice, type Question, type QuestionResult } from "@/lib/listening/types";
+export { countItems };
 
 export type Responses = Record<string, unknown>;
 type R = Record<string, unknown>;
@@ -51,6 +52,16 @@ function Verdict({ ok }: { ok: boolean }) {
   return ok ? <span className="la-tag-ok">✓ Correct</span> : <span className="la-tag-bad">✗ Not quite</span>;
 }
 
+/** The prompt already states the word limit (IELTS style, e.g. "ONE WORD AND/OR A NUMBER"), so don't repeat it differently. */
+function showWordHint(q: Question) {
+  return !/\b(WORDS?|NUMBER)\b/.test(q.prompt ?? "");
+}
+
+/** Show an option's id beside its text only when the id is a short letter code that the text doesn't already start with. */
+function showId(o: Choice) {
+  return o.id.length <= 3 && !o.text.trim().toLowerCase().startsWith(o.id.toLowerCase() + " ");
+}
+
 function optionText(opts: Choice[] | undefined, id: string) {
   return opts?.find((o) => o.id === id)?.text ?? id;
 }
@@ -76,7 +87,7 @@ export default function Questions(p: Props) {
               </div>
               {res && <span className="la-chip" aria-label={`Score ${res.earned} of ${res.max}`}>{fmt(res.earned)}/{fmt(res.max)}</span>}
             </div>
-            <Body q={q} value={value} set={set} res={res} disabled={p.disabled} p={p} />
+            <Body q={q} value={value} set={set} res={res} disabled={p.disabled} p={p} start={start} />
             {res && (res.explanation || q.type === "dictation") && (
               <div className={`la-feedback ${res.earned >= res.max ? "ok" : "bad"}`}>
                 {res.explanation && <p><b>Why: </b>{res.explanation}</p>}
@@ -91,21 +102,10 @@ export default function Questions(p: Props) {
 
 function fmt(x: number) { return Number.isInteger(Number(x)) ? String(Number(x)) : Number(x).toFixed(1); }
 
-export function countItems(q: Question): number {
-  const d = q.data;
-  switch (q.type) {
-    case "multiple_choice": return 1;
-    case "true_false_not_given": return d.statements?.length ?? 1;
-    case "ordering": return d.events?.length ?? 1;
-    case "dictation": return 1;
-    case "gap_fill": case "sentence_completion": case "note_completion": case "summary_completion":
-      return (d.text?.match(/\[\[[^\]]+\]\]/g) ?? []).length || 1;
-    default: return d.items?.length ?? 1;
-  }
-}
 
-function Body({ q, value, set, res, disabled, p }: { q: Question; value: unknown; set: (v: unknown) => void; res: QuestionResult | null; disabled: boolean; p: Props }) {
+function Body({ q, value, set, res, disabled, p, start }: { q: Question; value: unknown; set: (v: unknown) => void; res: QuestionResult | null; disabled: boolean; p: Props; start: number }) {
   const d = q.data;
+  const hint = showWordHint(q);
   const v = (value ?? {}) as R;
 
   if (q.type === "multiple_choice") {
@@ -129,7 +129,7 @@ function Body({ q, value, set, res, disabled, p }: { q: Question; value: unknown
                   set({ q: next });
                 }}
               />
-              <span><b className="mr-2 uppercase">{o.id}</b>{o.text}</span>
+              <span><b className="mr-2 uppercase" aria-hidden>{o.id}</b>{o.text}</span>
               {res && correct.includes(o.id) && <span className="ml-auto la-tag-ok" aria-label="correct answer">✓</span>}
             </label>
           );
@@ -146,7 +146,7 @@ function Body({ q, value, set, res, disabled, p }: { q: Question; value: unknown
           const r = res?.items[s.id];
           return (
             <fieldset key={s.id} className="la-match" disabled={disabled}>
-              <legend className="contents"><span>{i + 1}. {s.text}</span></legend>
+              <legend className="contents"><span>{start + i}. {s.text}</span></legend>
               <div className="flex flex-wrap gap-2">
                 {opts.map((o) => {
                   const on = v[s.id] === o.id;
@@ -172,7 +172,7 @@ function Body({ q, value, set, res, disabled, p }: { q: Question; value: unknown
       <div>
         {(d.options?.length ?? 0) > 0 && !multi && (
           <div className="la-bank" aria-label="Options">
-            {d.options!.map((o) => <span key={o.id} className="la-chip"><b>{o.id}</b>&nbsp;{o.text}</span>)}
+            {d.options!.map((o) => <span key={o.id} className="la-chip">{showId(o) && <><b>{o.id}</b>&nbsp;</>}{o.text}</span>)}
           </div>
         )}
         {(d.items ?? []).map((it) => {
@@ -203,7 +203,7 @@ function Body({ q, value, set, res, disabled, p }: { q: Question; value: unknown
                     style={r ? { borderColor: r.ok ? "var(--la-success)" : "var(--la-danger)" } : undefined}
                   >
                     <option value="">Choose…</option>
-                    {(d.options ?? []).map((o) => <option key={o.id} value={o.id}>{o.id.length <= 3 ? `${o.id} – ` : ""}{o.text}</option>)}
+                    {(d.options ?? []).map((o) => <option key={o.id} value={o.id}>{showId(o) ? `${o.id} – ` : ""}{o.text}</option>)}
                   </select>
                   {r && !r.ok && <p className="mt-1 text-sm"><span className="la-tag-ok">Answer:</span> {(r.correct ?? []).map((c) => optionText(d.options, c)).join(", ")}</p>}
                 </div>
@@ -217,13 +217,13 @@ function Body({ q, value, set, res, disabled, p }: { q: Question; value: unknown
   }
 
   if (["gap_fill", "sentence_completion", "note_completion", "summary_completion"].includes(q.type)) {
-    return <GapText q={q} v={v} set={set} res={res} disabled={disabled} />;
+    return <GapText q={q} v={v} set={set} res={res} disabled={disabled} start={start} />;
   }
 
   if (q.type === "short_answer" || q.type === "number_recognition") {
     return (
       <div>
-        {d.max_words && <p className="muted mb-2 text-sm">Write no more than {d.max_words} word{d.max_words === 1 ? "" : "s"}{q.type === "number_recognition" ? " or numbers" : ""}.</p>}
+        {d.max_words && hint && <p className="muted mb-2 text-sm">Write no more than {d.max_words} word{d.max_words === 1 ? "" : "s"}{q.type === "number_recognition" ? " or numbers" : ""}.</p>}
         {(d.items ?? []).map((it) => {
           const r = res?.items[it.id];
           return (
@@ -285,8 +285,10 @@ function Body({ q, value, set, res, disabled, p }: { q: Question; value: unknown
   return null;
 }
 
-function GapText({ q, v, set, res, disabled }: { q: Question; v: R; set: (x: unknown) => void; res: QuestionResult | null; disabled: boolean }) {
+function GapText({ q, v, set, res, disabled, start }: { q: Question; v: R; set: (x: unknown) => void; res: QuestionResult | null; disabled: boolean; start: number }) {
   const d = q.data;
+  const order = [...(d.text ?? "").matchAll(/\[\[([^\]]+)\]\]/g)].map((x) => x[1]);
+  const num = (gid: string) => start + Math.max(0, order.indexOf(gid));
   const lines = (d.text ?? "").split("\n");
   const notes = q.type === "note_completion";
   const bank = d.word_bank;
@@ -304,14 +306,14 @@ function GapText({ q, v, set, res, disabled }: { q: Question; v: R; set: (x: unk
               const style = r ? { borderColor: r.ok ? "var(--la-success)" : "var(--la-danger)" } : undefined;
               return (
                 <span key={pi} className="whitespace-nowrap">
-                  <span className="la-chip mr-1" aria-hidden>{gid}</span>
+                  <span className="la-chip mr-1" aria-hidden>{num(gid)}</span>
                   {bank ? (
-                    <select className="la-inline-input" aria-label={`Gap ${gid}`} disabled={disabled} style={style} value={typeof v[gid] === "string" ? (v[gid] as string) : ""} onChange={(e) => set({ ...v, [gid]: e.target.value })}>
+                    <select className="la-inline-input" aria-label={`Question ${num(gid)}`} disabled={disabled} style={style} value={typeof v[gid] === "string" ? (v[gid] as string) : ""} onChange={(e) => set({ ...v, [gid]: e.target.value })}>
                       <option value="">…</option>
                       {bank.map((w) => <option key={w} value={w}>{w}</option>)}
                     </select>
                   ) : (
-                    <input className="la-inline-input" aria-label={`Gap ${gid}`} disabled={disabled} autoComplete="off" spellCheck={false} style={style} value={typeof v[gid] === "string" ? (v[gid] as string) : ""} onChange={(e) => set({ ...v, [gid]: e.target.value })} />
+                    <input className="la-inline-input" aria-label={`Question ${num(gid)}`} disabled={disabled} autoComplete="off" spellCheck={false} style={style} value={typeof v[gid] === "string" ? (v[gid] as string) : ""} onChange={(e) => set({ ...v, [gid]: e.target.value })} />
                   )}
                   {r && !r.ok && <span className="la-tag-ok ml-1 text-sm">→ {(r.correct ?? [])[0]}</span>}
                 </span>
@@ -324,7 +326,7 @@ function GapText({ q, v, set, res, disabled }: { q: Question; v: R; set: (x: unk
   );
   return (
     <div>
-      {d.max_words && <p className="muted mb-2 text-sm">Write no more than {d.max_words} word{d.max_words === 1 ? "" : "s"} for each answer.</p>}
+      {d.max_words && showWordHint(q) && <p className="muted mb-2 text-sm">Write no more than {d.max_words} word{d.max_words === 1 ? "" : "s"} for each answer.</p>}
       {bank && <div className="la-bank" aria-label="Word box">{bank.map((w) => <span key={w} className="la-chip la-chip-blue">{w}</span>)}</div>}
       {notes ? <div className="la-notes">{d.title && <p className="font-bold" style={{ fontFamily: "inherit" }}>{d.title}</p>}{body}</div> : body}
     </div>

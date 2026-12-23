@@ -1,4 +1,4 @@
-"""Builds Englideas Listening Academy lessons from listening-content/lessons/*.json.
+"""Builds Listening Academy lessons from listening-content/lessons/*.json.
 
 For every lesson it synthesises each line with Kokoro TTS (Apache-2.0), joins the lines
 with short pauses, writes public/listening/audio/<slug>.mp3 and a build file with exact

@@ -86,10 +86,15 @@ export default function LessonRunner(p: Props) {
           sections={p.sections} speakers={speakerNames} maxPlays={p.settings.exam_max_plays ?? 2} allowPause={p.settings.exam_allow_pause ?? false}
           startAt={p.startAt} onListened={(s) => { listened.current = s; }} onPosition={!exam && !result ? (s) => { saveProgress(p.lessonId, s); } : undefined}
         />
+        {left != null && !result && (
+          <div className="la-card la-card-tight mt-2 hidden items-center justify-between lg:flex" aria-hidden>
+            <b>⏱ Time left</b><span className="text-xl font-extrabold">{fmtTime(left)}</span>
+          </div>
+        )}
       </div>
 
       {left != null && !result && (
-        <div className="la-card la-card-tight flex items-center justify-between" role="timer" aria-live={left < 60 ? "assertive" : "off"} style={left < 60 ? { borderColor: "var(--la-danger)" } : undefined}>
+        <div className="la-card la-card-tight sticky top-[64px] z-10 flex items-center justify-between lg:hidden" role="timer" aria-live={left < 60 ? "assertive" : "off"} style={left < 60 ? { borderColor: "var(--la-danger)" } : undefined}>
           <b>⏱ Time left</b><span className="text-xl font-extrabold">{fmtTime(left)}</span>
         </div>
       )}

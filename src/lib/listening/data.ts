@@ -1,12 +1,12 @@
 import type { SupabaseClient } from "@supabase/supabase-js";
-import { BANDS, LEVELS, type Category, type LessonCardData, type QuestionType } from "@/lib/listening/types";
+import { BANDS, LEVELS, countItems, type Category, type LessonCardData, type Question, type QuestionType } from "@/lib/listening/types";
 
 const CARD_FIELDS =
-  "id,slug,title,summary,level,duration_band,duration_sec,content_type,accent,difficulty,exam,status,featured,media,created_at,listening_lesson_categories(category),listening_questions(type)";
+  "id,slug,title,summary,level,duration_band,duration_sec,content_type,accent,difficulty,exam,status,featured,media,created_at,listening_lesson_categories(category),listening_questions(type,data)";
 
 type Row = Omit<LessonCardData, "question_count" | "categories"> & {
   listening_lesson_categories: { category: string }[];
-  listening_questions: { type: QuestionType }[];
+  listening_questions: Pick<Question, "type" | "data">[];
 };
 
 export type Library = (LessonCardData & { question_types: QuestionType[]; attempts: number })[];
@@ -27,7 +27,7 @@ export async function loadLibrary(supabase: SupabaseClient, userId: string, incl
   return (data ?? []).map((r) => ({
     ...r,
     categories: r.listening_lesson_categories.map((c) => c.category),
-    question_count: r.listening_questions.length,
+    question_count: r.listening_questions.reduce((n, q) => n + countItems(q as Question), 0),
     question_types: [...new Set(r.listening_questions.map((x) => x.type))],
     best: best.has(r.id) ? best.get(r.id)! : null,
     attempts: pop.get(r.id) ?? 0,

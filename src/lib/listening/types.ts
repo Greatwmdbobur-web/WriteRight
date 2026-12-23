@@ -143,3 +143,17 @@ export function ieltsBand(correct: number): string {
   const n = Math.floor(correct);
   return IELTS_BANDS.find(([lo, hi]) => n >= lo && n <= hi)?.[2] ?? "below 2.5";
 }
+
+/** How many scored items a question holds (a gap text with 4 gaps counts as 4). */
+export function countItems(q: Question): number {
+  const d = q.data;
+  switch (q.type) {
+    case "multiple_choice": return 1;
+    case "true_false_not_given": return d.statements?.length ?? 1;
+    case "ordering": return d.events?.length ?? 1;
+    case "dictation": return 1;
+    case "gap_fill": case "sentence_completion": case "note_completion": case "summary_completion":
+      return (d.text?.match(/\[\[[^\]]+\]\]/g) ?? []).length || 1;
+    default: return d.items?.length ?? 1;
+  }
+}
