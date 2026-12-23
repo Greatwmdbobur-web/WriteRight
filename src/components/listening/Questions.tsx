@@ -378,9 +378,15 @@ export function answeredCount(questions: Question[], responses: Responses): { do
   let done = 0, total = 0;
   for (const q of questions) {
     const v = (responses[String(q.id)] ?? {}) as R;
-    if (q.type === "multiple_choice" || q.type === "dictation" || q.type === "ordering") {
+    if (q.type === "ordering") {
+      const n = countItems(q);
+      total += n;
+      if (Array.isArray(v.order)) done += n;
+      continue;
+    }
+    if (q.type === "multiple_choice" || q.type === "dictation") {
       total += 1;
-      if (q.type === "ordering" ? Array.isArray(v.order) : q.type === "dictation" ? String(v.text ?? "").trim() !== "" : Array.isArray(v.q) ? (v.q as string[]).length > 0 : !!v.q) done += 1;
+      if (q.type === "dictation" ? String(v.text ?? "").trim() !== "" : Array.isArray(v.q) ? (v.q as string[]).length > 0 : !!v.q) done += 1;
       continue;
     }
     const ids = q.type === "true_false_not_given" ? (q.data.statements ?? []).map((s) => s.id)
