@@ -1,0 +1,534 @@
+{
+ "slug": "b1-the-language-exchange",
+ "title": "The Language Exchange",
+ "summary": "Nodira, a student in Tashkent, meets Ben, an American who is learning Uzbek. They agree how their language exchange will work: how long, how to correct mistakes and what to talk about.",
+ "level": "B1",
+ "content_type": "conversation",
+ "accent": "mixed",
+ "categories": [
+  "education",
+  "conversations",
+  "culture-traditions"
+ ],
+ "pre_listening": {
+  "intro": "In a language exchange, two people help each other: each one practises the other person's language. You will hear Nodira and Ben at their first meeting in a café in Tashkent.",
+  "warmup": [
+   "Have you ever practised English with a native speaker? How did it go?",
+   "Do you like it when someone corrects your mistakes while you are speaking?"
+  ],
+  "prediction": [
+   "What rules do you think Nodira and Ben will agree on?"
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Do you agree that mistakes should be corrected at the end, not during speaking? Why?",
+   "What would you teach a foreigner who is learning Uzbek first?"
+  ],
+  "speaking": [
+   "With a partner, plan a language exchange. Agree on the time, the rules for mistakes and three topics to talk about."
+  ],
+  "writing": "Write a short post (80–100 words) for a language exchange website. Say who you are, what language you can teach and what you want to practise.",
+  "critical": [
+   "Nodira's first exchange failed because they spoke only English. Why do you think this happens so often?"
+  ]
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 3,
+ "duration_band": "short",
+ "duration_sec": 140,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "N",
+   "name": "Nodira",
+   "role": "University student in Tashkent",
+   "accent": "british"
+  },
+  {
+   "id": "B",
+   "name": "Ben",
+   "role": "American English teaching assistant",
+   "accent": "american"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/b1-the-language-exchange.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 5.29,
+   "speaker": "N"
+  },
+  {
+   "start": 6.04,
+   "end": 9.65,
+   "speaker": "B"
+  },
+  {
+   "start": 10.4,
+   "end": 15.63,
+   "speaker": "N"
+  },
+  {
+   "start": 16.38,
+   "end": 22.33,
+   "speaker": "B"
+  },
+  {
+   "start": 23.08,
+   "end": 36.62,
+   "speaker": "N"
+  },
+  {
+   "start": 37.37,
+   "end": 43.35,
+   "speaker": "B"
+  },
+  {
+   "start": 44.1,
+   "end": 50.18,
+   "speaker": "N"
+  },
+  {
+   "start": 50.93,
+   "end": 55.9,
+   "speaker": "B"
+  },
+  {
+   "start": 56.65,
+   "end": 66.65,
+   "speaker": "N"
+  },
+  {
+   "start": 67.4,
+   "end": 78.82,
+   "speaker": "B"
+  },
+  {
+   "start": 79.57,
+   "end": 84.24,
+   "speaker": "N"
+  },
+  {
+   "start": 84.99,
+   "end": 95.72,
+   "speaker": "B"
+  },
+  {
+   "start": 96.47,
+   "end": 109.29,
+   "speaker": "N"
+  },
+  {
+   "start": 110.04,
+   "end": 117.19,
+   "speaker": "B"
+  },
+  {
+   "start": 117.94,
+   "end": 125.38,
+   "speaker": "N"
+  },
+  {
+   "start": 126.13,
+   "end": 131.89,
+   "speaker": "B"
+  },
+  {
+   "start": 132.64,
+   "end": 134.95,
+   "speaker": "N"
+  },
+  {
+   "start": 135.7,
+   "end": 139.64,
+   "speaker": "B"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 5.29,
+   "speaker": "N",
+   "text": "Hi, are you Ben? I'm Nodira, from the language exchange website."
+  },
+  {
+   "start": 6.04,
+   "end": 9.65,
+   "speaker": "B",
+   "text": "Yes, hi! Assalomu alaykum. Did I say that right?"
+  },
+  {
+   "start": 10.4,
+   "end": 15.63,
+   "speaker": "N",
+   "text": "Very good! Your pronunciation is better than you think. Shall we sit by the window?"
+  },
+  {
+   "start": 16.38,
+   "end": 22.33,
+   "speaker": "B",
+   "text": "Sure. So, this is my first language exchange, so I'm a bit nervous. How should we organise it?"
+  },
+  {
+   "start": 23.08,
+   "end": 36.62,
+   "speaker": "N",
+   "text": "Well, I did one last year with a girl from Germany. We spoke English for half the time and German for the other half. But it didn't really work, because we always forgot to switch, and we spoke English the whole time."
+  },
+  {
+   "start": 37.37,
+   "end": 43.35,
+   "speaker": "B",
+   "text": "Okay, so we need a timer. How about thirty minutes in Uzbek, then thirty minutes in English?"
+  },
+  {
+   "start": 44.1,
+   "end": 50.18,
+   "speaker": "N",
+   "text": "Perfect. And I think we should start with Uzbek, because if we start with English, we'll never stop."
+  },
+  {
+   "start": 50.93,
+   "end": 55.9,
+   "speaker": "B",
+   "text": "Ha, fair enough. What about mistakes? Should we correct each other all the time?"
+  },
+  {
+   "start": 56.65,
+   "end": 66.65,
+   "speaker": "N",
+   "text": "Not all the time, please. It's really hard to speak if someone stops you after every sentence. Maybe you could write down my mistakes and we look at them at the end?"
+  },
+  {
+   "start": 67.4,
+   "end": 78.82,
+   "speaker": "B",
+   "text": "Good idea. I'll keep a list on my phone. But please correct my pronunciation immediately. That's my biggest problem. People in the market just look at me in a confused way."
+  },
+  {
+   "start": 79.57,
+   "end": 84.24,
+   "speaker": "N",
+   "text": "Deal. So why are you learning Uzbek? Most foreigners here learn Russian."
+  },
+  {
+   "start": 84.99,
+   "end": 95.72,
+   "speaker": "B",
+   "text": "I'm working at a school in Tashkent for a year, and the kids speak Uzbek to each other all the time. I want to understand them. And my host family is really patient with me."
+  },
+  {
+   "start": 96.47,
+   "end": 109.29,
+   "speaker": "N",
+   "text": "That's lovely. For me, it's for my exam. I'm taking IELTS in May, and my speaking score is the lowest. I can read and write quite well, but when I speak, I panic and forget simple words."
+  },
+  {
+   "start": 110.04,
+   "end": 117.19,
+   "speaker": "B",
+   "text": "Then we should talk about the kinds of topics you'll get in the exam. Hometown, studies, technology, that kind of thing."
+  },
+  {
+   "start": 117.94,
+   "end": 125.38,
+   "speaker": "N",
+   "text": "Yes, please. And in return, I can teach you useful phrases for the market. Like how to ask for a better price."
+  },
+  {
+   "start": 126.13,
+   "end": 131.89,
+   "speaker": "B",
+   "text": "That's exactly what I need. Okay, the timer's on. Thirty minutes of Uzbek. You start."
+  },
+  {
+   "start": 132.64,
+   "end": 134.95,
+   "speaker": "N",
+   "text": "Yaxshi. Qalaysiz, Ben?"
+  },
+  {
+   "start": 135.7,
+   "end": 139.64,
+   "speaker": "B",
+   "text": "Yaxshi, rahmat. Oh no, I've already forgotten everything else."
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "type": "true_false_not_given",
+   "prompt": "Do these statements agree with the conversation? Choose True, False or Not Given.",
+   "data": {
+    "mode": "tfng",
+    "statements": [
+     {
+      "id": "1",
+      "text": "Nodira's language exchange last year was a big success."
+     },
+     {
+      "id": "2",
+      "text": "Nodira wants to begin with Uzbek."
+     },
+     {
+      "id": "3",
+      "text": "Ben has studied Uzbek for two years."
+     },
+     {
+      "id": "4",
+      "text": "Ben wants his pronunciation mistakes corrected straight away."
+     },
+     {
+      "id": "5",
+      "text": "Nodira finds speaking harder than reading and writing."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "F"
+     ],
+     "2": [
+      "T"
+     ],
+     "3": [
+      "NG"
+     ],
+     "4": [
+      "T"
+     ],
+     "5": [
+      "T"
+     ]
+    }
+   },
+   "explanation": "1: \"it didn't really work, because we always forgot to switch\". 2: \"I think we should start with Uzbek\". 3: Ben is working in Tashkent \"for a year\", but we are not told how long he has studied Uzbek. 4: \"please correct my pronunciation immediately\". 5: \"I can read and write quite well, but when I speak, I panic\"."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "How will Ben correct Nodira's mistakes?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "He will stop her after every sentence."
+     },
+     {
+      "id": "b",
+      "text": "He will note them down and they will discuss them later."
+     },
+     {
+      "id": "c",
+      "text": "He will send her a list by email after the meeting."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "Nodira asks: \"Maybe you could write down my mistakes and we look at them at the end?\" Ben agrees: \"I'll keep a list on my phone.\" She says stopping after every sentence makes speaking \"really hard\", and email is not mentioned."
+  },
+  {
+   "type": "matching_speakers",
+   "prompt": "Who gives this reason or information? Choose Nodira (N) or Ben (B).",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "needs the language to understand children at work"
+     },
+     {
+      "id": "2",
+      "text": "has an exam in May"
+     },
+     {
+      "id": "3",
+      "text": "suggests using a timer"
+     },
+     {
+      "id": "4",
+      "text": "offers to teach phrases for shopping"
+     },
+     {
+      "id": "5",
+      "text": "suggests talking about typical exam topics"
+     }
+    ],
+    "options": [
+     {
+      "id": "N",
+      "text": "Nodira"
+     },
+     {
+      "id": "B",
+      "text": "Ben"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "B"
+     ],
+     "2": [
+      "N"
+     ],
+     "3": [
+      "B"
+     ],
+     "4": [
+      "N"
+     ],
+     "5": [
+      "B"
+     ]
+    }
+   },
+   "explanation": "Ben: \"the kids speak Uzbek to each other all the time. I want to understand them\", \"we need a timer\" and \"we should talk about the kinds of topics you'll get in the exam\". Nodira: \"I'm taking IELTS in May\" and \"I can teach you useful phrases for the market\"."
+  },
+  {
+   "type": "gap_fill",
+   "prompt": "Complete the sentences with ONE word from the conversation.",
+   "data": {
+    "max_words": 1,
+    "text": "Ben says he feels a bit [[1]] because it is his first exchange.\nNodira's partner last year came from [[2]].\nBen thinks his host family is very [[3]].\nWhen Nodira speaks English, she sometimes [[4]] and forgets simple words."
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "nervous"
+     ],
+     "2": [
+      "Germany"
+     ],
+     "3": [
+      "patient"
+     ],
+     "4": [
+      "panics",
+      "panic"
+     ]
+    }
+   },
+   "explanation": "\"I'm a bit nervous\" / \"a girl from Germany\" / \"my host family is really patient with me\" / \"when I speak, I panic and forget simple words\"."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "pronunciation",
+   "pos": "noun",
+   "definition": "the way you say the sounds of a word",
+   "uzbek": "talaffuz",
+   "example": "Your pronunciation is better than you think.",
+   "ipa": "/prəˌnʌnsiˈeɪʃən/",
+   "collocations": [
+    "good pronunciation",
+    "correct someone's pronunciation"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "switch",
+   "pos": "verb",
+   "definition": "to change from one thing to another",
+   "uzbek": "almashtirmoq, o'tmoq",
+   "example": "We always forgot to switch.",
+   "ipa": "/swɪtʃ/",
+   "collocations": [
+    "switch to English",
+    "switch languages"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "fair enough",
+   "pos": "phrase",
+   "definition": "used to say that something is reasonable",
+   "uzbek": "to'g'ri, mantiqan to'g'ri",
+   "example": "Ha, fair enough.",
+   "ipa": "/ˌfeər ɪˈnʌf/",
+   "collocations": [
+    "that's fair enough",
+    "fair enough, let's..."
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "confused",
+   "pos": "adjective",
+   "definition": "not able to understand something",
+   "uzbek": "sarosimaga tushgan, tushunmagan",
+   "example": "People just look at me in a confused way.",
+   "ipa": "/kənˈfjuːzd/",
+   "collocations": [
+    "look confused",
+    "get confused"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "patient",
+   "pos": "adjective",
+   "definition": "able to wait or help calmly without getting angry",
+   "uzbek": "sabrli",
+   "example": "My host family is really patient with me.",
+   "ipa": "/ˈpeɪʃənt/",
+   "collocations": [
+    "patient with someone",
+    "be patient"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "panic",
+   "pos": "verb",
+   "definition": "to suddenly feel so afraid that you cannot think clearly",
+   "uzbek": "vahimaga tushmoq, sarosimaga tushmoq",
+   "example": "When I speak, I panic and forget simple words.",
+   "ipa": "/ˈpænɪk/",
+   "collocations": [
+    "don't panic",
+    "start to panic"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "in return",
+   "pos": "phrase",
+   "definition": "as a way of giving something back",
+   "uzbek": "evaziga, buning o'rniga",
+   "example": "In return, I can teach you useful phrases.",
+   "ipa": "/ɪn rɪˈtɜːn/",
+   "collocations": [
+    "in return for something",
+    "give something in return"
+   ],
+   "cefr": "B1",
+   "approved": true
+  }
+ ]
+}

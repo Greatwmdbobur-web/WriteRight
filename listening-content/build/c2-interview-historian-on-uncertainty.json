@@ -1,0 +1,825 @@
+{
+ "slug": "c2-interview-historian-on-uncertainty",
+ "title": "A Historian on What We Can't Know",
+ "summary": "A historian of Central Asian trade explains how she works with gaps, silences and biased sources, and why words like \"perhaps\" are a sign of honesty, not weakness.",
+ "level": "C2",
+ "content_type": "interview",
+ "accent": "mixed",
+ "categories": [
+  "history",
+  "interviews"
+ ],
+ "pre_listening": {
+  "intro": "You will hear a radio interview with a historian (a fictional guest) whose book is based on the account books of a cotton-trading family in the Fergana Valley. She explains how historians deal with missing evidence, biased sources and uncertainty.",
+  "warmup": [
+   "If a diary from 1890 survived in your family, what could it tell you, and what could it not tell you?",
+   "Why might some groups of people be missing from old written records?"
+  ],
+  "prediction": [
+   "The historian talks about \"the argument from silence\". What do you think this means?"
+  ],
+  "tips": [
+   "Listen for how she qualifies her claims: \"as far as I can tell\", \"it seems likely\", \"in some ways\".",
+   "Notice examples: each one supports a general point about method."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Nazarova says an archive is \"never a neutral sample of the past\". Whose lives in your country's history are least well recorded, and why?",
+   "Is it ever acceptable for a history book to say \"we don't know\"? Would that make you trust it more or less?"
+  ],
+  "speaking": [
+   "Choose an old object or document from your family. In two minutes, explain who made it, for whom, and why it survived."
+  ],
+  "writing": "Write 250-300 words explaining the difference between \"absence of evidence\" and \"evidence of absence\", using one example of your own.",
+  "critical": [
+   "Nazarova rejects both \"we can know exactly what happened\" and \"it's all interpretation\". How convincing is her middle position? What would a critic say?"
+  ]
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 5,
+ "duration_band": "medium",
+ "duration_sec": 303,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Nathan Cole",
+   "role": "Radio presenter",
+   "accent": "american"
+  },
+  {
+   "id": "B",
+   "name": "Doctor Farida Nazarova",
+   "role": "Historian of nineteenth-century Central Asia",
+   "accent": "british"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/c2-interview-historian-on-uncertainty.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 21.12,
+   "speaker": "A"
+  },
+  {
+   "start": 21.67,
+   "end": 28.61,
+   "speaker": "B"
+  },
+  {
+   "start": 29.16,
+   "end": 36.22,
+   "speaker": "A"
+  },
+  {
+   "start": 36.77,
+   "end": 48.01,
+   "speaker": "B"
+  },
+  {
+   "start": 48.31,
+   "end": 58.19,
+   "speaker": "B"
+  },
+  {
+   "start": 58.74,
+   "end": 60.85,
+   "speaker": "A"
+  },
+  {
+   "start": 61.4,
+   "end": 74.88,
+   "speaker": "B"
+  },
+  {
+   "start": 75.18,
+   "end": 85.36,
+   "speaker": "B"
+  },
+  {
+   "start": 85.91,
+   "end": 87.29,
+   "speaker": "A"
+  },
+  {
+   "start": 87.84,
+   "end": 99.11,
+   "speaker": "B"
+  },
+  {
+   "start": 99.41,
+   "end": 115.41,
+   "speaker": "B"
+  },
+  {
+   "start": 115.96,
+   "end": 119.35,
+   "speaker": "A"
+  },
+  {
+   "start": 119.9,
+   "end": 131.68,
+   "speaker": "B"
+  },
+  {
+   "start": 131.98,
+   "end": 138.4,
+   "speaker": "B"
+  },
+  {
+   "start": 138.7,
+   "end": 152.86,
+   "speaker": "B"
+  },
+  {
+   "start": 153.41,
+   "end": 156.72,
+   "speaker": "A"
+  },
+  {
+   "start": 157.27,
+   "end": 167.02,
+   "speaker": "B"
+  },
+  {
+   "start": 167.32,
+   "end": 180.16,
+   "speaker": "B"
+  },
+  {
+   "start": 180.46,
+   "end": 193.77,
+   "speaker": "B"
+  },
+  {
+   "start": 194.32,
+   "end": 197.55,
+   "speaker": "A"
+  },
+  {
+   "start": 198.1,
+   "end": 205.6,
+   "speaker": "B"
+  },
+  {
+   "start": 205.9,
+   "end": 223.76,
+   "speaker": "B"
+  },
+  {
+   "start": 224.31,
+   "end": 229.07,
+   "speaker": "A"
+  },
+  {
+   "start": 229.62,
+   "end": 241.97,
+   "speaker": "B"
+  },
+  {
+   "start": 242.27,
+   "end": 256.93,
+   "speaker": "B"
+  },
+  {
+   "start": 257.48,
+   "end": 262.66,
+   "speaker": "A"
+  },
+  {
+   "start": 263.21,
+   "end": 274.6,
+   "speaker": "B"
+  },
+  {
+   "start": 274.9,
+   "end": 283.67,
+   "speaker": "B"
+  },
+  {
+   "start": 284.22,
+   "end": 288.64,
+   "speaker": "A"
+  },
+  {
+   "start": 289.19,
+   "end": 298.3,
+   "speaker": "B"
+  },
+  {
+   "start": 298.85,
+   "end": 301.98,
+   "speaker": "A"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 21.12,
+   "speaker": "A",
+   "text": "Welcome back to The Long View. My guest today is Doctor Farida Nazarova, a historian of trade and everyday life in nineteenth-century Central Asia. Her new book is about a single family of cotton traders, and, unusually, a large part of it is about what she doesn't know. Farida, welcome."
+  },
+  {
+   "start": 21.67,
+   "end": 28.61,
+   "speaker": "B",
+   "text": "Thank you, Nathan. It's lovely to be here, and yes, I'm aware that a book about ignorance is a slightly odd thing to celebrate."
+  },
+  {
+   "start": 29.16,
+   "end": 36.22,
+   "speaker": "A",
+   "text": "Let's start there. Most people imagine that a historian's job is to find out what happened. Is that wrong?"
+  },
+  {
+   "start": 36.77,
+   "end": 48.01,
+   "speaker": "B",
+   "text": "It's not wrong so much as incomplete. Finding out what happened is the ambition. But in practice, most of my working life is spent deciding what can responsibly be said on the basis of what has survived."
+  },
+  {
+   "start": 48.31,
+   "end": 58.19,
+   "speaker": "B",
+   "text": "Those are rather different tasks. The first sounds like detective work, where the truth is out there waiting to be found. The second is closer to a negotiation with the evidence."
+  },
+  {
+   "start": 58.74,
+   "end": 60.85,
+   "speaker": "A",
+   "text": "And what has survived, in your case?"
+  },
+  {
+   "start": 61.4,
+   "end": 74.88,
+   "speaker": "B",
+   "text": "Seventeen account books, kept by a family in a small market town in the Fergana Valley, between roughly the eighteen seventies and the early nineteen hundreds. They were found in the nineteen eighties, wrapped in cloth inside a wall that was being repaired."
+  },
+  {
+   "start": 75.18,
+   "end": 85.36,
+   "speaker": "B",
+   "text": "They record debts, loans, the prices of cotton and grain, payments to carters, gifts at weddings. It's an extraordinary source. And it's also, in some ways, a deeply misleading one."
+  },
+  {
+   "start": 85.91,
+   "end": 87.29,
+   "speaker": "A",
+   "text": "Misleading how?"
+  },
+  {
+   "start": 87.84,
+   "end": 99.11,
+   "speaker": "B",
+   "text": "Well, an archive is never a neutral sample of the past. What gets written down depends on who could write, and on what they thought was worth recording. What gets kept depends on who had a dry wall, so to speak."
+  },
+  {
+   "start": 99.41,
+   "end": 115.41,
+   "speaker": "B",
+   "text": "These books were written by the men of the family, about transactions. So the women of the household, who, as far as I can tell, did much of the spinning the business depended on, appear almost entirely as a single line: household expenses. Their labour is in the books, but only as an absence."
+  },
+  {
+   "start": 115.96,
+   "end": 119.35,
+   "speaker": "A",
+   "text": "So how do you write about people the source doesn't mention?"
+  },
+  {
+   "start": 119.9,
+   "end": 131.68,
+   "speaker": "B",
+   "text": "Carefully. This is where historians have to be strict with themselves about what's sometimes called the argument from silence. The fact that something isn't mentioned only counts as evidence if we'd expect the source to mention it."
+  },
+  {
+   "start": 131.98,
+   "end": 138.4,
+   "speaker": "B",
+   "text": "These books never mention the weather. That doesn't mean there were no bad harvests. It means account books aren't diaries."
+  },
+  {
+   "start": 138.7,
+   "end": 152.86,
+   "speaker": "B",
+   "text": "But in one year, the price of grain is recorded every week, and for three months it barely moves, while loans to neighbours suddenly double. Now that stillness in the prices is telling me something, because a price list is exactly the kind of source that would show a shock."
+  },
+  {
+   "start": 153.41,
+   "end": 156.72,
+   "speaker": "A",
+   "text": "What about bias? Every source has a point of view."
+  },
+  {
+   "start": 157.27,
+   "end": 167.02,
+   "speaker": "B",
+   "text": "Of course, and I'd be suspicious of any historian who claimed to have found an unbiased one. The question isn't whether a source is biased but how, and whether the bias can be put to work."
+  },
+  {
+   "start": 167.32,
+   "end": 180.16,
+   "speaker": "B",
+   "text": "Take the European travellers who passed through the region in the same period. Many of them wrote with confident assumptions about the people they met, some of which are frankly embarrassing to read now. It would be easy to throw those accounts away."
+  },
+  {
+   "start": 180.46,
+   "end": 193.77,
+   "speaker": "B",
+   "text": "But historians learn to read against the grain, which means reading a text for what it reveals without meaning to. A traveller complaining that he couldn't change his money on a Friday is, quite by accident, telling me about the rhythm of the market week."
+  },
+  {
+   "start": 194.32,
+   "end": 197.55,
+   "speaker": "A",
+   "text": "You also check sources against each other, presumably."
+  },
+  {
+   "start": 198.1,
+   "end": 205.6,
+   "speaker": "B",
+   "text": "Yes, we call it triangulation, and it's essential, but it has a trap in it. Two sources only confirm each other if they're independent."
+  },
+  {
+   "start": 205.9,
+   "end": 223.76,
+   "speaker": "B",
+   "text": "I once spent a very happy week believing that two travellers, twenty years apart, agreed on the size of the town's bazaar. Then I noticed that their descriptions shared a rather unusual comparison with a beehive. The later writer had simply copied the earlier one. So I had one witness, not two, and a lesson in humility."
+  },
+  {
+   "start": 224.31,
+   "end": 229.07,
+   "speaker": "A",
+   "text": "Some listeners might say that once you start filling gaps, you're writing fiction."
+  },
+  {
+   "start": 229.62,
+   "end": 241.97,
+   "speaker": "B",
+   "text": "I understand the worry, but I'd draw the line differently. Historians do use imagination, but it's a disciplined imagination. I can say it seems likely that the women spun at home, and I can explain why I think so."
+  },
+  {
+   "start": 242.27,
+   "end": 256.93,
+   "speaker": "B",
+   "text": "What I can't do is tell you what one of those women felt on a particular evening. A novelist can do that, legitimately. I can't, and I shouldn't pretend to. Words like perhaps and probably aren't a sign of weakness in a history book. They're the discipline being honest about itself."
+  },
+  {
+   "start": 257.48,
+   "end": 262.66,
+   "speaker": "A",
+   "text": "Doesn't that make history rather unsatisfying for the public? People want verdicts."
+  },
+  {
+   "start": 263.21,
+   "end": 274.6,
+   "speaker": "B",
+   "text": "They do, and I'm sympathetic. But the opposite mistake worries me just as much. There's a fashionable shrug that says, well, it's all interpretation, nobody can really know anything. That isn't true either."
+  },
+  {
+   "start": 274.9,
+   "end": 283.67,
+   "speaker": "B",
+   "text": "Uncertainty comes in degrees. Some claims rest on several independent sources; others on one doubtful line. The skill is in saying which is which."
+  },
+  {
+   "start": 284.22,
+   "end": 288.64,
+   "speaker": "A",
+   "text": "Finally, what would you say to a student opening an archive for the first time?"
+  },
+  {
+   "start": 289.19,
+   "end": 298.3,
+   "speaker": "B",
+   "text": "Ask three questions of every document. Who made it? For whom? And why did it survive when so much else didn't? If you can answer those, you're already doing history."
+  },
+  {
+   "start": 298.85,
+   "end": 301.98,
+   "speaker": "A",
+   "text": "Doctor Farida Nazarova, thank you very much."
+  }
+ ],
+ "sections": [
+  {
+   "title": "Part 1: What historians actually do",
+   "start": 0.6,
+   "end": 85.36
+  },
+  {
+   "title": "Part 2: Silence and bias",
+   "start": 85.36,
+   "end": 193.77
+  },
+  {
+   "title": "Part 3: Checking and imagining",
+   "start": 193.77,
+   "end": 256.93
+  },
+  {
+   "title": "Part 4: Degrees of certainty",
+   "start": 256.93,
+   "end": 302.78
+  }
+ ],
+ "questions": [
+  {
+   "type": "multiple_choice",
+   "prompt": "According to Nazarova, what takes up most of a historian's working time?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Searching for hidden documents, much as a detective would."
+     },
+     {
+      "id": "b",
+      "text": "Judging which claims the surviving evidence can responsibly support."
+     },
+     {
+      "id": "c",
+      "text": "Negotiating with archives and owners for access to sources."
+     },
+     {
+      "id": "d",
+      "text": "Correcting the mistakes made by earlier historians."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"Most of my working life is spent deciding what can responsibly be said on the basis of what has survived.\" Option a is the image she says is incomplete (\"sounds like detective work\"). Option c twists her phrase \"a negotiation with the evidence\", which is a metaphor, not literal negotiation. Option d is never mentioned."
+  },
+  {
+   "type": "sentence_completion",
+   "prompt": "Complete the sentences. Write NO MORE THAN TWO WORDS for each answer.",
+   "data": {
+    "max_words": 2,
+    "text": "The account books were discovered inside a [[1]] that was being repaired.\nThe women's work appears in the books only as a line for [[2]] expenses.\nNazarova realised one traveller had copied another because both compared the bazaar to a [[3]]."
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "wall",
+      "a wall"
+     ],
+     "2": [
+      "household"
+     ],
+     "3": [
+      "beehive",
+      "a beehive",
+      "bee hive"
+     ]
+    }
+   },
+   "explanation": "\"Wrapped in cloth inside a wall that was being repaired.\" / \"appear almost entirely as a single line: household expenses\" / \"their descriptions shared a rather unusual comparison with a beehive\"."
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Do the statements agree with what Nazarova says? Choose True, False or Not Given.",
+   "data": {
+    "mode": "tfng",
+    "statements": [
+     {
+      "id": "1",
+      "text": "The account books cover a period of more than twenty years."
+     },
+     {
+      "id": "2",
+      "text": "Because the books never mention the weather, Nazarova concludes that the harvests were generally good."
+     },
+     {
+      "id": "3",
+      "text": "In the year she describes, loans to neighbours rose sharply while grain prices hardly changed."
+     },
+     {
+      "id": "4",
+      "text": "Nazarova has previously published a study of European travel writing."
+     },
+     {
+      "id": "5",
+      "text": "She thinks the European travellers' accounts are too prejudiced to be useful."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "T"
+     ],
+     "2": [
+      "F"
+     ],
+     "3": [
+      "T"
+     ],
+     "4": [
+      "NG"
+     ],
+     "5": [
+      "F"
+     ]
+    }
+   },
+   "explanation": "1: the books run from \"roughly the eighteen seventies\" to \"the early nineteen hundreds\", about thirty years. 2: she says the opposite: \"That doesn't mean there were no bad harvests. It means account books aren't diaries.\" 3: the price \"barely moves, while loans to neighbours suddenly double\". 4: her earlier publications are never mentioned. 5: \"It would be easy to throw those accounts away. But historians learn to read against the grain\", so she does use them."
+  },
+  {
+   "type": "speaker_attitude",
+   "prompt": "What is Nazarova doing in each remark? Choose the best description.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "\"I'm aware that a book about ignorance is a slightly odd thing to celebrate.\""
+     },
+     {
+      "id": "2",
+      "text": "\"I'd be suspicious of any historian who claimed to have found an unbiased one.\""
+     },
+     {
+      "id": "3",
+      "text": "\"I once spent a very happy week believing that two travellers agreed on the size of the town's bazaar.\""
+     },
+     {
+      "id": "4",
+      "text": "\"There's a fashionable shrug that says, well, it's all interpretation.\""
+     }
+    ],
+    "options": [
+     {
+      "id": "humour",
+      "text": "making light of her own project"
+     },
+     {
+      "id": "sceptic",
+      "text": "expressing distrust of an overconfident claim"
+     },
+     {
+      "id": "error",
+      "text": "recounting a mistake of her own with gentle irony"
+     },
+     {
+      "id": "critique",
+      "text": "criticising a popular intellectual attitude"
+     },
+     {
+      "id": "praise",
+      "text": "praising another historian's method"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "humour"
+     ],
+     "2": [
+      "sceptic"
+     ],
+     "3": [
+      "error"
+     ],
+     "4": [
+      "critique"
+     ]
+    }
+   },
+   "explanation": "1: she jokes about her own book on \"what she doesn't know\". 2: the claim she distrusts is having found \"an unbiased\" source. 3: \"a very happy week\" is ironic, because she was wrong: \"The later writer had simply copied the earlier one.\" 4: the \"fashionable shrug\" is relativism, which she rejects: \"That isn't true either.\" She never praises another historian, so the last option is not used."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "What does the story of the two travellers mainly illustrate?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Travellers tended to exaggerate the size of the markets they visited."
+     },
+     {
+      "id": "b",
+      "text": "Agreement between sources proves little unless the sources are independent."
+     },
+     {
+      "id": "c",
+      "text": "Later sources are usually more reliable than earlier ones."
+     },
+     {
+      "id": "d",
+      "text": "Unusual comparisons in travel writing reveal a writer's prejudices."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"Two sources only confirm each other if they're independent.\" The shared beehive comparison showed copying, so \"I had one witness, not two\". She never says the size was exaggerated (a), and the later source was actually the copy (c). The comparison revealed copying, not prejudice (d)."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "How does Nazarova distinguish her work from a novelist's?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "A novelist may invent people's inner experience; a historian should not."
+     },
+     {
+      "id": "b",
+      "text": "A historian must avoid imagination altogether."
+     },
+     {
+      "id": "c",
+      "text": "A novelist relies on fewer and weaker sources."
+     },
+     {
+      "id": "d",
+      "text": "A historian writes about groups, while a novelist writes about individuals."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "a"
+     ]
+    }
+   },
+   "explanation": "\"What I can't do is tell you what one of those women felt on a particular evening. A novelist can do that, legitimately.\" Option b contradicts \"Historians do use imagination, but it's a disciplined imagination.\" Options c and d are not stated."
+  },
+  {
+   "type": "short_answer",
+   "prompt": "Answer the questions. Write NO MORE THAN THREE WORDS or A NUMBER.",
+   "data": {
+    "max_words": 3,
+    "items": [
+     {
+      "id": "1",
+      "text": "How many account books survived?"
+     },
+     {
+      "id": "2",
+      "text": "What could one traveller not do on a Friday?"
+     },
+     {
+      "id": "3",
+      "text": "According to Nazarova, uncertainty comes in what?"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "seventeen",
+      "17"
+     ],
+     "2": [
+      "change his money",
+      "change money",
+      "change the money"
+     ],
+     "3": [
+      "degrees",
+      "in degrees"
+     ]
+    }
+   },
+   "explanation": "\"Seventeen account books\" / \"he couldn't change his money on a Friday\" / \"Uncertainty comes in degrees.\""
+  }
+ ],
+ "vocab": [
+  {
+   "word": "archive",
+   "pos": "noun",
+   "ipa": "/ˈɑːkaɪv/",
+   "definition": "a collection of old documents and records, or the place where they are kept",
+   "uzbek": "arxiv",
+   "example": "An archive is never a neutral sample of the past.",
+   "collocations": [
+    "open an archive",
+    "archive material"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "misleading",
+   "pos": "adjective",
+   "ipa": "/ˌmɪsˈliːdɪŋ/",
+   "definition": "giving a wrong idea or impression",
+   "uzbek": "chalg'ituvchi, noto'g'ri tasavvur beradigan",
+   "example": "It's an extraordinary source, and also a deeply misleading one.",
+   "collocations": [
+    "deeply misleading",
+    "misleading information"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "transaction",
+   "pos": "noun",
+   "ipa": "/trænˈzækʃn/",
+   "definition": "an act of buying, selling, lending or paying",
+   "uzbek": "bitim, savdo amaliyoti",
+   "example": "These books were written by the men of the family, about transactions.",
+   "collocations": [
+    "financial transaction",
+    "record a transaction"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "read against the grain",
+   "pos": "idiom",
+   "ipa": "",
+   "definition": "to read a text for what it shows without the writer intending it",
+   "uzbek": "matnni muallif niyatiga zid holda o'qimoq, yashirin ma'noni izlamoq",
+   "example": "Historians learn to read against the grain.",
+   "collocations": [
+    "read a source against the grain"
+   ],
+   "cefr": "C2",
+   "approved": true
+  },
+  {
+   "word": "triangulation",
+   "pos": "noun",
+   "ipa": "/traɪˌæŋɡjuˈleɪʃn/",
+   "definition": "checking a fact by comparing several different sources",
+   "uzbek": "bir nechta manbani solishtirib tekshirish (triangulyatsiya)",
+   "example": "We call it triangulation, and it's essential.",
+   "collocations": [
+    "data triangulation",
+    "triangulation of sources"
+   ],
+   "cefr": "C2",
+   "approved": true
+  },
+  {
+   "word": "legitimately",
+   "pos": "adverb",
+   "ipa": "/lɪˈdʒɪtɪmətli/",
+   "definition": "in a way that is acceptable and fair",
+   "uzbek": "qonuniy ravishda, asosli ravishda",
+   "example": "A novelist can do that, legitimately.",
+   "collocations": [
+    "legitimately claim",
+    "quite legitimately"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "verdict",
+   "pos": "noun",
+   "ipa": "/ˈvɜːdɪkt/",
+   "definition": "a clear final decision or opinion about something",
+   "uzbek": "hukm, yakuniy xulosa",
+   "example": "People want verdicts.",
+   "collocations": [
+    "give a verdict",
+    "a final verdict"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "sympathetic",
+   "pos": "adjective",
+   "ipa": "/ˌsɪmpəˈθetɪk/",
+   "definition": "understanding another person's feelings or wishes",
+   "uzbek": "hamdard, tushunish bilan qaraydigan",
+   "example": "They do, and I'm sympathetic.",
+   "collocations": [
+    "sympathetic to",
+    "a sympathetic listener"
+   ],
+   "cefr": "B2",
+   "approved": true
+  }
+ ]
+}

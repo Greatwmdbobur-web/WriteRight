@@ -1,0 +1,583 @@
+{
+ "slug": "b1-radio-phone-in-noisy-neighbours",
+ "title": "Phone-in: Noisy Neighbours",
+ "summary": "Three listeners call a radio show about noise next door: a barking dog, a drummer and builders who start too early. How did each of them deal with the problem?",
+ "level": "B1",
+ "content_type": "interview",
+ "accent": "mixed",
+ "categories": [
+  "conversations",
+  "everyday-english"
+ ],
+ "pre_listening": {
+  "intro": "You will hear part of a radio phone-in programme. Listeners call the presenter to talk about problems with noisy neighbours.",
+  "warmup": [
+   "Do you have noisy neighbours? What kind of noise do you hear?",
+   "What is the best way to tell a neighbour about a problem?"
+  ],
+  "prediction": [
+   "The three callers have different problems. One of them is the noisy neighbour. Which problem do you think that will be?"
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Which caller handled the problem best? Why?",
+   "Gareth says most people don't know they are making noise. Do you agree?"
+  ],
+  "speaking": [
+   "Role-play: Student A is a neighbour with a noise problem, Student B is the noisy neighbour. Talk politely and find a solution together."
+  ],
+  "writing": "Write a polite note (60–90 words) to a neighbour about a noise problem. Explain the problem and suggest a solution.",
+  "critical": [
+   "Raj now pays for a studio. Should the noisy person always pay to solve the problem, or should both neighbours compromise?"
+  ]
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 3,
+ "duration_band": "short",
+ "duration_sec": 172,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "G",
+   "name": "Gareth",
+   "role": "Radio presenter",
+   "accent": "british"
+  },
+  {
+   "id": "L",
+   "name": "Linda",
+   "role": "Caller",
+   "accent": "american"
+  },
+  {
+   "id": "R",
+   "name": "Raj",
+   "role": "Caller",
+   "accent": "american"
+  },
+  {
+   "id": "F",
+   "name": "Fiona",
+   "role": "Caller",
+   "accent": "british"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/b1-radio-phone-in-noisy-neighbours.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 10.63,
+   "speaker": "G"
+  },
+  {
+   "start": 11.38,
+   "end": 27.8,
+   "speaker": "L"
+  },
+  {
+   "start": 28.55,
+   "end": 30.22,
+   "speaker": "G"
+  },
+  {
+   "start": 30.97,
+   "end": 43.77,
+   "speaker": "L"
+  },
+  {
+   "start": 44.52,
+   "end": 46.84,
+   "speaker": "G"
+  },
+  {
+   "start": 47.59,
+   "end": 58.94,
+   "speaker": "L"
+  },
+  {
+   "start": 59.69,
+   "end": 65.73,
+   "speaker": "G"
+  },
+  {
+   "start": 66.48,
+   "end": 82.93,
+   "speaker": "R"
+  },
+  {
+   "start": 83.68,
+   "end": 85.87,
+   "speaker": "G"
+  },
+  {
+   "start": 86.62,
+   "end": 101.17,
+   "speaker": "R"
+  },
+  {
+   "start": 101.92,
+   "end": 108.17,
+   "speaker": "G"
+  },
+  {
+   "start": 108.92,
+   "end": 122.77,
+   "speaker": "F"
+  },
+  {
+   "start": 123.52,
+   "end": 125.59,
+   "speaker": "G"
+  },
+  {
+   "start": 126.34,
+   "end": 140.1,
+   "speaker": "F"
+  },
+  {
+   "start": 140.85,
+   "end": 143.26,
+   "speaker": "G"
+  },
+  {
+   "start": 144.01,
+   "end": 155.94,
+   "speaker": "F"
+  },
+  {
+   "start": 156.69,
+   "end": 170.85,
+   "speaker": "G"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 10.63,
+   "speaker": "G",
+   "text": "Good evening, you're listening to Talk Back with me, Gareth. Tonight's topic is noisy neighbours, and the phones have been busy. Our first caller is Linda. Hi, Linda."
+  },
+  {
+   "start": 11.38,
+   "end": 27.8,
+   "speaker": "L",
+   "text": "Hi, Gareth. So last year a young couple moved in next door with a dog. Lovely people, but they both work all day, and the dog barked from nine in the morning until six at night. I work from home, so it was driving me crazy."
+  },
+  {
+   "start": 28.55,
+   "end": 30.22,
+   "speaker": "G",
+   "text": "What did you do?"
+  },
+  {
+   "start": 30.97,
+   "end": 43.77,
+   "speaker": "L",
+   "text": "At first, nothing. I didn't want to cause trouble. But after a month I wrote them a polite note. They were really shocked. They had no idea, because the dog was quiet whenever they were home."
+  },
+  {
+   "start": 44.52,
+   "end": 46.84,
+   "speaker": "G",
+   "text": "And did things improve?"
+  },
+  {
+   "start": 47.59,
+   "end": 58.94,
+   "speaker": "L",
+   "text": "Completely. They found a dog walker who comes at lunchtime, and now the dog's tired and happy. We're actually good friends now. I look after him sometimes."
+  },
+  {
+   "start": 59.69,
+   "end": 65.73,
+   "speaker": "G",
+   "text": "A happy ending. Thanks, Linda. Next we have Raj, who I think has a slightly different story."
+  },
+  {
+   "start": 66.48,
+   "end": 82.93,
+   "speaker": "R",
+   "text": "Yeah, Gareth, I'm the noisy neighbour. I play the drums. I used to practise in my apartment every evening, and one day the woman downstairs knocked on my door. She wasn't angry, but she looked exhausted. She said her baby couldn't sleep."
+  },
+  {
+   "start": 83.68,
+   "end": 85.87,
+   "speaker": "G",
+   "text": "Oh dear. How did you feel?"
+  },
+  {
+   "start": 86.62,
+   "end": 101.17,
+   "speaker": "R",
+   "text": "Terrible, honestly. I'd never thought about it. So now I use an electric drum kit with headphones at home, and at weekends I rent a music studio by the hour. It costs money, but I feel much better about it."
+  },
+  {
+   "start": 101.92,
+   "end": 108.17,
+   "speaker": "G",
+   "text": "That's very thoughtful of you, Raj. Our last caller is Fiona. Fiona, you sound a bit stressed."
+  },
+  {
+   "start": 108.92,
+   "end": 122.77,
+   "speaker": "F",
+   "text": "I am, Gareth. The house next to mine is being completely rebuilt, and the builders start at seven o'clock, even on Saturdays. Drilling, hammering, loud radios. It's been going on for three months."
+  },
+  {
+   "start": 123.52,
+   "end": 125.59,
+   "speaker": "G",
+   "text": "Have you spoken to them?"
+  },
+  {
+   "start": 126.34,
+   "end": 140.1,
+   "speaker": "F",
+   "text": "I tried, but the builders just said they were following orders, and the owner lives abroad. So I contacted the local council. In our town, builders aren't allowed to start before eight on a Saturday."
+  },
+  {
+   "start": 140.85,
+   "end": 143.26,
+   "speaker": "G",
+   "text": "And what did the council say?"
+  },
+  {
+   "start": 144.01,
+   "end": 155.94,
+   "speaker": "F",
+   "text": "They asked me to keep a noise diary for two weeks, writing down the times and the type of noise. I've done that, and I sent it last Monday. Now I'm waiting for an answer."
+  },
+  {
+   "start": 156.69,
+   "end": 170.85,
+   "speaker": "G",
+   "text": "Well, good luck, Fiona. You know, listeners, all three stories have one thing in common. Talk first, and stay calm. Most people simply don't know they're making a noise. And if talking doesn't work, keep a record before you complain."
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "type": "matching_information",
+   "prompt": "Which caller says this? Choose Linda (a), Raj (b) or Fiona (c). You can use a letter more than once.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "The caller told the neighbours about the problem in writing."
+     },
+     {
+      "id": "2",
+      "text": "The person they need to speak to is in another country."
+     },
+     {
+      "id": "3",
+      "text": "Someone came to the door to talk about the noise."
+     },
+     {
+      "id": "4",
+      "text": "The problem is not solved yet."
+     },
+     {
+      "id": "5",
+      "text": "The neighbours became friends."
+     }
+    ],
+    "options": [
+     {
+      "id": "a",
+      "text": "Linda"
+     },
+     {
+      "id": "b",
+      "text": "Raj"
+     },
+     {
+      "id": "c",
+      "text": "Fiona"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "a"
+     ],
+     "2": [
+      "c"
+     ],
+     "3": [
+      "b"
+     ],
+     "4": [
+      "c"
+     ],
+     "5": [
+      "a"
+     ]
+    }
+   },
+   "explanation": "1: Linda: \"after a month I wrote them a polite note\". Fiona spoke to the builders, and the woman downstairs spoke to Raj at his door. 2: Fiona: \"the owner lives abroad\". 3: Raj: \"the woman downstairs knocked on my door\". 4: Fiona: \"Now I'm waiting for an answer.\" 5: Linda: \"We're actually good friends now.\""
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "How did Linda's neighbours solve the problem?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "They took the dog to work with them."
+     },
+     {
+      "id": "b",
+      "text": "They paid someone to take the dog out in the middle of the day."
+     },
+     {
+      "id": "c",
+      "text": "They asked Linda to look after the dog every day."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"They found a dog walker who comes at lunchtime.\" Linda looks after the dog only \"sometimes\", not every day."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "What does Raj do now?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "He has stopped playing the drums."
+     },
+     {
+      "id": "b",
+      "text": "He plays quietly at home and uses a studio at weekends."
+     },
+     {
+      "id": "c",
+      "text": "He practises in the woman's flat when the baby is awake."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"now I use an electric drum kit with headphones at home, and at weekends I rent a music studio by the hour.\" He still plays, so a is wrong."
+  },
+  {
+   "type": "speaker_attitude",
+   "prompt": "Choose the word that best describes each feeling. There is one extra word.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "Linda, at first, about complaining to her neighbours"
+     },
+     {
+      "id": "2",
+      "text": "Raj, when he heard about the baby"
+     },
+     {
+      "id": "3",
+      "text": "the woman downstairs, when she spoke to Raj"
+     },
+     {
+      "id": "4",
+      "text": "Gareth, about what Raj did"
+     }
+    ],
+    "options": [
+     {
+      "id": "unwilling",
+      "text": "unwilling to make trouble"
+     },
+     {
+      "id": "guilty",
+      "text": "guilty"
+     },
+     {
+      "id": "tired",
+      "text": "tired, not angry"
+     },
+     {
+      "id": "approving",
+      "text": "approving"
+     },
+     {
+      "id": "furious",
+      "text": "furious"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "unwilling"
+     ],
+     "2": [
+      "guilty"
+     ],
+     "3": [
+      "tired"
+     ],
+     "4": [
+      "approving"
+     ]
+    }
+   },
+   "explanation": "1: \"At first, nothing. I didn't want to cause trouble.\" 2: \"Terrible, honestly. I'd never thought about it.\" 3: \"She wasn't angry, but she looked exhausted.\" 4: \"That's very thoughtful of you, Raj.\" Nobody in the programme is furious."
+  },
+  {
+   "type": "short_answer",
+   "prompt": "Answer the questions about Fiona. Write NO MORE THAN THREE WORDS or A NUMBER.",
+   "data": {
+    "max_words": 3,
+    "items": [
+     {
+      "id": "1",
+      "text": "What time do the builders start work?"
+     },
+     {
+      "id": "2",
+      "text": "What did the council ask Fiona to keep?"
+     },
+     {
+      "id": "3",
+      "text": "For how long did she have to keep it?"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "seven o'clock",
+      "7 o'clock",
+      "7",
+      "seven",
+      "7 am",
+      "7:00"
+     ],
+     "2": [
+      "a noise diary",
+      "noise diary",
+      "a diary"
+     ],
+     "3": [
+      "two weeks",
+      "2 weeks"
+     ]
+    }
+   },
+   "explanation": "1: \"the builders start at seven o'clock, even on Saturdays\". Eight o'clock is the earliest time allowed by the town rules, not the time they start. 2 and 3: \"They asked me to keep a noise diary for two weeks\"."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "drive someone crazy",
+   "pos": "phrase",
+   "definition": "to make someone very annoyed",
+   "uzbek": "jonga tegmoq, asabiga tegmoq",
+   "example": "The barking was driving me crazy.",
+   "ipa": "/draɪv ˈsʌmwʌn ˈkreɪzi/",
+   "collocations": [
+    "it's driving me crazy",
+    "drive your neighbours crazy"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "polite",
+   "pos": "adjective",
+   "definition": "speaking or writing in a kind and respectful way",
+   "uzbek": "xushmuomala, odobli",
+   "example": "I wrote them a polite note.",
+   "ipa": "/pəˈlaɪt/",
+   "collocations": [
+    "a polite note",
+    "polite request"
+   ],
+   "cefr": "A2",
+   "approved": true
+  },
+  {
+   "word": "exhausted",
+   "pos": "adjective",
+   "definition": "extremely tired",
+   "uzbek": "holdan toygan, juda charchagan",
+   "example": "She wasn't angry, but she looked exhausted.",
+   "ipa": "/ɪɡˈzɔːstɪd/",
+   "collocations": [
+    "completely exhausted",
+    "look exhausted"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "thoughtful",
+   "pos": "adjective",
+   "definition": "thinking about other people's feelings and needs",
+   "uzbek": "g'amxo'r, boshqalarni o'ylaydigan",
+   "example": "That's very thoughtful of you.",
+   "ipa": "/ˈθɔːtfəl/",
+   "collocations": [
+    "very thoughtful of you",
+    "a thoughtful gesture"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "council",
+   "pos": "noun",
+   "definition": "the group of people who manage a town or area",
+   "uzbek": "mahalliy hokimiyat, kengash",
+   "example": "I contacted the local council.",
+   "ipa": "/ˈkaʊnsəl/",
+   "collocations": [
+    "the local council",
+    "contact the council"
+   ],
+   "cefr": "B1",
+   "approved": true
+  },
+  {
+   "word": "complain",
+   "pos": "verb",
+   "definition": "to say that you are unhappy about something",
+   "uzbek": "shikoyat qilmoq",
+   "example": "Keep a record before you complain.",
+   "ipa": "/kəmˈpleɪn/",
+   "collocations": [
+    "complain about something",
+    "complain to someone"
+   ],
+   "cefr": "A2",
+   "approved": true
+  }
+ ]
+}
