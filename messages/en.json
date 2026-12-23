@@ -290,5 +290,19 @@
   "admin": "Admin",
   "settings": "Settings",
   "listening": "Listening Academy"
+ },
+ "promo": {
+  "badge": "New",
+  "headerLink": "Listening",
+  "title": "Listening Academy",
+  "text": "Listening lessons from A1 to C2: conversations, interviews, lectures and a 40-question IELTS-style test. Every lesson has questions, a transcript and vocabulary.",
+  "points": [
+   "11 lessons, A1–C2",
+   "15 question types",
+   "IELTS-style exam mode",
+   "Vocabulary and flashcards"
+  ],
+  "cta": "Start listening",
+  "sideSub": "Listening lessons"
  }
 }

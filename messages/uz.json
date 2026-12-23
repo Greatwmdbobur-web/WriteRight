@@ -290,5 +290,19 @@
   "admin": "Boshqaruv",
   "settings": "Sozlamalar",
   "listening": "Listening Academy"
+ },
+ "promo": {
+  "badge": "Yangi",
+  "headerLink": "Listening",
+  "title": "Listening Academy",
+  "text": "A1 dan C2 gacha tinglab tushunish darslari: suhbatlar, intervyular, ma'ruzalar va 40 savollik IELTS uslubidagi test. Har bir darsda savollar, transkript va lug'at bor.",
+  "points": [
+   "11 ta dars, A1–C2",
+   "15 xil savol turi",
+   "IELTS uslubidagi imtihon rejimi",
+   "Lug'at va kartochkalar"
+  ],
+  "cta": "Tinglashni boshlash",
+  "sideSub": "Tinglab tushunish darslari"
  }
 }

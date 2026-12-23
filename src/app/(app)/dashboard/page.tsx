@@ -3,6 +3,7 @@ import { getFormatter, getLocale, getTranslations } from "next-intl/server";
 import { requireUser } from "@/lib/auth";
 import { TASKS, TASK_EXAM, pick, type TaskCode } from "@/lib/content";
 import JoinClassForm from "./JoinClassForm";
+import ListeningPromo from "@/components/ListeningPromo";
 
 export default async function Dashboard({ searchParams }: { searchParams: Promise<{ error?: string }> }) {
   const { supabase, user, profile } = await requireUser("/dashboard");
@@ -51,6 +52,8 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
           <Link href="/write" className="btn-secondary">{t("dash.write")}</Link>
         </div>
       </div>
+
+      <ListeningPromo />
 
       <div className="grid grid-cols-2 gap-3 md:grid-cols-4">
         {stat(t("dash.streak"), t("dash.days", { n: streak?.current_streak ?? 0 }), t("dash.best", { n: streak?.longest_streak ?? 0 }))}

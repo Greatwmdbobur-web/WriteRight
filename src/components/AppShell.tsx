@@ -46,6 +46,7 @@ export default function AppShell({ name, role, tasks, disclaimer, children }: {
   name: string; role: string; tasks: TaskItem[]; disclaimer: string; children: React.ReactNode;
 }) {
   const t = useTranslations("nav");
+  const tp = useTranslations("promo");
   const path = usePathname();
   const sp = useSearchParams();
   const [open, setOpen] = useState(false);
@@ -61,6 +62,15 @@ export default function AppShell({ name, role, tasks, disclaimer, children }: {
       </Link>
       <div className="px-3 pt-3">
         <Item href="/dashboard" active={is("/dashboard")}>{t("home")}</Item>
+        <Link
+          href="/listening"
+          className="mt-2 flex items-center gap-3 rounded-lg px-4 py-3 text-[17px] font-bold no-underline shadow-sm transition hover:brightness-105"
+          style={{ background: "#F2A541", color: "#142B4A" }}
+        >
+          <span className="text-2xl" aria-hidden="true">🎧</span>
+          <span className="flex-1 leading-tight">{t("listening")}<span className="block text-sm font-normal">{tp("sideSub")}</span></span>
+          <span className="rounded-full bg-[#142B4A] px-2 py-0.5 text-xs font-bold text-white">{tp("badge")}</span>
+        </Link>
         <Group title={t("writingTasks")} icon={ListIcon}>
           {tasks.map((x) => (
             <Item
@@ -80,7 +90,6 @@ export default function AppShell({ name, role, tasks, disclaimer, children }: {
             <Item key={x.task} href={`/learn?task=${x.task}`} active={learnTask === x.task || false}>{x.label}</Item>
           ))}
         </Group>
-        <Item href="/listening" active={is("/listening")}>🎧 {t("listening")}</Item>
         <Group title={t("account")} icon={GearIcon} defaultOpen={is("/teacher") || is("/admin") || is("/settings")}>
           <Item href="/dashboard#class" active={false}>{t("class")}</Item>
           {(role === "teacher" || role === "admin") && <Item href="/teacher" active={is("/teacher")}>{t("teacher")}</Item>}

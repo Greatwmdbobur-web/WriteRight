@@ -18,6 +18,7 @@ function Logo({ name }: { name: string }) {
 
 export default async function Header() {
   const t = await getTranslations("common");
+  const tp = await getTranslations("promo");
   let signedIn = false;
   try {
     const supabase = await createClient();
@@ -32,6 +33,11 @@ export default async function Header() {
     <header className="border-b border-slate-200 bg-white">
       <nav className={`flex items-center gap-x-3 px-3 py-3 text-[16px] sm:gap-x-6 sm:px-4 sm:py-4 ${signedIn ? "" : "mx-auto max-w-6xl"}`}>
         <Link href={signedIn ? "/dashboard" : "/"} className="no-underline"><Logo name={t("appName")} /></Link>
+        <Link
+          href="/listening"
+          className="inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-sm font-bold no-underline sm:px-4 sm:text-base"
+          style={{ background: "#F2A541", color: "#142B4A" }}
+        >🎧 {tp("headerLink")}</Link>
         <div className="ml-auto flex items-center gap-2 sm:gap-4">
           <LanguageSwitcher />
           {signedIn ? (

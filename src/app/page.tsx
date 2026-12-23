@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { getTranslations } from "next-intl/server";
 import Footer from "@/components/Footer";
+import ListeningPromo from "@/components/ListeningPromo";
 
 export default async function Home() {
   const t = await getTranslations("home");
@@ -53,6 +54,9 @@ export default async function Home() {
           <Link href="/login" className="mt-4 inline-block font-semibold text-brand-700">{c("signIn")} →</Link>
         </div>
       </section>
+      <div className="mx-4 mt-10 max-w-5xl lg:mx-auto">
+        <ListeningPromo />
+      </div>
       </main>
       <Footer />
     </>
