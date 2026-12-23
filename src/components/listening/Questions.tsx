@@ -270,13 +270,13 @@ function Body({ q, value, set, res, disabled, p, start }: { q: Question; value: 
         />
         {r && diff && (
           <div className="la-feedback">
-            <p><b>Accuracy: {Math.round((r.accuracy ?? 0) * 100)}%</b> · {r.matched} of {r.reference_words} words matched</p>
+            <p><b>Accuracy: {Math.round((r.accuracy ?? 0) * 100)}%</b> · {r.matched} of {r.reference_words} words matched{text.trim() ? " (wrong or extra words also lower the score)" : ""}</p>
             <p className="mt-1 leading-8" aria-label="Your answer compared with the original">
               {diff.ops.map((o, i) => <Fragment key={i}><span className={o.kind === "ok" ? "la-word-ok" : o.kind === "miss" ? "la-word-miss" : "la-word-extra"} title={o.kind === "miss" ? "missing word" : o.kind === "extra" ? "incorrect or extra word" : "correct"}>{o.word}</span>{" "}</Fragment>)}
             </p>
             <p className="text-sm muted">Green = correct · <span className="la-word-miss">underlined</span> = missing · <span className="la-word-extra">crossed</span> = incorrect or extra.</p>
             <p className="mt-1"><b>Original:</b> {reference}</p>
-            {!diff.punctuationMatches && <p className="text-sm muted">Punctuation differs from the original (this doesn&apos;t change your score).</p>}
+            {text.trim() !== "" && !diff.punctuationMatches && <p className="text-sm muted">Punctuation differs from the original (this doesn&apos;t change your score).</p>}
           </div>
         )}
       </div>
