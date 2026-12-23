@@ -1,0 +1,741 @@
+{
+ "slug": "c2-talk-wit-and-wordplay-in-english",
+ "title": "Talk: Puns, Understatement and the Art of English Wit",
+ "summary": "A comedy writer gives a light-hearted talk on puns, understatement, litotes, zeugma, malapropisms and spoonerisms, using his own everyday examples, and explains why recognising wit matters for advanced learners.",
+ "level": "C2",
+ "content_type": "monologue",
+ "accent": "british",
+ "categories": [
+  "culture-traditions",
+  "british-english"
+ ],
+ "pre_listening": {
+  "intro": "This is a talk given at an evening class on the English language. The speaker, a comedy writer, explains several kinds of English wordplay using examples from his own life. Some of his sentences are jokes, so listen for double meanings.",
+  "warmup": [
+   "Do you know any jokes in English that depend on a word with two meanings?",
+   "Is humour in your first language based more on wordplay, on stories or on situations?"
+  ],
+  "prediction": [
+   "Why might a British speaker describe a disaster as \"a bit of a nuisance\"?"
+  ],
+  "tips": [
+   "When you hear a word that seems slightly odd in its context, ask whether it has a second meaning.",
+   "Tone matters: the speaker explains how the same words can praise or criticise."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Which example from the talk did you find funniest, and why?",
+   "How is understatement used, or not used, in your own language?"
+  ],
+  "speaking": [
+   "Explain one pun from the talk to a partner as if they had missed it, then discuss whether the explanation spoiled the joke."
+  ],
+  "writing": "Write a 220-word paragraph comparing a kind of wordplay in English with one in Uzbek or another language you know. Give original examples.",
+  "critical": [
+   "The speaker says wit \"shows a kind of mastery\". Can a learner understand a language well but still miss its humour? What does that suggest about language learning?"
+  ]
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 5,
+ "duration_band": "medium",
+ "duration_sec": 348,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Edward Lyle",
+   "role": "Comedy writer and evening-class tutor",
+   "accent": "british"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/c2-talk-wit-and-wordplay-in-english.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 16.88,
+   "speaker": "A"
+  },
+  {
+   "start": 17.18,
+   "end": 43.61,
+   "speaker": "A"
+  },
+  {
+   "start": 43.91,
+   "end": 58.14,
+   "speaker": "A"
+  },
+  {
+   "start": 58.44,
+   "end": 72.58,
+   "speaker": "A"
+  },
+  {
+   "start": 72.88,
+   "end": 94.49,
+   "speaker": "A"
+  },
+  {
+   "start": 94.79,
+   "end": 115.89,
+   "speaker": "A"
+  },
+  {
+   "start": 116.19,
+   "end": 132.28,
+   "speaker": "A"
+  },
+  {
+   "start": 132.58,
+   "end": 152.48,
+   "speaker": "A"
+  },
+  {
+   "start": 152.78,
+   "end": 177.78,
+   "speaker": "A"
+  },
+  {
+   "start": 178.08,
+   "end": 198.76,
+   "speaker": "A"
+  },
+  {
+   "start": 199.06,
+   "end": 219.75,
+   "speaker": "A"
+  },
+  {
+   "start": 220.05,
+   "end": 236.6,
+   "speaker": "A"
+  },
+  {
+   "start": 236.9,
+   "end": 249.6,
+   "speaker": "A"
+  },
+  {
+   "start": 249.9,
+   "end": 271.49,
+   "speaker": "A"
+  },
+  {
+   "start": 271.79,
+   "end": 285.21,
+   "speaker": "A"
+  },
+  {
+   "start": 285.51,
+   "end": 305.41,
+   "speaker": "A"
+  },
+  {
+   "start": 305.71,
+   "end": 320.32,
+   "speaker": "A"
+  },
+  {
+   "start": 320.62,
+   "end": 336.15,
+   "speaker": "A"
+  },
+  {
+   "start": 336.45,
+   "end": 347.63,
+   "speaker": "A"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 16.88,
+   "speaker": "A",
+   "text": "Good evening. I've been asked to talk about wit and wordplay in English, which is a slightly dangerous request, because a joke that needs explaining has, strictly speaking, already failed. So tonight I'll be failing on purpose, for educational reasons."
+  },
+  {
+   "start": 17.18,
+   "end": 43.61,
+   "speaker": "A",
+   "text": "Let me begin with the pun, the most famous and most groaned-at form of English wordplay. A pun exploits the fact that one word, or one sound, can carry two meanings at once. English is unusually rich in such words. Our vocabulary has been borrowed from many sources, Old English, French, Latin and Norse among them, and the result is a language full of words that sound alike, and of single words that have collected half a dozen meanings over the centuries."
+  },
+  {
+   "start": 43.91,
+   "end": 58.14,
+   "speaker": "A",
+   "text": "Here's a small example from my own street. During a power cut last winter, the bakery on the corner put a handwritten sign in the window. It said, no electricity, no bread. For once, we are not rising to the occasion."
+  },
+  {
+   "start": 58.44,
+   "end": 72.58,
+   "speaker": "A",
+   "text": "The joke works because rising belongs to two worlds at once. Dough rises in the oven, and people rise to the occasion when they cope well with a challenge. The baker was apologising and joking in the same breath."
+  },
+  {
+   "start": 72.88,
+   "end": 94.49,
+   "speaker": "A",
+   "text": "Or take my neighbour, a retired judge, who has taken up keeping bees. He told me, perfectly straight-faced, that after forty years in court he was finally able to try a case he actually enjoyed. A case of honey, that is. Try means to taste, and to judge. Case means a box of jars, and a legal dispute. That one sentence is doing four jobs."
+  },
+  {
+   "start": 94.79,
+   "end": 115.89,
+   "speaker": "A",
+   "text": "You'll notice that the usual response to a pun in English is a groan. That surprises learners, who assume the groan means failure. It doesn't, or not necessarily. The groan is a kind of mock protest. It says, I see what you did there, and I refuse to admit that I enjoyed it. A pun that gets no groan at all has usually gone unnoticed."
+  },
+  {
+   "start": 116.19,
+   "end": 132.28,
+   "speaker": "A",
+   "text": "Puns are loud. The second tool I want to discuss is quiet, and to many learners it's far more confusing. I mean understatement. In English, and particularly in British English, people often describe something serious in deliberately mild terms."
+  },
+  {
+   "start": 132.58,
+   "end": 152.48,
+   "speaker": "A",
+   "text": "A friend of mine came home from holiday to find that a pipe had burst and her kitchen was under several centimetres of water. When I asked how she was, she said, well, the kitchen's a bit damp. That was not really a description of the kitchen. It was a description of her attitude. Calm, slightly amused, and refusing to be defeated."
+  },
+  {
+   "start": 152.78,
+   "end": 177.78,
+   "speaker": "A",
+   "text": "A close relative of understatement is a figure called litotes, where you say something by denying its opposite. Not bad. Not the worst idea I've ever heard. Not entirely unexpected. Here learners really need to be careful, because the meaning depends heavily on tone. Not bad, said warmly, can be high praise. Said flatly, after a long pause, it can mean the opposite. The words stay the same. The meaning lives in the voice."
+  },
+  {
+   "start": 178.08,
+   "end": 198.76,
+   "speaker": "A",
+   "text": "That's also why the word quite can be such a trap. In much of British English, quite good, said with a falling tone, often means fairly good, perhaps a little disappointing. In other varieties of English, quite good can sound more enthusiastic. So listen closely to how it's said before you decide whether you've just been complimented."
+  },
+  {
+   "start": 199.06,
+   "end": 219.75,
+   "speaker": "A",
+   "text": "Let me run quickly through a few other devices. There's what is often called zeugma, where one word is linked to two others in different senses. My uncle once left a family dinner early. He took his leave and, regrettably, the last of the biscuits. Took works with both, but it means something different each time, and that small jolt is the joke."
+  },
+  {
+   "start": 220.05,
+   "end": 236.6,
+   "speaker": "A",
+   "text": "Then there's the malapropism, using a word that sounds like the right one but isn't. The name comes from Mrs Malaprop, a character in Richard Brinsley Sheridan's play The Rivals, first performed in seventeen seventy-five, who was famous for exactly this."
+  },
+  {
+   "start": 236.9,
+   "end": 249.6,
+   "speaker": "A",
+   "text": "I once heard a nervous speaker tell a meeting that the new rules would be a powerful detergent to bad behaviour. He meant deterrent, of course, though in fairness, a detergent does remove things too."
+  },
+  {
+   "start": 249.9,
+   "end": 271.49,
+   "speaker": "A",
+   "text": "And there's the spoonerism, swapping the first sounds of two words. It's named after William Spooner, an Oxford academic, although many of the examples credited to him were probably invented by others. A friend of mine, giving a wedding speech, wished the couple a long and lappy hife. Nobody remembers the rest of his speech. Everybody remembers that."
+  },
+  {
+   "start": 271.79,
+   "end": 285.21,
+   "speaker": "A",
+   "text": "Finally, there's self-deprecating wit, where you make yourself the target. I'm a keen runner, I tell people. I run for the bus, I usually run late, and once a year I run out of excuses for not running at all."
+  },
+  {
+   "start": 285.51,
+   "end": 305.41,
+   "speaker": "A",
+   "text": "Why should any of this matter to someone learning English? Partly because wordplay is everywhere, in headlines, in adverts, in conversation at work. When our local concert hall leaked during a storm, the newspaper's headline was, local orchestra faces the music. If you only know the literal meaning, you miss half the message."
+  },
+  {
+   "start": 305.71,
+   "end": 320.32,
+   "speaker": "A",
+   "text": "But there's a second reason. Wit shows a kind of mastery. To make a pun, you have to hold two meanings in your head at once and choose the moment to let them collide. That's exactly the flexibility advanced learners are working towards."
+  },
+  {
+   "start": 320.62,
+   "end": 336.15,
+   "speaker": "A",
+   "text": "My advice, then, is modest. Learn to recognise these devices before you try to produce them. When you do try, keep it light, keep it short, and avoid it in formal writing, where a clever pun can suggest you're not taking the reader seriously."
+  },
+  {
+   "start": 336.45,
+   "end": 347.63,
+   "speaker": "A",
+   "text": "And if a joke falls flat, don't explain it. Just smile and move on. Which, I suspect, is what I should do now, before this talk stops rising to the occasion. Thank you."
+  }
+ ],
+ "sections": [
+  {
+   "title": "Part 1: Why English loves a pun",
+   "start": 0.6,
+   "end": 115.89
+  },
+  {
+   "title": "Part 2: Saying less than you mean",
+   "start": 115.89,
+   "end": 198.76
+  },
+  {
+   "title": "Part 3: A few more tricks",
+   "start": 198.76,
+   "end": 285.21
+  },
+  {
+   "title": "Part 4: Why it matters",
+   "start": 285.21,
+   "end": 348.43
+  }
+ ],
+ "questions": [
+  {
+   "type": "multiple_matching",
+   "prompt": "Match each example from the talk with the device it illustrates. There is one extra option.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "\"For once, we are not rising to the occasion.\""
+     },
+     {
+      "id": "2",
+      "text": "\"A long and lappy hife.\""
+     },
+     {
+      "id": "3",
+      "text": "\"A powerful detergent to bad behaviour.\""
+     },
+     {
+      "id": "4",
+      "text": "\"He took his leave and the last of the biscuits.\""
+     },
+     {
+      "id": "5",
+      "text": "\"The kitchen's a bit damp.\""
+     },
+     {
+      "id": "6",
+      "text": "\"Not the worst idea I've ever heard.\""
+     }
+    ],
+    "options": [
+     {
+      "id": "a",
+      "text": "pun"
+     },
+     {
+      "id": "b",
+      "text": "spoonerism"
+     },
+     {
+      "id": "c",
+      "text": "malapropism"
+     },
+     {
+      "id": "d",
+      "text": "zeugma"
+     },
+     {
+      "id": "e",
+      "text": "understatement"
+     },
+     {
+      "id": "f",
+      "text": "litotes"
+     },
+     {
+      "id": "g",
+      "text": "irony about a stranger"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "a"
+     ],
+     "2": [
+      "b"
+     ],
+     "3": [
+      "c"
+     ],
+     "4": [
+      "d"
+     ],
+     "5": [
+      "e"
+     ],
+     "6": [
+      "f"
+     ]
+    }
+   },
+   "explanation": "1: \"rising belongs to two worlds at once\". 2: the first sounds of \"happy life\" are swapped. 3: \"He meant deterrent\", a similar-sounding word. 4: \"Took works with both, but it means something different each time.\" 5: a burst pipe described \"in deliberately mild terms\". 6: litotes says something \"by denying its opposite\"."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "Why does the speaker say the judge's sentence \"is doing four jobs\"?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Because the judge worked in four different courts."
+     },
+     {
+      "id": "b",
+      "text": "Because two words in it each carry two meanings."
+     },
+     {
+      "id": "c",
+      "text": "Because it combines a pun, a spoonerism, litotes and zeugma."
+     },
+     {
+      "id": "d",
+      "text": "Because it has four possible interpretations, none of them intended."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"Try means to taste, and to judge. Case means a box of jars, and a legal dispute.\" Two words with two meanings each make four jobs. The meanings are clearly intended: he said it \"perfectly straight-faced\" as a joke (d)."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "According to the speaker, what does a groan after a pun usually show?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "That the listener did not understand the joke."
+     },
+     {
+      "id": "b",
+      "text": "That the listener recognised the joke but pretends not to approve."
+     },
+     {
+      "id": "c",
+      "text": "That the pun was too obvious to be funny."
+     },
+     {
+      "id": "d",
+      "text": "That the listener is offended."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"The groan is a kind of mock protest. It says, I see what you did there, and I refuse to admit that I enjoyed it.\" Learners wrongly \"assume the groan means failure\" (a, c)."
+  },
+  {
+   "type": "sentence_completion",
+   "prompt": "Complete the sentences. Write NO MORE THAN TWO WORDS or A NUMBER for each answer.",
+   "data": {
+    "max_words": 2,
+    "text": "English has many words with double meanings partly because its vocabulary was [[1]] from many sources.\nIn the bakery joke, dough rises in the [[2]].\nWith litotes, the speaker says, the meaning lives in the [[3]].\nThe Rivals was first performed in [[4]]."
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "borrowed"
+     ],
+     "2": [
+      "oven"
+     ],
+     "3": [
+      "voice"
+     ],
+     "4": [
+      "seventeen seventy-five",
+      "1775"
+     ]
+    }
+   },
+   "explanation": "\"Our vocabulary has been borrowed from many sources\"; \"Dough rises in the oven\"; \"The meaning lives in the voice\"; \"first performed in seventeen seventy-five\"."
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Do the statements agree with the talk? Choose True, False or Not Given.",
+   "data": {
+    "mode": "tfng",
+    "statements": [
+     {
+      "id": "1",
+      "text": "The speaker's friend was deeply upset when she found her flooded kitchen."
+     },
+     {
+      "id": "2",
+      "text": "In much of British English, \"quite good\" with a falling tone can sound slightly disappointing."
+     },
+     {
+      "id": "3",
+      "text": "All the spoonerisms credited to William Spooner were really his."
+     },
+     {
+      "id": "4",
+      "text": "The friend who gave the wedding speech had written it the night before."
+     },
+     {
+      "id": "5",
+      "text": "The speaker recommends using puns in formal essays to show mastery."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "F"
+     ],
+     "2": [
+      "T"
+     ],
+     "3": [
+      "F"
+     ],
+     "4": [
+      "NG"
+     ],
+     "5": [
+      "F"
+     ]
+    }
+   },
+   "explanation": "1: her words described \"her attitude. Calm, slightly amused, and refusing to be defeated.\" 2: \"often means fairly good, perhaps a little disappointing\". 3: \"many of the examples credited to him were probably invented by others\". 4: nothing is said about when the speech was written. 5: \"avoid it in formal writing\"."
+  },
+  {
+   "type": "short_answer",
+   "prompt": "Answer the questions. Write NO MORE THAN THREE WORDS.",
+   "data": {
+    "max_words": 3,
+    "items": [
+     {
+      "id": "1",
+      "text": "What hobby has the retired judge taken up?"
+     },
+     {
+      "id": "2",
+      "text": "Which word did the nervous speaker mean to use?"
+     },
+     {
+      "id": "3",
+      "text": "Which building leaked during a storm?"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "keeping bees",
+      "beekeeping",
+      "bee keeping"
+     ],
+     "2": [
+      "deterrent"
+     ],
+     "3": [
+      "the concert hall",
+      "concert hall",
+      "the local concert hall"
+     ]
+    }
+   },
+   "explanation": "1: \"who has taken up keeping bees\". 2: \"He meant deterrent, of course.\" 3: \"When our local concert hall leaked during a storm\"."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "What does the speaker do in his final sentence?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "He admits that he has forgotten the rest of his talk."
+     },
+     {
+      "id": "b",
+      "text": "He returns to the bakery pun to make a joke at his own expense."
+     },
+     {
+      "id": "c",
+      "text": "He criticises the audience for not laughing."
+     },
+     {
+      "id": "d",
+      "text": "He explains his last joke so that everyone understands it."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"Before this talk stops rising to the occasion\" repeats the baker's pun and suggests, modestly, that his own talk may be failing. He has just advised \"if a joke falls flat, don't explain it\" (d)."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "What two reasons does the speaker give for learners to study wit?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "It is common in everyday language, and producing it shows real flexibility with English."
+     },
+     {
+      "id": "b",
+      "text": "It is tested in exams, and it makes formal writing more interesting."
+     },
+     {
+      "id": "c",
+      "text": "It is mainly a British habit, and it helps learners make friends."
+     },
+     {
+      "id": "d",
+      "text": "It is easy to learn, and it hides grammar mistakes."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "a"
+     ]
+    }
+   },
+   "explanation": "\"Partly because wordplay is everywhere, in headlines, in adverts, in conversation at work.\" \"But there's a second reason. Wit shows a kind of mastery... the flexibility advanced learners are working towards.\" He advises avoiding puns in formal writing (b)."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "groan",
+   "pos": "noun",
+   "ipa": "/ɡrəʊn/",
+   "definition": "a long, low sound showing pain, annoyance or mock disapproval",
+   "uzbek": "ingrash, norozilik tovushi",
+   "example": "The usual response to a pun in English is a groan.",
+   "collocations": [
+    "let out a groan",
+    "a collective groan"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "understatement",
+   "pos": "noun",
+   "ipa": "/ˈʌndəsteɪtmənt/",
+   "definition": "describing something as less serious or important than it really is",
+   "uzbek": "kamaytirib aytish",
+   "example": "To call the flooded kitchen a bit damp is an understatement.",
+   "collocations": [
+    "a typical understatement",
+    "the understatement of the year"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "straight-faced",
+   "pos": "adjective",
+   "ipa": "/ˌstreɪt ˈfeɪst/",
+   "definition": "with a serious expression, especially when saying something funny",
+   "uzbek": "jiddiy qiyofada, kulmasdan",
+   "example": "He told me, perfectly straight-faced, that he could finally try a case he enjoyed.",
+   "collocations": [
+    "perfectly straight-faced",
+    "keep a straight face"
+   ],
+   "cefr": "C2",
+   "approved": true
+  },
+  {
+   "word": "self-deprecating",
+   "pos": "adjective",
+   "ipa": "/ˌself ˈdeprəkeɪtɪŋ/",
+   "definition": "making fun of yourself or treating your own abilities as small",
+   "uzbek": "o'zini kamsitib hazillashadigan",
+   "example": "Self-deprecating wit makes yourself the target.",
+   "collocations": [
+    "self-deprecating humour",
+    "a self-deprecating remark"
+   ],
+   "cefr": "C2",
+   "approved": true
+  },
+  {
+   "word": "collide",
+   "pos": "verb",
+   "ipa": "/kəˈlaɪd/",
+   "definition": "to hit each other with force; here, for two ideas to meet suddenly",
+   "uzbek": "to'qnashmoq",
+   "example": "You choose the moment to let two meanings collide.",
+   "collocations": [
+    "worlds collide",
+    "collide with"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "fall flat",
+   "pos": "idiom",
+   "ipa": "",
+   "definition": "to fail to have the effect that was intended, especially a joke",
+   "uzbek": "kutilgan ta'sir qilmaslik, o'tmay qolmoq",
+   "example": "If a joke falls flat, don't explain it.",
+   "collocations": [
+    "a joke falls flat",
+    "fall flat on its face"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "in the same breath",
+   "pos": "idiom",
+   "ipa": "",
+   "definition": "at the same moment, while saying something else",
+   "uzbek": "bir vaqtning o'zida, ayni damda",
+   "example": "The baker was apologising and joking in the same breath.",
+   "collocations": [
+    "mention in the same breath"
+   ],
+   "cefr": "C2",
+   "approved": true
+  },
+  {
+   "word": "rise to the occasion",
+   "pos": "idiom",
+   "ipa": "",
+   "definition": "to deal well with a difficult situation",
+   "uzbek": "qiyin vaziyatda o'zini ko'rsata olmoq",
+   "example": "For once, we are not rising to the occasion.",
+   "collocations": [
+    "fail to rise to the occasion"
+   ],
+   "cefr": "C1",
+   "approved": true
+  }
+ ]
+}

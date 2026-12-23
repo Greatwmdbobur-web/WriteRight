@@ -1,0 +1,796 @@
+{
+ "slug": "c2-lecture-language-and-thought",
+ "title": "Lecture: Does Your Language Shape Your Thoughts?",
+ "summary": "A university lecture on linguistic relativity: why the strong version of the idea is rejected, which famous examples collapsed, and which findings on colour and space have held up. Dense academic argument with careful hedging.",
+ "level": "C2",
+ "content_type": "lecture",
+ "accent": "mixed",
+ "categories": [
+  "academic-lectures",
+  "culture-traditions"
+ ],
+ "pre_listening": {
+  "intro": "You will hear a university lecture on linguistic relativity, the idea that the language we speak affects how we think. The lecturer separates a strong and a weak version of the idea, reviews the evidence for and against, and answers a question from a student.",
+  "warmup": [
+   "When you switch between Uzbek and English, do you feel that you think differently?",
+   "Can you understand an idea if your language has no word for it?"
+  ],
+  "prediction": [
+   "Which kinds of evidence might a linguist use to test whether language affects thought?"
+  ],
+  "tips": [
+   "Signposting such as \"First\", \"So, is there anything left?\" and \"Third, and here I'd urge more caution\" tells you how strongly the lecturer believes each point.",
+   "Separate what researchers found from how the lecturer evaluates it."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Think of a word in Uzbek that has no exact English equivalent. Does that mean English speakers cannot understand the idea?",
+   "The student says language is \"more like a nudge than a cage\". Do you agree?"
+  ],
+  "speaking": [
+   "In ninety seconds, explain the difference between the strong and weak versions of linguistic relativity, giving one piece of evidence for each point you make."
+  ],
+  "writing": "Write a short essay (300 words): \"The language we speak changes the way we see the world.\" To what extent do you agree? Use at least two examples from the lecture.",
+  "critical": [
+   "The lecturer orders his examples by how robust he thinks they are. Why is it useful for a listener to know how confident a speaker is about each piece of evidence?"
+  ]
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 5,
+ "duration_band": "medium",
+ "duration_sec": 380,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Doctor Martin Ashworth",
+   "role": "Lecturer in linguistics",
+   "accent": "british"
+  },
+  {
+   "id": "B",
+   "name": "Leila",
+   "role": "Exchange student",
+   "accent": "american"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/c2-lecture-language-and-thought.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 11.84,
+   "speaker": "A"
+  },
+  {
+   "start": 12.14,
+   "end": 25.07,
+   "speaker": "A"
+  },
+  {
+   "start": 25.37,
+   "end": 43.03,
+   "speaker": "A"
+  },
+  {
+   "start": 43.33,
+   "end": 61.17,
+   "speaker": "A"
+  },
+  {
+   "start": 61.47,
+   "end": 80.52,
+   "speaker": "A"
+  },
+  {
+   "start": 80.82,
+   "end": 103.86,
+   "speaker": "A"
+  },
+  {
+   "start": 104.16,
+   "end": 117.56,
+   "speaker": "A"
+  },
+  {
+   "start": 117.86,
+   "end": 126.13,
+   "speaker": "A"
+  },
+  {
+   "start": 126.43,
+   "end": 152.5,
+   "speaker": "A"
+  },
+  {
+   "start": 152.8,
+   "end": 171.64,
+   "speaker": "A"
+  },
+  {
+   "start": 171.94,
+   "end": 182.95,
+   "speaker": "A"
+  },
+  {
+   "start": 183.25,
+   "end": 192.85,
+   "speaker": "A"
+  },
+  {
+   "start": 193.15,
+   "end": 212.48,
+   "speaker": "A"
+  },
+  {
+   "start": 212.78,
+   "end": 233.21,
+   "speaker": "A"
+  },
+  {
+   "start": 233.51,
+   "end": 254.51,
+   "speaker": "A"
+  },
+  {
+   "start": 254.81,
+   "end": 274.75,
+   "speaker": "A"
+  },
+  {
+   "start": 275.05,
+   "end": 293.31,
+   "speaker": "A"
+  },
+  {
+   "start": 293.61,
+   "end": 317.12,
+   "speaker": "A"
+  },
+  {
+   "start": 317.67,
+   "end": 326.8,
+   "speaker": "B"
+  },
+  {
+   "start": 327.35,
+   "end": 341.71,
+   "speaker": "A"
+  },
+  {
+   "start": 342.01,
+   "end": 355.07,
+   "speaker": "A"
+  },
+  {
+   "start": 355.62,
+   "end": 357.6,
+   "speaker": "B"
+  },
+  {
+   "start": 358.15,
+   "end": 367.24,
+   "speaker": "A"
+  },
+  {
+   "start": 367.54,
+   "end": 379.57,
+   "speaker": "A"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 11.84,
+   "speaker": "A",
+   "text": "Good afternoon, everyone. Today's lecture tackles a question that has fascinated anyone who has ever learned a second language: does the language you speak shape the way you think?"
+  },
+  {
+   "start": 12.14,
+   "end": 25.07,
+   "speaker": "A",
+   "text": "It's usually discussed under the name linguistic relativity, and it's associated above all with two American scholars of the early twentieth century, Edward Sapir and his student Benjamin Lee Whorf."
+  },
+  {
+   "start": 25.37,
+   "end": 43.03,
+   "speaker": "A",
+   "text": "I'm going to do three things. First, I'll distinguish between two versions of the idea, which are very often blurred together. Second, I'll look at the evidence, both the claims that collapsed and the findings that have held up. And finally, I'll suggest how to frame the question today."
+  },
+  {
+   "start": 43.33,
+   "end": 61.17,
+   "speaker": "A",
+   "text": "So, two versions. The strong version, usually called linguistic determinism, holds that language determines thought, that the categories of your language set the limits of what you can think at all. If your language has no word for a concept, on this view, you simply cannot entertain it."
+  },
+  {
+   "start": 61.47,
+   "end": 80.52,
+   "speaker": "A",
+   "text": "The weak version, linguistic relativity proper, makes a far more modest claim. It says that language influences thought. The distinctions your language forces you to make may render certain things easier to notice, quicker to remember or more natural to attend to, without making anything impossible."
+  },
+  {
+   "start": 80.82,
+   "end": 103.86,
+   "speaker": "A",
+   "text": "Now, I'll put my cards on the table. The strong version is very hard to defend, and almost no one in the field defends it today. The simplest objection is translation itself. If language set the boundaries of thought, we couldn't explain a new concept to someone whose language lacks a word for it. Yet we do this constantly. We borrow words, we coin new ones, we paraphrase."
+  },
+  {
+   "start": 104.16,
+   "end": 117.56,
+   "speaker": "A",
+   "text": "English speakers understood the feeling of taking pleasure in someone else's misfortune perfectly well before they borrowed the German word Schadenfreude. The borrowing gave them a label, not a new capacity."
+  },
+  {
+   "start": 117.86,
+   "end": 126.13,
+   "speaker": "A",
+   "text": "The idea acquired a rather bad reputation partly because some of its most famous illustrations turned out to be shaky."
+  },
+  {
+   "start": 126.43,
+   "end": 152.5,
+   "speaker": "A",
+   "text": "Whorf argued that the Hopi language, spoken in what is now Arizona, contained no words or grammatical forms referring to time as Europeans understand it, and that Hopi speakers therefore conceived of time quite differently. Later fieldwork, most notably a very detailed study of Hopi published in the nineteen eighties, documented a rich set of Hopi expressions for time. Whorf's claim, in other words, rested on an incomplete description of the language."
+  },
+  {
+   "start": 152.8,
+   "end": 171.64,
+   "speaker": "A",
+   "text": "Then there's the story, which you've almost certainly heard, that the Inuit have dozens or even hundreds of words for snow. The trouble is that the number tends to grow with each retelling, and it depends heavily on what you count as a word, since these languages build long words out of many meaningful parts."
+  },
+  {
+   "start": 171.94,
+   "end": 182.95,
+   "speaker": "A",
+   "text": "English, after all, has snow, sleet, slush, drift, blizzard and flurry, and nobody concludes that English speakers perceive weather in a uniquely sophisticated way."
+  },
+  {
+   "start": 183.25,
+   "end": 192.85,
+   "speaker": "A",
+   "text": "So, is there anything left? Rather more than the sceptics expected. Let me give you three examples, roughly in order of how robust I think they are."
+  },
+  {
+   "start": 193.15,
+   "end": 212.48,
+   "speaker": "A",
+   "text": "First, colour. Russian, unlike English, has two basic words for what English speakers simply call blue: goluboy for lighter blues and siniy for darker ones. In a well-known experiment, Russian speakers were somewhat faster at telling two shades apart when the shades fell on opposite sides of that boundary."
+  },
+  {
+   "start": 212.78,
+   "end": 233.21,
+   "speaker": "A",
+   "text": "And, crucially, the advantage disappeared when they were given a verbal task to do at the same time, which suggests that language was actively involved in the moment of perception. But notice how small this effect is. It's measured in fractions of a second. Russian speakers can see every shade that English speakers can see."
+  },
+  {
+   "start": 233.51,
+   "end": 254.51,
+   "speaker": "A",
+   "text": "Second, and to my mind more striking, is space. Some languages, including Guugu Yimithirr, spoken in northern Australia, describe locations mainly using fixed compass directions rather than words like left and right. A speaker wouldn't say the cup is on your left; they'd say something closer to the cup is to the north of you."
+  },
+  {
+   "start": 254.81,
+   "end": 274.75,
+   "speaker": "A",
+   "text": "Speakers of such languages track compass directions with remarkable accuracy, even indoors. And when asked to rearrange objects after turning around, they tend to preserve the compass orientation rather than the left and right orientation. That's a difference in habitual thinking, not merely in vocabulary."
+  },
+  {
+   "start": 275.05,
+   "end": 293.31,
+   "speaker": "A",
+   "text": "Third, and here I'd urge more caution, grammatical gender. Some studies reported that speakers describe objects in ways that echo the grammatical gender of the noun in their language. But several of these findings have proved difficult to replicate, and I wouldn't build very much on them yet."
+  },
+  {
+   "start": 293.61,
+   "end": 317.12,
+   "speaker": "A",
+   "text": "And there's an example closer to home for many of you. Uzbek, like Turkish, has verb forms that often signal that the speaker didn't witness an event directly but heard about it or inferred it. Linguists call this evidentiality. Whether marking the source of information makes speakers more attentive to it is a genuinely open question, and a lovely one for a dissertation, I might add."
+  },
+  {
+   "start": 317.67,
+   "end": 326.8,
+   "speaker": "B",
+   "text": "Sorry, can I ask something? If the effects are this small, a fraction of a second here and there, why does it matter? Isn't it all a bit of a storm in a teacup?"
+  },
+  {
+   "start": 327.35,
+   "end": 341.71,
+   "speaker": "A",
+   "text": "That's a fair challenge, and I'd answer it in two ways. First, small effects in a laboratory may add up over a lifetime of habitual use. The compass findings reflect a whole way of orienting oneself in the world."
+  },
+  {
+   "start": 342.01,
+   "end": 355.07,
+   "speaker": "A",
+   "text": "Second, the question matters precisely because the answer is neither a simple yes nor a simple no. The interesting issue isn't whether language shapes thought, but when, how much and in which domains."
+  },
+  {
+   "start": 355.62,
+   "end": 357.6,
+   "speaker": "B",
+   "text": "So it's more like a nudge than a cage."
+  },
+  {
+   "start": 358.15,
+   "end": 367.24,
+   "speaker": "A",
+   "text": "I like that very much, and I may well steal it. Language doesn't imprison thought. At most, it makes some paths easier to walk than others."
+  },
+  {
+   "start": 367.54,
+   "end": 379.57,
+   "speaker": "A",
+   "text": "And let me end with a practical point. If you speak two or three languages, as most of you do, you're not trapped in any of them. You are, in a sense, living proof that the strong version is false."
+  }
+ ],
+ "sections": [
+  {
+   "title": "Part 1: The question",
+   "start": 0.6,
+   "end": 43.03
+  },
+  {
+   "title": "Part 2: Two versions",
+   "start": 43.03,
+   "end": 117.56
+  },
+  {
+   "title": "Part 3: Claims that collapsed",
+   "start": 117.56,
+   "end": 182.95
+  },
+  {
+   "title": "Part 4: Findings that held up",
+   "start": 182.95,
+   "end": 317.12
+  },
+  {
+   "title": "Part 5: A question from the audience",
+   "start": 317.12,
+   "end": 380.37
+  }
+ ],
+ "questions": [
+  {
+   "type": "multiple_choice",
+   "prompt": "What is the lecturer's main objection to linguistic determinism?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "It cannot explain how people manage to communicate concepts their language has no word for."
+     },
+     {
+      "id": "b",
+      "text": "It was never actually proposed by Sapir or Whorf."
+     },
+     {
+      "id": "c",
+      "text": "It is based on laboratory effects that are too small to measure."
+     },
+     {
+      "id": "d",
+      "text": "It ignores the fact that languages borrow words from each other."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "a"
+     ]
+    }
+   },
+   "explanation": "\"The simplest objection is translation itself. If language set the boundaries of thought, we couldn't explain a new concept to someone whose language lacks a word for it. Yet we do this constantly.\" Borrowing (d) is part of his evidence against determinism, not something the theory ignores. Small effects (c) are discussed later, about the weak version."
+  },
+  {
+   "type": "matching_information",
+   "prompt": "What does the lecturer say about each example? Choose the correct description. There is one extra description.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "Hopi and time"
+     },
+     {
+      "id": "2",
+      "text": "Inuit words for snow"
+     },
+     {
+      "id": "3",
+      "text": "Russian words for blue"
+     },
+     {
+      "id": "4",
+      "text": "Guugu Yimithirr and space"
+     },
+     {
+      "id": "5",
+      "text": "grammatical gender"
+     }
+    ],
+    "options": [
+     {
+      "id": "a",
+      "text": "based on an incomplete account of the language"
+     },
+     {
+      "id": "b",
+      "text": "a claim whose size depends on how words are counted"
+     },
+     {
+      "id": "c",
+      "text": "a small effect that vanished when a verbal task was added"
+     },
+     {
+      "id": "d",
+      "text": "evidence of a difference in habitual thinking"
+     },
+     {
+      "id": "e",
+      "text": "results that have been hard to repeat"
+     },
+     {
+      "id": "f",
+      "text": "proof that some speakers cannot perceive certain things"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "a"
+     ],
+     "2": [
+      "b"
+     ],
+     "3": [
+      "c"
+     ],
+     "4": [
+      "d"
+     ],
+     "5": [
+      "e"
+     ]
+    }
+   },
+   "explanation": "1: \"Whorf's claim ... rested on an incomplete description of the language.\" 2: \"it depends heavily on what you count as a word\". 3: \"the advantage disappeared when they were given a verbal task to do at the same time\". 4: \"That's a difference in habitual thinking, not merely in vocabulary.\" 5: \"several of these findings have proved difficult to replicate\". Option f contradicts the lecture: \"Russian speakers can see every shade that English speakers can see.\""
+  },
+  {
+   "type": "note_completion",
+   "prompt": "Complete the lecture notes. Write NO MORE THAN TWO WORDS for each answer.",
+   "data": {
+    "title": "Linguistic relativity",
+    "max_words": 2,
+    "text": "Strong version (linguistic determinism): language [[1]] thought.\nWeak version: language only [[2]] thought.\nSchadenfreude: borrowing gave English a label, not a new [[3]].\nRussian colour effect: measured in [[4]] of a second.\nCompass languages: after turning round, speakers keep the [[5]] orientation.\nUzbek and Turkish: verbs can mark the source of information, called [[6]]."
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "determines"
+     ],
+     "2": [
+      "influences"
+     ],
+     "3": [
+      "capacity"
+     ],
+     "4": [
+      "fractions"
+     ],
+     "5": [
+      "compass"
+     ],
+     "6": [
+      "evidentiality"
+     ]
+    }
+   },
+   "explanation": "\"language determines thought\" / \"It says that language influences thought.\" / \"The borrowing gave them a label, not a new capacity.\" / \"It's measured in fractions of a second.\" / \"they tend to preserve the compass orientation\" / \"Linguists call this evidentiality.\""
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Do the statements agree with what the lecturer says? Choose True, False or Not Given.",
+   "data": {
+    "mode": "tfng",
+    "statements": [
+     {
+      "id": "1",
+      "text": "Very few linguists today support the strong version of the idea."
+     },
+     {
+      "id": "2",
+      "text": "The detailed study of Hopi was carried out by one of Whorf's own students."
+     },
+     {
+      "id": "3",
+      "text": "The lecturer finds the evidence on space more impressive than the evidence on colour."
+     },
+     {
+      "id": "4",
+      "text": "Research has shown that evidential verb forms make speakers more careful about sources."
+     },
+     {
+      "id": "5",
+      "text": "The lecturer accepts the student's metaphor."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "T"
+     ],
+     "2": [
+      "NG"
+     ],
+     "3": [
+      "T"
+     ],
+     "4": [
+      "F"
+     ],
+     "5": [
+      "T"
+     ]
+    }
+   },
+   "explanation": "1: \"almost no one in the field defends it today\". 2: we only hear \"a very detailed study of Hopi published in the nineteen eighties\"; the author is not mentioned. 3: \"Second, and to my mind more striking, is space.\" 4: it is \"a genuinely open question\", so nothing has been shown. 5: \"I like that very much, and I may well steal it.\""
+  },
+  {
+   "type": "speaker_attitude",
+   "prompt": "What is the speaker doing in each remark? Choose the best description. There is one extra description.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "Lecturer: \"Now, I'll put my cards on the table.\""
+     },
+     {
+      "id": "2",
+      "text": "Lecturer: \"Third, and here I'd urge more caution, grammatical gender.\""
+     },
+     {
+      "id": "3",
+      "text": "Student: \"Isn't it all a bit of a storm in a teacup?\""
+     },
+     {
+      "id": "4",
+      "text": "Lecturer: \"and a lovely one for a dissertation, I might add.\""
+     }
+    ],
+    "options": [
+     {
+      "id": "position",
+      "text": "openly stating his own view"
+     },
+     {
+      "id": "hedge",
+      "text": "signalling that the evidence is weaker"
+     },
+     {
+      "id": "doubt",
+      "text": "questioning whether the topic is important"
+     },
+     {
+      "id": "aside",
+      "text": "making a light, encouraging comment to the audience"
+     },
+     {
+      "id": "retract",
+      "text": "taking back something said earlier"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "position"
+     ],
+     "2": [
+      "hedge"
+     ],
+     "3": [
+      "doubt"
+     ],
+     "4": [
+      "aside"
+     ]
+    }
+   },
+   "explanation": "1: he then states that \"The strong version is very hard to defend\". 2: he warns the findings \"have proved difficult to replicate\". 3: she asks \"why does it matter?\" because the effects are small. 4: a friendly suggestion that students could research it. The lecturer never takes back an earlier point."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "How does the lecturer answer the student's challenge?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "He admits the effects are too small to matter outside the laboratory."
+     },
+     {
+      "id": "b",
+      "text": "He argues that small effects may build up and that the real question is one of degree."
+     },
+     {
+      "id": "c",
+      "text": "He says that the colour experiments have now been repeated with much larger effects."
+     },
+     {
+      "id": "d",
+      "text": "He suggests that the strong version may be true after all."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"small effects in a laboratory may add up over a lifetime of habitual use\" and \"The interesting issue isn't whether language shapes thought, but when, how much and in which domains.\" He calls her challenge \"fair\" but does not agree the effects don't matter (a). He ends by calling the strong version \"false\" (d)."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "What is the point of the lecturer's final remark about his students?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Multilingual people think more clearly than monolingual people."
+     },
+     {
+      "id": "b",
+      "text": "Students should choose one language to think in."
+     },
+     {
+      "id": "c",
+      "text": "Being able to move between languages shows that no single language limits thought."
+     },
+     {
+      "id": "d",
+      "text": "Learning languages is the best way to test the weak version."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "c"
+     ]
+    }
+   },
+   "explanation": "\"you're not trapped in any of them. You are, in a sense, living proof that the strong version is false.\" He makes no claim that multilinguals think better (a)."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "determinism",
+   "pos": "noun",
+   "definition": "the belief that something is completely decided by causes outside a person's control",
+   "uzbek": "determinizm, oldindan belgilanganlik",
+   "example": "The strong version is usually called linguistic determinism.",
+   "ipa": "/dɪˈtɜːmɪnɪzəm/",
+   "collocations": [
+    "linguistic determinism",
+    "economic determinism"
+   ],
+   "cefr": "C2",
+   "approved": true
+  },
+  {
+   "word": "entertain",
+   "pos": "verb",
+   "definition": "to consider an idea or possibility in your mind",
+   "uzbek": "(fikrni) ko'rib chiqmoq, xayolga keltirmoq",
+   "example": "If your language has no word for a concept, you cannot entertain it.",
+   "ipa": "/ˌentəˈteɪn/",
+   "collocations": [
+    "entertain an idea",
+    "entertain the possibility"
+   ],
+   "cefr": "C2",
+   "approved": true
+  },
+  {
+   "word": "coin",
+   "pos": "verb",
+   "definition": "to invent a new word or phrase",
+   "uzbek": "yangi so'z yasamoq",
+   "example": "We borrow words, we coin new ones, we paraphrase.",
+   "ipa": "/kɔɪn/",
+   "collocations": [
+    "coin a term",
+    "coin a phrase"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "shaky",
+   "pos": "adjective",
+   "definition": "not firmly based on facts; likely to be wrong",
+   "uzbek": "ishonchsiz, mustahkam bo'lmagan",
+   "example": "Some of its most famous illustrations turned out to be shaky.",
+   "ipa": "/ˈʃeɪki/",
+   "collocations": [
+    "shaky evidence",
+    "on shaky ground"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "robust",
+   "pos": "adjective",
+   "definition": "strong and reliable, giving the same result when tested again",
+   "uzbek": "mustahkam, ishonchli",
+   "example": "Three examples, roughly in order of how robust I think they are.",
+   "ipa": "/rəʊˈbʌst/",
+   "collocations": [
+    "robust evidence",
+    "a robust finding"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "replicate",
+   "pos": "verb",
+   "definition": "to repeat a study and get the same result",
+   "uzbek": "takrorlamoq (tajribani)",
+   "example": "Several of these findings have proved difficult to replicate.",
+   "ipa": "/ˈreplɪkeɪt/",
+   "collocations": [
+    "replicate a finding",
+    "fail to replicate"
+   ],
+   "cefr": "C2",
+   "approved": true
+  },
+  {
+   "word": "habitual",
+   "pos": "adjective",
+   "definition": "done regularly, as a habit",
+   "uzbek": "odatiy, odatga aylangan",
+   "example": "That's a difference in habitual thinking, not merely in vocabulary.",
+   "ipa": "/həˈbɪtʃuəl/",
+   "collocations": [
+    "habitual use",
+    "habitual behaviour"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "a storm in a teacup",
+   "pos": "idiom",
+   "definition": "a lot of excitement or worry about something unimportant",
+   "uzbek": "arzimas narsa uchun katta shov-shuv",
+   "example": "Isn't it all a bit of a storm in a teacup?",
+   "ipa": "",
+   "collocations": [
+    "just a storm in a teacup",
+    "a bit of a storm in a teacup"
+   ],
+   "cefr": "C2",
+   "approved": true
+  }
+ ]
+}

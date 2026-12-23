@@ -1,0 +1,767 @@
+{
+ "slug": "c2-podcast-the-uses-of-nostalgia",
+ "title": "Podcast: The Uses of Nostalgia",
+ "summary": "A psychologist and a cultural historian trace nostalgia from a seventeenth-century \"disease\" to a mostly positive emotion, and ask when longing for the past becomes a problem.",
+ "level": "C2",
+ "content_type": "podcast",
+ "accent": "mixed",
+ "categories": [
+  "psychology",
+  "podcasts",
+  "culture-traditions"
+ ],
+ "pre_listening": {
+  "intro": "You will hear an episode of a podcast about emotions. The host talks to two fictional guests: a psychologist who studies memory and a historian of culture. They mostly agree, but each adds careful limits to the other's points.",
+  "warmup": [
+   "What song, smell or place makes you feel nostalgic? What do you remember?",
+   "Is nostalgia a happy or a sad feeling for you?"
+  ],
+  "prediction": [
+   "Nostalgia was once considered an illness. What do you think its \"symptoms\" were?"
+  ],
+  "tips": [
+   "Listen for hedging: \"roughly\", \"tends to\", \"appears to\", \"I want to be careful\".",
+   "When one guest says \"I'd put it slightly differently\", expect a refinement, not a full disagreement."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Do you think your parents' or grandparents' generation remembers the past more positively than it really was? Why?",
+   "Why might nostalgia be useful for students living far from home?"
+  ],
+  "speaking": [
+   "Describe a nostalgic memory of your own in two minutes. Then say whether it makes you feel more connected to others, as Jonathan suggests."
+  ],
+  "writing": "Write 250-300 words explaining the difference between restorative and reflective nostalgia, with one example of each from films, music, politics or daily life.",
+  "critical": [
+   "Hannah says \"every golden age was somebody's ordinary, difficult present\". What does she mean, and is it a fair criticism of all nostalgia?"
+  ]
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 5,
+ "duration_band": "medium",
+ "duration_sec": 289,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Maya Turner",
+   "role": "Podcast host",
+   "accent": "american"
+  },
+  {
+   "id": "B",
+   "name": "Jonathan Reyes",
+   "role": "Social psychologist",
+   "accent": "american"
+  },
+  {
+   "id": "C",
+   "name": "Hannah Lowe",
+   "role": "Cultural historian",
+   "accent": "british"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/c2-podcast-the-uses-of-nostalgia.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 11.76,
+   "speaker": "A"
+  },
+  {
+   "start": 12.06,
+   "end": 25.6,
+   "speaker": "A"
+  },
+  {
+   "start": 26.15,
+   "end": 37.74,
+   "speaker": "C"
+  },
+  {
+   "start": 38.04,
+   "end": 53.01,
+   "speaker": "C"
+  },
+  {
+   "start": 53.56,
+   "end": 56.04,
+   "speaker": "A"
+  },
+  {
+   "start": 56.59,
+   "end": 71.63,
+   "speaker": "C"
+  },
+  {
+   "start": 71.93,
+   "end": 77.86,
+   "speaker": "C"
+  },
+  {
+   "start": 78.41,
+   "end": 80.27,
+   "speaker": "A"
+  },
+  {
+   "start": 80.82,
+   "end": 93.79,
+   "speaker": "B"
+  },
+  {
+   "start": 94.09,
+   "end": 105.95,
+   "speaker": "B"
+  },
+  {
+   "start": 106.5,
+   "end": 110.04,
+   "speaker": "A"
+  },
+  {
+   "start": 110.59,
+   "end": 122.62,
+   "speaker": "B"
+  },
+  {
+   "start": 122.92,
+   "end": 135.68,
+   "speaker": "B"
+  },
+  {
+   "start": 135.98,
+   "end": 146.41,
+   "speaker": "B"
+  },
+  {
+   "start": 146.96,
+   "end": 153.25,
+   "speaker": "A"
+  },
+  {
+   "start": 153.8,
+   "end": 167.52,
+   "speaker": "B"
+  },
+  {
+   "start": 167.82,
+   "end": 177.8,
+   "speaker": "B"
+  },
+  {
+   "start": 178.35,
+   "end": 186.48,
+   "speaker": "A"
+  },
+  {
+   "start": 187.03,
+   "end": 197.21,
+   "speaker": "C"
+  },
+  {
+   "start": 197.51,
+   "end": 215.22,
+   "speaker": "C"
+  },
+  {
+   "start": 215.52,
+   "end": 224.22,
+   "speaker": "C"
+  },
+  {
+   "start": 224.77,
+   "end": 227.65,
+   "speaker": "A"
+  },
+  {
+   "start": 228.2,
+   "end": 238.18,
+   "speaker": "C"
+  },
+  {
+   "start": 238.48,
+   "end": 250.66,
+   "speaker": "C"
+  },
+  {
+   "start": 251.21,
+   "end": 265.53,
+   "speaker": "B"
+  },
+  {
+   "start": 266.08,
+   "end": 269.49,
+   "speaker": "A"
+  },
+  {
+   "start": 270.04,
+   "end": 276.49,
+   "speaker": "B"
+  },
+  {
+   "start": 277.04,
+   "end": 277.63,
+   "speaker": "A"
+  },
+  {
+   "start": 278.18,
+   "end": 282.92,
+   "speaker": "C"
+  },
+  {
+   "start": 283.47,
+   "end": 288.14,
+   "speaker": "A"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 11.76,
+   "speaker": "A",
+   "text": "Hello and welcome to Inner Weather, the podcast about the moods we all live with. I'm Maya Turner. Today's mood is nostalgia, and I have two guests who look at it from different ends."
+  },
+  {
+   "start": 12.06,
+   "end": 25.6,
+   "speaker": "A",
+   "text": "Jonathan Reyes is a social psychologist who studies emotion and memory. Hannah Lowe is a cultural historian. Hannah, let's start with history, because I understand nostalgia began life as a disease."
+  },
+  {
+   "start": 26.15,
+   "end": 37.74,
+   "speaker": "C",
+   "text": "It did, quite literally. The word was coined in sixteen eighty-eight by a Swiss medical student, Johannes Hofer, who built it from two Greek words: nostos, meaning a return home, and algos, meaning pain."
+  },
+  {
+   "start": 38.04,
+   "end": 53.01,
+   "speaker": "C",
+   "text": "He was describing a condition seen in people living far from home, and it later became especially associated with Swiss soldiers serving abroad. The symptoms included sadness, loss of appetite and fever, and some physicians believed it could even be fatal."
+  },
+  {
+   "start": 53.56,
+   "end": 56.04,
+   "speaker": "A",
+   "text": "Fatal homesickness. That's quite something."
+  },
+  {
+   "start": 56.59,
+   "end": 71.63,
+   "speaker": "C",
+   "text": "It is, and the most reliable cure, everyone agreed, was simply to send the patient home. Over the following centuries the idea drifted. It stopped being a longing for a place and became a longing for a time, which you can't travel back to, however good your transport is."
+  },
+  {
+   "start": 71.93,
+   "end": 77.86,
+   "speaker": "C",
+   "text": "And for much of the twentieth century, psychologists tended to treat it as something close to depression."
+  },
+  {
+   "start": 78.41,
+   "end": 80.27,
+   "speaker": "A",
+   "text": "Jonathan, is that still the view?"
+  },
+  {
+   "start": 80.82,
+   "end": 93.79,
+   "speaker": "B",
+   "text": "Not really, and it's one of the more striking turnarounds in my field. Over roughly the last twenty-five years, researchers have asked large numbers of people to describe nostalgic experiences, and the picture that emerges is mostly positive."
+  },
+  {
+   "start": 94.09,
+   "end": 105.95,
+   "speaker": "B",
+   "text": "Bittersweet, certainly, there's a sense of loss in it, but on balance the sweet tends to outweigh the bitter. People typically recall scenes with family or close friends, celebrations, and they usually cast themselves at the centre of the story."
+  },
+  {
+   "start": 106.5,
+   "end": 110.04,
+   "speaker": "A",
+   "text": "So it's a pleasant emotion that just happens to have a sad edge."
+  },
+  {
+   "start": 110.59,
+   "end": 122.62,
+   "speaker": "B",
+   "text": "I'd put it slightly differently. What's interesting is what nostalgia seems to do for us. Several lines of research suggest it's often triggered by negative states: loneliness, a feeling that life lacks meaning, even plain boredom."
+  },
+  {
+   "start": 122.92,
+   "end": 135.68,
+   "speaker": "B",
+   "text": "And then it appears to work as a kind of internal resource. After people reflect nostalgically, they tend to report feeling more connected to others, and more sure that their life has continuity, that the person they were is linked to the person they are now."
+  },
+  {
+   "start": 135.98,
+   "end": 146.41,
+   "speaker": "B",
+   "text": "I want to be careful, though. The effects in experiments are modest, and we're still learning how long they last. But the old idea that nostalgia is simply a symptom of unhappiness looks far too simple."
+  },
+  {
+   "start": 146.96,
+   "end": 153.25,
+   "speaker": "A",
+   "text": "Why do so many people feel nostalgic about the music of their teenage years in particular? I certainly do."
+  },
+  {
+   "start": 153.8,
+   "end": 167.52,
+   "speaker": "B",
+   "text": "There's a well-documented pattern in memory research called the reminiscence bump. When older adults are asked to recall memories from across their lives, they produce a disproportionate number from adolescence and early adulthood, roughly the years between ten and thirty."
+  },
+  {
+   "start": 167.82,
+   "end": 177.8,
+   "speaker": "B",
+   "text": "One explanation is that those are the years when many things happen for the first time, and when our sense of identity is being formed, so the memories are both vivid and personally important."
+  },
+  {
+   "start": 178.35,
+   "end": 186.48,
+   "speaker": "A",
+   "text": "Hannah, the cultural side. Nostalgia sells, doesn't it? Remakes, vintage fashion, old video games released all over again."
+  },
+  {
+   "start": 187.03,
+   "end": 197.21,
+   "speaker": "C",
+   "text": "Enormously. Businesses understood long before psychologists did that a feeling of warmth towards the past makes people spend. But I'm more interested in its political uses."
+  },
+  {
+   "start": 197.51,
+   "end": 215.22,
+   "speaker": "C",
+   "text": "The scholar Svetlana Boym made a distinction I find very useful, between restorative nostalgia and reflective nostalgia. Restorative nostalgia wants to rebuild the lost home exactly as it was, and it tends not to think of itself as nostalgia at all. It thinks of itself as truth and tradition."
+  },
+  {
+   "start": 215.52,
+   "end": 224.22,
+   "speaker": "C",
+   "text": "Reflective nostalgia lingers on the longing itself, and it's aware that the past was more complicated than the memory, that you can't really go back."
+  },
+  {
+   "start": 224.77,
+   "end": 227.65,
+   "speaker": "A",
+   "text": "And the restorative kind is the dangerous one."
+  },
+  {
+   "start": 228.2,
+   "end": 238.18,
+   "speaker": "C",
+   "text": "It can be. Appeals to a golden age usually involve a great deal of selective forgetting, about who was excluded from that age, and who did the work that made it golden."
+  },
+  {
+   "start": 238.48,
+   "end": 250.66,
+   "speaker": "C",
+   "text": "But I wouldn't want to turn reflective nostalgia into the good twin and restorative into the evil one. Keeping a craft or a recipe exactly as it was can be restorative in a perfectly harmless sense."
+  },
+  {
+   "start": 251.21,
+   "end": 265.53,
+   "speaker": "B",
+   "text": "If I can add something from the psychology side, there's a difference between personal nostalgia, for your own past, and historical nostalgia, for a period you never lived through. The research I described is mostly about the first kind. We should be wary of assuming the benefits transfer."
+  },
+  {
+   "start": 266.08,
+   "end": 269.49,
+   "speaker": "A",
+   "text": "So, as we finish, is nostalgia good for us? Jonathan?"
+  },
+  {
+   "start": 270.04,
+   "end": 276.49,
+   "speaker": "B",
+   "text": "In moderate doses, and used as a bridge to the present rather than a hiding place from it, the evidence suggests it often is."
+  },
+  {
+   "start": 277.04,
+   "end": 277.63,
+   "speaker": "A",
+   "text": "Hannah?"
+  },
+  {
+   "start": 278.18,
+   "end": 282.92,
+   "speaker": "C",
+   "text": "Just remember that every golden age was somebody's ordinary, difficult present."
+  },
+  {
+   "start": 283.47,
+   "end": 288.14,
+   "speaker": "A",
+   "text": "Jonathan Reyes and Hannah Lowe, thank you both. You've been listening to Inner Weather."
+  }
+ ],
+ "sections": [
+  {
+   "title": "Part 1: A disease of distance",
+   "start": 0.6,
+   "end": 77.86
+  },
+  {
+   "title": "Part 2: What nostalgia does for us",
+   "start": 77.86,
+   "end": 177.8
+  },
+  {
+   "title": "Part 3: Nostalgia in culture and politics",
+   "start": 177.8,
+   "end": 265.53
+  },
+  {
+   "title": "Part 4: Final thoughts",
+   "start": 265.53,
+   "end": 288.94
+  }
+ ],
+ "questions": [
+  {
+   "type": "ordering",
+   "prompt": "Put these stages in the history of the idea of nostalgia in the order Hannah and Jonathan describe them.",
+   "data": {
+    "events": [
+     {
+      "id": "a",
+      "text": "Psychologists commonly regard nostalgia as close to depression."
+     },
+     {
+      "id": "b",
+      "text": "A new word is created to name a medical condition."
+     },
+     {
+      "id": "c",
+      "text": "Large studies suggest the emotion is mostly positive."
+     },
+     {
+      "id": "d",
+      "text": "The meaning shifts from longing for a place to longing for a time."
+     }
+    ]
+   },
+   "answer": {
+    "order": [
+     "b",
+     "d",
+     "a",
+     "c"
+    ]
+   },
+   "explanation": "The word was \"coined in sixteen eighty-eight\" (b); \"Over the following centuries ... it stopped being a longing for a place and became a longing for a time\" (d); \"for much of the twentieth century, psychologists tended to treat it as something close to depression\" (a); \"Over roughly the last twenty-five years\" research found it \"mostly positive\" (c)."
+  },
+  {
+   "type": "multiple_matching",
+   "prompt": "Which guest makes each point? Choose ONE OR BOTH guests for each statement.",
+   "data": {
+    "multi": true,
+    "items": [
+     {
+      "id": "1",
+      "text": "Nostalgia is often set off by unpleasant feelings."
+     },
+     {
+      "id": "2",
+      "text": "Commercial interest in nostalgia came before scientific interest."
+     },
+     {
+      "id": "3",
+      "text": "Experimental findings should be interpreted cautiously."
+     },
+     {
+      "id": "4",
+      "text": "Restorative nostalgia is not always harmful."
+     },
+     {
+      "id": "5",
+      "text": "Two different kinds of nostalgia should be distinguished."
+     }
+    ],
+    "options": [
+     {
+      "id": "J",
+      "text": "Jonathan"
+     },
+     {
+      "id": "H",
+      "text": "Hannah"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "J"
+     ],
+     "2": [
+      "H"
+     ],
+     "3": [
+      "J"
+     ],
+     "4": [
+      "H"
+     ],
+     "5": [
+      "H",
+      "J"
+     ]
+    }
+   },
+   "explanation": "1: Jonathan: \"often triggered by negative states\". 2: Hannah: \"Businesses understood long before psychologists did\". 3: Jonathan: \"The effects in experiments are modest\" and \"we should be wary of assuming the benefits transfer\". 4: Hannah: keeping a craft or recipe \"can be restorative in a perfectly harmless sense\". 5: Hannah distinguishes restorative and reflective nostalgia; Jonathan distinguishes personal and historical nostalgia."
+  },
+  {
+   "type": "sentence_completion",
+   "prompt": "Complete the sentences. Write NO MORE THAN TWO WORDS for each answer.",
+   "data": {
+    "max_words": 2,
+    "text": "Hofer made the word from two [[1]] words.\nThe most reliable cure was to send the patient [[2]].\nAfter nostalgic reflection, people tend to feel more [[3]] to others.\nThe memory pattern Jonathan describes is called the reminiscence [[4]]."
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "Greek"
+     ],
+     "2": [
+      "home"
+     ],
+     "3": [
+      "connected"
+     ],
+     "4": [
+      "bump"
+     ]
+    }
+   },
+   "explanation": "\"two Greek words\" / \"simply to send the patient home\" / \"feeling more connected to others\" / \"called the reminiscence bump\"."
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Choose True, False or Not Given.",
+   "data": {
+    "mode": "tfng",
+    "statements": [
+     {
+      "id": "1",
+      "text": "Hofer was already a qualified doctor when he invented the word."
+     },
+     {
+      "id": "2",
+      "text": "In nostalgic memories, people usually place themselves at the centre."
+     },
+     {
+      "id": "3",
+      "text": "Jonathan describes the effects found in experiments as large."
+     },
+     {
+      "id": "4",
+      "text": "Maya admits that she feels nostalgic about the music of her teenage years."
+     },
+     {
+      "id": "5",
+      "text": "Hannah once worked as a consultant for a company selling vintage fashion."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "F"
+     ],
+     "2": [
+      "T"
+     ],
+     "3": [
+      "F"
+     ],
+     "4": [
+      "T"
+     ],
+     "5": [
+      "NG"
+     ]
+    }
+   },
+   "explanation": "1: he was \"a Swiss medical student\". 2: \"they usually cast themselves at the centre of the story\". 3: \"The effects in experiments are modest\". 4: \"I certainly do.\" 5: vintage fashion is mentioned as an example of nostalgia selling, but nothing is said about Hannah's past jobs."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "According to Hannah, what is typical of restorative nostalgia?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "It openly admits that the past cannot be recovered."
+     },
+     {
+      "id": "b",
+      "text": "It sees itself not as nostalgia but as truth and tradition."
+     },
+     {
+      "id": "c",
+      "text": "It focuses on the feeling of longing rather than on the past itself."
+     },
+     {
+      "id": "d",
+      "text": "It is mainly found in advertising and marketing."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"It tends not to think of itself as nostalgia at all. It thinks of itself as truth and tradition.\" Options a and c describe reflective nostalgia, which \"lingers on the longing itself\" and knows \"you can't really go back\"."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "Why does Jonathan mention historical nostalgia near the end?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "To argue that it is more harmful than personal nostalgia."
+     },
+     {
+      "id": "b",
+      "text": "To warn that the positive research findings may not apply to it."
+     },
+     {
+      "id": "c",
+      "text": "To show that young people feel it more than older people."
+     },
+     {
+      "id": "d",
+      "text": "To disagree with Hannah's view of the golden age."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"The research I described is mostly about the first kind. We should be wary of assuming the benefits transfer.\" He does not say it is more harmful (a), and he is adding to Hannah's point, not disagreeing (\"If I can add something\")."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "coin",
+   "pos": "verb",
+   "ipa": "/kɔɪn/",
+   "definition": "to invent a new word or phrase",
+   "uzbek": "yangi so'z yasamoq, iboraga asos solmoq",
+   "example": "The word was coined in sixteen eighty-eight.",
+   "collocations": [
+    "coin a word",
+    "coin a phrase"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "bittersweet",
+   "pos": "adjective",
+   "ipa": "/ˌbɪtəˈswiːt/",
+   "definition": "pleasant and sad at the same time",
+   "uzbek": "ham shirin, ham achchiq; quvonch va g'am aralash",
+   "example": "Bittersweet, certainly, there's a sense of loss in it.",
+   "collocations": [
+    "a bittersweet memory",
+    "bittersweet ending"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "turnaround",
+   "pos": "noun",
+   "ipa": "/ˈtɜːnəraʊnd/",
+   "definition": "a complete change in opinion, situation or direction",
+   "uzbek": "keskin burilish, tubdan o'zgarish",
+   "example": "It's one of the more striking turnarounds in my field.",
+   "collocations": [
+    "a dramatic turnaround",
+    "a complete turnaround"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "disproportionate",
+   "pos": "adjective",
+   "ipa": "/ˌdɪsprəˈpɔːʃənət/",
+   "definition": "too large or too small compared with something else",
+   "uzbek": "nomutanosib, haddan ortiq",
+   "example": "They produce a disproportionate number of memories from adolescence.",
+   "collocations": [
+    "a disproportionate number",
+    "disproportionate effect"
+   ],
+   "cefr": "C2",
+   "approved": true
+  },
+  {
+   "word": "linger",
+   "pos": "verb",
+   "ipa": "/ˈlɪŋɡə/",
+   "definition": "to stay longer, or to spend a long time on something",
+   "uzbek": "uzoq qolmoq, to'xtalib qolmoq",
+   "example": "Reflective nostalgia lingers on the longing itself.",
+   "collocations": [
+    "linger on",
+    "a lingering doubt"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "selective",
+   "pos": "adjective",
+   "ipa": "/sɪˈlektɪv/",
+   "definition": "choosing only some things and ignoring others",
+   "uzbek": "tanlab oluvchi, saralab",
+   "example": "Appeals to a golden age involve a great deal of selective forgetting.",
+   "collocations": [
+    "selective memory",
+    "selective forgetting"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "golden age",
+   "pos": "noun",
+   "ipa": "/ˌɡəʊldən ˈeɪdʒ/",
+   "definition": "a period in the past believed to be the happiest or most successful",
+   "uzbek": "oltin davr",
+   "example": "Every golden age was somebody's ordinary, difficult present.",
+   "collocations": [
+    "a golden age of",
+    "the golden age"
+   ],
+   "cefr": "B2",
+   "approved": true
+  }
+ ]
+}

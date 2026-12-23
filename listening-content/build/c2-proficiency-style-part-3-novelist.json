@@ -1,0 +1,664 @@
+{
+ "slug": "c2-proficiency-style-part-3-novelist",
+ "title": "C2 Proficiency-style practice: Listening Part 3, A Novelist",
+ "summary": "Practice in the style of C2 Proficiency Listening Part 3: a radio interview with a novelist about a late start, writing without a plan, reviews and an argument over an ending. Five four-option questions plus extra practice. Not official Cambridge material.",
+ "level": "C2",
+ "content_type": "exam",
+ "accent": "british",
+ "categories": [
+  "cambridge",
+  "british-english"
+ ],
+ "pre_listening": {
+  "intro": "This is a practice task in the style of C2 Proficiency Listening Part 3. It is not official Cambridge material. You will hear a radio interview with a novelist, Callum Reid, who is fictional. For questions 1 to 5, choose the answer which fits best according to what you hear. You hear the recording twice.",
+  "warmup": [
+   "Can a job that has nothing to do with writing help someone become a better writer?",
+   "Should writers read reviews of their own books?"
+  ],
+  "prediction": [
+   "Read questions 1 to 5. For each one, decide whether it asks about a fact, a feeling or an opinion."
+  ],
+  "tips": [
+   "At C2 the correct option usually paraphrases the speaker's attitude; the wrong ones often repeat his words with a different meaning.",
+   "Listen to the end of each answer: the speaker often qualifies or reverses his first reaction."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Callum says his job trained him to hear how people \"turn experience into story\". What could your own experiences teach you as a writer or teacher?",
+   "Do you agree with the editor that an open ending can be \"unkind\" to readers?"
+  ],
+  "speaking": [
+   "Talk for two minutes about a book or film whose ending surprised or disappointed you. Was it ambiguous, or did it withhold too much?"
+  ],
+  "writing": "Write a review (280-320 words) of a novel you have read, commenting on how the story is told and how it ends.",
+  "critical": [
+   "Callum says readers think inventing things is \"somehow cheating\". Why might readers want fiction to be based on real life?"
+  ]
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 5,
+ "duration_band": "medium",
+ "duration_sec": 227,
+ "featured": false,
+ "exam": "c2_proficiency",
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Fiona Garrick",
+   "role": "Radio presenter",
+   "accent": "british"
+  },
+  {
+   "id": "B",
+   "name": "Callum Reid",
+   "role": "Novelist",
+   "accent": "british"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/c2-proficiency-style-part-3-novelist.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 16.17,
+   "speaker": "A"
+  },
+  {
+   "start": 16.72,
+   "end": 30.68,
+   "speaker": "B"
+  },
+  {
+   "start": 30.98,
+   "end": 48.7,
+   "speaker": "B"
+  },
+  {
+   "start": 49.25,
+   "end": 52.54,
+   "speaker": "A"
+  },
+  {
+   "start": 53.09,
+   "end": 59.13,
+   "speaker": "B"
+  },
+  {
+   "start": 59.68,
+   "end": 64.56,
+   "speaker": "A"
+  },
+  {
+   "start": 65.11,
+   "end": 81.54,
+   "speaker": "B"
+  },
+  {
+   "start": 81.84,
+   "end": 96.0,
+   "speaker": "B"
+  },
+  {
+   "start": 96.55,
+   "end": 102.85,
+   "speaker": "A"
+  },
+  {
+   "start": 103.4,
+   "end": 114.28,
+   "speaker": "B"
+  },
+  {
+   "start": 114.83,
+   "end": 117.24,
+   "speaker": "A"
+  },
+  {
+   "start": 117.79,
+   "end": 132.96,
+   "speaker": "B"
+  },
+  {
+   "start": 133.26,
+   "end": 144.65,
+   "speaker": "B"
+  },
+  {
+   "start": 145.2,
+   "end": 150.15,
+   "speaker": "A"
+  },
+  {
+   "start": 150.7,
+   "end": 166.48,
+   "speaker": "B"
+  },
+  {
+   "start": 167.03,
+   "end": 168.46,
+   "speaker": "A"
+  },
+  {
+   "start": 169.01,
+   "end": 183.33,
+   "speaker": "B"
+  },
+  {
+   "start": 183.88,
+   "end": 186.67,
+   "speaker": "A"
+  },
+  {
+   "start": 187.22,
+   "end": 203.8,
+   "speaker": "B"
+  },
+  {
+   "start": 204.1,
+   "end": 211.54,
+   "speaker": "B"
+  },
+  {
+   "start": 212.09,
+   "end": 214.23,
+   "speaker": "A"
+  },
+  {
+   "start": 214.78,
+   "end": 223.35,
+   "speaker": "B"
+  },
+  {
+   "start": 223.9,
+   "end": 226.04,
+   "speaker": "A"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 16.17,
+   "speaker": "A",
+   "text": "My guest today is the novelist Callum Reid, whose fourth book, Winter Ledger, has just been published. Callum, you didn't publish your first novel until you were forty-six. Before that you spent nearly twenty years as an insurance loss adjuster. Do you see those as lost years?"
+  },
+  {
+   "start": 16.72,
+   "end": 30.68,
+   "speaker": "B",
+   "text": "People expect me to say yes, and for a while I rather enjoyed playing the frustrated artist trapped in an office. But it isn't true. A loss adjuster visits people on the worst day of their year, after a flood or a fire, and listens to them explain what happened."
+  },
+  {
+   "start": 30.98,
+   "end": 48.7,
+   "speaker": "B",
+   "text": "What struck me, over and over, was that nobody simply reports events. Everyone shapes them. They leave things out, they rearrange the order, they make themselves a little braver or a little more unlucky. I didn't know it at the time, but I was being trained in exactly what a novelist needs, which is an ear for how people turn experience into story."
+  },
+  {
+   "start": 49.25,
+   "end": 52.54,
+   "speaker": "A",
+   "text": "Did you ever think of writing about insurance itself?"
+  },
+  {
+   "start": 53.09,
+   "end": 59.13,
+   "speaker": "B",
+   "text": "Heavens, no. I can't imagine a less promising subject. It was the people, never the paperwork."
+  },
+  {
+   "start": 59.68,
+   "end": 64.56,
+   "speaker": "A",
+   "text": "You're known for not planning your novels in advance. Some writers find that terrifying."
+  },
+  {
+   "start": 65.11,
+   "end": 81.54,
+   "speaker": "B",
+   "text": "So do I, frankly. It isn't a philosophy; it's more of a confession. I've tried outlines. I once wrote a forty-page plan for a book, chapter by chapter, and by the time I'd finished it, I'd lost all interest in writing the thing. It felt as though the book had already been written and I was merely being asked to type it up."
+  },
+  {
+   "start": 81.84,
+   "end": 96.0,
+   "speaker": "B",
+   "text": "What I start with now is a question I can't answer. For Winter Ledger, the question was: what would you learn about a family if all you had were the accounts of their shop? Not letters, not diaries, just what they bought and sold and who owed them money. The writing is how I find out."
+  },
+  {
+   "start": 96.55,
+   "end": 102.85,
+   "speaker": "A",
+   "text": "And that's the shape of the novel, isn't it? It's told largely through a shop's account books in a small fishing town."
+  },
+  {
+   "start": 103.4,
+   "end": 114.28,
+   "speaker": "B",
+   "text": "Largely, yes, with some voices breaking in. A debt that's quietly written off, a delivery that suddenly stops. I wanted readers to do some detective work and feel the silences between the numbers."
+  },
+  {
+   "start": 114.83,
+   "end": 117.24,
+   "speaker": "A",
+   "text": "Let's talk about reviews. Do you read them?"
+  },
+  {
+   "start": 117.79,
+   "end": 132.96,
+   "speaker": "B",
+   "text": "Eventually. I have a rule that I don't read any review until about a year after publication. Not because I'm thin-skinned, though I probably am, but because in the first few weeks I can't read them properly. A good review makes me smug and a bad one makes me defensive, and either way I learn nothing."
+  },
+  {
+   "start": 133.26,
+   "end": 144.65,
+   "speaker": "B",
+   "text": "A year later, the book feels like someone else's, and I can actually take in what a critic is saying. Some of the sharpest criticism I've ever received has changed how I write. I just couldn't have heard it at the time."
+  },
+  {
+   "start": 145.2,
+   "end": 150.15,
+   "speaker": "A",
+   "text": "I understand there was a disagreement with your editor over the ending of Winter Ledger."
+  },
+  {
+   "start": 150.7,
+   "end": 166.48,
+   "speaker": "B",
+   "text": "There was. My original ending was, I thought, beautifully open. The reader never learns what happened to the missing daughter. My editor said that after three hundred pages of careful clues, an open ending wasn't mysterious, it was simply unkind. Readers had earned an answer, even a partial one."
+  },
+  {
+   "start": 167.03,
+   "end": 168.46,
+   "speaker": "A",
+   "text": "And you gave in?"
+  },
+  {
+   "start": 169.01,
+   "end": 183.33,
+   "speaker": "B",
+   "text": "I sulked for about a fortnight, and then I rewrote it. And I hate to say it, but she was right. The new ending still leaves a great deal unexplained, but it gives the reader one solid thing to hold. I'd confused ambiguity with withholding, which isn't the same thing at all."
+  },
+  {
+   "start": 183.88,
+   "end": 186.67,
+   "speaker": "A",
+   "text": "You do a lot of book festivals. Do you enjoy them?"
+  },
+  {
+   "start": 187.22,
+   "end": 203.8,
+   "speaker": "B",
+   "text": "Mostly, yes. Readers ask wonderful questions, often better than critics'. What wears me down is one particular question, which comes up at almost every event: how much of this really happened to you? There's an assumption that fiction must be autobiography in disguise, as if inventing things were somehow cheating."
+  },
+  {
+   "start": 204.1,
+   "end": 211.54,
+   "speaker": "B",
+   "text": "I've never owned a shop, I've never lived by the sea, and my family are disappointingly well behaved. But nobody quite believes me."
+  },
+  {
+   "start": 212.09,
+   "end": 214.23,
+   "speaker": "A",
+   "text": "Finally, what are you working on now?"
+  },
+  {
+   "start": 214.78,
+   "end": 223.35,
+   "speaker": "B",
+   "text": "I'm at the stage of looking for the right question. I have several candidates, and none of them frightens me enough yet. When one does, I'll know I've found the book."
+  },
+  {
+   "start": 223.9,
+   "end": 226.04,
+   "speaker": "A",
+   "text": "Callum Reid, thank you very much."
+  }
+ ],
+ "sections": [],
+ "questions": [
+  {
+   "type": "multiple_choice",
+   "prompt": "1. How does Callum now regard his years as a loss adjuster?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "as a period he still resents because it delayed his writing career"
+     },
+     {
+      "id": "b",
+      "text": "as an unexpected preparation for writing fiction"
+     },
+     {
+      "id": "c",
+      "text": "as a source of material about the insurance industry"
+     },
+     {
+      "id": "d",
+      "text": "as useful mainly because it taught him to stay calm in a crisis"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"I didn't know it at the time, but I was being trained in exactly what a novelist needs\". He says he once enjoyed \"playing the frustrated artist\" but \"it isn't true\" (a). He calls insurance \"a less promising subject\" (c). He mentions people on \"the worst day of their year\", but the lesson he took was about story, not calm (d)."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "2. What does Callum say about planning his novels?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "He believes all serious writers should avoid detailed outlines."
+     },
+     {
+      "id": "b",
+      "text": "He plans the opening carefully but leaves the ending open."
+     },
+     {
+      "id": "c",
+      "text": "He finds that a complete plan destroys his desire to write the book."
+     },
+     {
+      "id": "d",
+      "text": "He finds writing without a plan relaxing rather than frightening."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "c"
+     ]
+    }
+   },
+   "explanation": "\"by the time I'd finished it, I'd lost all interest in writing the thing.\" He says \"It isn't a philosophy\", so he does not tell other writers what to do (a). When the presenter says some writers find it terrifying, he replies \"So do I\" (d)."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "3. Why does Callum wait before reading reviews?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "He is too sensitive to cope with negative comments."
+     },
+     {
+      "id": "b",
+      "text": "His publisher advises authors not to read them at first."
+     },
+     {
+      "id": "c",
+      "text": "He believes most early reviews are poorly written."
+     },
+     {
+      "id": "d",
+      "text": "He can only respond to criticism usefully once he feels distant from the book."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "d"
+     ]
+    }
+   },
+   "explanation": "\"A year later, the book feels like someone else's, and I can actually take in what a critic is saying.\" He admits he probably is thin-skinned, but says that is not the reason he waits: \"Not because I'm thin-skinned\" (a). No publisher's advice is mentioned (b)."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "4. How does Callum feel about the change to the ending of Winter Ledger?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "He reluctantly accepts that his editor's criticism was justified."
+     },
+     {
+      "id": "b",
+      "text": "He regrets losing the mystery of his original version."
+     },
+     {
+      "id": "c",
+      "text": "He believes readers prefer endings that explain everything."
+     },
+     {
+      "id": "d",
+      "text": "He thinks his editor misunderstood the purpose of the clues."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "a"
+     ]
+    }
+   },
+   "explanation": "\"I sulked for about a fortnight ... And I hate to say it, but she was right.\" The new ending \"still leaves a great deal unexplained\", so he does not say readers want everything explained (c)."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "5. What irritates Callum at book festivals?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Readers ask less intelligent questions than critics."
+     },
+     {
+      "id": "b",
+      "text": "People are reluctant to accept that his stories are invented."
+     },
+     {
+      "id": "c",
+      "text": "He has to discuss his family in public."
+     },
+     {
+      "id": "d",
+      "text": "Audiences want him to explain the endings of his books."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"There's an assumption that fiction must be autobiography in disguise\" and \"nobody quite believes me.\" He says readers' questions are \"often better than critics'\" (a). He mentions his family only to show they are not in the book (c)."
+  },
+  {
+   "type": "sentence_completion",
+   "prompt": "Extra practice. Complete the sentences. Write NO MORE THAN TWO WORDS for each answer.",
+   "data": {
+    "max_words": 2,
+    "text": "Callum once wrote a plan that was [[1]] pages long.\nWinter Ledger is set in a small [[2]] town.\nThe novel is told largely through a shop's [[3]].\nCallum waits about a [[4]] before reading reviews.\nAfter his editor's comments, he sulked for about a [[5]]."
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "forty",
+      "40"
+     ],
+     "2": [
+      "fishing"
+     ],
+     "3": [
+      "account books",
+      "accounts"
+     ],
+     "4": [
+      "year"
+     ],
+     "5": [
+      "fortnight",
+      "two weeks"
+     ]
+    }
+   },
+   "explanation": "\"a forty-page plan\" / \"in a small fishing town\" / \"told largely through a shop's account books\" / \"until about a year after publication\" / \"I sulked for about a fortnight\"."
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Extra practice. Do the statements agree with the interview? Choose True, False or Not Given.",
+   "data": {
+    "mode": "tfng",
+    "statements": [
+     {
+      "id": "1",
+      "text": "Callum published his first novel in his forties."
+     },
+     {
+      "id": "2",
+      "text": "Winter Ledger contains letters and diaries written by the family."
+     },
+     {
+      "id": "3",
+      "text": "Callum's editor has worked with him on all four of his books."
+     },
+     {
+      "id": "4",
+      "text": "Callum has already chosen the question for his next book."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "T"
+     ],
+     "2": [
+      "F"
+     ],
+     "3": [
+      "NG"
+     ],
+     "4": [
+      "F"
+     ]
+    }
+   },
+   "explanation": "1: \"until you were forty-six\". 2: \"Not letters, not diaries, just what they bought and sold\". 3: nothing is said about how long they have worked together. 4: \"I'm at the stage of looking for the right question ... none of them frightens me enough yet.\""
+  }
+ ],
+ "vocab": [
+  {
+   "word": "loss adjuster",
+   "pos": "noun",
+   "definition": "a person who checks damage and decides how much an insurance company should pay",
+   "uzbek": "sug'urta zararini baholovchi mutaxassis",
+   "example": "He spent nearly twenty years as an insurance loss adjuster.",
+   "ipa": "/ˈlɒs əˌdʒʌstə/",
+   "collocations": [
+    "work as a loss adjuster",
+    "an insurance loss adjuster"
+   ],
+   "cefr": "C2",
+   "approved": true
+  },
+  {
+   "word": "outline",
+   "pos": "noun",
+   "definition": "a plan showing the main parts of something",
+   "uzbek": "reja, umumiy chizma",
+   "example": "I've tried outlines.",
+   "ipa": "/ˈaʊtlaɪn/",
+   "collocations": [
+    "a detailed outline",
+    "write an outline"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "thin-skinned",
+   "pos": "adjective",
+   "definition": "easily upset by criticism",
+   "uzbek": "ta'sirchan, tanqidni ko'tarolmaydigan",
+   "example": "Not because I'm thin-skinned, though I probably am.",
+   "ipa": "/ˌθɪn ˈskɪnd/",
+   "collocations": [
+    "a little thin-skinned",
+    "too thin-skinned"
+   ],
+   "cefr": "C2",
+   "approved": true
+  },
+  {
+   "word": "smug",
+   "pos": "adjective",
+   "definition": "too pleased with yourself",
+   "uzbek": "o'zidan haddan tashqari mamnun",
+   "example": "A good review makes me smug.",
+   "ipa": "/smʌɡ/",
+   "collocations": [
+    "a smug smile",
+    "feel smug"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "sulk",
+   "pos": "verb",
+   "definition": "to be silent and bad-tempered because you are annoyed",
+   "uzbek": "arazlamoq",
+   "example": "I sulked for about a fortnight.",
+   "ipa": "/sʌlk/",
+   "collocations": [
+    "sulk for days",
+    "go off and sulk"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "withhold",
+   "pos": "verb",
+   "definition": "to refuse to give something",
+   "uzbek": "bermay ushlab qolmoq, yashirmoq",
+   "example": "I'd confused ambiguity with withholding.",
+   "ipa": "/wɪðˈhəʊld/",
+   "collocations": [
+    "withhold information",
+    "withhold payment"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "wear someone down",
+   "pos": "phrasal verb",
+   "definition": "to make someone tired or annoyed over time",
+   "uzbek": "asta-sekin holdan toydirmoq",
+   "example": "What wears me down is one particular question.",
+   "ipa": "",
+   "collocations": [
+    "wear someone down gradually",
+    "worn down by questions"
+   ],
+   "cefr": "C1",
+   "approved": true
+  }
+ ]
+}

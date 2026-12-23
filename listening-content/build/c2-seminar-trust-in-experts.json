@@ -1,0 +1,769 @@
+{
+ "slug": "c2-seminar-trust-in-experts",
+ "title": "Seminar: When Should We Trust the Experts?",
+ "summary": "A philosophy lecturer and two students explore why we depend on experts, how a non-expert can choose between experts who disagree, and where expertise stops. Dense, carefully hedged academic argument.",
+ "level": "C2",
+ "content_type": "lecture",
+ "accent": "mixed",
+ "categories": [
+  "academic-lectures",
+  "psychology",
+  "education"
+ ],
+ "pre_listening": {
+  "intro": "You will hear part of a university seminar on the philosophy of knowledge. The lecturer leads the discussion, and two students interrupt with questions and objections. The seminar has four parts.",
+  "warmup": [
+   "Think of three things you are certain about. How many of them have you checked for yourself?",
+   "If two doctors gave you opposite advice, how would you decide whom to believe?"
+  ],
+  "prediction": [
+   "The lecturer will talk about the \"limits\" of expertise. What limits can you think of?"
+  ],
+  "tips": [
+   "Notice how the lecturer qualifies her claims: \"not a trivial one\", \"I'd go further\", \"within limits\".",
+   "Listen for how she answers objections: she often concedes part of the point before limiting it."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Name an expert or institution you trust. What exactly makes them trustworthy, in Lowell's sense?",
+   "Can you think of a public figure who has \"trespassed\" outside their field? How did audiences react?"
+  ],
+  "speaking": [
+   "Explain the problem of the novice and the two experts to a partner, and give the three things a novice can check, in under two minutes."
+  ],
+  "writing": "Write an essay (300-350 words): \"Experts should advise, but never decide.\" Discuss with reference to one real policy area in your country.",
+  "critical": [
+   "The lecturer says admitting uncertainty may cost credibility \"today\" but keep more \"tomorrow\". What assumptions does this argument depend on? Are they realistic?"
+  ]
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 5,
+ "duration_band": "medium",
+ "duration_sec": 316,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Doctor Hannah Lowell",
+   "role": "Lecturer in philosophy",
+   "accent": "british"
+  },
+  {
+   "id": "B",
+   "name": "Daniel",
+   "role": "Student",
+   "accent": "american"
+  },
+  {
+   "id": "C",
+   "name": "Sofia",
+   "role": "Student",
+   "accent": "american"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/c2-seminar-trust-in-experts.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 19.27,
+   "speaker": "A"
+  },
+  {
+   "start": 19.82,
+   "end": 22.87,
+   "speaker": "B"
+  },
+  {
+   "start": 23.42,
+   "end": 47.89,
+   "speaker": "A"
+  },
+  {
+   "start": 48.44,
+   "end": 57.12,
+   "speaker": "C"
+  },
+  {
+   "start": 57.67,
+   "end": 76.68,
+   "speaker": "A"
+  },
+  {
+   "start": 76.98,
+   "end": 93.68,
+   "speaker": "A"
+  },
+  {
+   "start": 94.23,
+   "end": 96.49,
+   "speaker": "B"
+  },
+  {
+   "start": 97.04,
+   "end": 119.93,
+   "speaker": "A"
+  },
+  {
+   "start": 120.23,
+   "end": 130.11,
+   "speaker": "A"
+  },
+  {
+   "start": 130.66,
+   "end": 133.41,
+   "speaker": "C"
+  },
+  {
+   "start": 133.96,
+   "end": 154.49,
+   "speaker": "A"
+  },
+  {
+   "start": 154.79,
+   "end": 180.79,
+   "speaker": "A"
+  },
+  {
+   "start": 181.34,
+   "end": 186.55,
+   "speaker": "B"
+  },
+  {
+   "start": 187.1,
+   "end": 203.74,
+   "speaker": "A"
+  },
+  {
+   "start": 204.04,
+   "end": 228.04,
+   "speaker": "A"
+  },
+  {
+   "start": 228.59,
+   "end": 235.31,
+   "speaker": "C"
+  },
+  {
+   "start": 235.86,
+   "end": 249.91,
+   "speaker": "A"
+  },
+  {
+   "start": 250.21,
+   "end": 265.02,
+   "speaker": "A"
+  },
+  {
+   "start": 265.32,
+   "end": 280.15,
+   "speaker": "A"
+  },
+  {
+   "start": 280.7,
+   "end": 284.28,
+   "speaker": "B"
+  },
+  {
+   "start": 284.83,
+   "end": 305.78,
+   "speaker": "A"
+  },
+  {
+   "start": 306.08,
+   "end": 314.85,
+   "speaker": "A"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 19.27,
+   "speaker": "A",
+   "text": "Right, let's make a start. Last week we looked at testimony in the abstract. Today I want to make it uncomfortable, by asking how much of what you know you've actually checked for yourselves. Take something you're quite sure of, say, that the Earth goes round the Sun, or that a particular vaccine is safe. Have any of you verified either of those personally?"
+  },
+  {
+   "start": 19.82,
+   "end": 22.87,
+   "speaker": "B",
+   "text": "Well, I've seen the photographs from space. Does that count?"
+  },
+  {
+   "start": 23.42,
+   "end": 47.89,
+   "speaker": "A",
+   "text": "It counts as evidence, certainly, but notice what it rests on. You're trusting that the photographs are genuine, that the people who took them are who they say they are, and that the instruments work as described. You haven't escaped testimony; you've just moved it back a step. Philosophers sometimes call this epistemic dependence. For almost everything we believe outside our own narrow corner of experience, we depend on other people, and we usually can't check their work."
+  },
+  {
+   "start": 48.44,
+   "end": 57.12,
+   "speaker": "C",
+   "text": "But surely that's fine, isn't it? Nobody can be an expert in everything. Dividing up the labour of knowing seems perfectly rational."
+  },
+  {
+   "start": 57.67,
+   "end": 76.68,
+   "speaker": "A",
+   "text": "It is rational, and I'd go further and say it's the only way a complex society could function at all. The difficulty isn't dependence as such. It's that the person who depends is, almost by definition, badly placed to judge the person they depend on. If I could evaluate the cardiologist's reasoning, I wouldn't need the cardiologist."
+  },
+  {
+   "start": 76.98,
+   "end": 93.68,
+   "speaker": "A",
+   "text": "Which brings us to what's sometimes called the problem of the novice and the two experts. The philosopher Alvin Goldman set it out rather neatly some years ago. Imagine you're a novice, and two people who both look like experts give you contradictory advice. How do you choose between them without becoming an expert yourself?"
+  },
+  {
+   "start": 94.23,
+   "end": 96.49,
+   "speaker": "B",
+   "text": "You'd look at their qualifications, presumably."
+  },
+  {
+   "start": 97.04,
+   "end": 119.93,
+   "speaker": "A",
+   "text": "That's one source of evidence, and not a trivial one. But qualifications tell you someone was competent at some point, in some field. They don't tell you whether they're right about this particular question. So consider a few other things a novice might look at. First, whether other experts agree. Though, and this is the subtle bit, agreement only counts for much if the experts reached it independently, rather than simply copying one another."
+  },
+  {
+   "start": 120.23,
+   "end": 130.11,
+   "speaker": "A",
+   "text": "Second, whether the expert has anything to gain from your believing them. And third, their track record: how often they've been right in the past on questions where the answer later became clear."
+  },
+  {
+   "start": 130.66,
+   "end": 133.41,
+   "speaker": "C",
+   "text": "The track record one sounds the most objective."
+  },
+  {
+   "start": 133.96,
+   "end": 154.49,
+   "speaker": "A",
+   "text": "It sounds it. In practice, it's often the hardest to obtain. For a weather forecaster, you can keep score fairly easily. For an economist predicting the effects of a policy over ten years, the scorecard may never come in, and when it does, there's endless argument about what would have happened otherwise. So I'd treat track records as wonderful when available, and frequently unavailable."
+  },
+  {
+   "start": 154.79,
+   "end": 180.79,
+   "speaker": "A",
+   "text": "Now let me turn to the limits of expertise, because I think public debate tends to get this wrong in both directions. The first limit is that expertise is narrow. A brilliant physicist is not thereby an authority on nutrition, or on foreign policy. Yet people with genuine prestige in one field often speak confidently in another, and audiences carry their trust across with them. The philosopher Nathan Ballantyne has a memorable name for this. He calls it epistemic trespassing."
+  },
+  {
+   "start": 181.34,
+   "end": 186.55,
+   "speaker": "B",
+   "text": "Isn't that a bit unfair, though? Sometimes an outsider spots something the insiders have all missed."
+  },
+  {
+   "start": 187.1,
+   "end": 203.74,
+   "speaker": "A",
+   "text": "Occasionally, yes, and I don't want to romanticise the closed shop. But for every outsider who transforms a field, there are a great many who simply hadn't read the literature. The honest default for a trespasser is modesty, and the honest default for the listener is to notice when someone has crossed the border."
+  },
+  {
+   "start": 204.04,
+   "end": 228.04,
+   "speaker": "A",
+   "text": "The second limit is subtler. Experts are typically better than the rest of us at answering factual questions within their field. They are not necessarily better at deciding what we ought to do with those facts. A climatologist can tell you, within limits, what is likely to happen under various scenarios. Whether a society should accept higher fuel prices now to reduce risks later is a question of values, and there the expert's vote counts the same as yours."
+  },
+  {
+   "start": 228.59,
+   "end": 235.31,
+   "speaker": "C",
+   "text": "So when people say they've had enough of experts, they might partly be objecting to value judgements in disguise?"
+  },
+  {
+   "start": 235.86,
+   "end": 249.91,
+   "speaker": "A",
+   "text": "That's a generous reading, and I think there's something in it. Some public distrust is plainly misdirected. But some of it is a reasonable reaction to technical advice being presented as if it settled moral questions that it simply can't settle."
+  },
+  {
+   "start": 250.21,
+   "end": 265.02,
+   "speaker": "A",
+   "text": "Let me close with a distinction I find useful. The philosopher Onora O'Neill has argued that the goal shouldn't be more trust. Trust in itself isn't a virtue; you can trust a con artist completely. What we want is well-placed trust, trust that follows trustworthiness."
+  },
+  {
+   "start": 265.32,
+   "end": 280.15,
+   "speaker": "A",
+   "text": "And that shifts the burden. It isn't only the public's job to trust more wisely. It's the job of institutions to make their trustworthiness something outsiders can actually check: to show their reasoning, to admit uncertainty, and to be open about their mistakes."
+  },
+  {
+   "start": 280.7,
+   "end": 284.28,
+   "speaker": "B",
+   "text": "Doesn't admitting uncertainty just make people trust them less, though?"
+  },
+  {
+   "start": 284.83,
+   "end": 305.78,
+   "speaker": "A",
+   "text": "In the short term, it may well do. There's some evidence that people find confident messages more persuasive. But confidence that turns out to be misplaced is very costly, because trust tends to be lost far faster than it's regained. An institution that says, we're not sure yet, and here's what we'd need to find out, may lose a little credibility today and keep a great deal more of it tomorrow."
+  },
+  {
+   "start": 306.08,
+   "end": 314.85,
+   "speaker": "A",
+   "text": "For next week, please read the two short articles on the reading list, and come with one example of an expert you trust and one you don't, together with your reasons."
+  }
+ ],
+ "sections": [
+  {
+   "title": "Part 1: Knowing by testimony",
+   "start": 0.6,
+   "end": 76.68
+  },
+  {
+   "title": "Part 2: The novice and the two experts",
+   "start": 76.68,
+   "end": 154.49
+  },
+  {
+   "title": "Part 3: Where expertise ends",
+   "start": 154.49,
+   "end": 249.91
+  },
+  {
+   "title": "Part 4: Well-placed trust",
+   "start": 249.91,
+   "end": 315.65
+  }
+ ],
+ "questions": [
+  {
+   "type": "multiple_choice",
+   "prompt": "Why does Doctor Lowell say that Daniel \"hasn't escaped testimony\"?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Because photographs from space are often faked."
+     },
+     {
+      "id": "b",
+      "text": "Because his evidence still depends on trusting other people and their instruments."
+     },
+     {
+      "id": "c",
+      "text": "Because he has not looked at enough photographs to be sure."
+     },
+     {
+      "id": "d",
+      "text": "Because seeing evidence is less reliable than hearing it from an expert."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"You're trusting that the photographs are genuine, that the people who took them are who they say they are, and that the instruments work as described... you've just moved it back a step.\" She never says the photographs are faked (a); she accepts they count \"as evidence, certainly\"."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "According to the lecturer, what is the real difficulty with epistemic dependence?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "It is irrational to rely on others for most of our beliefs."
+     },
+     {
+      "id": "b",
+      "text": "Experts rarely explain their reasoning to the public."
+     },
+     {
+      "id": "c",
+      "text": "The people who depend on experts are poorly equipped to judge them."
+     },
+     {
+      "id": "d",
+      "text": "Modern societies have too many experts competing for attention."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "c"
+     ]
+    }
+   },
+   "explanation": "\"The difficulty isn't dependence as such. It's that the person who depends is, almost by definition, badly placed to judge the person they depend on.\" Option a is the opposite of her view: \"It is rational\". Option b reflects a point she makes later about institutions, not the core difficulty."
+  },
+  {
+   "type": "note_completion",
+   "prompt": "Complete the student's seminar notes. Write NO MORE THAN TWO WORDS for each answer.",
+   "data": {
+    "title": "Choosing between two experts: what a novice can look at",
+    "max_words": 2,
+    "text": "Qualifications: show competence at some point, in some field, not on this question\nAgreement of other experts: only matters if reached [[1]], not by copying\nInterests: does the expert have anything to [[2]] from being believed?\n[[3]]: most objective-sounding, but often the hardest to obtain\nEasy to keep score for a [[4]]; hard for long-range economic predictions\nPrestigious people speaking outside their own field = epistemic [[5]]"
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "independently"
+     ],
+     "2": [
+      "gain"
+     ],
+     "3": [
+      "track record",
+      "track records"
+     ],
+     "4": [
+      "weather forecaster",
+      "forecaster"
+     ],
+     "5": [
+      "trespassing",
+      "trespass"
+     ]
+    }
+   },
+   "explanation": "\"agreement only counts for much if the experts reached it independently\"; \"whether the expert has anything to gain from your believing them\"; \"their track record\"; \"For a weather forecaster, you can keep score fairly easily\"; \"He calls it epistemic trespassing.\""
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Do these statements agree with what the speakers say? Choose True, False or Not Given.",
+   "data": {
+    "mode": "tfng",
+    "statements": [
+     {
+      "id": "1",
+      "text": "Sofia regards dividing up the work of knowing as a sensible arrangement."
+     },
+     {
+      "id": "2",
+      "text": "The lecturer believes that outsiders never make a valuable contribution to a field."
+     },
+     {
+      "id": "3",
+      "text": "Goldman was the first philosopher ever to discuss disagreement between experts."
+     },
+     {
+      "id": "4",
+      "text": "The lecturer thinks that on questions of values, an expert's opinion carries no special weight."
+     },
+     {
+      "id": "5",
+      "text": "The lecturer considers all public distrust of experts to be misplaced."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "T"
+     ],
+     "2": [
+      "F"
+     ],
+     "3": [
+      "NG"
+     ],
+     "4": [
+      "T"
+     ],
+     "5": [
+      "F"
+     ]
+    }
+   },
+   "explanation": "1: \"Dividing up the labour of knowing seems perfectly rational.\" 2: She says \"Occasionally, yes\" outsiders spot what insiders miss. 3: She only says Goldman \"set it out rather neatly some years ago\"; nothing about being first. 4: \"there the expert's vote counts the same as yours.\" 5: \"Some public distrust is plainly misdirected. But some of it is a reasonable reaction\"."
+  },
+  {
+   "type": "speaker_attitude",
+   "prompt": "What is the speaker doing in each remark? Choose the best description.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "Lowell, after Sofia says the track record sounds the most objective: \"It sounds it.\""
+     },
+     {
+      "id": "2",
+      "text": "Daniel: \"Isn't that a bit unfair, though?\""
+     },
+     {
+      "id": "3",
+      "text": "Lowell: \"Occasionally, yes, and I don't want to romanticise the closed shop.\""
+     },
+     {
+      "id": "4",
+      "text": "Lowell: \"That's a generous reading, and I think there's something in it.\""
+     }
+    ],
+    "options": [
+     {
+      "id": "reservation",
+      "text": "accepting a point on the surface while doubting it in practice"
+     },
+     {
+      "id": "challenge",
+      "text": "raising an objection to the speaker's claim"
+     },
+     {
+      "id": "concession",
+      "text": "admitting part of an objection before limiting it"
+     },
+     {
+      "id": "tentative",
+      "text": "cautiously accepting a charitable interpretation"
+     },
+     {
+      "id": "dismissal",
+      "text": "rejecting an idea as completely mistaken"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "reservation"
+     ],
+     "2": [
+      "challenge"
+     ],
+     "3": [
+      "concession"
+     ],
+     "4": [
+      "tentative"
+     ]
+    }
+   },
+   "explanation": "1: \"It sounds it. In practice, it's often the hardest to obtain.\" 2: Daniel objects that outsiders sometimes see what insiders miss. 3: She admits outsiders occasionally help, then adds \"But for every outsider who transforms a field, there are a great many who simply hadn't read the literature.\" 4: \"generous reading\" plus \"something in it\" is cautious acceptance. Nobody dismisses a view completely."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "How does the lecturer use Onora O'Neill's argument?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "To argue that the public should simply trust institutions more."
+     },
+     {
+      "id": "b",
+      "text": "To claim that trust is a virtue that modern societies have lost."
+     },
+     {
+      "id": "c",
+      "text": "To suggest that institutions share responsibility for making their reliability visible."
+     },
+     {
+      "id": "d",
+      "text": "To show that con artists are more persuasive than genuine experts."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "c"
+     ]
+    }
+   },
+   "explanation": "\"That shifts the burden... It's the job of institutions to make their trustworthiness something outsiders can actually check.\" Option a contradicts \"the goal shouldn't be more trust\"; option b contradicts \"Trust in itself isn't a virtue\"; the con artist (d) only illustrates that trust can be misplaced."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "Why does the lecturer think institutions should admit uncertainty, even though it may cost them?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Because research proves that people prefer cautious messages."
+     },
+     {
+      "id": "b",
+      "text": "Because misplaced confidence damages trust in a way that is slow to repair."
+     },
+     {
+      "id": "c",
+      "text": "Because uncertain messages are more persuasive in the short term."
+     },
+     {
+      "id": "d",
+      "text": "Because the public already assumes experts are uncertain."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"Confidence that turns out to be misplaced is very costly, because trust tends to be lost far faster than it's regained.\" Options a and c reverse her hedged point that \"people find confident messages more persuasive\"."
+  },
+  {
+   "type": "short_answer",
+   "prompt": "Answer the questions. Write ONE WORD for each answer.",
+   "data": {
+    "max_words": 1,
+    "items": [
+     {
+      "id": "1",
+      "text": "Which specialist does the lecturer say she wouldn't need if she could evaluate their reasoning?"
+     },
+     {
+      "id": "2",
+      "text": "Apart from foreign policy, which subject is a brilliant physicist not an authority on?"
+     },
+     {
+      "id": "3",
+      "text": "Which specialist can say what is likely to happen under various scenarios, but not what society should do?"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "cardiologist"
+     ],
+     "2": [
+      "nutrition"
+     ],
+     "3": [
+      "climatologist"
+     ]
+    }
+   },
+   "explanation": "\"If I could evaluate the cardiologist's reasoning, I wouldn't need the cardiologist.\" / \"not thereby an authority on nutrition, or on foreign policy\" / \"A climatologist can tell you, within limits, what is likely to happen under various scenarios.\""
+  }
+ ],
+ "vocab": [
+  {
+   "word": "testimony",
+   "pos": "noun",
+   "definition": "what other people tell us, used as a source of knowledge",
+   "uzbek": "guvohlik, boshqalarning so'ziga asoslangan bilim",
+   "example": "You haven't escaped testimony; you've just moved it back a step.",
+   "ipa": "/ˈtestɪməni/",
+   "collocations": [
+    "rely on testimony",
+    "expert testimony"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "epistemic",
+   "pos": "adjective",
+   "definition": "connected with knowledge and how we know things",
+   "uzbek": "bilishga oid, epistemik",
+   "example": "Philosophers sometimes call this epistemic dependence.",
+   "ipa": "/ˌepɪˈstiːmɪk/",
+   "collocations": [
+    "epistemic dependence",
+    "epistemic humility"
+   ],
+   "cefr": "C2",
+   "approved": true
+  },
+  {
+   "word": "contradictory",
+   "pos": "adjective",
+   "definition": "saying opposite things that cannot both be true",
+   "uzbek": "bir-biriga zid",
+   "example": "Two experts give you contradictory advice.",
+   "ipa": "/ˌkɒntrəˈdɪktəri/",
+   "collocations": [
+    "contradictory advice",
+    "contradictory evidence"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "trespass",
+   "pos": "verb",
+   "definition": "to go into a place, or an area of knowledge, where you have no right or competence",
+   "uzbek": "begona hududga kirmoq, o'z doirasidan chiqmoq",
+   "example": "He calls it epistemic trespassing.",
+   "ipa": "/ˈtrespəs/",
+   "collocations": [
+    "trespass on private land",
+    "epistemic trespassing"
+   ],
+   "cefr": "C2",
+   "approved": true
+  },
+  {
+   "word": "romanticise",
+   "pos": "verb",
+   "definition": "to describe something as better or more attractive than it really is",
+   "uzbek": "ideallashtirmoq, bo'rttirib go'zal ko'rsatmoq",
+   "example": "I don't want to romanticise the closed shop.",
+   "ipa": "/rəʊˈmæntɪsaɪz/",
+   "collocations": [
+    "romanticise the past",
+    "a romanticised view"
+   ],
+   "cefr": "C2",
+   "approved": true
+  },
+  {
+   "word": "misdirected",
+   "pos": "adjective",
+   "definition": "aimed at the wrong person or thing",
+   "uzbek": "noto'g'ri yo'naltirilgan",
+   "example": "Some public distrust is plainly misdirected.",
+   "ipa": "/ˌmɪsdəˈrektɪd/",
+   "collocations": [
+    "misdirected anger",
+    "misdirected effort"
+   ],
+   "cefr": "C2",
+   "approved": true
+  },
+  {
+   "word": "credibility",
+   "pos": "noun",
+   "definition": "the quality of being believed and trusted",
+   "uzbek": "ishonchlilik, obro'",
+   "example": "It may lose a little credibility today.",
+   "ipa": "/ˌkredəˈbɪləti/",
+   "collocations": [
+    "lose credibility",
+    "damage your credibility"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "con artist",
+   "pos": "noun",
+   "definition": "a person who tricks others into trusting them in order to cheat them",
+   "uzbek": "firibgar",
+   "example": "You can trust a con artist completely.",
+   "ipa": "/ˈkɒn ɑːtɪst/",
+   "collocations": [
+    "a skilled con artist",
+    "fall for a con artist"
+   ],
+   "cefr": "C1",
+   "approved": true
+  }
+ ]
+}

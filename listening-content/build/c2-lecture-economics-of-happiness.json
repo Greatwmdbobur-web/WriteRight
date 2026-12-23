@@ -1,0 +1,649 @@
+{
+ "slug": "c2-lecture-economics-of-happiness",
+ "title": "Lecture: Can Money Buy Happiness?",
+ "summary": "An economics lecture on how wellbeing is measured, the long debate over income and happiness, and whether governments should aim to make people happier. Carefully hedged academic argument with a student question.",
+ "level": "C2",
+ "content_type": "lecture",
+ "accent": "mixed",
+ "categories": [
+  "academic-lectures",
+  "psychology"
+ ],
+ "pre_listening": {
+  "intro": "You will hear a lecture from a course on welfare economics. The lecturer explains how researchers measure wellbeing, reviews the debate about whether higher income makes people happier, and discusses what governments should do with these findings. A student asks a question near the end.",
+  "warmup": [
+   "If your income doubled tomorrow, would you be twice as happy? Why or why not?",
+   "Can happiness really be measured with a number?"
+  ],
+  "prediction": [
+   "Why might rich countries not become much happier as they grow richer?"
+  ],
+  "tips": [
+   "Hedges such as \"broadly\", \"as I read it\" and \"I'd be cautious about\" show how certain the lecturer is.",
+   "Notice the difference between how people evaluate their lives and how they feel from moment to moment."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Which measure would tell you more about life in your city: average income or average life satisfaction?",
+   "Should the government of Uzbekistan publish wellbeing statistics alongside economic growth? What would be the risks?"
+  ],
+  "speaking": [
+   "In ninety seconds, explain the Easterlin paradox and one criticism of it, using hedging language."
+  ],
+  "writing": "Write an essay (300 words): \"Governments should aim to make citizens happier, not richer.\" Discuss both sides.",
+  "critical": [
+   "The lecturer says we should measure what we care about \"rather than assuming that what's easy to measure is what matters\". Find an example of this problem in education."
+  ]
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 5,
+ "duration_band": "medium",
+ "duration_sec": 287,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Doctor Catherine Lowe",
+   "role": "Lecturer in economics",
+   "accent": "british"
+  },
+  {
+   "id": "B",
+   "name": "Marcus",
+   "role": "Student",
+   "accent": "american"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/c2-lecture-economics-of-happiness.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 20.33,
+   "speaker": "A"
+  },
+  {
+   "start": 20.63,
+   "end": 34.01,
+   "speaker": "A"
+  },
+  {
+   "start": 34.31,
+   "end": 54.11,
+   "speaker": "A"
+  },
+  {
+   "start": 54.41,
+   "end": 66.46,
+   "speaker": "A"
+  },
+  {
+   "start": 66.76,
+   "end": 90.4,
+   "speaker": "A"
+  },
+  {
+   "start": 90.7,
+   "end": 112.97,
+   "speaker": "A"
+  },
+  {
+   "start": 113.27,
+   "end": 140.21,
+   "speaker": "A"
+  },
+  {
+   "start": 140.51,
+   "end": 155.17,
+   "speaker": "A"
+  },
+  {
+   "start": 155.47,
+   "end": 190.11,
+   "speaker": "A"
+  },
+  {
+   "start": 190.41,
+   "end": 212.98,
+   "speaker": "A"
+  },
+  {
+   "start": 213.28,
+   "end": 224.88,
+   "speaker": "A"
+  },
+  {
+   "start": 225.18,
+   "end": 240.95,
+   "speaker": "A"
+  },
+  {
+   "start": 241.5,
+   "end": 250.05,
+   "speaker": "B"
+  },
+  {
+   "start": 250.6,
+   "end": 268.89,
+   "speaker": "A"
+  },
+  {
+   "start": 269.19,
+   "end": 286.06,
+   "speaker": "A"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 20.33,
+   "speaker": "A",
+   "text": "Right, let's make a start. For most of the twentieth century, the main measure of how well a country was doing was national income, what we now call gross domestic product. And yet one of the economists who helped design national accounts in the nineteen thirties, Simon Kuznets, warned that the welfare of a nation could hardly be inferred from a measure of its income."
+  },
+  {
+   "start": 20.63,
+   "end": 34.01,
+   "speaker": "A",
+   "text": "Today I want to take that warning seriously. I'll ask three questions. How do we measure wellbeing directly? What does the evidence say about income and happiness? And, more controversially, should governments be in the business of making people happy?"
+  },
+  {
+   "start": 34.31,
+   "end": 54.11,
+   "speaker": "A",
+   "text": "Researchers broadly distinguish between two kinds of measure. The first is evaluative. You ask people to step back and judge their lives as a whole, often by imagining a ladder with steps numbered from zero to ten, where ten is the best possible life for them. The second is experiential. Here you're interested in how people actually feel as they go through the day."
+  },
+  {
+   "start": 54.41,
+   "end": 66.46,
+   "speaker": "A",
+   "text": "One way to capture that is experience sampling. Participants' phones prompt them at random moments, and they record what they're doing and how they feel right then. It's laborious, but it avoids the distortions of memory."
+  },
+  {
+   "start": 66.76,
+   "end": 90.4,
+   "speaker": "A",
+   "text": "Some national statistics offices now include such questions in their surveys. Britain's, for instance, asks four questions, covering life satisfaction, whether people feel the things they do are worthwhile, how happy they felt yesterday and how anxious they felt yesterday. The worthwhile question points to a third dimension, sometimes called eudaimonic wellbeing, a sense of meaning or purpose, which isn't quite the same as feeling good."
+  },
+  {
+   "start": 90.7,
+   "end": 112.97,
+   "speaker": "A",
+   "text": "Now to the debate that made this field famous. In nineteen seventy-four, the economist Richard Easterlin pointed out something puzzling. Within a country, at any one time, richer people tended to report higher happiness than poorer people. But over time, as countries like the United States grew much richer, average reported happiness barely seemed to move. That became known as the Easterlin paradox."
+  },
+  {
+   "start": 113.27,
+   "end": 140.21,
+   "speaker": "A",
+   "text": "Later researchers, working with far more countries and longer data series, challenged this. They found that richer countries do, on average, report higher life satisfaction, and that the relationship looks roughly logarithmic. In plain terms, what matters is proportional change. An extra thousand dollars transforms the life of a very poor household and barely registers for a wealthy one, but doubling your income seems to be associated with a similar gain whether you start poor or rich."
+  },
+  {
+   "start": 140.51,
+   "end": 155.17,
+   "speaker": "A",
+   "text": "Easterlin and his supporters haven't conceded, I should say. They argue that over the long run, within countries, the link is much weaker than the snapshot suggests. As I read it, the honest summary is that the debate is narrower than it used to be, but it isn't closed."
+  },
+  {
+   "start": 155.47,
+   "end": 190.11,
+   "speaker": "A",
+   "text": "There's a related finding you may have seen in newspapers. A well-known American study published in two thousand and ten suggested that day-to-day emotional wellbeing stopped rising beyond an income of around seventy-five thousand dollars a year, even though life evaluation kept improving. A later study, using experience sampling, found no such plateau. Then, rather admirably, the researchers on both sides worked together on the data. Their joint conclusion, as I understand it, was that the plateau appears mainly among the least happy people, for whom more money eventually stops relieving their unhappiness."
+  },
+  {
+   "start": 190.41,
+   "end": 212.98,
+   "speaker": "A",
+   "text": "Why might income matter less than we expect? Two mechanisms are usually proposed. One is adaptation: we get used to a higher standard of living, so the pleasure of a pay rise fades. The other is comparison: part of what we value is our position relative to others, and if everyone gets richer together, positions don't change. I'd be cautious about either explanation on its own, but together they make the puzzle less puzzling."
+  },
+  {
+   "start": 213.28,
+   "end": 224.88,
+   "speaker": "A",
+   "text": "Finally, policy. Bhutan famously adopted the idea of gross national happiness as a guiding principle, and New Zealand introduced what it called a wellbeing budget in twenty nineteen. Should others follow?"
+  },
+  {
+   "start": 225.18,
+   "end": 240.95,
+   "speaker": "A",
+   "text": "There are serious objections. People in different cultures may use rating scales differently; in some places, modesty discourages anyone from choosing a ten. There's also the worry about paternalism, a government deciding what makes its citizens happy rather than letting them choose."
+  },
+  {
+   "start": 241.5,
+   "end": 250.05,
+   "speaker": "B",
+   "text": "Sorry, can I ask something? Couldn't a government just manipulate the numbers, by telling people they're happy, or by encouraging people to lower their expectations?"
+  },
+  {
+   "start": 250.6,
+   "end": 268.89,
+   "speaker": "A",
+   "text": "That's an excellent and rather uncomfortable question. Yes, in principle, any target can be gamed, and a happiness target might be easier to game than most. That's one reason many economists argue that wellbeing data should inform policy rather than replace other measures. It's a useful dashboard light, not the steering wheel."
+  },
+  {
+   "start": 269.19,
+   "end": 286.06,
+   "speaker": "A",
+   "text": "So, to pull this together. Income matters for wellbeing, probably more than the original paradox suggested, but it's neither everything nor nothing. And the deeper lesson of this field, I think, is that we should measure what we actually care about, rather than assuming that what's easy to measure is what matters."
+  }
+ ],
+ "sections": [
+  {
+   "title": "Part 1: Beyond national income",
+   "start": 0.6,
+   "end": 34.01
+  },
+  {
+   "title": "Part 2: Measuring wellbeing",
+   "start": 34.01,
+   "end": 90.4
+  },
+  {
+   "title": "Part 3: Income and happiness",
+   "start": 90.4,
+   "end": 212.98
+  },
+  {
+   "title": "Part 4: Should governments maximise happiness?",
+   "start": 212.98,
+   "end": 286.86
+  }
+ ],
+ "questions": [
+  {
+   "type": "matching_headings",
+   "prompt": "Choose the best heading for each part of the lecture. There is one extra heading.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "Part 1"
+     },
+     {
+      "id": "2",
+      "text": "Part 2"
+     },
+     {
+      "id": "3",
+      "text": "Part 3"
+     },
+     {
+      "id": "4",
+      "text": "Part 4"
+     }
+    ],
+    "options": [
+     {
+      "id": "a",
+      "text": "Judging lives versus recording feelings"
+     },
+     {
+      "id": "b",
+      "text": "A warning from the designer of the old measure"
+     },
+     {
+      "id": "c",
+      "text": "A puzzle that has been challenged but not resolved"
+     },
+     {
+      "id": "d",
+      "text": "The risks of making happiness a target"
+     },
+     {
+      "id": "e",
+      "text": "Why poorer countries are always less happy"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "b"
+     ],
+     "2": [
+      "a"
+     ],
+     "3": [
+      "c"
+     ],
+     "4": [
+      "d"
+     ]
+    }
+   },
+   "explanation": "1: Kuznets, who \"helped design national accounts\", warned about income. 2: \"evaluative\" judgements of life versus \"experiential\" feelings. 3: the Easterlin paradox: \"the debate is narrower than it used to be, but it isn't closed.\" 4: objections such as gaming and paternalism. Heading e is too absolute; the lecturer speaks of averages and says income is \"neither everything nor nothing\"."
+  },
+  {
+   "type": "note_completion",
+   "prompt": "Complete the notes. Write NO MORE THAN TWO WORDS for each answer.",
+   "data": {
+    "title": "Measuring wellbeing",
+    "max_words": 2,
+    "text": "Evaluative measure: people imagine a [[1]] with steps from zero to ten.\nExperiential measure: experience [[2]]; phones prompt people at random moments.\nAdvantage: avoids the distortions of [[3]].\nBritish survey's worthwhile question: linked to a sense of meaning or [[4]].\nIncome and life satisfaction: relationship looks roughly [[5]]; what matters is proportional change."
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "ladder"
+     ],
+     "2": [
+      "sampling"
+     ],
+     "3": [
+      "memory"
+     ],
+     "4": [
+      "purpose"
+     ],
+     "5": [
+      "logarithmic"
+     ]
+    }
+   },
+   "explanation": "\"imagining a ladder with steps numbered from zero to ten\" / \"experience sampling\" / \"it avoids the distortions of memory\" / \"a sense of meaning or purpose\" / \"the relationship looks roughly logarithmic\"."
+  },
+  {
+   "type": "number_recognition",
+   "prompt": "Write the numbers you hear. Use figures.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "Year Easterlin described the paradox:"
+     },
+     {
+      "id": "2",
+      "text": "Number of wellbeing questions in the British survey:"
+     },
+     {
+      "id": "3",
+      "text": "Income level in dollars where the 2010 study saw emotional wellbeing stop rising:"
+     },
+     {
+      "id": "4",
+      "text": "Year New Zealand introduced a wellbeing budget:"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "1974",
+      "nineteen seventy-four"
+     ],
+     "2": [
+      "4",
+      "four"
+     ],
+     "3": [
+      "75000",
+      "75,000",
+      "$75,000",
+      "75 000",
+      "seventy-five thousand"
+     ],
+     "4": [
+      "2019",
+      "twenty nineteen"
+     ]
+    }
+   },
+   "explanation": "\"In nineteen seventy-four, the economist Richard Easterlin\" / \"asks four questions\" / \"around seventy-five thousand dollars a year\" / \"a wellbeing budget in twenty nineteen\"."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "What does the lecturer mean by saying the relationship between income and life satisfaction is \"roughly logarithmic\"?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Happiness rises by the same amount for every extra thousand dollars."
+     },
+     {
+      "id": "b",
+      "text": "Above a certain income, life satisfaction stops rising completely."
+     },
+     {
+      "id": "c",
+      "text": "The same percentage increase in income is linked to a similar gain in satisfaction at any level."
+     },
+     {
+      "id": "d",
+      "text": "Poor people gain nothing from extra income because they adapt quickly."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "c"
+     ]
+    }
+   },
+   "explanation": "\"what matters is proportional change ... doubling your income seems to be associated with a similar gain whether you start poor or rich.\" Option a is the opposite: an extra thousand dollars \"barely registers for a wealthy one\". The plateau idea (b) concerns emotional wellbeing in one study, and only for the least happy."
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Do the statements agree with the lecture? Choose True, False or Not Given.",
+   "data": {
+    "mode": "tfng",
+    "statements": [
+     {
+      "id": "1",
+      "text": "Easterlin found that richer people within a country reported more happiness than poorer people."
+     },
+     {
+      "id": "2",
+      "text": "Easterlin has accepted that later research disproved his paradox."
+     },
+     {
+      "id": "3",
+      "text": "The researchers who disagreed about the income plateau later analysed the data together."
+     },
+     {
+      "id": "4",
+      "text": "The joint study concluded that the plateau applies to everyone equally."
+     },
+     {
+      "id": "5",
+      "text": "Bhutan's approach has made it one of the happiest countries in the world."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "T"
+     ],
+     "2": [
+      "F"
+     ],
+     "3": [
+      "T"
+     ],
+     "4": [
+      "F"
+     ],
+     "5": [
+      "NG"
+     ]
+    }
+   },
+   "explanation": "1: \"Within a country, at any one time, richer people tended to report higher happiness\". 2: \"Easterlin and his supporters haven't conceded\". 3: \"the researchers on both sides worked together on the data\". 4: \"the plateau appears mainly among the least happy people\". 5: the lecturer says only that Bhutan adopted the idea; nothing about results."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "What is the lecturer's view of the two mechanisms, adaptation and comparison?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Adaptation is well proven, but comparison is not."
+     },
+     {
+      "id": "b",
+      "text": "Neither is convincing alone, but together they help explain the puzzle."
+     },
+     {
+      "id": "c",
+      "text": "They fully explain why income does not affect happiness."
+     },
+     {
+      "id": "d",
+      "text": "They apply only to wealthy countries."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"I'd be cautious about either explanation on its own, but together they make the puzzle less puzzling.\" She never says income has no effect (c)."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "How does the lecturer respond to the student's question about manipulating happiness figures?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "She dismisses the risk as unlikely in practice."
+     },
+     {
+      "id": "b",
+      "text": "She agrees and concludes that wellbeing data should not be collected."
+     },
+     {
+      "id": "c",
+      "text": "She accepts the risk and argues that wellbeing data should guide, not replace, other measures."
+     },
+     {
+      "id": "d",
+      "text": "She says only authoritarian governments would manipulate the data."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "c"
+     ]
+    }
+   },
+   "explanation": "\"Yes, in principle, any target can be gamed\" and \"wellbeing data should inform policy rather than replace other measures. It's a useful dashboard light, not the steering wheel.\" She does not reject collecting data (b) or mention types of government (d)."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "infer",
+   "pos": "verb",
+   "definition": "to reach a conclusion from the information you have",
+   "uzbek": "xulosa chiqarmoq",
+   "example": "The welfare of a nation could hardly be inferred from a measure of its income.",
+   "ipa": "/ɪnˈfɜː/",
+   "collocations": [
+    "infer something from",
+    "reasonably infer"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "laborious",
+   "pos": "adjective",
+   "definition": "needing a lot of time and effort",
+   "uzbek": "mashaqqatli, ko'p mehnat talab qiladigan",
+   "example": "Experience sampling is laborious, but it avoids the distortions of memory.",
+   "ipa": "/ləˈbɔːriəs/",
+   "collocations": [
+    "a laborious process",
+    "slow and laborious"
+   ],
+   "cefr": "C2",
+   "approved": true
+  },
+  {
+   "word": "paradox",
+   "pos": "noun",
+   "definition": "a situation that seems impossible because it has two opposite features",
+   "uzbek": "paradoks, ziddiyatli holat",
+   "example": "That became known as the Easterlin paradox.",
+   "ipa": "/ˈpærədɒks/",
+   "collocations": [
+    "a famous paradox",
+    "resolve a paradox"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "plateau",
+   "pos": "noun",
+   "definition": "a period when something stops rising and stays at the same level",
+   "uzbek": "to'xtab qolish darajasi, plato",
+   "example": "A later study found no such plateau.",
+   "ipa": "/ˈplætəʊ/",
+   "collocations": [
+    "reach a plateau",
+    "hit a plateau"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "adaptation",
+   "pos": "noun",
+   "definition": "the process of getting used to a new situation",
+   "uzbek": "moslashish",
+   "example": "We get used to a higher standard of living; that's adaptation.",
+   "ipa": "/ˌædæpˈteɪʃn/",
+   "collocations": [
+    "rapid adaptation",
+    "adaptation to change"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "paternalism",
+   "pos": "noun",
+   "definition": "when people in authority make decisions for others, supposedly for their own good",
+   "uzbek": "paternalizm, homiylik qilib boshqalar uchun qaror qabul qilish",
+   "example": "There's also the worry about paternalism.",
+   "ipa": "/pəˈtɜːnəlɪzəm/",
+   "collocations": [
+    "state paternalism",
+    "accused of paternalism"
+   ],
+   "cefr": "C2",
+   "approved": true
+  },
+  {
+   "word": "game",
+   "pos": "verb",
+   "definition": "to use the rules of a system unfairly to get a good result",
+   "uzbek": "tizimni aldab foydalanmoq",
+   "example": "Any target can be gamed.",
+   "ipa": "/ɡeɪm/",
+   "collocations": [
+    "game the system",
+    "game a target"
+   ],
+   "cefr": "C2",
+   "approved": true
+  }
+ ]
+}

@@ -1,0 +1,721 @@
+{
+ "slug": "c2-lecture-the-silk-road-as-a-network",
+ "title": "Lecture: The Silk Roads as a Network",
+ "summary": "A history lecturer argues that the Silk Road was never one road but a shifting web of routes, intermediaries and market cities, along which religions, technologies and diseases travelled as well as goods.",
+ "level": "C2",
+ "content_type": "lecture",
+ "accent": "british",
+ "categories": [
+  "academic-lectures",
+  "history"
+ ],
+ "pre_listening": {
+  "intro": "This is an extended university lecture on the history of the Silk Roads. The lecturer challenges a familiar image and replaces it with a different model. Listen for how he builds his argument, where he hedges, and how he uses examples.",
+  "warmup": [
+   "What picture comes into your head when you hear the words \"the Silk Road\"?",
+   "Samarkand and Bukhara are often called Silk Road cities. What do you know about their role in history?"
+  ],
+  "prediction": [
+   "The lecturer says the usual image is \"badly incomplete\". Which parts of the popular picture do you think he will correct?"
+  ],
+  "tips": [
+   "Signposts such as \"First\", \"Now, why does this matter?\" and \"So, to pull the threads together\" mark the structure of the argument.",
+   "Hedges like \"many historians now treat it with caution\" and \"arguably\" show how certain the lecturer is. They are often tested."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Does it matter that \"the Silk Road\" is a modern name? Can a misleading name still be useful?",
+   "Which travelled further and changed more along these routes, in your view: goods, religions or technologies?"
+  ],
+  "speaking": [
+   "In about two minutes, explain to a classmate why the lecturer prefers a \"network\" model to a \"road\" model, using one example from Central Asia."
+  ],
+  "writing": "Write an essay (300-350 words): \"Cities such as Samarkand and Bukhara were not stops on a road but nodes in a network.\" Explain what this means and how far you agree.",
+  "critical": [
+   "The lecturer uses hedges such as \"may well\", \"many historians think\" and \"arguably\". Why is careful hedging especially important when teaching history to the public?",
+   "The lecturer mentions slavery and disease only briefly. Should a lecture on the Silk Roads give these topics more space? Why?"
+  ]
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 5,
+ "duration_band": "medium",
+ "duration_sec": 373,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Professor Daniel Whitcombe",
+   "role": "Lecturer in world history",
+   "accent": "british"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/c2-lecture-the-silk-road-as-a-network.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 15.0,
+   "speaker": "A"
+  },
+  {
+   "start": 15.3,
+   "end": 35.14,
+   "speaker": "A"
+  },
+  {
+   "start": 35.44,
+   "end": 53.17,
+   "speaker": "A"
+  },
+  {
+   "start": 53.47,
+   "end": 76.85,
+   "speaker": "A"
+  },
+  {
+   "start": 77.15,
+   "end": 93.06,
+   "speaker": "A"
+  },
+  {
+   "start": 93.36,
+   "end": 100.89,
+   "speaker": "A"
+  },
+  {
+   "start": 101.19,
+   "end": 123.57,
+   "speaker": "A"
+  },
+  {
+   "start": 123.87,
+   "end": 139.7,
+   "speaker": "A"
+  },
+  {
+   "start": 140.0,
+   "end": 164.28,
+   "speaker": "A"
+  },
+  {
+   "start": 164.58,
+   "end": 186.32,
+   "speaker": "A"
+  },
+  {
+   "start": 186.62,
+   "end": 205.99,
+   "speaker": "A"
+  },
+  {
+   "start": 206.29,
+   "end": 227.26,
+   "speaker": "A"
+  },
+  {
+   "start": 227.56,
+   "end": 246.91,
+   "speaker": "A"
+  },
+  {
+   "start": 247.21,
+   "end": 281.36,
+   "speaker": "A"
+  },
+  {
+   "start": 281.66,
+   "end": 308.26,
+   "speaker": "A"
+  },
+  {
+   "start": 308.56,
+   "end": 329.68,
+   "speaker": "A"
+  },
+  {
+   "start": 329.98,
+   "end": 348.88,
+   "speaker": "A"
+  },
+  {
+   "start": 349.18,
+   "end": 372.26,
+   "speaker": "A"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 15.0,
+   "speaker": "A",
+   "text": "Good morning, everyone. Today's lecture is about the Silk Road, and I want to begin by unsettling the name itself, because the name, I'd suggest, has done a good deal of quiet damage to how we imagine the subject."
+  },
+  {
+   "start": 15.3,
+   "end": 35.14,
+   "speaker": "A",
+   "text": "The phrase is surprisingly modern. It was coined in the eighteen seventies by a German geographer, Ferdinand von Richthofen, who was interested, among other things, in possible railway routes linking China to Europe. So the term was invented, rather fittingly, by someone thinking about a single line of track."
+  },
+  {
+   "start": 35.44,
+   "end": 53.17,
+   "speaker": "A",
+   "text": "And that's the problem. Say the Silk Road and most people picture one long highway, with camels plodding from the gates of a Chinese capital all the way to the Mediterranean, loaded with bolts of silk. Almost every element of that picture is, if not wrong, then badly incomplete."
+  },
+  {
+   "start": 53.47,
+   "end": 76.85,
+   "speaker": "A",
+   "text": "First, it was never one road. It was a shifting web of routes: northern and southern tracks skirting the Taklamakan desert, branches running down into India and Persia, and, just as importantly, sea lanes linking the ports of southern China, Southeast Asia, India, Arabia and East Africa. Some historians now prefer to speak of the Silk Roads, in the plural, and I'll do the same."
+  },
+  {
+   "start": 77.15,
+   "end": 93.06,
+   "speaker": "A",
+   "text": "Second, it was never only about silk. Silk mattered, certainly, as a luxury and at times almost as a currency, but horses, spices, glass, metals, paper, ceramics and, rather less comfortably, enslaved people all moved along these routes."
+  },
+  {
+   "start": 93.36,
+   "end": 100.89,
+   "speaker": "A",
+   "text": "And third, almost nobody travelled the whole length. That's the point I'd like you to hold on to for the rest of the hour."
+  },
+  {
+   "start": 101.19,
+   "end": 123.57,
+   "speaker": "A",
+   "text": "Think of it less as a highway and more as a relay race, or perhaps a chain of markets. Goods tended to pass from hand to hand, from one trading community to the next, each covering a stretch of the route it knew well. A bale of silk might change owners many times before it reached, say, Antioch, and the merchant who sold it there may have had only the vaguest idea where it was made."
+  },
+  {
+   "start": 123.87,
+   "end": 139.7,
+   "speaker": "A",
+   "text": "What held the system together, then, were its nodes: oasis towns, river crossings, market cities and caravanserais, the roadside inns where caravans could rest, water their animals and, crucially, exchange information as well as goods."
+  },
+  {
+   "start": 140.0,
+   "end": 164.28,
+   "speaker": "A",
+   "text": "In Central Asia, cities such as Samarkand, Bukhara and Merv were nodes of exactly this kind. Between roughly the fifth and the eighth centuries, merchants from Sogdiana, the region around Samarkand, were among the most important go-betweens in the whole network. Sogdian communities settled in towns along the routes into China, and their language served for a time as something like a commercial common tongue."
+  },
+  {
+   "start": 164.58,
+   "end": 186.32,
+   "speaker": "A",
+   "text": "Now, why does this matter? Because a network behaves differently from a road. Block a road and the traffic stops. Disrupt part of a network and activity tends to reroute. When war or politics closed one corridor, trade often shifted to another, north or south, overland or by sea. The network was resilient precisely because it had no single centre."
+  },
+  {
+   "start": 186.62,
+   "end": 205.99,
+   "speaker": "A",
+   "text": "If goods moved in relays, so did ideas, and this is where the network image becomes genuinely illuminating. Religions, in particular, rarely spread along these routes as finished packages. They were carried by merchants, monks and migrants, and they were translated, adapted and combined as they went."
+  },
+  {
+   "start": 206.29,
+   "end": 227.26,
+   "speaker": "A",
+   "text": "Buddhism is the clearest case. It travelled from northern India into Central Asia, and from there into China, over several centuries, and many of the people who translated Buddhist texts into Chinese were themselves from Central Asia. By the time it was firmly established in China, it had been reshaped by the communities it passed through."
+  },
+  {
+   "start": 227.56,
+   "end": 246.91,
+   "speaker": "A",
+   "text": "Other faiths followed similar paths. Manichaeism, the Christianity of the Church of the East, and later Islam all found communities along these routes. Islam spread across Central Asia from the eighth century onwards, and Bukhara in time became one of the great centres of Islamic scholarship."
+  },
+  {
+   "start": 247.21,
+   "end": 281.36,
+   "speaker": "A",
+   "text": "Technologies moved too, though usually more slowly and less tidily than the textbooks suggest. Take papermaking. It was developed in China and reached the Islamic world by about the eighth century, and Samarkand became famous for its paper. You may have read that the secret was passed on by Chinese prisoners captured after a battle in seven fifty-one. It's a good story, and it may contain some truth, but many historians now treat it with caution, partly because paper may well have been known in Central Asia before then."
+  },
+  {
+   "start": 281.66,
+   "end": 308.26,
+   "speaker": "A",
+   "text": "Silk itself is a lovely example of how knowledge leaks. For centuries, sericulture, the production of silk from silkworms, was largely a Chinese secret. Yet by the sixth century it had spread well beyond China, and a famous Byzantine account claims that monks smuggled silkworm eggs to Constantinople hidden in hollow canes. Whether or not that account is literally true, the broader point stands: no monopoly on knowledge survives a dense enough network."
+  },
+  {
+   "start": 308.56,
+   "end": 329.68,
+   "speaker": "A",
+   "text": "I don't want to romanticise any of this. The same connections that carried scriptures and paper also carried armies and disease. Many historians think the plague of the fourteenth century, the Black Death, moved westward at least partly along these trade routes, both overland and by sea. A network, after all, is indifferent to what it transmits."
+  },
+  {
+   "start": 329.98,
+   "end": 348.88,
+   "speaker": "A",
+   "text": "So, to pull the threads together. If you take one thing from today, let it be this: the Silk Roads are best understood not as a route but as a system of connections, made of local journeys, intermediaries and nodes, in which goods, beliefs, techniques and germs were passed along and transformed as they went."
+  },
+  {
+   "start": 349.18,
+   "end": 372.26,
+   "speaker": "A",
+   "text": "That shift in perspective has a practical consequence for your essays. Instead of asking where the Silk Road went, ask who connected whom, through which places, and what changed in the passing. Next week we'll apply that question to the maritime routes of the Indian Ocean, which, I'll warn you now, were arguably even more important than the overland ones for much of this period. Thank you."
+  }
+ ],
+ "sections": [
+  {
+   "title": "Part 1: The trouble with a name",
+   "start": 0.6,
+   "end": 100.89
+  },
+  {
+   "title": "Part 2: Relays, not journeys",
+   "start": 100.89,
+   "end": 186.32
+  },
+  {
+   "title": "Part 3: What travelled besides goods",
+   "start": 186.32,
+   "end": 308.26
+  },
+  {
+   "title": "Part 4: The darker side, and a conclusion",
+   "start": 308.26,
+   "end": 373.06
+  }
+ ],
+ "questions": [
+  {
+   "type": "multiple_choice",
+   "prompt": "Why does the lecturer mention that the term was coined by someone interested in railway routes?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "To suggest that the name itself encourages a misleading image of a single line."
+     },
+     {
+      "id": "b",
+      "text": "To show that the old trade routes later became railways."
+     },
+     {
+      "id": "c",
+      "text": "To praise the geographer for his accurate description of the routes."
+     },
+     {
+      "id": "d",
+      "text": "To argue that European scholars invented the whole idea of Asian trade."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "a"
+     ]
+    }
+   },
+   "explanation": "He says the term was invented \"rather fittingly, by someone thinking about a single line of track. And that's the problem.\" The comment is ironic, not praise (c). He never says the routes became railways (b), and he does not claim the trade itself was invented (d), only the name."
+  },
+  {
+   "type": "note_completion",
+   "prompt": "Complete the lecture notes. Write NO MORE THAN TWO WORDS for each answer.",
+   "data": {
+    "title": "The Silk Roads: correcting the popular image",
+    "max_words": 2,
+    "text": "1. Not one road: a web of routes, incl. [[1]] linking ports from China to East Africa\n2. Not only silk: horses, spices, glass, metals, [[2]], ceramics, enslaved people\n3. Almost nobody travelled the [[3]]\nBetter model: a relay race or a chain of [[4]]\nNodes: oasis towns, river crossings, market cities and [[5]] (roadside inns)\nSogdian language: for a time a kind of commercial [[6]]"
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "sea lanes"
+     ],
+     "2": [
+      "paper"
+     ],
+     "3": [
+      "whole length"
+     ],
+     "4": [
+      "markets"
+     ],
+     "5": [
+      "caravanserais",
+      "caravanserai"
+     ],
+     "6": [
+      "common tongue"
+     ]
+    }
+   },
+   "explanation": "1: \"just as importantly, sea lanes linking the ports\". 2: \"horses, spices, glass, metals, paper, ceramics\". 3: \"almost nobody travelled the whole length\". 4: \"a relay race, or perhaps a chain of markets\". 5: \"caravanserais, the roadside inns\". 6: \"something like a commercial common tongue\"."
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Do the statements agree with the lecture? Choose True, False or Not Given.",
+   "data": {
+    "mode": "tfng",
+    "statements": [
+     {
+      "id": "1",
+      "text": "A merchant selling silk in Antioch would normally have known exactly where it had been produced."
+     },
+     {
+      "id": "2",
+      "text": "Sogdian communities lived in towns on the routes leading into China."
+     },
+     {
+      "id": "3",
+      "text": "When one corridor was closed, trade across the network usually came to a halt."
+     },
+     {
+      "id": "4",
+      "text": "Most caravanserais were built and owned by governments."
+     },
+     {
+      "id": "5",
+      "text": "The lecturer regards the story of the prisoners captured in seven fifty-one as pure invention."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "F"
+     ],
+     "2": [
+      "T"
+     ],
+     "3": [
+      "F"
+     ],
+     "4": [
+      "NG"
+     ],
+     "5": [
+      "F"
+     ]
+    }
+   },
+   "explanation": "1: the merchant \"may have had only the vaguest idea where it was made\". 2: \"Sogdian communities settled in towns along the routes into China\". 3: \"activity tends to reroute\"; trade \"often shifted to another\" corridor. 4: who built or owned caravanserais is never mentioned. 5: \"it may contain some truth\", so he is cautious, not dismissive."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "What does the lecturer say is typical of the way religions spread along the routes?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "They arrived as complete systems that local people accepted unchanged."
+     },
+     {
+      "id": "b",
+      "text": "They were reshaped through translation and contact as they travelled."
+     },
+     {
+      "id": "c",
+      "text": "They were spread mainly by armies rather than by traders."
+     },
+     {
+      "id": "d",
+      "text": "They moved more quickly than goods because ideas weigh nothing."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"Religions rarely spread along these routes as finished packages... they were translated, adapted and combined as they went.\" Option a is the opposite. Armies are mentioned only in Part 4 as carrying harm (c). Speed is never compared (d); he says technologies moved \"more slowly\" than textbooks suggest, not faster."
+  },
+  {
+   "type": "matching_information",
+   "prompt": "Which example does the lecturer use to illustrate each point? There is one extra option.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "No monopoly on knowledge lasts in a dense network."
+     },
+     {
+      "id": "2",
+      "text": "Translators from Central Asia helped to reshape a faith."
+     },
+     {
+      "id": "3",
+      "text": "A popular explanation that historians now treat with caution."
+     },
+     {
+      "id": "4",
+      "text": "The network carried harm as well as benefits."
+     },
+     {
+      "id": "5",
+      "text": "A city that became a great centre of scholarship."
+     }
+    ],
+    "options": [
+     {
+      "id": "a",
+      "text": "Buddhism"
+     },
+     {
+      "id": "b",
+      "text": "papermaking"
+     },
+     {
+      "id": "c",
+      "text": "sericulture"
+     },
+     {
+      "id": "d",
+      "text": "the Black Death"
+     },
+     {
+      "id": "e",
+      "text": "Bukhara"
+     },
+     {
+      "id": "f",
+      "text": "Antioch"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "c"
+     ],
+     "2": [
+      "a"
+     ],
+     "3": [
+      "b"
+     ],
+     "4": [
+      "d"
+     ],
+     "5": [
+      "e"
+     ]
+    }
+   },
+   "explanation": "1: sericulture, \"no monopoly on knowledge survives a dense enough network\". 2: Buddhism, \"many of the people who translated Buddhist texts into Chinese were themselves from Central Asia\". 3: papermaking, the prisoners story that \"many historians now treat with caution\". 4: the Black Death, \"also carried armies and disease\". 5: \"Bukhara in time became one of the great centres of Islamic scholarship\". Antioch is only an example of where silk might be sold."
+  },
+  {
+   "type": "speaker_attitude",
+   "prompt": "What is the lecturer doing in each remark? There is one extra option.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "\"the term was invented, rather fittingly, by someone thinking about a single line of track\""
+     },
+     {
+      "id": "2",
+      "text": "\"It's a good story, and it may contain some truth\""
+     },
+     {
+      "id": "3",
+      "text": "\"I don't want to romanticise any of this.\""
+     },
+     {
+      "id": "4",
+      "text": "\"which, I'll warn you now, were arguably even more important than the overland ones\""
+     }
+    ],
+    "options": [
+     {
+      "id": "irony",
+      "text": "making an ironic observation"
+     },
+     {
+      "id": "scepticism",
+      "text": "expressing polite scepticism"
+     },
+     {
+      "id": "balance",
+      "text": "guarding against an idealised picture"
+     },
+     {
+      "id": "preview",
+      "text": "previewing a tentative claim for later"
+     },
+     {
+      "id": "enthusiasm",
+      "text": "showing uncritical enthusiasm"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "irony"
+     ],
+     "2": [
+      "scepticism"
+     ],
+     "3": [
+      "balance"
+     ],
+     "4": [
+      "preview"
+     ]
+    }
+   },
+   "explanation": "1: \"rather fittingly\" is ironic, since a railway planner gave the routes a one-line name. 2: he grants the story some value but notes historians \"treat it with caution\". 3: he goes on to say the same connections \"also carried armies and disease\", balancing the picture. 4: \"Next week\" plus the hedge \"arguably\" previews a cautious claim. He never shows uncritical enthusiasm; he keeps qualifying."
+  },
+  {
+   "type": "summary_completion",
+   "prompt": "Complete the summary of the conclusion using words from the box. There are more words than gaps.",
+   "data": {
+    "max_words": 1,
+    "word_bank": [
+     "system",
+     "centre",
+     "changed",
+     "road",
+     "capital",
+     "survived",
+     "travelled"
+    ],
+    "text": "The lecturer concludes that the Silk Roads are best seen as a [[1]] of connections rather than a route. Because it had no single [[2]], the network could recover from disruption. Students are told to ask who connected whom, through which places, and what [[3]] in the passing."
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "system"
+     ],
+     "2": [
+      "centre",
+      "center"
+     ],
+     "3": [
+      "changed"
+     ]
+    }
+   },
+   "explanation": "\"best understood not as a route but as a system of connections\"; \"The network was resilient precisely because it had no single centre\"; \"what changed in the passing\". \"Road\" is the image he rejects, and \"capital\" refers only to the popular picture."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "node",
+   "pos": "noun",
+   "ipa": "/nəʊd/",
+   "definition": "a point in a network where lines or routes meet",
+   "uzbek": "tugun, tayanch nuqta",
+   "example": "What held the system together were its nodes: oasis towns, river crossings and market cities.",
+   "collocations": [
+    "a key node",
+    "a node in a network"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "go-between",
+   "pos": "noun",
+   "ipa": "/ˈɡəʊ bɪtwiːn/",
+   "definition": "a person or group who carries goods or messages between two sides",
+   "uzbek": "vositachi",
+   "example": "Merchants from Sogdiana were among the most important go-betweens in the whole network.",
+   "collocations": [
+    "act as a go-between",
+    "a trusted go-between"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "resilient",
+   "pos": "adjective",
+   "ipa": "/rɪˈzɪliənt/",
+   "definition": "able to recover quickly after damage or difficulty",
+   "uzbek": "chidamli, tez tiklanadigan",
+   "example": "The network was resilient precisely because it had no single centre.",
+   "collocations": [
+    "highly resilient",
+    "a resilient system"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "caravanserai",
+   "pos": "noun",
+   "ipa": "/ˌkærəˈvænsəraɪ/",
+   "definition": "a roadside inn with a courtyard where travelling traders and their animals could rest",
+   "uzbek": "karvonsaroy",
+   "example": "Caravans could rest and exchange information at the caravanserais.",
+   "collocations": [
+    "an old caravanserai",
+    "stay at a caravanserai"
+   ],
+   "cefr": "C2",
+   "approved": true
+  },
+  {
+   "word": "illuminating",
+   "pos": "adjective",
+   "ipa": "/ɪˈluːmɪneɪtɪŋ/",
+   "definition": "helping you to understand something more clearly",
+   "uzbek": "oydinlashtiruvchi, ko'p narsani tushuntiruvchi",
+   "example": "This is where the network image becomes genuinely illuminating.",
+   "collocations": [
+    "genuinely illuminating",
+    "an illuminating example"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "monopoly",
+   "pos": "noun",
+   "ipa": "/məˈnɒpəli/",
+   "definition": "complete control of something, so that nobody else can share it",
+   "uzbek": "monopoliya, yakka egalik",
+   "example": "No monopoly on knowledge survives a dense enough network.",
+   "collocations": [
+    "hold a monopoly",
+    "a monopoly on knowledge"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "romanticise",
+   "pos": "verb",
+   "ipa": "/rəʊˈmæntɪsaɪz/",
+   "definition": "to describe something as better or more exciting than it really was",
+   "uzbek": "ideallashtirmoq, bo'yab ko'rsatmoq",
+   "example": "I don't want to romanticise any of this.",
+   "collocations": [
+    "romanticise the past",
+    "a romanticised view"
+   ],
+   "cefr": "C2",
+   "approved": true
+  },
+  {
+   "word": "indifferent",
+   "pos": "adjective",
+   "ipa": "/ɪnˈdɪfrənt/",
+   "definition": "not caring about or not affected by something",
+   "uzbek": "befarq",
+   "example": "A network, after all, is indifferent to what it transmits.",
+   "collocations": [
+    "indifferent to",
+    "largely indifferent"
+   ],
+   "cefr": "C1",
+   "approved": true
+  }
+ ]
+}

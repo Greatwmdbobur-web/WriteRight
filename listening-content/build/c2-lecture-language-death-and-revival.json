@@ -1,0 +1,723 @@
+{
+ "slug": "c2-lecture-language-death-and-revival",
+ "title": "Lecture: How Languages Die and Come Back",
+ "summary": "A linguistics lecturer explains why most languages disappear through gradual language shift rather than sudden loss, and looks at three kinds of revival, from Hebrew to Manx. A student from Uzbekistan asks whether multilingualism is the problem.",
+ "level": "C2",
+ "content_type": "lecture",
+ "accent": "mixed",
+ "categories": [
+  "academic-lectures",
+  "culture-traditions"
+ ],
+ "pre_listening": {
+  "intro": "This is a university lecture on endangered languages and language revival, with one question from a student. The lecturer is careful about numbers and about cause and effect. Use the notes task to guide your note-taking.",
+  "warmup": [
+   "How many languages can you speak? Which ones did you learn at home?",
+   "Do you know of any language that fewer and fewer young people speak?"
+  ],
+  "prediction": [
+   "Do you think most languages disappear suddenly or slowly? Why?"
+  ],
+  "tips": [
+   "Estimates are hedged: \"around\", \"roughly\", \"often estimated at\". Note the hedge as well as the number.",
+   "The lecture moves from causes to cases to reasons. Listen for \"Let's turn to\", \"The second kind of case\" and \"Let me finish with\"."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Is additive bilingualism the normal situation where you live, or do you see signs of subtractive bilingualism?",
+   "The lecturer calls some languages \"sleeping\" rather than \"dead\". Does the choice of word matter? Why?"
+  ],
+  "speaking": [
+   "In about two minutes, explain the three kinds of revival case the lecturer describes, with one example of each."
+  ],
+  "writing": "Write an essay (300-350 words): \"Governments should spend money on protecting endangered languages.\" Discuss both sides and give your own view.",
+  "critical": [
+   "The lecturer says shift is \"a rational response to pressure\". If that is true, can revival succeed without changing the economic and social pressures? Explain.",
+   "Why might sceptics say fewer languages would mean easier communication? How convincing are the lecturer's three answers?"
+  ]
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 5,
+ "duration_band": "medium",
+ "duration_sec": 346,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Doctor Miriam Castell",
+   "role": "Lecturer in sociolinguistics",
+   "accent": "american"
+  },
+  {
+   "id": "B",
+   "name": "Jamshid",
+   "role": "Student",
+   "accent": "british"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/c2-lecture-language-death-and-revival.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 23.9,
+   "speaker": "A"
+  },
+  {
+   "start": 24.2,
+   "end": 43.5,
+   "speaker": "A"
+  },
+  {
+   "start": 43.8,
+   "end": 68.51,
+   "speaker": "A"
+  },
+  {
+   "start": 68.81,
+   "end": 93.85,
+   "speaker": "A"
+  },
+  {
+   "start": 94.15,
+   "end": 114.65,
+   "speaker": "A"
+  },
+  {
+   "start": 114.95,
+   "end": 124.85,
+   "speaker": "A"
+  },
+  {
+   "start": 125.15,
+   "end": 159.36,
+   "speaker": "A"
+  },
+  {
+   "start": 159.66,
+   "end": 190.34,
+   "speaker": "A"
+  },
+  {
+   "start": 190.64,
+   "end": 226.56,
+   "speaker": "A"
+  },
+  {
+   "start": 227.11,
+   "end": 236.77,
+   "speaker": "B"
+  },
+  {
+   "start": 237.32,
+   "end": 260.68,
+   "speaker": "A"
+  },
+  {
+   "start": 260.98,
+   "end": 267.36,
+   "speaker": "A"
+  },
+  {
+   "start": 267.91,
+   "end": 271.3,
+   "speaker": "B"
+  },
+  {
+   "start": 271.85,
+   "end": 279.98,
+   "speaker": "A"
+  },
+  {
+   "start": 280.28,
+   "end": 290.77,
+   "speaker": "A"
+  },
+  {
+   "start": 291.07,
+   "end": 306.11,
+   "speaker": "A"
+  },
+  {
+   "start": 306.41,
+   "end": 327.79,
+   "speaker": "A"
+  },
+  {
+   "start": 328.09,
+   "end": 344.88,
+   "speaker": "A"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 23.9,
+   "speaker": "A",
+   "text": "Good afternoon. Today we're looking at what linguists call language endangerment, and at the rather more hopeful subject of revival. Let me start with some orientation. Around seven thousand languages are spoken in the world today, though the exact number depends on where you draw the line between a language and a dialect, which is, I should warn you, a political question as much as a linguistic one."
+  },
+  {
+   "start": 24.2,
+   "end": 43.5,
+   "speaker": "A",
+   "text": "Those languages are spread very unevenly. Roughly two dozen of the largest are spoken by more than half the world's population, while thousands of others have only a few thousand speakers, or a few hundred. A substantial share, often estimated at around forty per cent, are considered endangered to some degree."
+  },
+  {
+   "start": 43.8,
+   "end": 68.51,
+   "speaker": "A",
+   "text": "Now, the phrase language death conjures up an image of the last speakers dying out, perhaps through disaster or conquest. That does happen, tragically. But the far more common mechanism is quieter. It's called language shift. A community gradually moves from one language to another, usually one with more economic or political power, and at some point parents stop passing the old language on to their children."
+  },
+  {
+   "start": 68.81,
+   "end": 93.85,
+   "speaker": "A",
+   "text": "That moment is the critical one. The sociolinguist Joshua Fishman argued, very influentially, that the passing of a language from one generation to the next at home is the single most important sign of its health. A language can have thousands of elderly speakers and still be in serious danger if no children are acquiring it. Conversely, a small language can be perfectly stable if its children speak it."
+  },
+  {
+   "start": 94.15,
+   "end": 114.65,
+   "speaker": "A",
+   "text": "And it's worth stressing that parents who make that choice are rarely being careless. Often they've been told, sometimes very harshly, that the old language holds their children back at school or at work. In many places, children were punished for speaking it. So shift is usually a rational response to pressure, not a lack of love for the language."
+  },
+  {
+   "start": 114.95,
+   "end": 124.85,
+   "speaker": "A",
+   "text": "Let's turn to revival. Can the process be reversed? The honest answer is: sometimes, partially, and with enormous effort. Let me give you three kinds of case."
+  },
+  {
+   "start": 125.15,
+   "end": 159.36,
+   "speaker": "A",
+   "text": "The first and best known is Hebrew. For many centuries Hebrew was used for prayer, scholarship and writing, but it was nobody's everyday mother tongue. In the late nineteenth and early twentieth centuries it was revived as a spoken language, and today it has millions of native speakers. The story is often told as the achievement of one determined man, Eliezer Ben-Yehuda, but most historians stress the role of schools and of a whole community committed to the project. One man can write a dictionary; it takes classrooms to produce native speakers."
+  },
+  {
+   "start": 159.66,
+   "end": 190.34,
+   "speaker": "A",
+   "text": "The second kind of case involves languages that were weakened but never stopped being spoken. Maori in New Zealand is a good example. From the early nineteen eighties, communities set up what are known as language nests: preschools where very young children are looked after entirely in Maori, often by fluent grandparents. Similar immersion preschools followed in Hawaii. The logic is simple. If the break in transmission is at home, you create a space where the youngest children still hear the language every day."
+  },
+  {
+   "start": 190.64,
+   "end": 226.56,
+   "speaker": "A",
+   "text": "The third kind is perhaps the most remarkable: languages that had no fluent speakers at all. Manx, on the Isle of Man, lost the last people who had grown up speaking it as a first language in the nineteen seventies. Yet there is now a small primary school teaching through Manx, and a new generation of young speakers. And in North America, the Myaamia language has been revived largely from historical documents, letters, word lists and religious texts, after decades without speakers. That's why many activists prefer to call such languages sleeping rather than dead."
+  },
+  {
+   "start": 227.11,
+   "end": 236.77,
+   "speaker": "B",
+   "text": "Sorry, can I ask something? In Uzbekistan, where I'm from, most people speak two or three languages. Does that mean multilingualism itself is a threat to smaller languages?"
+  },
+  {
+   "start": 237.32,
+   "end": 260.68,
+   "speaker": "A",
+   "text": "That's a really good question, and the short answer is no. Most of the world's people are multilingual, and for most of human history that's been perfectly normal. Linguists distinguish between additive and subtractive bilingualism. In additive bilingualism, a new language is added to the one you already have. In subtractive bilingualism, the new language gradually replaces it."
+  },
+  {
+   "start": 260.98,
+   "end": 267.36,
+   "speaker": "A",
+   "text": "The danger isn't learning a big language. It's when learning the big language comes to mean giving up the small one."
+  },
+  {
+   "start": 267.91,
+   "end": 271.3,
+   "speaker": "B",
+   "text": "So the problem is the replacement, not the extra language."
+  },
+  {
+   "start": 271.85,
+   "end": 279.98,
+   "speaker": "A",
+   "text": "Exactly. And many revival movements explicitly don't ask anyone to abandon the dominant language. They ask for space for both."
+  },
+  {
+   "start": 280.28,
+   "end": 290.77,
+   "speaker": "A",
+   "text": "Let me finish with the question of why any of this matters, because you'll meet sceptics who argue that fewer languages would simply mean easier communication. I'd make three points."
+  },
+  {
+   "start": 291.07,
+   "end": 306.11,
+   "speaker": "A",
+   "text": "First, every language encodes a particular way of organising experience, from how it classifies plants to how it expresses time or obligation. When a language disappears without being recorded, that knowledge is very hard to recover."
+  },
+  {
+   "start": 306.41,
+   "end": 327.79,
+   "speaker": "A",
+   "text": "Second, for many communities, language is bound up with identity and dignity, and some studies have suggested a link between language revival and the wellbeing of young people in Indigenous communities, though we should be careful about claiming simple cause and effect. And third, we understand the human capacity for language better the more languages we can study."
+  },
+  {
+   "start": 328.09,
+   "end": 344.88,
+   "speaker": "A",
+   "text": "None of this means revival is easy, or that every effort succeeds. But the cases we've looked at suggest that language death, while common, is not inevitable. For next week, please read the case study on Welsh, and come ready to discuss whether it counts as a success."
+  }
+ ],
+ "sections": [
+  {
+   "title": "Part 1: How languages die",
+   "start": 0.6,
+   "end": 114.65
+  },
+  {
+   "title": "Part 2: Three kinds of revival",
+   "start": 114.65,
+   "end": 226.56
+  },
+  {
+   "title": "Part 3: A question from a student",
+   "start": 226.56,
+   "end": 279.98
+  },
+  {
+   "title": "Part 4: Why it matters",
+   "start": 279.98,
+   "end": 345.68
+  }
+ ],
+ "questions": [
+  {
+   "type": "note_completion",
+   "prompt": "Complete the lecture notes. Write NO MORE THAN TWO WORDS or A NUMBER for each answer.",
+   "data": {
+    "title": "Language endangerment and revival",
+    "max_words": 2,
+    "text": "Languages today: about 7,000; total depends on the line between a language and a [[1]]\nShare endangered: often estimated at around [[2]] per cent\nMost common way languages die: language [[3]]\nFishman: most important sign of health is transmission between generations at [[4]]\nHebrew: revival depended on schools and a whole [[5]]\nMaori, Hawaiian: immersion preschools called language [[6]]"
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "dialect"
+     ],
+     "2": [
+      "forty",
+      "40"
+     ],
+     "3": [
+      "shift"
+     ],
+     "4": [
+      "home"
+     ],
+     "5": [
+      "community"
+     ],
+     "6": [
+      "nests"
+     ]
+    }
+   },
+   "explanation": "1: \"where you draw the line between a language and a dialect\". 2: \"often estimated at around forty per cent\". 3: \"the far more common mechanism... It's called language shift\". 4: \"from one generation to the next at home\". 5: \"schools and... a whole community committed to the project\". 6: \"what are known as language nests\"."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "According to the lecturer, why do parents often stop passing on a language?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "They are responding sensibly to pressure and to claims that the language will harm their children's chances."
+     },
+     {
+      "id": "b",
+      "text": "They no longer feel any attachment to the language."
+     },
+     {
+      "id": "c",
+      "text": "The old language is too difficult for children to learn alongside another."
+     },
+     {
+      "id": "d",
+      "text": "Disasters and conquest have removed most of the older speakers."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "a"
+     ]
+    }
+   },
+   "explanation": "\"they've been told... that the old language holds their children back... So shift is usually a rational response to pressure, not a lack of love for the language.\" That rules out b. Difficulty is never mentioned (c). Disaster and conquest happen but are not \"the far more common mechanism\" (d)."
+  },
+  {
+   "type": "matching_information",
+   "prompt": "Which language does each statement refer to? There is one extra option.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "It was revived largely from written records."
+     },
+     {
+      "id": "2",
+      "text": "Its revival is often credited too simply to one person."
+     },
+     {
+      "id": "3",
+      "text": "Its communities started the first language nests mentioned."
+     },
+     {
+      "id": "4",
+      "text": "Its last first-language speakers died in the nineteen seventies."
+     },
+     {
+      "id": "5",
+      "text": "Students must read about it before the next lecture."
+     }
+    ],
+    "options": [
+     {
+      "id": "a",
+      "text": "Hebrew"
+     },
+     {
+      "id": "b",
+      "text": "Maori"
+     },
+     {
+      "id": "c",
+      "text": "Manx"
+     },
+     {
+      "id": "d",
+      "text": "Myaamia"
+     },
+     {
+      "id": "e",
+      "text": "Welsh"
+     },
+     {
+      "id": "f",
+      "text": "Hawaiian"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "d"
+     ],
+     "2": [
+      "a"
+     ],
+     "3": [
+      "b"
+     ],
+     "4": [
+      "c"
+     ],
+     "5": [
+      "e"
+     ]
+    }
+   },
+   "explanation": "1: Myaamia \"has been revived largely from historical documents\". 2: Hebrew: \"often told as the achievement of one determined man... but most historians stress the role of schools\". 3: Maori communities set up language nests; in Hawaii, similar preschools only \"followed\", so Hawaiian is the extra option. 4: Manx \"lost the last people who had grown up speaking it as a first language in the nineteen seventies\". 5: \"please read the case study on Welsh\"."
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Do the statements agree with the lecture? Choose True, False or Not Given.",
+   "data": {
+    "mode": "tfng",
+    "statements": [
+     {
+      "id": "1",
+      "text": "The lecturer treats the difference between a language and a dialect as a purely linguistic matter."
+     },
+     {
+      "id": "2",
+      "text": "In Fishman's view, a language with few speakers can be stable if children are learning it."
+     },
+     {
+      "id": "3",
+      "text": "In some places, children were punished for using their home language."
+     },
+     {
+      "id": "4",
+      "text": "The Manx-medium primary school has several hundred pupils."
+     },
+     {
+      "id": "5",
+      "text": "The lecturer claims that language revival directly causes better wellbeing among young people."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "F"
+     ],
+     "2": [
+      "T"
+     ],
+     "3": [
+      "T"
+     ],
+     "4": [
+      "NG"
+     ],
+     "5": [
+      "F"
+     ]
+    }
+   },
+   "explanation": "1: \"a political question as much as a linguistic one\". 2: \"a small language can be perfectly stable if its children speak it\". 3: \"In many places, children were punished for speaking it.\" 4: she says only \"a small primary school\"; numbers of pupils are not given. 5: \"we should be careful about claiming simple cause and effect\"."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "What is the lecturer's answer to Jamshid's question?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Speaking several languages is a danger only when a dominant language replaces a smaller one."
+     },
+     {
+      "id": "b",
+      "text": "People in multilingual countries should concentrate on fewer languages."
+     },
+     {
+      "id": "c",
+      "text": "Multilingualism is a recent development in human history."
+     },
+     {
+      "id": "d",
+      "text": "The languages of Uzbekistan are among the most endangered in the world."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "a"
+     ]
+    }
+   },
+   "explanation": "\"The danger isn't learning a big language. It's when learning the big language comes to mean giving up the small one.\" She says multilingualism has been \"perfectly normal\" for most of history (c), and she does not comment on Uzbekistan's languages (d)."
+  },
+  {
+   "type": "summary_completion",
+   "prompt": "Complete the summary using words from the box. There are more words than gaps.",
+   "data": {
+    "max_words": 1,
+    "word_bank": [
+     "added",
+     "replaces",
+     "space",
+     "respect",
+     "abandons",
+     "money",
+     "taught"
+    ],
+    "text": "In additive bilingualism, a new language is [[1]] to the one a person already speaks, whereas in subtractive bilingualism the new language gradually [[2]] it. Many revival movements do not ask people to abandon the dominant language; instead they ask for [[3]] for both."
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "added"
+     ],
+     "2": [
+      "replaces"
+     ],
+     "3": [
+      "space"
+     ]
+    }
+   },
+   "explanation": "\"a new language is added to the one you already have\"; \"the new language gradually replaces it\"; \"They ask for space for both.\" \"Abandons\" is a trap: the lecturer uses \"abandon\" about what revival movements do not ask for."
+  },
+  {
+   "type": "speaker_attitude",
+   "prompt": "What is the lecturer doing in each remark? There is one extra option.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "\"which is, I should warn you, a political question as much as a linguistic one\""
+     },
+     {
+      "id": "2",
+      "text": "\"The honest answer is: sometimes, partially, and with enormous effort.\""
+     },
+     {
+      "id": "3",
+      "text": "\"though we should be careful about claiming simple cause and effect\""
+     },
+     {
+      "id": "4",
+      "text": "\"One man can write a dictionary; it takes classrooms to produce native speakers.\""
+     }
+    ],
+    "options": [
+     {
+      "id": "complication",
+      "text": "pointing out a hidden complication"
+     },
+     {
+      "id": "qualified",
+      "text": "giving a cautiously optimistic answer"
+     },
+     {
+      "id": "hedge",
+      "text": "hedging a research claim"
+     },
+     {
+      "id": "correction",
+      "text": "correcting a popular simplification"
+     },
+     {
+      "id": "dismissive",
+      "text": "dismissing an opposing view as foolish"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "complication"
+     ],
+     "2": [
+      "qualified"
+     ],
+     "3": [
+      "hedge"
+     ],
+     "4": [
+      "correction"
+     ]
+    }
+   },
+   "explanation": "1: counting languages is harder than it looks because of politics. 2: revival is possible, but only \"sometimes, partially\". 3: she limits what the wellbeing studies show. 4: she corrects the one-man version of the Hebrew story. She mentions sceptics but answers them with reasons rather than dismissing them."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "endangered",
+   "pos": "adjective",
+   "ipa": "/ɪnˈdeɪndʒəd/",
+   "definition": "at risk of disappearing completely",
+   "uzbek": "yo'qolib ketish xavfi ostidagi",
+   "example": "A substantial share are considered endangered to some degree.",
+   "collocations": [
+    "an endangered language",
+    "critically endangered"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "conjure up",
+   "pos": "phrasal verb",
+   "ipa": "/ˈkʌndʒər ʌp/",
+   "definition": "to bring a picture or idea into someone's mind",
+   "uzbek": "ko'z oldiga keltirmoq, xayolda gavdalantirmoq",
+   "example": "The phrase language death conjures up an image of the last speakers dying out.",
+   "collocations": [
+    "conjure up an image",
+    "conjure up memories"
+   ],
+   "cefr": "C2",
+   "approved": true
+  },
+  {
+   "word": "transmission",
+   "pos": "noun",
+   "ipa": "/trænzˈmɪʃn/",
+   "definition": "the passing of something from one person or generation to another",
+   "uzbek": "uzatish, avloddan avlodga o'tkazish",
+   "example": "If the break in transmission is at home, you create a space where children still hear the language.",
+   "collocations": [
+    "intergenerational transmission",
+    "transmission of knowledge"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "conversely",
+   "pos": "adverb",
+   "ipa": "/ˈkɒnvɜːsli/",
+   "definition": "used to introduce an idea that is the opposite of the one just mentioned",
+   "uzbek": "aksincha, teskari holda",
+   "example": "Conversely, a small language can be perfectly stable if its children speak it.",
+   "collocations": [],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "immersion",
+   "pos": "noun",
+   "ipa": "/ɪˈmɜːʃn/",
+   "definition": "learning a language by being surrounded by it all the time",
+   "uzbek": "til muhitiga to'liq sho'ng'ish",
+   "example": "Similar immersion preschools followed in Hawaii.",
+   "collocations": [
+    "language immersion",
+    "an immersion programme"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "dominant",
+   "pos": "adjective",
+   "ipa": "/ˈdɒmɪnənt/",
+   "definition": "more powerful or widely used than others",
+   "uzbek": "ustun, hukmron",
+   "example": "Revival movements don't ask anyone to abandon the dominant language.",
+   "collocations": [
+    "the dominant language",
+    "a dominant position"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "encode",
+   "pos": "verb",
+   "ipa": "/ɪnˈkəʊd/",
+   "definition": "to contain information or meaning in a particular system or form",
+   "uzbek": "o'zida mujassam etmoq, kodlamoq",
+   "example": "Every language encodes a particular way of organising experience.",
+   "collocations": [
+    "encode information",
+    "encoded in language"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "inevitable",
+   "pos": "adjective",
+   "ipa": "/ɪnˈevɪtəbl/",
+   "definition": "certain to happen and impossible to avoid",
+   "uzbek": "muqarrar, qochib bo'lmaydigan",
+   "example": "Language death, while common, is not inevitable.",
+   "collocations": [
+    "seem inevitable",
+    "the inevitable result"
+   ],
+   "cefr": "C1",
+   "approved": true
+  }
+ ]
+}

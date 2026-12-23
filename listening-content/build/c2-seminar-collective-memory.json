@@ -1,0 +1,785 @@
+{
+ "slug": "c2-seminar-collective-memory",
+ "title": "Seminar: How Societies Remember, and Forget",
+ "summary": "A history tutor and two students discuss collective memory: Halbwachs's social frameworks, the Assmanns' communicative and cultural memory, Renan on forgetting and Nora's sites of memory, with examples from a grandmother's war stories and Navruz.",
+ "level": "C2",
+ "content_type": "lecture",
+ "accent": "mixed",
+ "categories": [
+  "academic-lectures",
+  "history",
+  "culture-traditions"
+ ],
+ "pre_listening": {
+  "intro": "This is a university history seminar. The tutor introduces four thinkers who wrote about how societies remember the past, and two students add examples and objections. Note each thinker's main idea and how the tutor responds to criticism.",
+  "warmup": [
+   "Is there a story about the past that your family tells again and again?",
+   "Who decides which events a country's school textbooks remember?"
+  ],
+  "prediction": [
+   "Why might a country choose to forget some parts of its history?"
+  ],
+  "tips": [
+   "Write each thinker's name with one key phrase: for example, Halbwachs, social frameworks.",
+   "Listen for concession and resistance: \"I'd concede that\", \"But I'd resist the word\"."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Think of a story your family tells about the past. How is it different from what a textbook might say?",
+   "Which events in your country's history are remembered most publicly? Which are remembered less?"
+  ],
+  "speaking": [
+   "Explain the difference between communicative and cultural memory to a partner, using one example from your own life."
+  ],
+  "writing": "Do the tutor's homework task in 300 words: compare one family story with an official account of the same period, and ask what each remembers and forgets.",
+  "critical": [
+   "The tutor says the handover from living to cultural memory is \"never neutral\". Who should decide which stories are preserved, and how could that process be made fairer?"
+  ]
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 5,
+ "duration_band": "medium",
+ "duration_sec": 288,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Doctor Miriam Shaw",
+   "role": "History tutor",
+   "accent": "british"
+  },
+  {
+   "id": "B",
+   "name": "Jamshid",
+   "role": "Student",
+   "accent": "american"
+  },
+  {
+   "id": "C",
+   "name": "Clara",
+   "role": "Student",
+   "accent": "american"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/c2-seminar-collective-memory.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 17.67,
+   "speaker": "A"
+  },
+  {
+   "start": 17.97,
+   "end": 36.57,
+   "speaker": "A"
+  },
+  {
+   "start": 37.12,
+   "end": 51.37,
+   "speaker": "B"
+  },
+  {
+   "start": 51.67,
+   "end": 63.02,
+   "speaker": "B"
+  },
+  {
+   "start": 63.57,
+   "end": 86.01,
+   "speaker": "A"
+  },
+  {
+   "start": 86.31,
+   "end": 95.27,
+   "speaker": "A"
+  },
+  {
+   "start": 95.82,
+   "end": 107.7,
+   "speaker": "C"
+  },
+  {
+   "start": 108.25,
+   "end": 121.63,
+   "speaker": "A"
+  },
+  {
+   "start": 121.93,
+   "end": 135.46,
+   "speaker": "A"
+  },
+  {
+   "start": 136.01,
+   "end": 142.92,
+   "speaker": "C"
+  },
+  {
+   "start": 143.47,
+   "end": 153.22,
+   "speaker": "A"
+  },
+  {
+   "start": 153.52,
+   "end": 176.94,
+   "speaker": "A"
+  },
+  {
+   "start": 177.49,
+   "end": 179.18,
+   "speaker": "B"
+  },
+  {
+   "start": 179.73,
+   "end": 194.21,
+   "speaker": "A"
+  },
+  {
+   "start": 194.51,
+   "end": 216.08,
+   "speaker": "A"
+  },
+  {
+   "start": 216.63,
+   "end": 223.97,
+   "speaker": "C"
+  },
+  {
+   "start": 224.52,
+   "end": 241.65,
+   "speaker": "A"
+  },
+  {
+   "start": 241.95,
+   "end": 249.84,
+   "speaker": "A"
+  },
+  {
+   "start": 250.39,
+   "end": 266.2,
+   "speaker": "B"
+  },
+  {
+   "start": 266.75,
+   "end": 282.15,
+   "speaker": "A"
+  },
+  {
+   "start": 282.45,
+   "end": 287.47,
+   "speaker": "A"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 17.67,
+   "speaker": "A",
+   "text": "Right, let's begin. Last week we looked at individual memory. This week the question is stranger. What could it possibly mean to say that a society remembers? The phrase we'll be working with is collective memory, and it goes back to the French sociologist Maurice Halbwachs, writing in the nineteen twenties."
+  },
+  {
+   "start": 17.97,
+   "end": 36.57,
+   "speaker": "A",
+   "text": "His central claim was that even our most private memories are shaped by the groups we belong to, our family, our religion, our nation. We remember, he argued, within social frameworks. They tell us what's worth remembering, and they give us the language to remember it in. Jamshid, you said before the seminar that this reminded you of something at home."
+  },
+  {
+   "start": 37.12,
+   "end": 51.37,
+   "speaker": "B",
+   "text": "Yes. My grandmother tells stories about her father, who was away for the whole of the Second World War. At every family gathering she tells the same three stories, almost word for word. And I realised that I remember those stories as if I'd been there, though of course I wasn't born."
+  },
+  {
+   "start": 51.67,
+   "end": 63.02,
+   "speaker": "B",
+   "text": "But when I read about those years in my school textbook, the story was different. Not false, exactly. Just about different things, factories, battles, dates. My grandmother's version is about waiting, and about bread."
+  },
+  {
+   "start": 63.57,
+   "end": 86.01,
+   "speaker": "A",
+   "text": "That's a lovely illustration, and it leads straight to a very influential distinction, from the German scholars Jan and Aleida Assmann. They separated communicative memory from cultural memory. Communicative memory is the informal, living kind. It's passed on in conversation, like your grandmother's stories, and it reaches back only about three or four generations, perhaps eighty to a hundred years."
+  },
+  {
+   "start": 86.31,
+   "end": 95.27,
+   "speaker": "A",
+   "text": "Cultural memory is the formal, institutional kind. It's stored in texts, rituals, holidays, museums and school curricula, and it can last for millennia."
+  },
+  {
+   "start": 95.82,
+   "end": 107.7,
+   "speaker": "C",
+   "text": "Can I object? I'm a bit uneasy with the whole idea. Societies don't have brains. Only individuals remember. Isn't collective memory just a metaphor that makes things sound more mysterious than they are?"
+  },
+  {
+   "start": 108.25,
+   "end": 121.63,
+   "speaker": "A",
+   "text": "It's a fair challenge, Clara, and a number of historians have made it. I'd concede that it's a metaphor. A nation doesn't remember in the way a person does. But I'd resist the word just. A metaphor can be useful if it points to real processes."
+  },
+  {
+   "start": 121.93,
+   "end": 135.46,
+   "speaker": "A",
+   "text": "What this one points to is a set of practices, telling, teaching, commemorating, building, through which some versions of the past are passed on and others aren't. Some scholars now prefer to speak of memory practices, for exactly the reason you give."
+  },
+  {
+   "start": 136.01,
+   "end": 142.92,
+   "speaker": "C",
+   "text": "So the danger is when we forget it's a metaphor and start talking as though the nation itself has feelings about the past."
+  },
+  {
+   "start": 143.47,
+   "end": 153.22,
+   "speaker": "A",
+   "text": "Precisely. Then the metaphor starts doing political work. Someone claims to speak for what the nation remembers, and anyone who remembers differently is cast as disloyal."
+  },
+  {
+   "start": 153.52,
+   "end": 176.94,
+   "speaker": "A",
+   "text": "Which brings us to forgetting. In eighteen eighty-two, the French writer Ernest Renan gave a lecture called What is a Nation? He argued, rather provocatively, that forgetting is essential to the creation of a nation. A shared identity, in his view, requires not only remembering certain things together, but also agreeing, often without saying so, to forget others, particularly the violence by which unity was achieved."
+  },
+  {
+   "start": 177.49,
+   "end": 179.18,
+   "speaker": "B",
+   "text": "That sounds quite cynical."
+  },
+  {
+   "start": 179.73,
+   "end": 194.21,
+   "speaker": "A",
+   "text": "It can be read cynically. I'd read it as descriptive. Renan wasn't recommending forgetting so much as observing that every national story is selective. The interesting question for a historian is always, what has been left out, and who benefits from the omission?"
+  },
+  {
+   "start": 194.51,
+   "end": 216.08,
+   "speaker": "A",
+   "text": "One more thinker before we finish. In the nineteen eighties, the French historian Pierre Nora led a large project on what he called sites of memory. These can be places, but also objects, songs, symbols, even festivals. Nora's provocative suggestion was that we create such sites precisely because living memory is fading. We build memorials when fewer and fewer people simply remember."
+  },
+  {
+   "start": 216.63,
+   "end": 223.97,
+   "speaker": "C",
+   "text": "So the Assmanns' two kinds of memory meet at that point. Communicative memory runs out, and cultural memory has to take over."
+  },
+  {
+   "start": 224.52,
+   "end": 241.65,
+   "speaker": "A",
+   "text": "Exactly, and that handover is one of the most sensitive moments in the life of any society. Think of the First World War. The last veterans died in the early twenty-first century. From then on, nobody could say, I was there. Everything we know of it now reaches us through archives, films, ceremonies and textbooks."
+  },
+  {
+   "start": 241.95,
+   "end": 249.84,
+   "speaker": "A",
+   "text": "And the handover is never neutral. Someone decides which letters are preserved, which stories go into the textbook, which anniversaries are marked."
+  },
+  {
+   "start": 250.39,
+   "end": 266.2,
+   "speaker": "B",
+   "text": "In Uzbekistan, I think Navruz is a good example of something moving between the two. My grandmother remembers years when it was celebrated quietly, at home. Now it's a major public holiday with concerts and official events. It's the same festival, but the way it's remembered has changed completely."
+  },
+  {
+   "start": 266.75,
+   "end": 282.15,
+   "speaker": "A",
+   "text": "That's a very good example, and I'd encourage you to research it carefully rather than rely on family memory alone, which is, after all, the point of today. For next week, I'd like each of you to write about one family story and compare it with an official account of the same period."
+  },
+  {
+   "start": 282.45,
+   "end": 287.47,
+   "speaker": "A",
+   "text": "Don't try to decide which is true. Ask what each version remembers, what it forgets, and why."
+  }
+ ],
+ "sections": [
+  {
+   "title": "Part 1: Remembering as a group",
+   "start": 0.6,
+   "end": 95.27
+  },
+  {
+   "title": "Part 2: Is it only a metaphor?",
+   "start": 95.27,
+   "end": 153.22
+  },
+  {
+   "title": "Part 3: Forgetting",
+   "start": 153.22,
+   "end": 194.21
+  },
+  {
+   "title": "Part 4: Sites of memory and the last witnesses",
+   "start": 194.21,
+   "end": 288.27
+  }
+ ],
+ "questions": [
+  {
+   "type": "matching_information",
+   "prompt": "Which thinker or thinkers is each idea linked to in the seminar? You may use an option more than once. There is one extra option.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "Even private memories are formed within social frameworks."
+     },
+     {
+      "id": "2",
+      "text": "Living, informal memory reaches back only about a century."
+     },
+     {
+      "id": "3",
+      "text": "Building a nation requires forgetting as well as remembering."
+     },
+     {
+      "id": "4",
+      "text": "Memorials are created because fewer people remember for themselves."
+     },
+     {
+      "id": "5",
+      "text": "Memory can be stored in rituals and school curricula for thousands of years."
+     }
+    ],
+    "options": [
+     {
+      "id": "a",
+      "text": "Maurice Halbwachs"
+     },
+     {
+      "id": "b",
+      "text": "Jan and Aleida Assmann"
+     },
+     {
+      "id": "c",
+      "text": "Ernest Renan"
+     },
+     {
+      "id": "d",
+      "text": "Pierre Nora"
+     },
+     {
+      "id": "e",
+      "text": "Plato"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "a"
+     ],
+     "2": [
+      "b"
+     ],
+     "3": [
+      "c"
+     ],
+     "4": [
+      "d"
+     ],
+     "5": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "1: Halbwachs: \"We remember, he argued, within social frameworks.\" 2: the Assmanns' communicative memory: \"perhaps eighty to a hundred years\". 3: Renan: \"forgetting is essential to the creation of a nation\". 4: Nora: \"we create such sites precisely because living memory is fading\". 5: the Assmanns' cultural memory \"can last for millennia\". Plato is not mentioned."
+  },
+  {
+   "type": "summary_completion",
+   "prompt": "Complete the summary with words from the box. There are more words than gaps.",
+   "data": {
+    "max_words": 1,
+    "word_bank": [
+     "conversation",
+     "generations",
+     "millennia",
+     "handover",
+     "neutral",
+     "centuries",
+     "textbooks",
+     "complete",
+     "silence"
+    ],
+    "text": "Communicative memory is informal and is passed on in [[1]], reaching back three or four [[2]]. Cultural memory is kept in texts, rituals and museums and can last for [[3]]. When the last witnesses of an event die, there is a [[4]] from one kind of memory to the other, and the tutor insists that this process is never [[5]]."
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "conversation"
+     ],
+     "2": [
+      "generations"
+     ],
+     "3": [
+      "millennia"
+     ],
+     "4": [
+      "handover"
+     ],
+     "5": [
+      "neutral"
+     ]
+    }
+   },
+   "explanation": "\"It's passed on in conversation\"; \"three or four generations\"; \"it can last for millennia\"; \"that handover is one of the most sensitive moments\"; \"the handover is never neutral\"."
+  },
+  {
+   "type": "matching_speakers",
+   "prompt": "Who does each of the following? Choose Miriam (M), Jamshid (J) or Clara (C).",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "questions whether a group can really remember anything"
+     },
+     {
+      "id": "2",
+      "text": "contrasts a family account with a school account of the same years"
+     },
+     {
+      "id": "3",
+      "text": "warns that the idea can be used to label some people as disloyal"
+     },
+     {
+      "id": "4",
+      "text": "connects one thinker's idea to another's"
+     },
+     {
+      "id": "5",
+      "text": "describes a festival whose public status has changed"
+     },
+     {
+      "id": "6",
+      "text": "accepts a criticism but objects to one word in it"
+     }
+    ],
+    "options": [
+     {
+      "id": "M",
+      "text": "Miriam"
+     },
+     {
+      "id": "J",
+      "text": "Jamshid"
+     },
+     {
+      "id": "C",
+      "text": "Clara"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "C"
+     ],
+     "2": [
+      "J"
+     ],
+     "3": [
+      "M"
+     ],
+     "4": [
+      "C"
+     ],
+     "5": [
+      "J"
+     ],
+     "6": [
+      "M"
+     ]
+    }
+   },
+   "explanation": "1: Clara: \"Societies don't have brains. Only individuals remember.\" 2: Jamshid: his grandmother's stories versus \"my school textbook\". 3: Miriam: \"anyone who remembers differently is cast as disloyal\". 4: Clara: \"So the Assmanns' two kinds of memory meet at that point\", linking them to Nora. 5: Jamshid on Navruz. 6: Miriam: \"I'd concede that it's a metaphor... But I'd resist the word just.\""
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "How does the tutor respond to Clara's objection that collective memory is \"just a metaphor\"?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "She rejects it, insisting that nations remember just as people do."
+     },
+     {
+      "id": "b",
+      "text": "She agrees it is a metaphor but argues that it points to real social practices."
+     },
+     {
+      "id": "c",
+      "text": "She agrees completely and suggests dropping the term."
+     },
+     {
+      "id": "d",
+      "text": "She says the objection belongs to psychology, not history."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"I'd concede that it's a metaphor. A nation doesn't remember in the way a person does. But I'd resist the word just. A metaphor can be useful if it points to real processes.\" She mentions that some prefer \"memory practices\", but she keeps the term herself (c)."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "How does the tutor interpret Renan's argument about forgetting?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "As advice that nations should hide their past violence."
+     },
+     {
+      "id": "b",
+      "text": "As an observation that every national story leaves things out."
+     },
+     {
+      "id": "c",
+      "text": "As proof that national identity is always based on lies."
+     },
+     {
+      "id": "d",
+      "text": "As a cynical joke that should not be taken seriously."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"I'd read it as descriptive. Renan wasn't recommending forgetting so much as observing that every national story is selective.\" Jamshid calls it cynical, but the tutor disagrees with that reading (d), and she never says identity is based on lies (c)."
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Do the statements agree with the seminar? Choose True, False or Not Given.",
+   "data": {
+    "mode": "tfng",
+    "statements": [
+     {
+      "id": "1",
+      "text": "Jamshid's grandmother's stories focus on battles and dates."
+     },
+     {
+      "id": "2",
+      "text": "Halbwachs developed his ideas in the nineteen twenties."
+     },
+     {
+      "id": "3",
+      "text": "According to the tutor, Nora thought memorials are built when living memory is strongest."
+     },
+     {
+      "id": "4",
+      "text": "Clara has visited a First World War memorial."
+     },
+     {
+      "id": "5",
+      "text": "The tutor suggests Jamshid should check his example against other sources."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "F"
+     ],
+     "2": [
+      "T"
+     ],
+     "3": [
+      "F"
+     ],
+     "4": [
+      "NG"
+     ],
+     "5": [
+      "T"
+     ]
+    }
+   },
+   "explanation": "1: the textbook is about \"factories, battles, dates\"; \"My grandmother's version is about waiting, and about bread.\" 2: \"writing in the nineteen twenties\". 3: \"because living memory is fading\". 4: Clara's travels are never mentioned. 5: \"research it carefully rather than rely on family memory alone\"."
+  },
+  {
+   "type": "ordering",
+   "prompt": "Put the topics in the order in which they are discussed.",
+   "data": {
+    "events": [
+     {
+      "id": "a",
+      "text": "Renan's lecture on nations"
+     },
+     {
+      "id": "b",
+      "text": "the difference between communicative and cultural memory"
+     },
+     {
+      "id": "c",
+      "text": "the homework task"
+     },
+     {
+      "id": "d",
+      "text": "Halbwachs and social frameworks"
+     },
+     {
+      "id": "e",
+      "text": "the objection that collective memory is a metaphor"
+     },
+     {
+      "id": "f",
+      "text": "Nora's sites of memory"
+     }
+    ]
+   },
+   "answer": {
+    "order": [
+     "d",
+     "b",
+     "e",
+     "a",
+     "f",
+     "c"
+    ]
+   },
+   "explanation": "The seminar starts with Halbwachs, moves to the Assmanns after Jamshid's example, then Clara's objection (Part 2), Renan (Part 3), Nora and the last witnesses (Part 4), and ends with \"For next week, I'd like each of you to write about one family story\"."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "framework",
+   "pos": "noun",
+   "ipa": "/ˈfreɪmwɜːk/",
+   "definition": "a set of ideas or rules that shapes how something is understood",
+   "uzbek": "asos, doira, tizim",
+   "example": "We remember within social frameworks.",
+   "collocations": [
+    "a social framework",
+    "a theoretical framework"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "commemorate",
+   "pos": "verb",
+   "ipa": "/kəˈmeməreɪt/",
+   "definition": "to do something special to remember an important person or event",
+   "uzbek": "xotirlamoq, yodga olmoq",
+   "example": "Telling, teaching, commemorating and building are memory practices.",
+   "collocations": [
+    "commemorate the dead",
+    "commemorate an anniversary"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "institutional",
+   "pos": "adjective",
+   "ipa": "/ˌɪnstɪˈtjuːʃənl/",
+   "definition": "connected with large official organisations such as schools, museums or the state",
+   "uzbek": "institutsional, rasmiy tashkilotlarga oid",
+   "example": "Cultural memory is the formal, institutional kind.",
+   "collocations": [
+    "institutional memory",
+    "institutional support"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "provocatively",
+   "pos": "adverb",
+   "ipa": "/prəˈvɒkətɪvli/",
+   "definition": "in a way that is meant to make people react strongly or think",
+   "uzbek": "bahs qo'zg'atadigan tarzda",
+   "example": "He argued, rather provocatively, that forgetting is essential to a nation.",
+   "collocations": [
+    "argue provocatively",
+    "a provocative suggestion"
+   ],
+   "cefr": "C2",
+   "approved": true
+  },
+  {
+   "word": "selective",
+   "pos": "adjective",
+   "ipa": "/sɪˈlektɪv/",
+   "definition": "choosing only some things and leaving others out",
+   "uzbek": "tanlab oladigan, saralangan",
+   "example": "Every national story is selective.",
+   "collocations": [
+    "selective memory",
+    "highly selective"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "omission",
+   "pos": "noun",
+   "ipa": "/əˈmɪʃn/",
+   "definition": "something that has been left out, or the act of leaving it out",
+   "uzbek": "tushirib qoldirish, chetda qoldirilgan narsa",
+   "example": "Who benefits from the omission?",
+   "collocations": [
+    "a glaring omission",
+    "errors and omissions"
+   ],
+   "cefr": "C2",
+   "approved": true
+  },
+  {
+   "word": "handover",
+   "pos": "noun",
+   "ipa": "/ˈhændəʊvə(r)/",
+   "definition": "the passing of responsibility or control from one person or group to another",
+   "uzbek": "topshirish, o'tkazish",
+   "example": "That handover is one of the most sensitive moments in the life of any society.",
+   "collocations": [
+    "a smooth handover",
+    "the handover of power"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "cast as",
+   "pos": "phrasal verb",
+   "ipa": "/ˈkɑːst æz/",
+   "definition": "to describe or present someone as a particular type of person",
+   "uzbek": "... sifatida ko'rsatmoq",
+   "example": "Anyone who remembers differently is cast as disloyal.",
+   "collocations": [
+    "cast as a villain",
+    "cast as an outsider"
+   ],
+   "cefr": "C2",
+   "approved": true
+  }
+ ]
+}

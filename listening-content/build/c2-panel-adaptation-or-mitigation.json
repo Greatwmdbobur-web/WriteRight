@@ -1,0 +1,828 @@
+{
+ "slug": "c2-panel-adaptation-or-mitigation",
+ "title": "Debate: Protect the City or Cut the Carbon?",
+ "summary": "At a public forum in a fictional port city, a climate scientist, an economist and a deputy mayor argue about whether limited money should go first to adapting to climate change or to cutting emissions. Listen for concessions, irony and disagreements that are smaller than they first sound.",
+ "level": "C2",
+ "content_type": "debate",
+ "accent": "mixed",
+ "categories": [
+  "nature-environment",
+  "debates"
+ ],
+ "pre_listening": {
+  "intro": "This is a public debate in Easthaven, a fictional port city that has recently suffered a heatwave and a flood. The motion asks whether a city with limited money should put adaptation, preparing for climate change, before mitigation, cutting the emissions that cause it.",
+  "warmup": [
+   "What has your town or city done to prepare for hotter summers or heavy rain?",
+   "Should a single city try to cut emissions if its share of the world's total is small?"
+  ],
+  "prediction": [
+   "Which of the three speakers do you expect to favour adaptation most strongly? Why?"
+  ],
+  "tips": [
+   "Speakers often agree in part before they disagree. Listen for \"That said\", \"Fair. Though\" and \"I'd push back on\".",
+   "Short replies such as \"Which is a description, not a justification\" carry a lot of meaning. Think about what they imply."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Which speaker did you find most convincing, and was it because of the argument or the way it was made?",
+   "Think of your own city. Which no-regret measures could it introduce?"
+  ],
+  "speaking": [
+   "You are the deputy mayor. In one minute, explain to residents why a flood barrier project now includes questions about who it might expose."
+  ],
+  "writing": "Write a 300-word letter to a city council arguing for or against this statement: \"A city's first climate money should protect its residents, not the planet.\"",
+  "critical": [
+   "Ashworth says he is predicting free-riding, not recommending it. Can an expert's prediction influence what people do? Give an example."
+  ]
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 5,
+ "duration_band": "medium",
+ "duration_sec": 294,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Hannah Price",
+   "role": "Moderator",
+   "accent": "british"
+  },
+  {
+   "id": "B",
+   "name": "Professor Nadia Kerr",
+   "role": "Climate scientist",
+   "accent": "american"
+  },
+  {
+   "id": "C",
+   "name": "Simon Ashworth",
+   "role": "Economist",
+   "accent": "british"
+  },
+  {
+   "id": "D",
+   "name": "Carlos Rivera",
+   "role": "Deputy mayor for climate resilience",
+   "accent": "american"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/c2-panel-adaptation-or-mitigation.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 21.89,
+   "speaker": "A"
+  },
+  {
+   "start": 22.44,
+   "end": 45.54,
+   "speaker": "B"
+  },
+  {
+   "start": 45.84,
+   "end": 61.25,
+   "speaker": "B"
+  },
+  {
+   "start": 61.8,
+   "end": 65.51,
+   "speaker": "A"
+  },
+  {
+   "start": 66.06,
+   "end": 87.63,
+   "speaker": "C"
+  },
+  {
+   "start": 88.18,
+   "end": 90.82,
+   "speaker": "B"
+  },
+  {
+   "start": 91.37,
+   "end": 100.59,
+   "speaker": "C"
+  },
+  {
+   "start": 101.14,
+   "end": 105.49,
+   "speaker": "A"
+  },
+  {
+   "start": 106.04,
+   "end": 123.06,
+   "speaker": "D"
+  },
+  {
+   "start": 123.36,
+   "end": 146.36,
+   "speaker": "D"
+  },
+  {
+   "start": 146.91,
+   "end": 157.15,
+   "speaker": "B"
+  },
+  {
+   "start": 157.7,
+   "end": 163.44,
+   "speaker": "D"
+  },
+  {
+   "start": 163.99,
+   "end": 167.92,
+   "speaker": "A"
+  },
+  {
+   "start": 168.47,
+   "end": 187.75,
+   "speaker": "C"
+  },
+  {
+   "start": 188.3,
+   "end": 205.18,
+   "speaker": "B"
+  },
+  {
+   "start": 205.73,
+   "end": 218.16,
+   "speaker": "D"
+  },
+  {
+   "start": 218.71,
+   "end": 228.25,
+   "speaker": "A"
+  },
+  {
+   "start": 228.8,
+   "end": 247.38,
+   "speaker": "B"
+  },
+  {
+   "start": 247.93,
+   "end": 253.88,
+   "speaker": "A"
+  },
+  {
+   "start": 254.43,
+   "end": 262.67,
+   "speaker": "D"
+  },
+  {
+   "start": 263.22,
+   "end": 264.18,
+   "speaker": "A"
+  },
+  {
+   "start": 264.73,
+   "end": 275.07,
+   "speaker": "C"
+  },
+  {
+   "start": 275.62,
+   "end": 277.22,
+   "speaker": "A"
+  },
+  {
+   "start": 277.77,
+   "end": 288.18,
+   "speaker": "B"
+  },
+  {
+   "start": 288.73,
+   "end": 293.19,
+   "speaker": "A"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 21.89,
+   "speaker": "A",
+   "text": "Good evening, and welcome to the Easthaven Forum. Last summer our city had record heat, and in the autumn a flood reached the old harbour market. So tonight's motion is a practical one. With limited money, should a city like ours put adaptation before mitigation? Adaptation means preparing for the changes that are coming. Mitigation means cutting the emissions that cause them. Professor Kerr, where do you start?"
+  },
+  {
+   "start": 22.44,
+   "end": 45.54,
+   "speaker": "B",
+   "text": "With the word or, which I'd gently suggest is doing a lot of damage in that motion. Mitigation decides how much adaptation we'll need. Every tonne of carbon we don't emit makes the adaptation bill smaller, for us and for our grandchildren. And adaptation has limits. You can raise a sea wall. You can't raise the temperature at which a human body stops being able to cool itself."
+  },
+  {
+   "start": 45.84,
+   "end": 61.25,
+   "speaker": "B",
+   "text": "That said, I don't want to sound purer than the physics allows. The warming of the next couple of decades is largely locked in by what has already been emitted, so the city has to adapt regardless. My worry is the slide from we must adapt to we need only adapt."
+  },
+  {
+   "start": 61.8,
+   "end": 65.51,
+   "speaker": "A",
+   "text": "Simon, is the or as damaging as Professor Kerr suggests?"
+  },
+  {
+   "start": 66.06,
+   "end": 87.63,
+   "speaker": "C",
+   "text": "Analytically, she's right. Politically, the or is exactly how the decision looks from the mayor's office, and we should be honest about why. If Easthaven spends money on a flood barrier, Easthaven gets the benefit, and soon. If Easthaven cuts its emissions, the benefit is spread across the whole planet and arrives over decades. Economists call that a public good, and the classic problem with public goods is that everyone hopes someone else will pay for them."
+  },
+  {
+   "start": 88.18,
+   "end": 90.82,
+   "speaker": "B",
+   "text": "Which is a description, not a justification."
+  },
+  {
+   "start": 91.37,
+   "end": 100.59,
+   "speaker": "C",
+   "text": "Quite. I'm not recommending free-riding, I'm predicting it. If we want cities to invest in mitigation, we have to design around that incentive, not pretend it isn't there."
+  },
+  {
+   "start": 101.14,
+   "end": 105.49,
+   "speaker": "A",
+   "text": "Carlos, you have to actually spend the money. How does this look from where you sit?"
+  },
+  {
+   "start": 106.04,
+   "end": 123.06,
+   "speaker": "D",
+   "text": "Honestly? It looks like a resident standing in a flooded kitchen asking me what I did about it. My constituents don't flood in global averages. They flood on Harbour Street. So yes, adaptation comes first in the budget, and I won't apologise for that."
+  },
+  {
+   "start": 123.36,
+   "end": 146.36,
+   "speaker": "D",
+   "text": "But I'd push back on the idea that it's a straight choice. Some of what we do counts twice. Planting street trees cools the hottest neighbourhoods and takes up a little carbon. Insulating council housing lowers tenants' bills, keeps people safer in a heatwave and cuts emissions. We call those no-regret measures, because they pay off whatever the climate does."
+  },
+  {
+   "start": 146.91,
+   "end": 157.15,
+   "speaker": "B",
+   "text": "I'd welcome every one of those. I'd only add that the no-regret label can become a comfortable place to stop. Trees are wonderful, but they won't decarbonise the bus fleet."
+  },
+  {
+   "start": 157.7,
+   "end": 163.44,
+   "speaker": "D",
+   "text": "Fair. Though I'd note that the bus fleet is on my list. It's just further down it than I'd like."
+  },
+  {
+   "start": 163.99,
+   "end": 167.92,
+   "speaker": "A",
+   "text": "Simon, you've written about what you call maladaptation. What is it?"
+  },
+  {
+   "start": 168.47,
+   "end": 187.75,
+   "speaker": "C",
+   "text": "Adaptation that makes things worse, either for someone else or for the future. A sea wall that protects one district can push the water onto the next one along. Air conditioning is the obvious example. It saves lives in a heatwave, and I'd never argue against it for vulnerable people, but if the electricity comes from fossil fuels, every cool room adds to the problem that made it hot."
+  },
+  {
+   "start": 188.3,
+   "end": 205.18,
+   "speaker": "B",
+   "text": "That's the point I'd most like people to take home. Badly designed adaptation doesn't just fail. It can lock us into higher emissions for decades, because infrastructure lasts. A wall or a road you build now will still be shaping the city when today's students are retiring."
+  },
+  {
+   "start": 205.73,
+   "end": 218.16,
+   "speaker": "D",
+   "text": "Which is why we now ask, for every major project, who does this protect, who might it expose, and what does it commit us to? It slows things down. My colleagues in finance are not thrilled."
+  },
+  {
+   "start": 218.71,
+   "end": 228.25,
+   "speaker": "A",
+   "text": "Professor Kerr, a harder question. Some people argue that if Easthaven produces a tiny fraction of global emissions, its own cuts are essentially symbolic."
+  },
+  {
+   "start": 228.8,
+   "end": 247.38,
+   "speaker": "B",
+   "text": "Symbolic isn't the same as pointless. Cities are where most people live and where a lot of new technology gets tested. If Easthaven shows that electric buses work in a cold, wet port town, that lesson travels. And I'd be wary of the word tiny. A great many tiny fractions add up to the whole."
+  },
+  {
+   "start": 247.93,
+   "end": 253.88,
+   "speaker": "A",
+   "text": "We're almost out of time. One sentence each. If you had the next million to spend, where would it go? Carlos."
+  },
+  {
+   "start": 254.43,
+   "end": 262.67,
+   "speaker": "D",
+   "text": "Insulating the oldest council flats, because it protects our most vulnerable residents and cuts emissions in the same stroke."
+  },
+  {
+   "start": 263.22,
+   "end": 264.18,
+   "speaker": "A",
+   "text": "Simon."
+  },
+  {
+   "start": 264.73,
+   "end": 275.07,
+   "speaker": "C",
+   "text": "Into a proper carbon price for the city's own buildings and vehicles, so that every later decision is made with the real costs in view, though I accept that's the least popular answer on this stage."
+  },
+  {
+   "start": 275.62,
+   "end": 277.22,
+   "speaker": "A",
+   "text": "And Professor Kerr."
+  },
+  {
+   "start": 277.77,
+   "end": 288.18,
+   "speaker": "B",
+   "text": "Into whatever makes the next decision harder to get wrong. I'd happily give it to Carlos for those flats, as long as nobody calls it a choice between adaptation and mitigation."
+  },
+  {
+   "start": 288.73,
+   "end": 293.19,
+   "speaker": "A",
+   "text": "Three answers that sound a good deal less divided than our motion. Thank you all."
+  }
+ ],
+ "sections": [
+  {
+   "title": "Part 1: Framing the question",
+   "start": 0.6,
+   "end": 100.59
+  },
+  {
+   "title": "Part 2: The view from the city",
+   "start": 100.59,
+   "end": 163.44
+  },
+  {
+   "title": "Part 3: When adaptation goes wrong",
+   "start": 163.44,
+   "end": 247.38
+  },
+  {
+   "title": "Part 4: Closing statements",
+   "start": 247.38,
+   "end": 293.99
+  }
+ ],
+ "questions": [
+  {
+   "type": "multiple_choice",
+   "prompt": "What is Professor Kerr's main objection to the motion?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "It ignores the fact that adaptation is cheaper than mitigation."
+     },
+     {
+      "id": "b",
+      "text": "It presents as alternatives two things that depend on each other."
+     },
+     {
+      "id": "c",
+      "text": "It suggests that the city does not need to adapt at all."
+     },
+     {
+      "id": "d",
+      "text": "It was written by politicians rather than scientists."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "She attacks \"the word or\": \"Mitigation decides how much adaptation we'll need.\" She never compares costs (a). She agrees the city \"has to adapt regardless\", so the motion does not claim c, and nobody discusses who wrote it (d)."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "According to Ashworth, why does adaptation tend to win in a city budget?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Its benefits are local and quick, while those of mitigation are global and slow."
+     },
+     {
+      "id": "b",
+      "text": "Economists have shown that mitigation does not work at city level."
+     },
+     {
+      "id": "c",
+      "text": "Residents vote for whoever promises the largest flood barrier."
+     },
+     {
+      "id": "d",
+      "text": "Mitigation projects are usually paid for by other countries."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "a"
+     ]
+    }
+   },
+   "explanation": "\"Easthaven gets the benefit, and soon... the benefit is spread across the whole planet and arrives over decades.\" That is the public good problem: \"everyone hopes someone else will pay\". He does not say mitigation fails (b), mention votes (c) or say other countries pay (d)."
+  },
+  {
+   "type": "speaker_attitude",
+   "prompt": "What is the speaker doing in each remark? Choose the best description. There is one extra option.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "Kerr: \"Which is a description, not a justification.\""
+     },
+     {
+      "id": "2",
+      "text": "Ashworth: \"Quite. I'm not recommending free-riding, I'm predicting it.\""
+     },
+     {
+      "id": "3",
+      "text": "Rivera: \"My constituents don't flood in global averages.\""
+     },
+     {
+      "id": "4",
+      "text": "Rivera: \"Fair. Though I'd note that the bus fleet is on my list.\""
+     },
+     {
+      "id": "5",
+      "text": "Kerr: \"I don't want to sound purer than the physics allows.\""
+     }
+    ],
+    "options": [
+     {
+      "id": "distinguish",
+      "text": "pointing out that explaining a behaviour does not make it right"
+     },
+     {
+      "id": "clarify",
+      "text": "accepting a point and clarifying that he was not approving something"
+     },
+     {
+      "id": "wry",
+      "text": "using dry humour to stress the reality residents face"
+     },
+     {
+      "id": "concede",
+      "text": "conceding a criticism while partly defending his record"
+     },
+     {
+      "id": "qualify",
+      "text": "limiting her own argument so as not to overstate it"
+     },
+     {
+      "id": "dismiss",
+      "text": "rejecting another speaker's evidence as unreliable"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "distinguish"
+     ],
+     "2": [
+      "clarify"
+     ],
+     "3": [
+      "wry"
+     ],
+     "4": [
+      "concede"
+     ],
+     "5": [
+      "qualify"
+     ]
+    }
+   },
+   "explanation": "1: Kerr answers Ashworth's account of the public good problem: describing why cities behave this way is not the same as justifying it. 2: \"Quite\" accepts her point; he only predicts free-riding. 3: a dry contrast between statistics and \"Harbour Street\". 4: \"Fair\" concedes that trees are not enough; he then adds that buses are \"on my list\". 5: she admits that \"the city has to adapt regardless\". Nobody rejects anyone's evidence."
+  },
+  {
+   "type": "matching_speakers",
+   "prompt": "Which speaker does each of the following? Choose Kerr (K), Ashworth (A) or Rivera (R).",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "warns that a convenient label can become an excuse to do no more"
+     },
+     {
+      "id": "2",
+      "text": "says that some measures help with heat and emissions at the same time"
+     },
+     {
+      "id": "3",
+      "text": "admits that a new way of checking projects has made them slower"
+     },
+     {
+      "id": "4",
+      "text": "admits that his proposal is unlikely to be popular"
+     },
+     {
+      "id": "5",
+      "text": "argues that many small contributions still matter together"
+     },
+     {
+      "id": "6",
+      "text": "describes a protective measure that can harm a neighbouring area"
+     }
+    ],
+    "options": [
+     {
+      "id": "K",
+      "text": "Kerr"
+     },
+     {
+      "id": "A",
+      "text": "Ashworth"
+     },
+     {
+      "id": "R",
+      "text": "Rivera"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "K"
+     ],
+     "2": [
+      "R"
+     ],
+     "3": [
+      "R"
+     ],
+     "4": [
+      "A"
+     ],
+     "5": [
+      "K"
+     ],
+     "6": [
+      "A"
+     ]
+    }
+   },
+   "explanation": "1: Kerr: \"the no-regret label can become a comfortable place to stop\". 2: Rivera: \"Some of what we do counts twice.\" 3: Rivera: \"It slows things down.\" 4: Ashworth: \"I accept that's the least popular answer on this stage.\" 5: Kerr: \"A great many tiny fractions add up to the whole.\" 6: Ashworth: a sea wall \"can push the water onto the next one along\"."
+  },
+  {
+   "type": "summary_completion",
+   "prompt": "Complete the summary of Part 3 with words from the box. There are more words than gaps.",
+   "data": {
+    "max_words": 1,
+    "word_bank": [
+     "future",
+     "neighbouring",
+     "lasts",
+     "expose",
+     "slower",
+     "cheaper",
+     "protect",
+     "wealthier",
+     "fails"
+    ],
+    "text": "Maladaptation is adaptation that makes things worse for other people or for the [[1]]. A sea wall may send water into a [[2]] district, and air conditioning powered by fossil fuels adds to the very problem it answers. Kerr stresses that infrastructure [[3]], so poor choices can lock in emissions for decades. Rivera's team now asks whom each project might [[4]], which makes decisions [[5]] than before."
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "future"
+     ],
+     "2": [
+      "neighbouring",
+      "neighboring"
+     ],
+     "3": [
+      "lasts"
+     ],
+     "4": [
+      "expose"
+     ],
+     "5": [
+      "slower"
+     ]
+    }
+   },
+   "explanation": "1: \"either for someone else or for the future\". 2: \"onto the next one along\". 3: \"because infrastructure lasts\". 4: \"who might it expose\" (protect is the opposite idea). 5: \"It slows things down.\""
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Do the statements agree with the debate? Choose True, False or Not Given.",
+   "data": {
+    "mode": "tfng",
+    "statements": [
+     {
+      "id": "1",
+      "text": "Easthaven experienced both extreme heat and flooding in the past year."
+     },
+     {
+      "id": "2",
+      "text": "Kerr believes the city could avoid adapting if it cut emissions quickly enough."
+     },
+     {
+      "id": "3",
+      "text": "Rivera promises that the bus fleet will be electric within five years."
+     },
+     {
+      "id": "4",
+      "text": "Ashworth is against air conditioning for vulnerable people."
+     },
+     {
+      "id": "5",
+      "text": "Kerr agrees that the city's emission cuts can only ever be symbolic."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "T"
+     ],
+     "2": [
+      "F"
+     ],
+     "3": [
+      "NG"
+     ],
+     "4": [
+      "F"
+     ],
+     "5": [
+      "F"
+     ]
+    }
+   },
+   "explanation": "1: \"Last summer our city had record heat, and in the autumn a flood reached the old harbour market.\" 2: \"the city has to adapt regardless\". 3: he only says buses are \"on my list\" and \"further down it than I'd like\"; no date is given. 4: \"I'd never argue against it for vulnerable people.\" 5: \"Symbolic isn't the same as pointless\", and she is \"wary of the word tiny\"."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "What do the closing statements suggest about the debate as a whole?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "The speakers finally agree that mitigation should come first."
+     },
+     {
+      "id": "b",
+      "text": "The speakers are less opposed than the motion implies, and Kerr could support Rivera's choice."
+     },
+     {
+      "id": "c",
+      "text": "Ashworth changes his mind and supports insulating council flats."
+     },
+     {
+      "id": "d",
+      "text": "The moderator criticises the speakers for avoiding the question."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "Kerr: \"I'd happily give it to Carlos for those flats, as long as nobody calls it a choice.\" The moderator: \"Three answers that sound a good deal less divided than our motion.\" Ashworth keeps his own carbon price proposal (c), and the moderator does not criticise anyone (d)."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "incentive",
+   "pos": "noun",
+   "ipa": "/ɪnˈsentɪv/",
+   "definition": "something that encourages a person or organisation to act in a particular way",
+   "uzbek": "rag'bat, turtki",
+   "example": "We have to design around that incentive, not pretend it isn't there.",
+   "collocations": [
+    "a strong incentive",
+    "an incentive to invest"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "free-riding",
+   "pos": "noun",
+   "ipa": "/ˌfriː ˈraɪdɪŋ/",
+   "definition": "enjoying a benefit that others pay for without paying your share",
+   "uzbek": "boshqalar hisobiga foyda ko'rish, tekinxo'rlik",
+   "example": "I'm not recommending free-riding, I'm predicting it.",
+   "collocations": [
+    "the free-riding problem",
+    "a free rider"
+   ],
+   "cefr": "C2",
+   "approved": true
+  },
+  {
+   "word": "constituent",
+   "pos": "noun",
+   "ipa": "/kənˈstɪtʃuənt/",
+   "definition": "a person who lives in the area an elected official represents",
+   "uzbek": "saylovchi (deputat vakillik qiladigan hudud aholisi)",
+   "example": "My constituents don't flood in global averages.",
+   "collocations": [
+    "listen to constituents",
+    "local constituents"
+   ],
+   "cefr": "C2",
+   "approved": true
+  },
+  {
+   "word": "push back on",
+   "pos": "phrasal verb",
+   "ipa": "/pʊʃ ˈbæk ɒn/",
+   "definition": "to disagree with or resist an idea or plan",
+   "uzbek": "e'tiroz bildirmoq, qarshi chiqmoq",
+   "example": "I'd push back on the idea that it's a straight choice.",
+   "collocations": [
+    "push back on a proposal",
+    "push back hard"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "lock in",
+   "pos": "phrasal verb",
+   "ipa": "/lɒk ˈɪn/",
+   "definition": "to make a situation fixed so that it is difficult to change later",
+   "uzbek": "uzoq muddatga mustahkamlab qo'ymoq",
+   "example": "Badly designed adaptation can lock us into higher emissions for decades.",
+   "collocations": [
+    "locked in for years",
+    "lock in a price"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "maladaptation",
+   "pos": "noun",
+   "ipa": "/ˌmælædæpˈteɪʃn/",
+   "definition": "a change meant to help people cope that actually makes the problem worse",
+   "uzbek": "zararli moslashuv, noto'g'ri moslashish",
+   "example": "Adaptation that makes things worse is called maladaptation.",
+   "collocations": [
+    "a risk of maladaptation",
+    "avoid maladaptation"
+   ],
+   "cefr": "C2",
+   "approved": true
+  },
+  {
+   "word": "symbolic",
+   "pos": "adjective",
+   "ipa": "/sɪmˈbɒlɪk/",
+   "definition": "important as a sign or example rather than for its direct effect",
+   "uzbek": "ramziy",
+   "example": "Symbolic isn't the same as pointless.",
+   "collocations": [
+    "a symbolic gesture",
+    "largely symbolic"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "in the same stroke",
+   "pos": "idiom",
+   "ipa": "",
+   "definition": "with one action, at the same time",
+   "uzbek": "bir yo'la, bir harakat bilan",
+   "example": "Insulation protects residents and cuts emissions in the same stroke.",
+   "collocations": [
+    "at a stroke",
+    "in one stroke"
+   ],
+   "cefr": "C2",
+   "approved": true
+  }
+ ]
+}

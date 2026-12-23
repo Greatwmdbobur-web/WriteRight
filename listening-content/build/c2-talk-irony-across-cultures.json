@@ -1,0 +1,709 @@
+{
+ "slug": "c2-talk-irony-across-cultures",
+ "title": "Talk: When Irony Gets Lost in Translation",
+ "summary": "A subtitler from Tashkent explains why irony is the hardest thing to translate, what Uzbek askiya shows about humour, and how to use irony across cultures without leaving people out.",
+ "level": "C2",
+ "content_type": "monologue",
+ "accent": "american",
+ "categories": [
+  "culture-traditions"
+ ],
+ "pre_listening": {
+  "intro": "You will hear a talk given at an evening event by a fictional translator who subtitles comedy series. He grew up in Uzbekistan; in this recording his voice has an American accent. He uses humour and irony himself, so listen for the tone as well as the words.",
+  "warmup": [
+   "Have you ever said something ironic in English that someone took seriously? What happened?",
+   "Which Uzbek jokes or sayings would be hardest to translate into English? Why?"
+  ],
+  "prediction": [
+   "The speaker says irony is harder to translate than slang. Why might that be?"
+  ],
+  "tips": [
+   "The speaker often makes a serious point with a joke. Ask yourself what the joke means.",
+   "Listen for lists of three: \"how it's signalled, when it's allowed, and who is allowed to use it\"."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Do you agree that irony is \"partly a test of belonging\"? Give an example from your own experience.",
+   "How do people in your group chats show that a message is a joke?"
+  ],
+  "speaking": [
+   "Explain askiya to an English-speaking visitor in ninety seconds, including why it is different from British deadpan irony."
+  ],
+  "writing": "Write 250-300 words: choose a joke or ironic line from an Uzbek film, show or conversation and explain which of the three translation strategies you would use for an English audience, and why.",
+  "critical": [
+   "The speaker rejects the idea that \"some nations simply don't get irony\". Why are such generalisations attractive, and why are they risky?"
+  ]
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 5,
+ "duration_band": "medium",
+ "duration_sec": 249,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Daniyar Karimov",
+   "role": "Subtitler and comedy translator",
+   "accent": "american"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/c2-talk-irony-across-cultures.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 11.01,
+   "speaker": "A"
+  },
+  {
+   "start": 11.31,
+   "end": 21.34,
+   "speaker": "A"
+  },
+  {
+   "start": 21.64,
+   "end": 28.78,
+   "speaker": "A"
+  },
+  {
+   "start": 29.08,
+   "end": 41.54,
+   "speaker": "A"
+  },
+  {
+   "start": 41.84,
+   "end": 51.72,
+   "speaker": "A"
+  },
+  {
+   "start": 52.02,
+   "end": 61.56,
+   "speaker": "A"
+  },
+  {
+   "start": 61.86,
+   "end": 68.36,
+   "speaker": "A"
+  },
+  {
+   "start": 68.66,
+   "end": 73.08,
+   "speaker": "A"
+  },
+  {
+   "start": 73.38,
+   "end": 85.67,
+   "speaker": "A"
+  },
+  {
+   "start": 85.97,
+   "end": 93.97,
+   "speaker": "A"
+  },
+  {
+   "start": 94.27,
+   "end": 103.8,
+   "speaker": "A"
+  },
+  {
+   "start": 104.1,
+   "end": 114.75,
+   "speaker": "A"
+  },
+  {
+   "start": 115.05,
+   "end": 122.73,
+   "speaker": "A"
+  },
+  {
+   "start": 123.03,
+   "end": 130.47,
+   "speaker": "A"
+  },
+  {
+   "start": 130.77,
+   "end": 145.24,
+   "speaker": "A"
+  },
+  {
+   "start": 145.54,
+   "end": 153.17,
+   "speaker": "A"
+  },
+  {
+   "start": 153.47,
+   "end": 167.41,
+   "speaker": "A"
+  },
+  {
+   "start": 167.71,
+   "end": 181.44,
+   "speaker": "A"
+  },
+  {
+   "start": 181.74,
+   "end": 189.79,
+   "speaker": "A"
+  },
+  {
+   "start": 190.09,
+   "end": 195.1,
+   "speaker": "A"
+  },
+  {
+   "start": 195.4,
+   "end": 202.95,
+   "speaker": "A"
+  },
+  {
+   "start": 203.25,
+   "end": 215.88,
+   "speaker": "A"
+  },
+  {
+   "start": 216.18,
+   "end": 226.25,
+   "speaker": "A"
+  },
+  {
+   "start": 226.55,
+   "end": 235.92,
+   "speaker": "A"
+  },
+  {
+   "start": 236.22,
+   "end": 247.86,
+   "speaker": "A"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 11.01,
+   "speaker": "A",
+   "text": "Thank you, and good evening. I translate comedy for a living, which is a bit like explaining a magic trick. If you do it badly, the magic disappears, and if you do it well, nobody notices you were there."
+  },
+  {
+   "start": 11.31,
+   "end": 21.34,
+   "speaker": "A",
+   "text": "I grew up in Tashkent, I studied English in Samarkand, and for the last nine years I've been writing subtitles for television series, many of them British and American comedies."
+  },
+  {
+   "start": 21.64,
+   "end": 28.78,
+   "speaker": "A",
+   "text": "Tonight I want to talk about the hardest thing in my job. It isn't slang, and it isn't puns, although puns are terrible. It's irony."
+  },
+  {
+   "start": 29.08,
+   "end": 41.54,
+   "speaker": "A",
+   "text": "Let me start with a failure. A few years ago I was subtitling a British series. In one scene, a family's wedding tent collapses in the rain, the cake slides into a pond, and the father, soaked, looks straight at the camera and says: well, that went well."
+  },
+  {
+   "start": 41.84,
+   "end": 51.72,
+   "speaker": "A",
+   "text": "I translated it literally. When we tested the episode with a small audience, several viewers told us the father seemed like a very positive man. One of them found him inspiring."
+  },
+  {
+   "start": 52.02,
+   "end": 61.56,
+   "speaker": "A",
+   "text": "Now, those viewers weren't slow. They were doing exactly what a sensible person does with a sentence: taking it at its word. The problem was that the irony didn't live in the words."
+  },
+  {
+   "start": 61.86,
+   "end": 68.36,
+   "speaker": "A",
+   "text": "It lived in the distance between the words and the situation, and in a shared expectation about how this kind of father talks."
+  },
+  {
+   "start": 68.66,
+   "end": 73.08,
+   "speaker": "A",
+   "text": "Irony is a sentence plus a wink, and the wink doesn't come with a dictionary entry."
+  },
+  {
+   "start": 73.38,
+   "end": 85.67,
+   "speaker": "A",
+   "text": "People like to say that some nations simply don't get irony. I've heard it said about Americans by the British, about the British by almost everyone, and, I'm sorry to report, about Uzbeks by a visiting lecturer who should have known better."
+  },
+  {
+   "start": 85.97,
+   "end": 93.97,
+   "speaker": "A",
+   "text": "I don't believe a word of it. Every culture I know has irony. What differs is three things: how it's signalled, when it's allowed, and who is allowed to use it."
+  },
+  {
+   "start": 94.27,
+   "end": 103.8,
+   "speaker": "A",
+   "text": "Take signalling. A lot of British irony is deadpan, delivered with no change of expression at all. The signal is the absence of a signal, which is a little cruel to outsiders."
+  },
+  {
+   "start": 104.1,
+   "end": 114.75,
+   "speaker": "A",
+   "text": "In other traditions, irony is marked much more openly, with an exaggerated tone, a raised eyebrow, a pause. Neither is more sophisticated. They're just different dialects of the same wink."
+  },
+  {
+   "start": 115.05,
+   "end": 122.73,
+   "speaker": "A",
+   "text": "Then there's permission. In some workplaces, gently mocking your boss is a sign of trust. In others, it's a sign that you'd like to find a new job."
+  },
+  {
+   "start": 123.03,
+   "end": 130.47,
+   "speaker": "A",
+   "text": "And in my grandparents' generation, using irony with an elder you'd only just met would have seemed less like wit and more like bad manners."
+  },
+  {
+   "start": 130.77,
+   "end": 145.24,
+   "speaker": "A",
+   "text": "Here I want to say something about my own culture, because it's often described from outside as rather formal. In Uzbekistan we have askiya, a tradition of verbal duelling in which performers trade quick-witted remarks on a chosen theme, full of double meanings, teasing and play."
+  },
+  {
+   "start": 145.54,
+   "end": 153.17,
+   "speaker": "A",
+   "text": "It's been recognised by UNESCO as part of the world's intangible cultural heritage. So nobody can tell me that Uzbeks lack irony."
+  },
+  {
+   "start": 153.47,
+   "end": 167.41,
+   "speaker": "A",
+   "text": "But notice that askiya is framed. Everyone knows it's a performance; the irony is announced. What confuses many of my compatriots about British humour is not irony itself, but irony with no frame around it: in a meeting, about the weather, from a complete stranger."
+  },
+  {
+   "start": 167.71,
+   "end": 181.44,
+   "speaker": "A",
+   "text": "Writing makes all this harder. In speech we have tone and timing. In a text message we have neither, which is why people online invent little signals to mark a joke, and why misunderstandings in messages so often end friendships, or at least group chats."
+  },
+  {
+   "start": 181.74,
+   "end": 189.79,
+   "speaker": "A",
+   "text": "So what does a translator do? Broadly, there are three strategies. You can substitute, replacing the original joke with one that works in the target culture."
+  },
+  {
+   "start": 190.09,
+   "end": 195.1,
+   "speaker": "A",
+   "text": "You can explain, which is accurate and almost always fatal. Nobody ever laughed at a footnote."
+  },
+  {
+   "start": 195.4,
+   "end": 202.95,
+   "speaker": "A",
+   "text": "Or you can compensate, letting the joke go where it can't survive, and adding a little irony somewhere else in the scene, where your language can carry it."
+  },
+  {
+   "start": 203.25,
+   "end": 215.88,
+   "speaker": "A",
+   "text": "For the collapsing wedding, in the end, I compensated. The father's line became something closer to: everything is going exactly according to plan. And that, I promise you, an Uzbek audience recognises as ironic instantly."
+  },
+  {
+   "start": 216.18,
+   "end": 226.25,
+   "speaker": "A",
+   "text": "Let me end with the point I care about most. When someone misses your irony, it's tempting to conclude that they lack humour, or intelligence. Usually they lack something else: shared context."
+  },
+  {
+   "start": 226.55,
+   "end": 235.92,
+   "speaker": "A",
+   "text": "Irony is partly a test of belonging. It rewards the people who are already inside the circle, which is why it can be so warm among friends and so excluding to newcomers."
+  },
+  {
+   "start": 236.22,
+   "end": 247.86,
+   "speaker": "A",
+   "text": "If you work with people from other cultures, that's worth remembering. Use irony, by all means; it's one of the great pleasures of any language. But be ready to translate yourself, and be generous when the wink doesn't land. Thank you."
+  }
+ ],
+ "sections": [
+  {
+   "title": "Part 1: A failed joke",
+   "start": 0.6,
+   "end": 73.08
+  },
+  {
+   "title": "Part 2: Three differences",
+   "start": 73.08,
+   "end": 130.47
+  },
+  {
+   "title": "Part 3: Askiya and the missing frame",
+   "start": 130.47,
+   "end": 181.44
+  },
+  {
+   "title": "Part 4: What a translator can do",
+   "start": 181.44,
+   "end": 248.66
+  }
+ ],
+ "questions": [
+  {
+   "type": "multiple_choice",
+   "prompt": "Why did the test viewers think the father was a positive man?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "The subtitle contained a translation mistake."
+     },
+     {
+      "id": "b",
+      "text": "They took his words literally, because the irony was in the situation, not the words."
+     },
+     {
+      "id": "c",
+      "text": "They had not watched the earlier part of the scene."
+     },
+     {
+      "id": "d",
+      "text": "They were not used to watching comedy series."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"They were doing exactly what a sensible person does with a sentence: taking it at its word. The problem was that the irony didn't live in the words.\" The translation was literal, not a mistake (a), and he insists \"those viewers weren't slow\"."
+  },
+  {
+   "type": "dictation",
+   "prompt": "Write the sentence you hear about irony and the wink.",
+   "points": 2,
+   "explanation": "\"Irony is a sentence plus a wink, and the wink doesn't come with a dictionary entry.\" Note the contraction doesn't and the article a before dictionary.",
+   "data": {
+    "start": 68.50999999999999,
+    "end": 73.28
+   },
+   "answer": {
+    "text": "Irony is a sentence plus a wink, and the wink doesn't come with a dictionary entry."
+   }
+  },
+  {
+   "type": "gap_fill",
+   "prompt": "Complete the sentences. Write ONE WORD from the talk in each gap.",
+   "data": {
+    "max_words": 1,
+    "text": "Much British irony is [[1]], delivered with no change of expression.\nIn some workplaces, gently mocking your boss is a sign of [[2]].\nAskiya is a tradition of verbal [[3]].\nOnline, people invent little [[4]] to mark a joke."
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "deadpan"
+     ],
+     "2": [
+      "trust"
+     ],
+     "3": [
+      "duelling",
+      "dueling"
+     ],
+     "4": [
+      "signals",
+      "signal"
+     ]
+    }
+   },
+   "explanation": "\"A lot of British irony is deadpan\" / \"a sign of trust\" / \"a tradition of verbal duelling\" / \"people online invent little signals to mark a joke\"."
+  },
+  {
+   "type": "matching_information",
+   "prompt": "Match each translation strategy with the speaker's description. There are two extra descriptions.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "Substitute"
+     },
+     {
+      "id": "2",
+      "text": "Explain"
+     },
+     {
+      "id": "3",
+      "text": "Compensate"
+     }
+    ],
+    "options": [
+     {
+      "id": "a",
+      "text": "Replace the joke with one that works for the new audience."
+     },
+     {
+      "id": "b",
+      "text": "Accurate, but it usually kills the humour."
+     },
+     {
+      "id": "c",
+      "text": "Give up the joke in one place and add irony elsewhere in the scene."
+     },
+     {
+      "id": "d",
+      "text": "Keep the original words and trust the audience to understand."
+     },
+     {
+      "id": "e",
+      "text": "Ask the actors to record the line again with a different tone."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "a"
+     ],
+     "2": [
+      "b"
+     ],
+     "3": [
+      "c"
+     ]
+    }
+   },
+   "explanation": "Substitute: \"replacing the original joke with one that works in the target culture\". Explain: \"accurate and almost always fatal. Nobody ever laughed at a footnote.\" Compensate: \"letting the joke go where it can't survive, and adding a little irony somewhere else in the scene\". Option d is what he did first, and it failed; e is never mentioned."
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Choose True, False or Not Given.",
+   "data": {
+    "mode": "tfng",
+    "statements": [
+     {
+      "id": "1",
+      "text": "The speaker studied English in Tashkent."
+     },
+     {
+      "id": "2",
+      "text": "The speaker believes some nations are unable to understand irony."
+     },
+     {
+      "id": "3",
+      "text": "Askiya performers exchange remarks on a chosen theme."
+     },
+     {
+      "id": "4",
+      "text": "The speaker's grandparents disapproved of his choice of career."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "F"
+     ],
+     "2": [
+      "F"
+     ],
+     "3": [
+      "T"
+     ],
+     "4": [
+      "NG"
+     ]
+    }
+   },
+   "explanation": "1: he \"grew up in Tashkent\" but \"studied English in Samarkand\". 2: \"I don't believe a word of it. Every culture I know has irony.\" 3: \"performers trade quick-witted remarks on a chosen theme\". 4: his grandparents' generation is mentioned only in connection with irony towards elders, not his career."
+  },
+  {
+   "type": "short_answer",
+   "prompt": "Answer the questions. Write NO MORE THAN THREE WORDS or A NUMBER.",
+   "data": {
+    "max_words": 3,
+    "items": [
+     {
+      "id": "1",
+      "text": "For how long has the speaker been writing subtitles?"
+     },
+     {
+      "id": "2",
+      "text": "According to the speaker, what do people who miss irony usually lack?"
+     },
+     {
+      "id": "3",
+      "text": "What, according to the speaker, has nobody ever laughed at?"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "nine years",
+      "9 years",
+      "for nine years"
+     ],
+     "2": [
+      "shared context",
+      "context"
+     ],
+     "3": [
+      "a footnote",
+      "footnote",
+      "footnotes"
+     ]
+    }
+   },
+   "explanation": "\"for the last nine years I've been writing subtitles\" / \"Usually they lack something else: shared context.\" / \"Nobody ever laughed at a footnote.\""
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "What is the speaker's main message at the end of the talk?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "Irony should be avoided when working with people from other cultures."
+     },
+     {
+      "id": "b",
+      "text": "Missing irony usually shows a lack of shared context, so we should use it with care and generosity."
+     },
+     {
+      "id": "c",
+      "text": "British irony is more sophisticated than other kinds."
+     },
+     {
+      "id": "d",
+      "text": "Translators should always explain jokes to make them clear."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "b"
+     ]
+    }
+   },
+   "explanation": "\"Irony is partly a test of belonging ... be ready to translate yourself, and be generous when the wink doesn't land.\" He says \"Use irony, by all means\" (not a), \"Neither is more sophisticated\" (not c), and explaining is \"almost always fatal\" (not d)."
+  }
+ ],
+ "vocab": [
+  {
+   "word": "literally",
+   "pos": "adverb",
+   "ipa": "/ˈlɪtərəli/",
+   "definition": "in the most basic meaning of each word, without any hidden meaning",
+   "uzbek": "so'zma-so'z, aynan",
+   "example": "I translated it literally.",
+   "collocations": [
+    "translate literally",
+    "take something literally"
+   ],
+   "cefr": "B2",
+   "approved": true
+  },
+  {
+   "word": "deadpan",
+   "pos": "adjective",
+   "ipa": "/ˈdedpæn/",
+   "definition": "said or done seriously, with no emotion, though meant to be funny",
+   "uzbek": "jiddiy qiyofada aytilgan (hazil)",
+   "example": "A lot of British irony is deadpan.",
+   "collocations": [
+    "deadpan humour",
+    "a deadpan expression"
+   ],
+   "cefr": "C2",
+   "approved": true
+  },
+  {
+   "word": "wit",
+   "pos": "noun",
+   "ipa": "/wɪt/",
+   "definition": "the ability to say clever and funny things",
+   "uzbek": "zukkolik, so'z o'yini qobiliyati",
+   "example": "It would have seemed less like wit and more like bad manners.",
+   "collocations": [
+    "quick wit",
+    "sharp wit"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "compatriot",
+   "pos": "noun",
+   "ipa": "/kəmˈpætriət/",
+   "definition": "a person from the same country as you",
+   "uzbek": "vatandosh",
+   "example": "What confuses many of my compatriots is irony with no frame.",
+   "collocations": [
+    "my compatriots",
+    "fellow compatriots"
+   ],
+   "cefr": "C2",
+   "approved": true
+  },
+  {
+   "word": "intangible",
+   "pos": "adjective",
+   "ipa": "/ɪnˈtændʒəbl/",
+   "definition": "not physical; impossible to touch",
+   "uzbek": "nomoddiy",
+   "example": "It's part of the world's intangible cultural heritage.",
+   "collocations": [
+    "intangible heritage",
+    "intangible benefits"
+   ],
+   "cefr": "C2",
+   "approved": true
+  },
+  {
+   "word": "compensate",
+   "pos": "verb",
+   "ipa": "/ˈkɒmpenseɪt/",
+   "definition": "to replace something lost by adding something else",
+   "uzbek": "o'rnini to'ldirmoq, qoplamoq",
+   "example": "For the collapsing wedding, in the end, I compensated.",
+   "collocations": [
+    "compensate for",
+    "compensate a loss"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "excluding",
+   "pos": "adjective",
+   "ipa": "/ɪkˈskluːdɪŋ/",
+   "definition": "making people feel they do not belong to a group",
+   "uzbek": "chetlatuvchi, begonalashtiruvchi",
+   "example": "Irony can be so warm among friends and so excluding to newcomers.",
+   "collocations": [
+    "feel excluding",
+    "excluding to outsiders"
+   ],
+   "cefr": "C2",
+   "approved": true
+  }
+ ]
+}

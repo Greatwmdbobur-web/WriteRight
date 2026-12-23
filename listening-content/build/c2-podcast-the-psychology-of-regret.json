@@ -1,0 +1,840 @@
+{
+ "slug": "c2-podcast-the-psychology-of-regret",
+ "title": "Podcast: The Things We Didn't Do",
+ "summary": "A podcast host and a psychologist explore why we regret our actions more in the short term but our inactions more over a lifetime, and why the research should not be turned into a slogan.",
+ "level": "C2",
+ "content_type": "podcast",
+ "accent": "mixed",
+ "categories": [
+  "psychology",
+  "podcasts"
+ ],
+ "pre_listening": {
+  "intro": "This is an episode of a podcast about decisions. The guest is careful with her claims: she accepts some research findings but resists simple conclusions. Listen for hedging, qualification and gentle disagreement with the host.",
+  "warmup": [
+   "Do you tend to regret things you did, or things you didn't do?",
+   "Is regret always a negative emotion, or can it be useful?"
+  ],
+  "prediction": [
+   "Why might a regret about something you did fade faster than a regret about something you never tried?"
+  ],
+  "tips": [
+   "The guest often accepts an idea and then limits it: \"As a broad tendency, yes... What I'd resist is...\". The answer usually lies in the second half.",
+   "Notice when the host offers a simple conclusion and how the guest responds."
+  ]
+ },
+ "post_listening": {
+  "discussion": [
+   "Do you agree that inactions are regretted more over a lifetime? Think of older people you know.",
+   "Ashby says \"just let it go\" is unhelpful advice. Why might it be unhelpful? What would you say instead?"
+  ],
+  "speaking": [
+   "Explain in about two minutes the difference between regrets of action and regrets of inaction, and give Ashby's reasons for why the pattern flips over time."
+  ],
+  "writing": "Write a short opinion article (250-300 words): \"It is better to try and fail than never to try.\" Use ideas from the podcast and say where you agree and disagree with Ashby.",
+  "critical": [
+   "Ashby warns that studies rely on people's own reports. How could this weaken the findings, and how might researchers reduce the problem?",
+   "Why do you think research like this is so often turned into motivational slogans? What is lost when that happens?"
+  ]
+ },
+ "settings": {
+  "transcript": "after",
+  "exam_max_plays": 2,
+  "exam_allow_pause": false
+ },
+ "difficulty": 5,
+ "duration_band": "medium",
+ "duration_sec": 281,
+ "featured": false,
+ "exam": null,
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Maya Collins",
+   "role": "Podcast host",
+   "accent": "american"
+  },
+  {
+   "id": "B",
+   "name": "Doctor Helen Ashby",
+   "role": "Psychologist who studies decision-making",
+   "accent": "british"
+  }
+ ],
+ "media": {
+  "kind": "audio",
+  "url": "/listening/audio/c2-podcast-the-psychology-of-regret.mp3",
+  "synthetic": true,
+  "credit": "Original script by Listening Academy. Synthetic voices made with Kokoro TTS (Apache-2.0).",
+  "license": "Original content",
+  "voices": "Kokoro TTS (Apache-2.0)"
+ },
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 20.08,
+   "speaker": "A"
+  },
+  {
+   "start": 20.63,
+   "end": 29.93,
+   "speaker": "B"
+  },
+  {
+   "start": 30.48,
+   "end": 31.29,
+   "speaker": "A"
+  },
+  {
+   "start": 31.84,
+   "end": 35.3,
+   "speaker": "B"
+  },
+  {
+   "start": 35.85,
+   "end": 44.21,
+   "speaker": "A"
+  },
+  {
+   "start": 44.76,
+   "end": 59.24,
+   "speaker": "B"
+  },
+  {
+   "start": 59.54,
+   "end": 83.1,
+   "speaker": "B"
+  },
+  {
+   "start": 83.65,
+   "end": 88.77,
+   "speaker": "A"
+  },
+  {
+   "start": 89.32,
+   "end": 109.6,
+   "speaker": "B"
+  },
+  {
+   "start": 109.9,
+   "end": 124.99,
+   "speaker": "B"
+  },
+  {
+   "start": 125.54,
+   "end": 128.5,
+   "speaker": "A"
+  },
+  {
+   "start": 129.05,
+   "end": 147.63,
+   "speaker": "B"
+  },
+  {
+   "start": 148.18,
+   "end": 148.91,
+   "speaker": "A"
+  },
+  {
+   "start": 149.46,
+   "end": 151.74,
+   "speaker": "B"
+  },
+  {
+   "start": 152.29,
+   "end": 158.33,
+   "speaker": "A"
+  },
+  {
+   "start": 158.88,
+   "end": 177.59,
+   "speaker": "B"
+  },
+  {
+   "start": 177.89,
+   "end": 186.76,
+   "speaker": "B"
+  },
+  {
+   "start": 187.31,
+   "end": 189.02,
+   "speaker": "A"
+  },
+  {
+   "start": 189.57,
+   "end": 204.18,
+   "speaker": "B"
+  },
+  {
+   "start": 204.73,
+   "end": 206.74,
+   "speaker": "A"
+  },
+  {
+   "start": 207.29,
+   "end": 225.8,
+   "speaker": "B"
+  },
+  {
+   "start": 226.35,
+   "end": 231.09,
+   "speaker": "A"
+  },
+  {
+   "start": 231.64,
+   "end": 248.73,
+   "speaker": "B"
+  },
+  {
+   "start": 249.03,
+   "end": 258.88,
+   "speaker": "B"
+  },
+  {
+   "start": 259.18,
+   "end": 271.49,
+   "speaker": "B"
+  },
+  {
+   "start": 272.04,
+   "end": 277.42,
+   "speaker": "A"
+  },
+  {
+   "start": 277.97,
+   "end": 279.83,
+   "speaker": "B"
+  }
+ ],
+ "transcript": [
+  {
+   "start": 0.6,
+   "end": 20.08,
+   "speaker": "A",
+   "text": "Hi, and welcome back to Second Thoughts, the podcast about the decisions we make and the ones that haunt us. I'm Maya Collins, and today's topic is one I suspect every single listener has an opinion on: regret. My guest is Doctor Helen Ashby, a psychologist who studies decision-making. Helen, welcome."
+  },
+  {
+   "start": 20.63,
+   "end": 29.93,
+   "speaker": "B",
+   "text": "Thanks, Maya. Lovely to be here, though I'll admit it's slightly unnerving to be introduced as an expert on regret. People tend to assume I must have rather a lot of it."
+  },
+  {
+   "start": 30.48,
+   "end": 31.29,
+   "speaker": "A",
+   "text": "And do you?"
+  },
+  {
+   "start": 31.84,
+   "end": 35.3,
+   "speaker": "B",
+   "text": "No more than the average person, I hope. Let's leave it at that."
+  },
+  {
+   "start": 35.85,
+   "end": 44.21,
+   "speaker": "A",
+   "text": "Fair enough. So let's start with a distinction that comes up a lot in your field, between regretting the things we did and regretting the things we didn't do."
+  },
+  {
+   "start": 44.76,
+   "end": 59.24,
+   "speaker": "B",
+   "text": "Right. Researchers often talk about regrets of action and regrets of inaction. A regret of action is, say, sending an angry email you can't unsend. A regret of inaction is never replying to the old friend who reached out, or never applying for the job abroad."
+  },
+  {
+   "start": 59.54,
+   "end": 83.1,
+   "speaker": "B",
+   "text": "And the interesting finding, which comes from a well-known line of research in the nineteen nineties, is that the two seem to follow different time courses. In the short term, people tend to feel more regret about things they did. Ask someone about last week and they'll tell you about the embarrassing comment, the bad purchase. But ask them to look back over their whole life, and the picture tends to flip. The regrets that loom largest are mostly things they didn't do."
+  },
+  {
+   "start": 83.65,
+   "end": 88.77,
+   "speaker": "A",
+   "text": "Why would that be? You'd think a mistake you actively made would hurt more over time, not less."
+  },
+  {
+   "start": 89.32,
+   "end": 109.6,
+   "speaker": "B",
+   "text": "It does hurt more at first, and I think that's well supported. But there are a few explanations for why it fades. One is that we do a great deal of psychological repair work on our actions. If I bought the wrong flat, I'll eventually find reasons why it wasn't so bad, or I'll tell myself I learned something. We're remarkably good at making peace with things we've actually done."
+  },
+  {
+   "start": 109.9,
+   "end": 124.99,
+   "speaker": "B",
+   "text": "Inactions are harder to repair, partly because they're open-ended. The road not taken never has to face reality. The job abroad I didn't apply for can stay perfect forever, because it never had the chance to disappoint me. So the imagined alternative keeps its shine."
+  },
+  {
+   "start": 125.54,
+   "end": 128.5,
+   "speaker": "A",
+   "text": "That's slightly depressing. The fantasy always wins."
+  },
+  {
+   "start": 129.05,
+   "end": 147.63,
+   "speaker": "B",
+   "text": "Well, it wins the argument in our heads, which isn't quite the same thing. And there's another factor. Over a long life, we tend to forget the obstacles that made acting difficult at the time. We remember that we didn't go, but we forget that we had no money, or that a parent was ill. Hindsight quietly removes the reasons, and what's left looks like cowardice."
+  },
+  {
+   "start": 148.18,
+   "end": 148.91,
+   "speaker": "A",
+   "text": "Ouch."
+  },
+  {
+   "start": 149.46,
+   "end": 151.74,
+   "speaker": "B",
+   "text": "Yes. Hindsight can be rather unkind."
+  },
+  {
+   "start": 152.29,
+   "end": 158.33,
+   "speaker": "A",
+   "text": "So should the takeaway be, just do things? Say yes to everything, because you'll only regret what you didn't do?"
+  },
+  {
+   "start": 158.88,
+   "end": 177.59,
+   "speaker": "B",
+   "text": "I'd be wary of that, and I want to be careful here, because this research gets turned into motivational slogans rather a lot. First, most of these studies rely on people's own reports of what they regret, and memory isn't a neutral archive. What people name as their biggest regret may partly reflect what's easy to talk about."
+  },
+  {
+   "start": 177.89,
+   "end": 186.76,
+   "speaker": "B",
+   "text": "Second, there's some evidence that the pattern varies with culture, age and the kind of decision involved. I wouldn't want anyone to come away thinking it's a law of nature."
+  },
+  {
+   "start": 187.31,
+   "end": 189.02,
+   "speaker": "A",
+   "text": "But you'd accept the broad pattern?"
+  },
+  {
+   "start": 189.57,
+   "end": 204.18,
+   "speaker": "B",
+   "text": "As a broad tendency, yes, I think it's reasonably robust. What I'd resist is the leap from people tend to regret inaction to you should therefore act. Some actions are regretted for very good reasons. Regret isn't just a feeling to be avoided. It's information."
+  },
+  {
+   "start": 204.73,
+   "end": 206.74,
+   "speaker": "A",
+   "text": "Information about what, exactly?"
+  },
+  {
+   "start": 207.29,
+   "end": 225.8,
+   "speaker": "B",
+   "text": "About what we value. Some research suggests that people regret most in areas where they feel they had a real opportunity to do something differently, things like education, career and relationships. In a way, regret points to the places where we believe change was possible. That's partly why it stings. But it's also why it can be useful."
+  },
+  {
+   "start": 226.35,
+   "end": 231.09,
+   "speaker": "A",
+   "text": "So what would you say to a listener who's lying awake at night replaying some decision?"
+  },
+  {
+   "start": 231.64,
+   "end": 248.73,
+   "speaker": "B",
+   "text": "I'd say a few things, and none of them is just let it go, which is advice I find almost uniquely unhelpful. Firstly, try to reconstruct the decision honestly. What did you actually know? What could you actually afford? Who depended on you? Usually your younger self looks far less foolish once you put the context back."
+  },
+  {
+   "start": 249.03,
+   "end": 258.88,
+   "speaker": "B",
+   "text": "Secondly, ask whether the regret is pointing at something you can still act on. If it's the friend you never called, well, phones still work. Not every regret is about a closed door."
+  },
+  {
+   "start": 259.18,
+   "end": 271.49,
+   "speaker": "B",
+   "text": "And thirdly, if you've done both of those and it's still circling, it may be time to treat it as a habit of thought rather than a verdict on your life. That's the point where talking to someone, a friend or a professional, can really help."
+  },
+  {
+   "start": 272.04,
+   "end": 277.42,
+   "speaker": "A",
+   "text": "Helen Ashby, thank you. That's given me a lot to think about, and possibly a phone call to make."
+  },
+  {
+   "start": 277.97,
+   "end": 279.83,
+   "speaker": "B",
+   "text": "Then the episode's done its job."
+  }
+ ],
+ "sections": [
+  {
+   "title": "Part 1: Two kinds of regret",
+   "start": 0.6,
+   "end": 83.1
+  },
+  {
+   "title": "Part 2: Why the pattern flips",
+   "start": 83.1,
+   "end": 151.74
+  },
+  {
+   "title": "Part 3: A note of caution",
+   "start": 151.74,
+   "end": 225.8
+  },
+  {
+   "title": "Part 4: Living with regret",
+   "start": 225.8,
+   "end": 280.63
+  }
+ ],
+ "questions": [
+  {
+   "type": "multiple_choice",
+   "prompt": "What does Ashby mean when she says \"Let's leave it at that\"?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "She would rather not discuss her own regrets any further."
+     },
+     {
+      "id": "b",
+      "text": "She has no regrets at all."
+     },
+     {
+      "id": "c",
+      "text": "She wants to bring the interview to an end."
+     },
+     {
+      "id": "d",
+      "text": "She thinks the host's question was offensive."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "a"
+     ]
+    }
+   },
+   "explanation": "After \"No more than the average person, I hope\", she politely closes the personal topic. She does not deny having regrets (b), and the interview continues at once (c). Her tone is light, not offended (d)."
+  },
+  {
+   "type": "sentence_completion",
+   "prompt": "Complete the sentences. Write NO MORE THAN TWO WORDS from the podcast for each answer.",
+   "data": {
+    "max_words": 2,
+    "text": "An example of a regret of action is sending an angry [[1]] that cannot be taken back.\nOver a whole life, the regrets that [[2]] are mostly about things people did not do.\nPeople make peace with their actions by doing psychological [[3]].\nWhen hindsight removes the reasons for not acting, what remains looks like [[4]]."
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "email",
+      "e-mail"
+     ],
+     "2": [
+      "loom largest"
+     ],
+     "3": [
+      "repair work"
+     ],
+     "4": [
+      "cowardice"
+     ]
+    }
+   },
+   "explanation": "1: \"sending an angry email you can't unsend\". 2: \"The regrets that loom largest are mostly things they didn't do.\" 3: \"we do a great deal of psychological repair work on our actions\". 4: \"Hindsight quietly removes the reasons, and what's left looks like cowardice.\""
+  },
+  {
+   "type": "true_false_not_given",
+   "prompt": "Do the statements agree with what Ashby says? Choose True, False or Not Given.",
+   "data": {
+    "mode": "tfng",
+    "statements": [
+     {
+      "id": "1",
+      "text": "Regrets of action tend to be more painful in the short term."
+     },
+     {
+      "id": "2",
+      "text": "The research from the nineteen nineties was carried out only with university students."
+     },
+     {
+      "id": "3",
+      "text": "Ashby believes the pattern is the same in every culture."
+     },
+     {
+      "id": "4",
+      "text": "Over time, people usually remember clearly the obstacles that stopped them acting."
+     },
+     {
+      "id": "5",
+      "text": "Ashby thinks the broad pattern in the research is fairly reliable."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "T"
+     ],
+     "2": [
+      "NG"
+     ],
+     "3": [
+      "F"
+     ],
+     "4": [
+      "F"
+     ],
+     "5": [
+      "T"
+     ]
+    }
+   },
+   "explanation": "1: \"In the short term, people tend to feel more regret about things they did.\" 2: she mentions the decade but says nothing about who took part. 3: \"the pattern varies with culture, age and the kind of decision involved\". 4: \"we tend to forget the obstacles\". 5: \"As a broad tendency, yes, I think it's reasonably robust.\""
+  },
+  {
+   "type": "matching_speakers",
+   "prompt": "Who says or suggests each of the following? Choose Maya Collins or Helen Ashby.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "Imagined alternatives always seem to beat reality."
+     },
+     {
+      "id": "2",
+      "text": "Research findings are often oversimplified into slogans."
+     },
+     {
+      "id": "3",
+      "text": "Perhaps the research means people should simply say yes to everything."
+     },
+     {
+      "id": "4",
+      "text": "A common piece of advice about regret is very unhelpful."
+     },
+     {
+      "id": "5",
+      "text": "The conversation may lead to a personal action."
+     }
+    ],
+    "options": [
+     {
+      "id": "MC",
+      "text": "Maya Collins"
+     },
+     {
+      "id": "HA",
+      "text": "Helen Ashby"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "MC"
+     ],
+     "2": [
+      "HA"
+     ],
+     "3": [
+      "MC"
+     ],
+     "4": [
+      "HA"
+     ],
+     "5": [
+      "MC"
+     ]
+    }
+   },
+   "explanation": "1: Maya: \"The fantasy always wins.\" Helen qualifies this: \"it wins the argument in our heads\". 2: Helen: \"this research gets turned into motivational slogans rather a lot\". 3: Maya asks \"Say yes to everything?\" 4: Helen calls \"just let it go\" \"almost uniquely unhelpful\". 5: Maya: \"possibly a phone call to make\"."
+  },
+  {
+   "type": "speaker_attitude",
+   "prompt": "What is the speaker doing in each remark? There is one extra option.",
+   "data": {
+    "items": [
+     {
+      "id": "1",
+      "text": "Ashby: \"it's slightly unnerving to be introduced as an expert on regret\""
+     },
+     {
+      "id": "2",
+      "text": "Ashby: \"it wins the argument in our heads, which isn't quite the same thing\""
+     },
+     {
+      "id": "3",
+      "text": "Ashby: \"I'd be wary of that, and I want to be careful here\""
+     },
+     {
+      "id": "4",
+      "text": "Ashby: \"advice I find almost uniquely unhelpful\""
+     },
+     {
+      "id": "5",
+      "text": "Collins: \"Ouch.\""
+     }
+    ],
+    "options": [
+     {
+      "id": "humour",
+      "text": "making a self-deprecating joke"
+     },
+     {
+      "id": "qualify",
+      "text": "qualifying the other speaker's claim"
+     },
+     {
+      "id": "caution",
+      "text": "resisting an oversimplified conclusion"
+     },
+     {
+      "id": "criticism",
+      "text": "strongly criticising a common view"
+     },
+     {
+      "id": "sympathy",
+      "text": "reacting to an uncomfortable truth"
+     },
+     {
+      "id": "approval",
+      "text": "agreeing enthusiastically"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "humour"
+     ],
+     "2": [
+      "qualify"
+     ],
+     "3": [
+      "caution"
+     ],
+     "4": [
+      "criticism"
+     ],
+     "5": [
+      "sympathy"
+     ]
+    }
+   },
+   "explanation": "1: she jokes that people assume she has \"rather a lot\" of regret. 2: she limits Maya's \"The fantasy always wins\". 3: she refuses the \"just do things\" conclusion. 4: \"almost uniquely unhelpful\" is strong criticism of \"just let it go\". 5: Maya reacts to the idea that our past looks like cowardice. Nobody simply agrees enthusiastically."
+  },
+  {
+   "type": "multiple_choice",
+   "prompt": "According to Ashby, why can regret be useful?",
+   "data": {
+    "options": [
+     {
+      "id": "a",
+      "text": "It reveals what we value and where we believe change was possible."
+     },
+     {
+      "id": "b",
+      "text": "It stops us from taking any risks in the future."
+     },
+     {
+      "id": "c",
+      "text": "It makes our memories of the past more accurate."
+     },
+     {
+      "id": "d",
+      "text": "It proves which of our past choices were mistakes."
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "q": [
+      "a"
+     ]
+    }
+   },
+   "explanation": "\"It's information... About what we value\" and \"regret points to the places where we believe change was possible.\" She says memory \"isn't a neutral archive\", so c is wrong, and she never says regret proves a choice was wrong (d)."
+  },
+  {
+   "type": "ordering",
+   "prompt": "Put Ashby's three pieces of advice to a sleepless listener in the order she gives them.",
+   "data": {
+    "events": [
+     {
+      "id": "a",
+      "text": "Check whether the regret points to something that can still be done."
+     },
+     {
+      "id": "b",
+      "text": "Rebuild the original decision honestly, with its context."
+     },
+     {
+      "id": "c",
+      "text": "Treat a persistent regret as a habit of thought and consider talking to someone."
+     }
+    ]
+   },
+   "answer": {
+    "order": [
+     "b",
+     "a",
+     "c"
+    ]
+   },
+   "explanation": "\"Firstly, try to reconstruct the decision honestly.\" \"Secondly, ask whether the regret is pointing at something you can still act on.\" \"And thirdly... treat it as a habit of thought... talking to someone... can really help.\""
+  },
+  {
+   "type": "short_answer",
+   "prompt": "Answer the questions. Write NO MORE THAN THREE WORDS for each answer.",
+   "data": {
+    "max_words": 3,
+    "items": [
+     {
+      "id": "1",
+      "text": "Besides a feeling to be avoided, what does Ashby say regret is?"
+     },
+     {
+      "id": "2",
+      "text": "What does Ashby say still work, so some regrets can be acted on?"
+     }
+    ]
+   },
+   "answer": {
+    "items": {
+     "1": [
+      "information"
+     ],
+     "2": [
+      "phones",
+      "phones still work",
+      "the phone"
+     ]
+    }
+   },
+   "explanation": "\"Regret isn't just a feeling to be avoided. It's information.\" / \"If it's the friend you never called, well, phones still work.\""
+  }
+ ],
+ "vocab": [
+  {
+   "word": "loom large",
+   "pos": "phrase",
+   "ipa": "/luːm lɑːdʒ/",
+   "definition": "to seem very important or worrying",
+   "uzbek": "katta ahamiyat kasb etmoq, ko'zga katta ko'rinmoq",
+   "example": "The regrets that loom largest are mostly things they didn't do.",
+   "collocations": [
+    "loom large in someone's mind",
+    "loom largest"
+   ],
+   "cefr": "C2",
+   "approved": true
+  },
+  {
+   "word": "hindsight",
+   "pos": "noun",
+   "ipa": "/ˈhaɪndsaɪt/",
+   "definition": "understanding of a situation only after it has happened",
+   "uzbek": "voqeadan keyingi tushunish, o'tmishga qarab baho berish",
+   "example": "Hindsight quietly removes the reasons.",
+   "collocations": [
+    "with hindsight",
+    "in hindsight"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "open-ended",
+   "pos": "adjective",
+   "ipa": "/ˌəʊpən ˈendɪd/",
+   "definition": "without a fixed end or final answer",
+   "uzbek": "oxiri ochiq, yakunlanmagan",
+   "example": "Inactions are harder to repair, partly because they're open-ended.",
+   "collocations": [
+    "an open-ended question",
+    "open-ended possibilities"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "unnerving",
+   "pos": "adjective",
+   "ipa": "/ʌnˈnɜːvɪŋ/",
+   "definition": "making you feel nervous or slightly uncomfortable",
+   "uzbek": "bezovta qiluvchi, xijolatga soluvchi",
+   "example": "It's slightly unnerving to be introduced as an expert on regret.",
+   "collocations": [
+    "slightly unnerving",
+    "an unnerving silence"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "robust",
+   "pos": "adjective",
+   "ipa": "/rəʊˈbʌst/",
+   "definition": "(of a finding or idea) strong and reliable, found again and again",
+   "uzbek": "ishonchli, mustahkam",
+   "example": "As a broad tendency, I think it's reasonably robust.",
+   "collocations": [
+    "robust evidence",
+    "a robust finding"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "wary",
+   "pos": "adjective",
+   "ipa": "/ˈweəri/",
+   "definition": "careful because you think something may be wrong or dangerous",
+   "uzbek": "ehtiyotkor, shubha bilan qaraydigan",
+   "example": "I'd be wary of that conclusion.",
+   "collocations": [
+    "wary of",
+    "remain wary"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "sting",
+   "pos": "verb",
+   "ipa": "/stɪŋ/",
+   "definition": "(of a feeling or remark) to hurt emotionally",
+   "uzbek": "achitmoq, og'ritmoq (ruhan)",
+   "example": "That's partly why regret stings.",
+   "collocations": [
+    "the words stung",
+    "sting someone's pride"
+   ],
+   "cefr": "C1",
+   "approved": true
+  },
+  {
+   "word": "verdict",
+   "pos": "noun",
+   "ipa": "/ˈvɜːdɪkt/",
+   "definition": "a final judgement or opinion about something",
+   "uzbek": "hukm, yakuniy baho",
+   "example": "Treat it as a habit of thought rather than a verdict on your life.",
+   "collocations": [
+    "a verdict on",
+    "deliver a verdict"
+   ],
+   "cefr": "C1",
+   "approved": true
+  }
+ ]
+}
