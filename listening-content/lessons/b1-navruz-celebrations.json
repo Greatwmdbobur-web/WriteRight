@@ -52,7 +52,7 @@
      {"id": "1", "text": "Which dish is made with wheat and meat?"},
      {"id": "2", "text": "What is the traditional game with horse riders called?"},
      {"id": "3", "text": "Who do people visit during the holiday?"}]},
-   "answer": {"items": {"1": ["halim"], "2": ["kupkari", "kopkari", "ko'pkari"], "3": ["older relatives", "relatives", "their older relatives"]}},
+   "answer": {"items": {"1": ["halim", "haleem"], "2": ["kupkari", "kopkari", "ko'pkari"], "3": ["older relatives", "relatives", "their older relatives"]}},
    "explanation": "\"halim, which is made with wheat and meat\" / \"a traditional game called kupkari\" / \"people visit older relatives\"."}
  ],
  "vocab": [

@@ -49,7 +49,7 @@
      {"id": "2", "text": "A public building was used to help people stay cool."},
      {"id": "3", "text": "More bad weather may come at the weekend."},
      {"id": "4", "text": "Support from the government is not certain."},
-     {"id": "5", "text": "People on the street visited lonely neighbours."}],
+     {"id": "5", "text": "People on the street visited neighbours who live alone."}],
     "options": [{"id": "a", "text": "Daniel Moss, the reporter"}, {"id": "b", "text": "Tom Archer, the farmer"}, {"id": "c", "text": "Maria Lopez, the resident"}]},
    "answer": {"items": {"1": ["b"], "2": ["c"], "3": ["a"], "4": ["b"], "5": ["c"]}},
    "explanation": "1: Tom: \"The heat was bad enough ... But the hail was worse.\" 2: Maria: \"The library also opened as a cool place\". 3: the reporter: \"More storms are possible on Sunday.\" 4: Tom: \"nothing has been promised yet\". 5: Maria: \"A lot of them live alone, so a few of us knocked on doors twice a day\"."},

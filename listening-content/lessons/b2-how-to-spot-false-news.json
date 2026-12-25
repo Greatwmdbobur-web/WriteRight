@@ -76,7 +76,7 @@
   {"type": "short_answer", "prompt": "Answer the questions. Write NO MORE THAN THREE WORDS for each answer.",
    "data": {"max_words": 3, "items": [
      {"id": "1", "text": "How long has Rosa worked with information?"},
-     {"id": "2", "text": "What is printed on the back of the bookmark?"},
+     {"id": "2", "text": "Apart from the four habits, what is printed on the bookmark?"},
      {"id": "3", "text": "Where can students find a librarian if they are unsure about a source?"}]},
    "answer": {"items": {"1": ["nearly twenty years", "twenty years", "nearly 20 years", "20 years", "almost twenty years", "almost 20 years"], "2": ["opening hours", "the opening hours", "library opening hours", "the library's opening hours"], "3": ["help desk", "the help desk", "at the help desk"]}},
    "explanation": "\"I've worked with information for nearly twenty years\"; the bookmark has \"the four habits on one side and the library's opening hours on the other\"; \"come and find us at the help desk\"."},

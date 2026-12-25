@@ -1,7 +1,7 @@
 {
  "slug": "b2-a-career-change-at-forty",
  "title": "From Accountant to Chef at Forty",
- "summary": "A former accountant explains how he left a safe office job and, step by step, became a chef and opened his own restaurant at forty-one.",
+ "summary": "A former accountant explains how he left a safe office job and, step by step, became a chef and opened his own restaurant at forty-four.",
  "level": "B2", "content_type": "interview", "accent": "american", "difficulty": 3, "featured": false,
  "categories": ["interviews", "business-english", "american-english"],
  "speakers": [
@@ -16,7 +16,7 @@
   "tips": ["Daniel does not tell his story in time order. Note each step and put them in order afterwards."]
  },
  "lines": [
-  {"s": "N", "t": "Welcome to Turning Points, where we talk to people who changed direction. My guest today spent seventeen years as an accountant before opening his own restaurant at forty-one."},
+  {"s": "N", "t": "Welcome to Turning Points, where we talk to people who changed direction. My guest today spent seventeen years as an accountant before opening his own restaurant at forty-four."},
   {"s": "N", "t": "Daniel Ortiz, welcome."},
   {"s": "D", "t": "Thanks for having me, Nina."},
   {"s": "N", "t": "So, let's go back. Why accounting in the first place?"},
@@ -61,8 +61,8 @@
      {"id": "2", "text": "Daniel's age when he opened his restaurant:"},
      {"id": "3", "text": "Number of seats in the restaurant:"},
      {"id": "4", "text": "Age of the head chef who gave Daniel orders:"}]},
-   "answer": {"items": {"1": ["17", "seventeen"], "2": ["41", "forty-one", "forty one"], "3": ["28", "twenty-eight", "twenty eight"], "4": ["24", "twenty-four", "twenty four"]}},
-   "explanation": "\"seventeen years as an accountant\"; \"opening his own restaurant at forty-one\"; \"twenty-eight seats\"; \"a head chef who was twenty-four\". Forty is his age at the birthday dinner, not when he opened the restaurant; twelve is the number of friends at dinner."},
+   "answer": {"items": {"1": ["17", "seventeen"], "2": ["44", "forty-four", "forty four"], "3": ["28", "twenty-eight", "twenty eight"], "4": ["24", "twenty-four", "twenty four"]}},
+   "explanation": "\"seventeen years as an accountant\"; \"opening his own restaurant at forty-four\"; \"twenty-eight seats\"; \"a head chef who was twenty-four\". Forty is his age at the birthday dinner, not when he opened the restaurant; twelve is the number of friends at dinner."},
   {"type": "multiple_choice", "prompt": "Why did Daniel choose accounting as a young man?",
    "data": {"options": [
      {"id": "a", "text": "He did not enjoy cooking at that time."},

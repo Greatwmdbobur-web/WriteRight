@@ -39,7 +39,7 @@
   {"s": "B", "t": "Thank you very much."}
  ],
  "questions": [
-  {"type": "note_completion", "prompt": "Complete the hotel card. Write ONE WORD for each answer.",
+  {"type": "note_completion", "prompt": "Complete the hotel card. Write ONE WORD or A NUMBER for each answer.",
    "data": {"title": "Park Hotel – Guest Card", "max_words": 1, "text": "Guest name: Clara [[1]]\nRoom type: [[2]] room\nNumber of nights: [[3]]\nFloor: the [[4]] floor"},
    "answer": {"items": {"1": ["Benson"], "2": ["single"], "3": ["two", "2"], "4": ["second", "2nd"]}},
    "explanation": "Clara spells \"B, E, N, S, O, N\". The receptionist says \"A single room for two nights\" and \"It's on the second floor.\""},

@@ -90,8 +90,8 @@
    "data": {"max_words": 3, "items": [
      {"id": "1", "text": "What kind of studies first reported later dementia symptoms in bilinguals?"},
      {"id": "2", "text": "How many articles must students read for Thursday?"},
-     {"id": "3", "text": "What must students decide about the articles?"}]},
-   "answer": {"items": {"1": ["hospital-based studies", "hospital-based", "hospital based studies", "hospital studies"], "2": ["two", "2", "two articles", "2 articles"], "3": ["which methods are more convincing", "which methods", "more convincing methods", "which is more convincing"]}},
+     {"id": "3", "text": "Which part of the two articles must students judge as more or less convincing?"}]},
+   "answer": {"items": {"1": ["hospital-based studies", "hospital-based", "hospital based studies", "hospital studies"], "2": ["two", "2", "two articles", "2 articles"], "3": ["the methods", "methods", "their methods", "the research methods", "research methods", "which methods"]}},
    "explanation": "1: \"Several hospital-based studies reported\". 2: \"please read the two articles on the reading list\". 3: \"come ready to say which methods you find more convincing\"."}
  ],
  "vocab": [

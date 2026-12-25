@@ -647,9 +647,9 @@
   },
   {
    "type": "short_answer",
-   "prompt": "Answer the questions about the assignment. Write NO MORE THAN THREE WORDS or A NUMBER.",
+   "prompt": "Answer the questions about the assignment. Write NO MORE THAN FIVE WORDS or A NUMBER.",
    "data": {
-    "max_words": 3,
+    "max_words": 5,
     "items": [
      {
       "id": "1",
@@ -682,6 +682,7 @@
      ],
      "3": [
       "the view they disagree with",
+      "the view you disagree with",
       "the opposing view",
       "the one they disagree with",
       "opposing view"

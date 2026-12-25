@@ -42,7 +42,7 @@
    "data": {"items": [
      {"id": "1", "text": "is from Brazil"},
      {"id": "2", "text": "studies art"},
-     {"id": "3", "text": "speaks three languages"},
+     {"id": "3", "text": "speaks Russian"},
      {"id": "4", "text": "likes maths"},
      {"id": "5", "text": "speaks a little Spanish"}],
     "options": [{"id": "C", "text": "Clara"}, {"id": "Y", "text": "Yusuf"}]},

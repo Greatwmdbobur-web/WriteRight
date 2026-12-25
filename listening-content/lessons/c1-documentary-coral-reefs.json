@@ -82,7 +82,7 @@
      {"id": "1", "text": "Apart from genetics, give ONE possible reason why some corals survived bleaching."},
      {"id": "2", "text": "How do reefs protect coastlines?"},
      {"id": "3", "text": "Before which decade was mass bleaching barely recorded?"}]},
-   "answer": {"items": {"1": ["the type of algae", "type of algae", "the algae they carry", "a lucky position", "lucky position", "their position on the reef"], "2": ["by breaking the force of waves", "breaking the force of waves", "breaking waves", "by breaking waves"], "3": ["the 1980s", "1980s", "the nineteen eighties", "nineteen eighties", "the eighties"]}},
+   "answer": {"items": {"1": ["the type of algae", "type of algae", "the algae they carry", "a lucky position", "lucky position", "their position on the reef"], "2": ["by breaking waves", "breaking waves", "by breaking the force of waves", "breaking the force of waves"], "3": ["the 1980s", "1980s", "the nineteen eighties", "nineteen eighties", "the eighties"]}},
    "explanation": "1: \"It might be their genetics, or the type of algae they carry, or simply a lucky position on the reef.\" 2: \"they also protect coastlines by breaking the force of waves\". 3: \"barely recorded before the nineteen eighties\"."}
  ],
  "vocab": [

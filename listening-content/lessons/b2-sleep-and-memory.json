@@ -76,7 +76,7 @@
      {"id": "c", "text": "She is careful about the details but confident about the general pattern."},
      {"id": "d", "text": "She believes only studies outside laboratories are useful."}]},
    "answer": {"items": {"q": ["c"]}},
-   "explanation": "She warns \"we shouldn't claim more than the evidence shows\" and \"we can't say exactly how many hours\", but adds \"the general pattern is fairly consistent across many studies\" and then gives practical advice. So a and b are both wrong, and d is never suggested."}
+   "explanation": "She warns \"we shouldn't claim more than the evidence shows\" and \"We can't say, for example, exactly how many hours of sleep you need\", but adds \"the general pattern is fairly consistent across many studies\" and then gives practical advice. So a and b are both wrong, and d is never suggested."}
  ],
  "vocab": [
   {"word": "all-nighter", "pos": "noun", "ipa": "/ˌɔːlˈnaɪtə/", "definition": "a night when you stay awake to study or work", "uzbek": "tun bo'yi uxlamay o'qish yoki ishlash", "example": "A few of you are planning an all-nighter.", "collocations": ["pull an all-nighter", "do an all-nighter"], "cefr": "B2", "approved": true},

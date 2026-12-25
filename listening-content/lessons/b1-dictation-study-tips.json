@@ -12,7 +12,7 @@
   "intro": "First listen to the whole talk. Then write each sentence. In Practice mode you can play each sentence as many times as you need.",
   "warmup": ["How do you usually prepare for an exam?", "Where do you study best: at home, in a library, or somewhere else?"],
   "prediction": ["What advice do you think a study adviser will give? Write two ideas."],
-  "tips": ["Listen for small words: a, the, of, in, your.", "Check verb endings: remembers, repeated, testing.", "Numbers can be written as words or digits, for example twenty-five or 25."]
+  "tips": ["Listen for small words: a, the, of, in, your.", "Check verb endings: remembers, repeated, testing.", "In the dictation, write numbers as words, for example twenty-five."]
  },
  "lines": [
   {"s": "A", "t": "Hello, everyone. Today I want to share some simple advice about studying."},
@@ -31,7 +31,7 @@
  ],
  "questions": [
   {"type": "dictation", "prompt": "Sentence 1: write what you hear.", "line": 2, "points": 2,
-   "explanation": "\"Sessions\" has double s twice. The number can be written \"twenty-five\" or \"25\". \"Then take a break\" means stop and rest."},
+   "explanation": "\"Sessions\" has a double s in the middle. Write the number as a word: \"twenty-five\". \"Then take a break\" means stop and rest."},
   {"type": "dictation", "prompt": "Sentence 2: write what you hear.", "line": 3, "points": 2,
    "explanation": "\"Remembers\" ends in -s because \"your brain\" is singular. \"Spread your work over several days\" means do a little on many days."},
   {"type": "dictation", "prompt": "Sentence 3: write what you hear.", "line": 5, "points": 2,

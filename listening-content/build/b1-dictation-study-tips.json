@@ -21,7 +21,7 @@
   "tips": [
    "Listen for small words: a, the, of, in, your.",
    "Check verb endings: remembers, repeated, testing.",
-   "Numbers can be written as words or digits, for example twenty-five or 25."
+   "In the dictation, write numbers as words, for example twenty-five."
   ]
  },
  "post_listening": {
@@ -216,7 +216,7 @@
    "type": "dictation",
    "prompt": "Sentence 1: write what you hear.",
    "points": 2,
-   "explanation": "\"Sessions\" has double s twice. The number can be written \"twenty-five\" or \"25\". \"Then take a break\" means stop and rest.",
+   "explanation": "\"Sessions\" has a double s in the middle. Write the number as a word: \"twenty-five\". \"Then take a break\" means stop and rest.",
    "data": {
     "start": 12.5,
     "end": 18.33

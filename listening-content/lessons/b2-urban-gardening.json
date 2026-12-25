@@ -63,7 +63,7 @@
      {"id": "d", "text": "A neighbour pointed out the unused car park."},
      {"id": "e", "text": "Monthly workshops with an expert began."}]},
    "answer": {"order": ["d", "a", "c", "b", "e"]},
-   "explanation": "Mrs Patel mentioned the car park (\"That was the spark\"), then Tom wrote to the council, heard nothing, and \"In the end, we collected signatures\". After building the beds, \"The first summer was a bit of a disaster\". \"The second year\" they started the workshops."},
+   "explanation": "Mrs Patel mentioned the car park (\"That was the spark\"), then Tom wrote to the council, heard nothing, and \"In the end, we collected signatures\". After building the beds, \"The first summer was, honestly, a bit of a disaster\". \"The second year\" they started the workshops."},
   {"type": "true_false_not_given", "prompt": "True, False or Not Given?",
    "data": {"statements": [
      {"id": "1", "text": "The council replied quickly to Tom's first letter."},

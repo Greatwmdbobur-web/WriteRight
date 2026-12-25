@@ -54,7 +54,7 @@
   {"type": "short_answer", "prompt": "Answer the questions. Write NO MORE THAN THREE WORDS or A DATE.",
    "data": {"max_words": 3, "items": [
      {"id": "1", "text": "Where did Kamila work for two summers?"},
-     {"id": "2", "text": "What is the last date to apply to Harbourline?"},
+     {"id": "2", "text": "Before which date must students apply to Harbourline?"},
      {"id": "3", "text": "On which day do Nextwave staff meet in the office?"},
      {"id": "4", "text": "When does the Nextwave internship start?"}]},
    "answer": {"items": {"1": ["in a bookshop", "a bookshop", "bookshop", "a bookstore"], "2": ["the thirtieth of March", "30 March", "30th March", "March 30", "March 30th", "thirtieth of March"], "3": ["Wednesday", "Wednesdays", "on Wednesdays"], "4": ["July", "in July"]}},

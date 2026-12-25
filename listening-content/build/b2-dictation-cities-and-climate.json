@@ -287,7 +287,7 @@
    "type": "dictation",
    "prompt": "Sentence 4: write what you hear.",
    "points": 2,
-   "explanation": "\"As a result\" sounds like one word. Spelling: \"centres\" (British spelling; the American spelling \"centers\" is also a correct spelling), \"several degrees\", \"surrounding\" (double r).",
+   "explanation": "\"As a result\" sounds like one word. Spelling: \"centres\" (use the British spelling here, not the American \"centers\"), \"several degrees\", \"surrounding\" (double r).",
    "data": {
     "start": 35.07,
     "end": 41.690000000000005

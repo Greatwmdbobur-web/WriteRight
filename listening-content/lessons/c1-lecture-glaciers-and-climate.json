@@ -68,8 +68,8 @@
               {"id": "e", "text": "New drilling technology in the Pamir"}]},
    "answer": {"items": {"s2": ["b"], "s3": ["c"], "s4": ["a"]}},
    "explanation": "Part 2 covers bubbles, the ratio of water molecules, dust and ash. Part 3 describes moraines as \"a notebook in which some pages have been torn out\". Part 4 calls the glaciers \"water towers\" and warns that high rivers \"can give a false sense of security\". Glacier movement was last week's topic, and drilling in the Pamir is never mentioned."},
-  {"type": "short_answer", "prompt": "Answer the questions. Write NO MORE THAN THREE WORDS or A NUMBER.",
-   "data": {"max_words": 3, "items": [
+  {"type": "short_answer", "prompt": "Answer the questions. Write NO MORE THAN FIVE WORDS or A NUMBER.",
+   "data": {"max_words": 5, "items": [
      {"id": "1", "text": "Roughly how many years do the longest Antarctic ice cores cover?"},
      {"id": "2", "text": "Which two rivers does the lecturer name?"},
      {"id": "3", "text": "What image does the lecturer use for the role glaciers play in storing winter precipitation?"}]},

@@ -43,7 +43,7 @@
      {"id": "2", "text": "Money saved by teaching online may not be spent on better teaching."},
      {"id": "3", "text": "Poorly designed online courses can increase inequality between students."},
      {"id": "4", "text": "Qualifications will increasingly be built from shorter units over a lifetime."},
-     {"id": "5", "text": "Most students will spend less time living on campus in future."},
+     {"id": "5", "text": "Many students will spend less time living on campus in future."},
      {"id": "6", "text": "Limiting the campus experience to rich students would be a loss to society."}],
     "options": [{"id": "R", "text": "Richard"}, {"id": "M", "text": "Maya"}, {"id": "B", "text": "Both"}]},
    "answer": {"items": {"1": ["B"], "2": ["R"], "3": ["M"], "4": ["B"], "5": ["M"], "6": ["R"]}},

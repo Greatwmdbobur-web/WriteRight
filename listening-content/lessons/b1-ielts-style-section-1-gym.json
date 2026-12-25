@@ -67,7 +67,7 @@
   {"type": "multiple_choice", "prompt": "Question 7. How much will Lisa pay each month?",
    "data": {"options": [{"id": "a", "text": "£15"}, {"id": "b", "text": "£28"}, {"id": "c", "text": "£40"}]},
    "answer": {"items": {"q": ["b"]}},
-   "explanation": "She chose off-peak: \"off-peak is twenty-eight\". Forty pounds is full membership, and fifteen pounds is the joining fee, which \"we're not charging this month\"."},
+   "explanation": "She chose off-peak: \"off-peak is twenty-eight\". Forty pounds is full membership, and fifteen pounds is the joining fee, which \"we're not charging that this month\"."},
   {"type": "multiple_choice", "prompt": "Question 8. Off-peak members can use the club",
    "data": {"options": [{"id": "a", "text": "only at weekends."}, {"id": "b", "text": "before 4 p.m. on weekdays and at any time at weekends."}, {"id": "c", "text": "after 4 p.m. on weekdays only."}]},
    "answer": {"items": {"q": ["b"]}},
