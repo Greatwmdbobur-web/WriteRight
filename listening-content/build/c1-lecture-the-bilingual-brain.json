@@ -566,7 +566,7 @@
      },
      {
       "id": "3",
-      "text": "What must students decide about the articles?"
+      "text": "Which part of the two articles must students judge as more or less convincing?"
      }
     ]
    },
@@ -585,10 +585,12 @@
       "2 articles"
      ],
      "3": [
-      "which methods are more convincing",
-      "which methods",
-      "more convincing methods",
-      "which is more convincing"
+      "the methods",
+      "methods",
+      "their methods",
+      "the research methods",
+      "research methods",
+      "which methods"
      ]
     }
    },

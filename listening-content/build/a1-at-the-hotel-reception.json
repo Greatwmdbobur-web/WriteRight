@@ -304,7 +304,7 @@
  "questions": [
   {
    "type": "note_completion",
-   "prompt": "Complete the hotel card. Write ONE WORD for each answer.",
+   "prompt": "Complete the hotel card. Write ONE WORD or A NUMBER for each answer.",
    "data": {
     "title": "Park Hotel – Guest Card",
     "max_words": 1,

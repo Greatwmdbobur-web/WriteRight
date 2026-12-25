@@ -66,7 +66,7 @@
      {"id": "2", "text": "What do customers buy more of when it rains?"},
      {"id": "3", "text": "Where does the bread that nobody buys go?"},
      {"id": "4", "text": "How many people work for Nadia now?"}]},
-   "answer": {"items": {"1": ["four in the morning", "4 am", "4 a.m.", "4:00", "4", "four", "four o'clock"], "2": ["cakes", "cake"], "3": ["a local food bank", "local food bank", "food bank", "a food bank"], "4": ["three", "3"]}},
+   "answer": {"items": {"1": ["four o'clock", "4 am", "4 a.m.", "4:00", "4", "four", "four in the morning"], "2": ["cakes", "cake"], "3": ["a local food bank", "local food bank", "food bank", "a food bank"], "4": ["three", "3"]}},
    "explanation": "1: \"I start work at four in the morning\". 2: \"on rainy days people buy more cakes and fewer sandwiches\". 3: \"I give unsold bread to a local food bank\". 4: \"Yes, three people.\""},
   {"type": "multiple_choice", "prompt": "What is Nadia's most important advice?",
    "data": {"options": [{"id": "a", "text": "Borrow money from your family, not a bank."}, {"id": "b", "text": "Try your idea in a cheap way before you invest a lot."}, {"id": "c", "text": "Employ staff as soon as you open."}]},

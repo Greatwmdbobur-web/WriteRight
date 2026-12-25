@@ -51,7 +51,7 @@
      {"id": "5", "text": "My own products are too expensive for some people."}],
     "options": [{"id": "L", "text": "Lucia"}, {"id": "M", "text": "Martin"}, {"id": "S", "text": "Sam"}]},
    "answer": {"items": {"1": ["M"], "2": ["L"], "3": ["S"], "4": ["M"], "5": ["L"]}},
-   "explanation": "1 Martin: wages \"are higher than the alternatives available to them\". 2 Lucia: \"something has gone wrong in the design process itself\". 3 Sam: a recycling logo \"can be a form of greenwashing\". 4 Martin: \"the workers we're trying to help are the first to lose\". 5 Lucia: \"my clothes are out of reach for a lot of people\"."},
+   "explanation": "1 Martin: \"they're higher than the alternatives available to them\". 2 Lucia: \"something has gone wrong in the design process itself\". 3 Sam: a recycling logo \"can be a form of greenwashing\". 4 Martin: \"the workers we're trying to help are the first to lose\". 5 Lucia: \"my clothes are out of reach for a lot of people\"."},
   {"type": "multiple_matching", "prompt": "Which speaker or speakers support each idea? Choose ONE OR MORE speakers for each.",
    "data": {"multi": true, "items": [
      {"id": "1", "text": "Brands should be legally responsible for their supply chains."},

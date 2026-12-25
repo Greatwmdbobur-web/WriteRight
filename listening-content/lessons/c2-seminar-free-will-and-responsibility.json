@@ -103,12 +103,12 @@
      {"id": "5", "text": "Okafor regards Strawson's approach as especially illuminating."}]},
    "answer": {"items": {"1": ["T"], "2": ["F"], "3": ["F"], "4": ["NG"], "5": ["T"]}},
    "explanation": "1: \"Instinctively, yes ... the principle seems to capture something real.\" 2: \"the neuroscience isn't irrelevant\". 3: \"I'll tell my own version.\" 4: we never learn where Leo heard about them. 5: \"an approach I find the most illuminating\"."},
-  {"type": "short_answer", "prompt": "Answer the questions about the assignment. Write NO MORE THAN THREE WORDS or A NUMBER.",
-   "data": {"max_words": 3, "items": [
+  {"type": "short_answer", "prompt": "Answer the questions about the assignment. Write NO MORE THAN FIVE WORDS or A NUMBER.",
+   "data": {"max_words": 5, "items": [
      {"id": "1", "text": "What is the maximum length of the response?"},
      {"id": "2", "text": "When must it be handed in?"},
      {"id": "3", "text": "Which view should students steelman?"}]},
-   "answer": {"items": {"1": ["a thousand words", "1000 words", "1,000 words", "one thousand words", "1000", "a thousand"], "2": ["before Tuesday", "before Tuesday's session", "Tuesday"], "3": ["the view they disagree with", "the opposing view", "the one they disagree with", "opposing view"]}},
+   "answer": {"items": {"1": ["a thousand words", "1000 words", "1,000 words", "one thousand words", "1000", "a thousand"], "2": ["before Tuesday", "before Tuesday's session", "Tuesday"], "3": ["the view they disagree with", "the view you disagree with", "the opposing view", "the one they disagree with", "opposing view"]}},
    "explanation": "\"no more than a thousand words\" / \"Before Tuesday's session\" / \"steelman the view you disagree with\"."}
  ],
  "vocab": [

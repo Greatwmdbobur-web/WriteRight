@@ -54,7 +54,7 @@
      {"id": "2", "text": "Thursday will be colder than Monday."},
      {"id": "3", "text": "Sunday will be warmer than Friday."}]},
    "answer": {"items": {"1": ["T"], "2": ["F"], "3": ["F"]}},
-   "explanation": "1: \"the wind is going to get stronger, especially in the hills\". 2: Thursday \"will be warmer than earlier in the week\" (fourteen degrees; Monday is nine). 3: Sunday is \"colder again\" (six degrees); Friday is seventeen."}
+   "explanation": "1: \"the wind is going to get stronger, especially in the hills\". 2: Thursday: \"It'll be warmer than earlier in the week\" (fourteen degrees; Monday is nine). 3: Sunday is \"colder again\" (six degrees); Friday is seventeen."}
  ],
  "vocab": [
   {"word": "forecast", "pos": "noun", "ipa": "/ˈfɔːrkæst/", "definition": "what people think the weather will be in the future", "uzbek": "ob-havo ma'lumoti (prognoz)", "example": "Listen to the weather forecast for the week.", "collocations": ["the weather forecast", "check the forecast"], "cefr": "A2", "approved": true},

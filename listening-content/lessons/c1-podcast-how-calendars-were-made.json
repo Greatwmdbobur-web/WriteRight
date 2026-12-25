@@ -85,7 +85,7 @@
   {"type": "sentence_completion", "prompt": "Complete the sentences. Write NO MORE THAN TWO WORDS or A NUMBER.",
    "data": {"max_words": 2, "text": "Ramadan passes through every season over roughly [[1]] years.\nA lunisolar calendar can add seven extra months over [[2]] years.\nToday's months have kept their name but lost their connection to the [[3]].\nNowruz falls at the spring [[4]]."},
    "answer": {"items": {"1": ["thirty-three", "33", "thirty three"], "2": ["nineteen", "19"], "3": ["Moon"], "4": ["equinox"]}},
-   "explanation": "\"over roughly thirty-three years, passes through every season\"; \"add seven extra months over nineteen years\"; months \"have lost any real connection to the Moon\"; Nowruz \"falls at the spring equinox\"."},
+   "explanation": "\"over roughly thirty-three years, passes through every season\"; \"add seven extra months over nineteen years\"; \"they've lost any real connection to the Moon\"; Nowruz \"falls at the spring equinox\"."},
   {"type": "speaker_attitude", "prompt": "How does Owen feel about each of these? Choose the best answer.",
    "data": {"items": [
      {"id": "1", "text": "the lunisolar solution"},
@@ -93,7 +93,7 @@
      {"id": "3", "text": "how Western textbooks treat Ulugh Beg's work"}],
     "options": [{"id": "admiration", "text": "admires its cleverness"}, {"id": "delight", "text": "finds the confusion charming"}, {"id": "criticism", "text": "thinks it does not get enough credit"}, {"id": "regret", "text": "wishes it had never happened"}]},
    "answer": {"items": {"1": ["admiration"], "2": ["delight"], "3": ["criticism"]}},
-   "explanation": "The lunisolar calendar is \"to my mind the most ingenious\". About the patchwork he says \"I find that patchwork rather wonderful\". Ulugh Beg's achievement is \"one of the most underrated... at least in Western textbooks\", an implied criticism of how little credit it gets. He never expresses regret."}
+   "explanation": "The lunisolar calendar \"to my mind is the most ingenious\". About the patchwork he says \"I find that patchwork rather wonderful\". Ulugh Beg's achievement is \"one of the most underrated... at least in Western textbooks\", an implied criticism of how little credit it gets. He never expresses regret."}
  ],
  "vocab": [
   {"word": "mismatch", "pos": "noun", "definition": "a situation where two things do not fit or agree", "uzbek": "nomuvofiqlik", "example": "Every calendar is a different answer to that mismatch.", "ipa": "/ˈmɪsmætʃ/", "collocations": ["a mismatch between", "a serious mismatch"], "cefr": "C1", "approved": true},

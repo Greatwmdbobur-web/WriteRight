@@ -367,7 +367,7 @@
     "statements": [
      {
       "id": "1",
-      "text": "Emily enjoys cleaning the kennels."
+      "text": "Emily says that cleaning the kennels is a glamorous job."
      },
      {
       "id": "2",
@@ -399,7 +399,7 @@
      ]
     }
    },
-   "explanation": "1: cleaning the kennels \"isn't glamorous at all\", so she doesn't enjoy it. 2: \"You don't work with the nervous animals until the staff know you.\" 3: \"A retired teacher came in looking for a quiet companion.\" 4: she is \"thinking seriously\" about it, but we don't know if she has applied."
+   "explanation": "1: she says cleaning the kennels \"isn't glamorous at all\". 2: \"You don't work with the nervous animals until the staff know you.\" 3: \"A retired teacher came in looking for a quiet companion.\" 4: she is \"thinking seriously\" about it, but we don't know if she has applied."
   },
   {
    "type": "short_answer",
